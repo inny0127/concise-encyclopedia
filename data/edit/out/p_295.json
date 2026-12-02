@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Ordinary_differential_equation_066e82",
+  "headword": "Ordinary differential equation",
+  "sort_key": "ordinary differential equation",
+  "entry": "Differential equation in which the unknown is a function of a single independent variable, together with its derivatives. The term ordinary contrasts with [[Partial differential equation|partial differential equations]], which may involve more than one independent variable, and, less commonly, with stochastic differential equations, in which the modeled process is random. Equations are classified by order, the highest derivative appearing, and as linear or nonlinear; an equation is autonomous if it does not depend on the independent variable. Given a smooth function and a suitable initial condition, an equation in explicit form has a unique solution in a neighborhood of that condition. Such equations arise in physics, astronomy, meteorology, chemistry, biology, ecology, and economics; [[Isaac Newton|Newton]]'s second law of motion is a simple example. Newton, [[Gottfried Wilhelm Leibniz|Leibniz]], and [[Leonhard Euler|Euler]] were among the many mathematicians who studied them."
+ },
+ {
+  "key": "Ordinary_least_squares_7909c8",
+  "headword": "Ordinary least squares",
+  "sort_key": "ordinary least squares",
+  "entry": "Statistical method for choosing the unknown parameters of a [[Linear regression|linear regression]] model by the principle of [[Least squares]]: minimizing the sum of the squares of the differences between the observed values of the dependent variable and the values given by the linear function of the independent variables. Geometrically, these are the squared distances, parallel to the dependent variable's axis, between each data point and the regression surface. Under the Gauss–Markov theorem, OLS is optimal in the class of linear unbiased estimators when the errors are homoscedastic and serially uncorrelated; if the errors are also normally distributed with zero mean, it is the maximum likelihood estimator. It is sensitive to outliers and to violations of its assumptions, such as heteroscedasticity, which can lead to inefficient or biased estimates. Legendre published the method in 1805 and Carl Friedrich Gauss in 1809, claiming earlier use from 1795."
+ },
+ {
+  "key": "Ore_51bc7c",
+  "headword": "Ore",
+  "sort_key": "ore",
+  "entry": "Natural rock or sediment that contains one or more valuable minerals, typically metals, concentrated above background levels and economically viable to mine and process. Ore grade is the concentration of the desired material; a rock counts as ore only if its value outweighs the cost of extraction. Minerals of interest are generally oxides, sulfides, silicates, or native metals such as [[Copper|copper]] or [[Gold|gold]]. Ore bodies form through geological processes known as ore genesis, including hydrothermal fluid circulation, magmatic segregation, and sedimentary deposition, and are classified by deposit type. Banded iron formations account for most of the world's [[Iron|iron]] ore reserves. Ore is extracted by [[Mining|mining]]; the unwanted rock mixed with it, called gangue, is separated by methods such as froth flotation, gravity concentration, and electric or magnetic means, leaving waste called tailings. The metals are then often extracted by [[Smelting|smelting]]. Some ores threaten health or ecosystems. The word is of Anglo-Saxon origin, meaning \"lump of metal\"."
+ },
+ {
+  "key": "Oresteia_6d043d",
+  "headword": "Oresteia",
+  "sort_key": "oresteia",
+  "entry": "Trilogy of Greek tragedies by [[Aeschylus]], the only extant example of an ancient Greek theater trilogy. Its plays, *Agamemnon*, *The Libation Bearers*, and *The Eumenides*, concern the murder of [[Agamemnon]] by Clytemnestra, the murder of Clytemnestra by Orestes, the trial of Orestes, the end of the curse on the House of Atreus, and the pacification of the Furies, also called the Erinyes or Eumenides. In the last play Orestes is tried at [[Athens]] before the Areopagus council, presided over by [[Athena]], and acquitted. The trilogy shows how the gods interacted with the characters and influenced their decisions. It won first prize at the Dionysia festival in 458 BC. Its principal themes are the contrast between [[Revenge|revenge]] and [[Justice|justice]] and the transition from personal vendetta to organized litigation. A satyr play, *Proteus*, originally followed the trilogy, but all except a single line has been lost."
+ },
+ {
+  "key": "Organ_biology_9e371b",
+  "headword": "Organ",
+  "sort_key": "organ",
+  "entry": "Collection of [[Tissue (biology)|tissues]] joined in a structural unit to serve a common function. In the hierarchy of life, an organ lies between tissue and organ system. Tissues of different types combine to form an organ; the intestinal wall, for example, consists of epithelial and smooth muscle tissue. An organ's tissues are broadly classified as parenchyma, the functional tissue, and stroma, the structural tissue with supportive, connective, or ancillary functions. Two or more organs working together form an organ system, also called a body system. Organs are present in most multicellular organisms; in single-celled [[Eukaryote|eukaryotes]] the functional analogue is the [[Organelle|organelle]], and plants have three main organs. The number of organs in the [[Human body|human body]] depends on the definition used: approximately 79, though the exact number remains debated."
+ },
+ {
+  "key": "Organelle_01e409",
+  "headword": "Organelle",
+  "sort_key": "organelle",
+  "entry": "Specialized subunit within a [[Cell (biology)|cell]] that has a specific function. The name reflects the idea that these structures are parts of cells as [[Organ (biology)|organs]] are to the body, -elle being a diminutive suffix; German zoologist Karl August Möbius is credited as the first to use a diminutive of organ for cellular structures, in 1884. Organelles are either enclosed within their own lipid bilayers (membrane-bound) or are spatially distinct functional units without one, such as the ribosome. Membrane-bound organelles include the endosymbiotic [[Mitochondria|mitochondria]] and [[Plastid|plastids]] and components of the endomembrane system, such as the nuclear envelope, [[Endoplasmic reticulum|endoplasmic reticulum]], [[Golgi apparatus|Golgi apparatus]], and lysosome. An endomembrane system and mitochondria are found in almost all [[Eukaryote|eukaryotes]]; plants, algae, and some protists additionally have chloroplasts. [[Prokaryote|Prokaryotes]] lack eukaryotic organelles, though some have protein-shelled bacterial microcompartments thought to act as primitive organelles. Organelles are identified by microscopy and can be purified by cell fractionation."
+ },
+ {
+  "key": "Organic_compound_c7669c",
+  "headword": "Organic compound",
+  "sort_key": "organic compound",
+  "entry": "Subclass of [[Chemical compound|chemical compounds]] of [[Carbon|carbon]]. Little consensus exists among chemists on the exact definition; the only universally accepted one is that organic compounds are the subject matter of [[Organic chemistry|organic chemistry]]. Generally, any large compound containing a carbon–hydrogen or carbon–carbon bond counts as organic, so [[Alkane|alkanes]] and their derivatives are included. For historical and disciplinary reasons, small carbon-containing molecules such as carbon dioxide, cyanides, and carbonates, and pure forms of carbon such as diamond and graphite, are generally excluded. Carbon's ability to form chains accounts for the millions of known compounds. They make up only a small percentage of Earth's crust, but all known life is based on them. The term originally denoted compounds from living things, in keeping with vitalism, which [[Friedrich Wöhler]]'s 1824 synthesis of oxalic acid and 1828 synthesis of urea began to undermine. Synthetic organic compounds are ultimately derived from [[Petrochemical|petrochemicals]]."
+ },
+ {
+  "key": "Organic_farming_4b235d",
+  "headword": "Organic farming",
+  "sort_key": "organic farming",
+  "entry": "Agricultural system that emphasizes naturally occurring, non-synthetic inputs such as compost manure, green manure, and bone meal, and techniques such as crop rotation, companion planting, mixed cropping, and biological pest control. Also called organic agriculture, ecological farming, or biological farming, it originated early in the 20th century in reaction to rapidly changing farming practices. Standards allow naturally occurring substances such as pyrethrin but prohibit or severely limit synthetic ones, including [[Pesticide|pesticides]], [[Fertilizer|fertilizers]], [[Genetically modified organism|genetically modified organisms]], growth hormones, and antibiotics in livestock. Methods are legally enforced by the [[European Union]] and individual nations, largely on standards set by the International Federation of Organic Agriculture Movements, founded in 1972. As of 2022, approximately 96,000,000 hectares were farmed organically by 4.5 million farmers in 188 countries, about 2 percent of world farmland. Organic farming can benefit local [[Biodiversity|biodiversity]], but its lower yields can increase pressure to convert other land to agriculture, with negative effects on biodiversity and [[Climate change|climate]]."
+ },
+ {
+  "key": "Organization_d6b258",
+  "headword": "Organization",
+  "sort_key": "organization",
+  "entry": "Entity, such as a [[Company|company]], [[Corporation|corporation]], [[Institution|institution]], or association, comprising one or more people and having a particular purpose. Organizations may operate secretly, as secret societies do, illegally, as criminal organizations do, or both, as many resistance movements do. Jack Knight writes that organizations are a narrow version of institutions, since they contain internal institutions that govern interactions among their members. Sociological classifications distinguish utilitarian organizations, which members join for material benefits, as in corporations; normative organizations, driven by voluntary shared values, as in professional associations; and coercive organizations, involving compelled participation, as in prisons. According to management science, most human organizations fall roughly into four types: committees or [[Jury|juries]], ecologies, matrix organizations, and pyramids or hierarchies. The word derives from French *organisation*, from medieval Latin, whose root *organum* came from the Greek *organon*, meaning tool, instrument, or organ."
+ },
+ {
+  "key": "Organization_for_Security_and_Co_operation_in_Europe_a2d9fb",
+  "headword": "Organization for Security and Co-operation in Europe",
+  "sort_key": "organization for security and co operation in europe",
+  "entry": "Regional security-oriented intergovernmental organization with 57 participating states in Europe, North America, and Asia. It grew out of the Conference on Security and Co-operation in Europe, which opened in [[Helsinki]] in 1973 and produced the Helsinki Final Act, signed by 35 states in 1975, as a forum between the Western Bloc and the [[Eastern Bloc]] during the [[Cold War]]. After the fall of the [[Soviet Union]], the conference was renamed the OSCE on January 1, 1995. Its mandate includes arms control, the promotion of [[Human rights|human rights]], freedom of the press, and free and fair elections, along with early warning, conflict prevention, crisis management, and post-conflict rehabilitation. It employs around 3,460 people, mostly in field operations, with its secretariat in [[Vienna]], and has observer status at the [[United Nations]]. Critics argue that its consensus rules hinder responses to aggression by a member state, citing Russian vetoes that ended the Special Monitoring Mission to Ukraine in 2022."
+ },
+ {
+  "key": "Organization_of_American_States_85c9b5",
+  "headword": "Organization of American States",
+  "sort_key": "organization of american states",
+  "entry": "International organization founded on April 30, 1948, to promote cooperation among its member states in the [[Americas|Americas]]. Headquartered in [[Washington, D.C.|Washington, D.C.]], it is a voluntary body focused on human rights, electoral oversight, social and economic development, and security in the Western Hemisphere; 32 states were members as of November 2023. Its origins lie in the First International Conference of American States (1889–90), where 18 nations resolved to found the International Union of American Republics; in 1910 it became the Union of American Republics, and its bureau the Pan American Union. An earlier proposal by [[Simón Bolívar|Simón Bolívar]] and [[José de San Martín|José de San Martín]] for a league of American republics, at the 1826 Congress of Panama, was ratified only by [[Gran Colombia|Gran Colombia]]. The OAS has suspended membership after democratic interruptions, as with [[Honduras|Honduras]] after the 2009 ouster of its president. Albert Ramdin of Suriname became secretary general in May 2025, replacing Luis Almagro of Uruguay."
+ },
+ {
+  "key": "Organized_crime_1b5e74",
+  "headword": "Organized crime",
+  "sort_key": "organized crime",
+  "entry": "Groups of centralized enterprises that engage in, and aim to profit from, illegal activities. Some exist to meet demand for illegal goods or to facilitate trade in banned products and services, such as illegal drugs or firearms; others force people to do business with them, as when [[Gang|gangs]] extort protection money from shopkeepers. Criminal activity as a structured process is called racketeering. In the United States, the Organized Crime Control Act (1970) defines organized crime as the unlawful activities of a highly organized, disciplined association. Historically the largest U.S. organized crime force has been Cosa Nostra, the [[American Mafia|Italian-American Mafia]], but since the end of the Cold War groups from Russia, China, Italy, Nigeria, and Japan have increased their international presence. The U.S. Drug Enforcement Administration's 2017 National Drug Threat Assessment classified Mexican transnational criminal organizations as the greatest criminal drug threat to the United States. In the U.K., police estimate that organized crime involves up to 38,000 people in 6,000 groups. UN Sustainable Development Goal 16 targets all forms of organized crime as part of the 2030 Agenda."
+ },
+ {
+  "key": "Organometallic_chemistry_f48e37",
+  "headword": "Organometallic chemistry",
+  "sort_key": "organometallic chemistry",
+  "entry": "Study of compounds containing at least one chemical bond between a carbon atom of an organic molecule and a metal, including alkali, alkaline earth, and [[Transition metal|transition metals]], and sometimes metalloids such as boron, silicon, and selenium. Bonds to inorganic carbon, as in [[Carbon monoxide|carbon monoxide]] (metal carbonyls), cyanide, or carbide, are generally considered organometallic too. Metal-containing compounds lacking direct metal–carbon bonds but containing organic ligands are called metalorganic. The field combines aspects of [[Inorganic chemistry|inorganic]] and [[Organic chemistry|organic chemistry]]. Examples include Grignard reagents, which contain [[Magnesium|magnesium]]; Gilman reagents, which contain lithium and copper; ferrocene; and methylcobalamin, a form of [[Vitamin B12|vitamin B12]] with a cobalt–methyl bond. The field's origins trace to Zeise's salt in 1827; later milestones include Victor Grignard's reagents in 1900 and the discovery of ferrocene in 1951. Organometallic compounds are used in research and industry, including as catalysts in making [[Polymer|polymers]] and pharmaceuticals."
+ },
+ {
+  "key": "Organon_394cbe",
+  "headword": "Organon",
+  "sort_key": "organon",
+  "entry": "Standard collection of six works by [[Aristotle]] on logical analysis and [[Dialectic|dialectic]]: *Categories*, *On Interpretation*, *Prior Analytics*, *Posterior Analytics*, *Topics*, and *On Sophistical Refutations*. The Greek name means instrument or tool. The order is not chronological but was chosen by Theophrastus to form a well-structured system, and the arrangement was made by Andronicus of Rhodes around 40 BC. *Categories* introduces a tenfold classification of what exists, *Prior Analytics* his syllogistic method, and *On Sophistical Refutations* a treatment of logical fallacies. After the collapse of the [[Western Roman Empire]], only *Categories* and *On Interpretation*, translated into [[Latin]] by Boethius, were available in the early Middle Ages; the rest reached Western Christendom in the 12th century. Islamic and Jewish scholars, including [[Averroes]] and [[Maimonides]], studied the works in Arabic translation, and all the major scholastic philosophers, including [[Thomas Aquinas|Aquinas]], wrote commentaries on the Organon."
+ },
+ {
+  "key": "Organophosphorus_chemistry_ce2b37",
+  "headword": "Organophosphorus chemistry",
+  "sort_key": "organophosphorus chemistry",
+  "entry": "Study of the synthesis and properties of [[Organic compound|organic compounds]] containing [[Phosphorus|phosphorus]]. These compounds are used primarily in pest control as an alternative to chlorinated hydrocarbons that persist in the environment. Some are highly effective insecticides, though some, including the nerve agents sarin and VX, are extremely toxic to humans. The definition varies: in industrial and environmental chemistry a compound need contain only an organic substituent, not a direct phosphorus–carbon bond, so many pesticides, such as malathion, are included. Like [[Nitrogen|nitrogen]], phosphorus is in group 15 of the periodic table, so the two have many similar properties. Compounds are commonly classified as derivatives of phosphorus(V) or phosphorus(III). Phosphate esters, which strictly lack a phosphorus–carbon bond, serve as flame retardants and plasticizers. Phosphonates include glyphosate, one of the most widely used herbicides, and the bisphosphonates, drugs that treat [[Osteoporosis|osteoporosis]]; the Michaelis–Arbuzov reaction is the main method for synthesizing phosphonates and phosphinates."
+ },
+ {
+  "key": "Organosilicon_chemistry_aec470",
+  "headword": "Organosilicon chemistry",
+  "sort_key": "organosilicon chemistry",
+  "entry": "Study of organometallic compounds containing carbon–silicon bonds. Most resemble ordinary organic compounds, being colorless, flammable, hydrophobic, and stable to air, though [[Silicon carbide]] is considered inorganic. Carbon–silicon bonds are longer and weaker than carbon–carbon bonds, and single bonds from silicon to electronegative elements are very strong. Charles Friedel and James Crafts prepared the first organosilicon compound, tetraethylsilane, in 1863. Frederic S. Kipping pioneered the field in the early 20th century and coined the term [[Silicone|silicone]] in 1904. Eugene G. Rochow first described the Müller–Rochow process in 1945. Most organosilicon compounds derive from chlorides made by the direct process, which reacts methyl chloride with a silicon–copper alloy; about 1 million tons are produced annually this way. Hydrosilylation is another major method for forming silicon–carbon bonds. Silicones are common in antifoamers, caulks, adhesives, and coatings. Carbon–silicon bonds are absent in biology, though silicates occur in [[Diatom|diatoms]]."
+ },
+ {
+  "key": "Organosulfur_chemistry_185d2b",
+  "headword": "Organosulfur chemistry",
+  "sort_key": "organosulfur chemistry",
+  "entry": "Study of the properties and synthesis of organic compounds that contain [[Sulfur|sulfur]]. Such compounds are often associated with foul odors, but many of the sweetest known, such as saccharin, are organosulfur derivatives. Sulfur is vital for life: two of the 20 common [[Amino acid|amino acids]], cysteine and methionine, are organosulfur compounds, and the antibiotics [[Penicillin|penicillin]] and sulfa drugs contain sulfur. Sulfur mustard is a deadly chemical warfare agent. [[Fossil fuel|Fossil fuels]] necessarily contain organosulfur compounds, whose removal is a major focus of oil refineries. Sulfur shares the chalcogen group with oxygen, selenium, and tellurium. Classes include sulfides, formerly called thioethers, whose carbon–sulfur bonds are longer and about 10% weaker than carbon–carbon bonds; [[Thiol|thiols]], disulfides, and polysulfides; and aromatic heterocycles such as thiophene. Thiols are more nucleophilic, more acidic, and more readily oxidized than alcohols."
+ },
+ {
+  "key": "Orgasm_a2e508",
+  "headword": "Orgasm",
+  "sort_key": "orgasm",
+  "entry": "Sudden release of accumulated sexual excitement during the sexual response cycle, characterized by intense sexual pleasure and rhythmic, involuntary muscular contractions in the pelvic region. Also called sexual climax, it is experienced by both males and females and is controlled by the autonomic nervous system. The body's response includes muscular spasms, a general euphoric sensation, and often body movements and vocalizations. Human orgasms usually result from physical stimulation of the [[Penis|penis]] in males, typically accompanied by [[Ejaculation|ejaculation]], and of the [[Clitoris|clitoris]] and [[Vagina|vagina]] in females, through masturbation or sexual activity with a partner, although psychological means or a sex dream can also trigger one. The resolution phase that follows is typically relaxing, owing to the release of [[Oxytocin|oxytocin]], prolactin, and endorphins. Definitions vary: at least 26 are listed in a 2001 issue of *Clinical Psychology Review*, and there is debate over whether sensations such as female orgasm from [[G-spot|G-spot]] stimulation alone should count. Anorgasmia is a sexual dysfunction involving orgasm."
+ },
+ {
+  "key": "Orhan_Pamuk_b4d3a5",
+  "headword": "Pamuk, Orhan",
+  "sort_key": "pamuk orhan",
+  "entry": "Turkish novelist and academic, recipient of the 2006 Nobel Prize in Literature. Born in [[Istanbul]], he is the first Turkish Nobel laureate and has sold over 13 million books in 63 languages, making him Turkey's best-selling writer. He grew up in a wealthy but declining upper-class family, studied architecture at Istanbul Technical University, and left after three years to become a full-time writer. His first novel, *Cevdet Bey and His Sons* (1982), tells the story of three generations of an Istanbul family. Other novels include *Silent House*, *The White Castle*, *The Black Book*, *The New Life*, *My Name Is Red*, and *Snow*; *My Name Is Red* won the 2003 International Dublin Literary Award. He is Robert Yik-Fong Tam Professor in the Humanities at [[Columbia University]]. In 2005 a lawyer sued him over a statement acknowledging the [[Armenian genocide]] in the [[Ottoman Empire]]; Pamuk said he had intended to highlight issues of freedom of speech, and in 2011 he was ordered to pay 6,000 liras in compensation for insulting the plaintiffs' honor."
+ },
+ {
+  "key": "Oriental_Orthodox_Churches_ea89ec",
+  "headword": "Oriental Orthodox Churches",
+  "sort_key": "oriental orthodox churches",
+  "entry": "Communion of Eastern Christian churches adhering to Miaphysite Christology, estimated at 72 million members in 2020. One of the oldest branches of [[Christianity]], it recognizes only the first three ecumenical councils. Its churches shared communion with the imperial Roman church until the Council of Chalcedon in AD 451 and separated primarily over differences in Christology. The communion comprises six autocephalous churches, whose bishops are equal by virtue of episcopal ordination: the [[Coptic Orthodox Church]] of Alexandria, the Syriac Orthodox Church of Antioch, the Armenian Apostolic Church, the Malankara Orthodox Syrian Church, the [[Ethiopian Orthodox Tewahedo Church]], and the Eritrean Orthodox Tewahedo Church. Three primary rites are practiced: Armenian, West Syriac, and Alexandrian. Most members live in [[Egypt]], Ethiopia, Eritrea, India, Syria, Turkey, and [[Armenia]]. The name was formally adopted at the Conference of Addis Ababa in 1965. The churches are in full communion with one another but not with the [[Eastern Orthodox Church]]; dialogue with Eastern Orthodoxy and the [[Catholic Church]] is underway."
+ }
+]
