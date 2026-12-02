@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Limit_of_a_function_10bde4",
+  "headword": "Limit of a function",
+  "sort_key": "limit of a function",
+  "entry": "Value that a function's output approaches as its input nears a given point, a fundamental concept of [[Calculus|calculus]] and analysis. The limit of a function f at p is L if f(x) can be made arbitrarily close to L by taking x sufficiently close to p; the function need not be defined at p. The limit does not exist if inputs very close to p give outputs that stay a fixed distance apart. Limits underpin [[Continuous function|continuity]], which holds when a function's limits agree with its values, and the [[Derivative|derivative]], the limiting slope of secant lines to a graph. Bernard Bolzano introduced the basics of the epsilon-delta technique in 1817, and [[Augustin-Louis Cauchy]] discussed limits in *Cours d'analyse* (1821). [[Karl Weierstrass]] first gave the epsilon-delta definition in its modern form in 1861. The arrow below the limit symbol is due to [[G. H. Hardy]] (1908)."
+ },
+ {
+  "key": "Limit_of_a_sequence_841e3a",
+  "headword": "Limit of a sequence",
+  "sort_key": "limit of a sequence",
+  "entry": "Value that the terms of an infinite [[Sequence|sequence]] tend toward, often written with the lim symbol. A sequence with a finite limit is convergent; one that does not converge is divergent. A number L is the limit if the terms become closer and closer to L and, for every measure of closeness ε, are eventually that close. For example, the sequence 1/n converges to 0, and the limit of (1 + 1/n)ⁿ is the number [[E (mathematical constant)|e]]. Limits can be defined in any [[Metric space|metric space]] or [[Topological space|topological space]], but are usually first encountered in the real numbers. [[Archimedes]] summed what is now called a [[Geometric series|geometric series]] in computing the area enclosed by a [[Parabola|parabola]] and a straight line. The modern definition was given by Bernard Bolzano in 1816 and by [[Karl Weierstrass]] in the 1870s. The limit is said to be the fundamental notion on which [[Mathematical analysis|mathematical analysis]] ultimately rests."
+ },
+ {
+  "key": "Limnology_023919",
+  "headword": "Limnology",
+  "sort_key": "limnology",
+  "entry": "Science of inland aquatic [[Ecosystem|ecosystems]]. Limnology studies the biological, chemical, physical, and geological characteristics of natural and man-made bodies of fresh and saline water, including [[Lake|lakes]], reservoirs, ponds, rivers, springs, streams, [[Wetland|wetlands]], groundwater, and inland salt lakes. Water systems are often categorized as running (lotic) or standing (lentic). The field also covers the [[Drainage basin|drainage basin]], the movement of water through it, and the biogeochemical changes along the way. The name comes from the Greek *límnē*, \"lake.\" François-Alphonse Forel coined the term and established the field through his studies of Lake Geneva, defining it as \"the oceanography of lakes.\" In 1922 August Thienemann and Einar Naumann co-founded the International Society of Limnology. Landscape limnology examines ecosystems together with their drainage basins, and global limnology studies the role of inland waters in global biogeochemical cycles. Limnology is closely related to aquatic ecology and hydrobiology."
+ },
+ {
+  "key": "Limpopo_River_5b0c2d",
+  "headword": "Limpopo River",
+  "sort_key": "limpopo river",
+  "entry": "River of southern Africa, rising in [[South Africa]] and flowing generally east through [[Mozambique]] to the [[Indian Ocean]]. It is about 1,750 km (1,090 mi) long and drains a basin of 415,000 sq km (160,000 sq mi) in which about 14 million people live. Its mean discharge at the mouth is 170 m³/s to 313 m³/s, making it the second-largest African river draining to the Indian Ocean, after the [[Zambezi]]. For about 640 km it forms the border between South Africa and [[Botswana]] and [[Zimbabwe]]. Rainfall is seasonal and unreliable; in dry years the upper river flows for 40 days or less. A [[Cyclone|cyclone]] in February 2000 caused the catastrophic 2000 Mozambique flood. [[Vasco da Gama]] anchored off the mouth in 1498 and named the river Rio do Espírito Santo. [[Rudyard Kipling]] described it as the \"great grey-green, greasy Limpopo River\" in the *Just So Stories*. Makapans Valley sites contain [[Australopithecus]] fossils from 3.5 million years ago."
+ },
+ {
+  "key": "Lineage_anthropology_027ffb",
+  "headword": "Lineage",
+  "sort_key": "lineage anthropology",
+  "entry": "Unilineal descent group tracing its ancestry to a demonstrably shared ancestor, known as the apical ancestor. The word derives from Middle English *linage*, from Latin *linea* (\"line\"). Lineages differ from [[Clan|clans]], which may have a shared ancestor but lack a documented one. Three forms are recognized: matrilineal, in which descent runs through the mother, as among the Minangkabau of [[Indonesia]] and the Khasi of [[India]]; patrilineal, which is more common globally and is found across much of [[Southeast Asia]]; and ambilineal, in which individuals usually choose their mother's or father's group, common in modern societies such as the [[United States]] and [[Western Europe]]. In bilineal, or double, descent, members belong to both groups, as among the Yako of [[Nigeria]]. Lineages shape [[Inheritance|inheritance]] of property and titles, often have religious significance, and provide stability, reciprocal obligations, and a sense of shared identity."
+ },
+ {
+  "key": "Linear_equation_b2b2e9",
+  "headword": "Linear equation",
+  "sort_key": "linear equation",
+  "entry": "Equation that may be put in the form a₁x₁ + … + aₙxₙ + b = 0, where x₁,…,xₙ are the variables (unknowns) and the coefficients a₁,…,aₙ are not all zero. In one variable, written ax + b = 0 with a ≠ 0, it has exactly one solution. In two variables, each solution can be read as the Cartesian coordinates of a point in the [[Euclidean plane]]; the solutions form a [[Line (geometry)|line]], and every line is the solution set of such an equation, which is the origin of the term \"linear.\" In n variables, the solutions form a hyperplane, a subspace of dimension n − 1, in [[Euclidean space]]. Linear equations occur frequently throughout mathematics and in [[Physics|physics]] and [[Engineering|engineering]], partly because nonlinear systems are often well approximated by linear ones. Coefficients are often [[Real number|real numbers]], but the theory applies to coefficients and solutions in any [[Field (mathematics)|field]]."
+ },
+ {
+  "key": "Linear_programming_b712d9",
+  "headword": "Linear programming",
+  "sort_key": "linear programming",
+  "entry": "Method for achieving the best outcome, such as maximum profit or lowest cost, in a mathematical model whose requirements and objective are linear relationships. It optimizes a linear objective function subject to linear equality and inequality constraints. The feasible region is a convex polytope, and a linear programming [[Algorithm|algorithm]] finds the point in it where the objective function is largest or smallest, if one exists. It is a special case of [[Mathematical optimization|mathematical optimization]]. It is widely used in mathematics and, to a lesser extent, in business, [[Economics|economics]], and some engineering problems, with applications in transportation, energy, telecommunications, and manufacturing. Fourier published a method for solving systems of linear inequalities in 1827. In the late 1930s Leonid Kantorovich and Wassily Leontief independently explored practical applications, and linear programming became a vital tool in World War II. From 1946 to 1947 George B. Dantzig independently developed the general formulation for U.S. Air Force planning. Kantorovich and T. C. Koopmans shared the 1975 Nobel Memorial Prize in Economic Sciences."
+ },
+ {
+  "key": "Linen_5ab518",
+  "headword": "Linen",
+  "sort_key": "linen",
+  "entry": "Textile made from the bast fibers of the [[Flax|flax]] plant, produced since ancient times mainly for clothing and household items. Linen is very strong and absorbent and dries faster than [[Cotton|cotton]], which makes it comfortable in hot weather. It tends to wrinkle and takes significantly longer to harvest and process than cotton. Textiles in a linen weave made of other fibers are also loosely called \"linen.\" Dyed flax fibers found in a cave in present-day [[Georgia (country)|Georgia]] suggest that woven fabric from wild flax may date back over 30,000 years. In [[Mesopotamia]] linen was used mainly by wealthy people, such as priests; in [[Ancient Egypt|ancient Egypt]] it served for mummy wrappings, burial shrouds, and daily clothing. Linen is mentioned in the [[Bible]]. By the [[Middle Ages]] there was a thriving trade in German flax and linen, and in the 18th century the industry was important in the economies of several European countries and the American colonies. The word is cognate to Latin *linum*, the name of the flax plant, and gives rise to *line*, from the use of linen thread to determine a straight line."
+ },
+ {
+  "key": "Linguistic_anthropology_daa0c0",
+  "headword": "Linguistic anthropology",
+  "sort_key": "linguistic anthropology",
+  "entry": "Interdisciplinary branch of [[Anthropology|anthropology]] concerned with how language influences social life. It originated in efforts to document [[Endangered language|endangered languages]], especially indigenous languages of North America, and has grown to cover most aspects of language structure and use. It examines how language shapes [[Communication|communication]], [[Identity (social science)|social identity]] and group membership, and large-scale cultural beliefs and ideologies. It emerged from three paradigms, all still practiced. The first, anthropological linguistics, documents languages and their structure. The second, preferred by Dell Hymes, studies language in the context of the community speaking it, with the speech event as its unit of analysis; Hymes and John Gumperz originated the ethnography of communication, and Hymes criticized the cognitivist shift in linguistics led by [[Noam Chomsky]]. The third, begun in the late 1980s, uses linguistic tools to study anthropological questions such as identity, shared ideologies, and narrative."
+ },
+ {
+  "key": "Linguistic_typology_f2004d",
+  "headword": "Linguistic typology",
+  "sort_key": "linguistic typology",
+  "entry": "Branch of [[Linguistics|linguistics]] that studies and classifies languages by their structural features so that they can be compared. Its aim is to describe and explain the structural diversity and common properties of the world's languages. Subdisciplines include phonological typology (sound features), syntactic typology (word order and form), lexical typology (vocabulary), and theoretical typology (universal tendencies). Unlike genealogical linguistics, typology groups languages by formal similarity rather than historical descent, though modern samples are drawn evenly from different language families. In 1818 August Wilhelm Schlegel classified languages as lacking grammatical structure, agglutinative, or inflectional, and Georg von der Gabelentz proposed the word \"typology\" in 1891. Modern typology grew from a 1961 conference on language universals at Dobbs Ferry, where Joseph Greenberg proposed 45 types of linguistic universals based on data from 30 languages."
+ },
+ {
+  "key": "Linus_Pauling_0bd07f",
+  "headword": "Pauling, Linus",
+  "sort_key": "pauling linus",
+  "entry": "American chemist and peace activist. He won the [[Nobel Prize]] in Chemistry in 1954 for his scientific work and the Nobel Peace Prize in 1962 for his campaign against nuclear weapons testing, and is the only person to have been awarded two unshared Nobel Prizes. A founder of [[Quantum chemistry|quantum chemistry]] and [[Molecular biology|molecular biology]], he contributed to the theory of the [[Chemical bond|chemical bond]], including the concept of orbital hybridization and the first accurate scale of electronegativities of the elements. He showed the importance of the alpha helix and beta sheet in protein secondary structure, combining methods from X-ray crystallography, molecular model building, and quantum chemistry. His discoveries inspired the work of [[James Watson]], [[Francis Crick]], [[Rosalind Franklin]], and Maurice Wilkins on the structure of DNA. In later years he promoted nuclear disarmament, orthomolecular medicine, and dietary supplements, especially [[Vitamin C|vitamin C]]; none of his ideas on large vitamin doses has gained much acceptance in the mainstream scientific community."
+ },
+ {
+  "key": "Linus_Torvalds_760d4d",
+  "headword": "Torvalds, Linus",
+  "sort_key": "torvalds linus",
+  "entry": "Finnish and American software engineer, creator and lead developer of the [[Linux]] kernel since 1991. Born in [[Helsinki]], he studied computer science at the University of Helsinki and began work on Linux after buying an Intel 80386-based IBM PC clone and receiving a copy of MINIX, a stripped-down educational version of [[Unix]]. The first prototypes were released on the Internet in late 1991, and version 1.0 followed on March 14, 1994. After hearing Richard Stallman speak and under pressure from other contributors, he switched the kernel from a license forbidding commercial use to the GNU General Public License version 2. He also created the distributed version control system Git. He worked for Transmeta in California from February 1997 to June 2003, then for the Open Source Development Labs, which became part of the Linux Foundation. He was one of the recipients of the 2012 Millennium Technology Prize. He was named after [[Linus Pauling|the chemist Linus Pauling]], though he has said he was named equally for the *Peanuts* cartoon character Linus."
+ },
+ {
+  "key": "Linux_edc9f0",
+  "headword": "Linux",
+  "sort_key": "linux",
+  "entry": "Family of free and [[Open source|open-source]] [[Unix]]-like [[Operating system|operating systems]] built on the [[Kernel (operating system)|Linux kernel]], first released on September 17, 1991, by [[Linus Torvalds]]. It was originally designed as a clone of Unix and is distributed under the copyleft GNU General Public License. A distribution combines the kernel with supporting system software and libraries from third parties such as GNU; there are many thousands, including [[Debian]], Fedora Linux, Linux Mint, Arch Linux, and Ubuntu, and commercial ones such as Red Hat Enterprise Linux. Not all Linux-based systems are distributions; Android is an example. The Free Software Foundation recommends the name \"GNU/Linux,\" a choice that is controversial. Originally developed for x86-based [[Personal computer|personal computers]], the kernel has been ported to more platforms than any other operating system and is considered by many to be the largest free and open-source project. Linux is frequently used on servers, and as of March 2024 around 4 percent of desktop computers used it. Together with [[Android (operating system)|Android]], it had the largest installed base of general-purpose operating systems as of May 2022."
+ },
+ {
+  "key": "Lion_60d28e",
+  "headword": "Lion",
+  "sort_key": "lion",
+  "entry": "Large cat (*Panthera leo*) of the genus *Panthera*, now ranging only in [[Sub-Saharan Africa|sub-Saharan Africa]] and [[India]]. It has a muscular, broad-chested body, a short, rounded head, and a dark tuft at the tip of its tail; adult males are larger than females and have a prominent mane extending from the head to the shoulders and chest. Lions inhabit [[Grassland|grasslands]], savannas, and shrublands. The lion is an [[Apex predator|apex]] and keystone predator, preying mostly on medium-sized and large [[Ungulate|hooved mammals]]. It is a social species, forming prides of related females and cubs with one or a few unrelated adult males; females usually hunt together. [[Carl Linnaeus]] described it in 1758. During the [[Neolithic]] period it ranged across Africa and [[Eurasia]], from southeastern Europe to India. It has been listed as Vulnerable on the IUCN Red List since 1996 because populations in African countries have declined by about 43% since the early 1990s; habitat loss and conflicts with humans are the greatest concerns. Lions are widely depicted as symbols of power and royalty."
+ },
+ {
+  "key": "Lionel_Messi_ec7974",
+  "headword": "Messi, Lionel",
+  "sort_key": "messi lionel",
+  "entry": "Argentine footballer who plays as a forward for and captains Inter Miami of [[Major League Soccer]]. Widely regarded as one of the greatest players in history, he holds the record of eight Ballons d'Or. Messi made his competitive debut for [[FC Barcelona|Barcelona]] in 2004 at age 17 and became the club's all-time top scorer, winning 10 [[La Liga]] titles and four [[UEFA Champions League]] trophies. Financial difficulties forced him to leave in 2021 for Paris Saint-Germain, where he won two Ligue 1 titles. He joined Inter Miami in 2023, leading it to its first MLS Cup in 2025 and winning the league MVP award in 2024 and 2025. He is the most decorated player in professional football history, with 47 team trophies across more than 1,200 career appearances. With the [[Argentina national football team|Argentina national team]] he is the all-time leading goalscorer (126) and most-capped player (208). He won the gold medal at the 2008 Summer Olympics and led Argentina to victory at the 2021 [[Copa América]], the 2022 [[FIFA World Cup]], and the 2024 Copa América. He retired from international football for a second time in October 2026."
+ },
+ {
+  "key": "Liquid_crystal_display_d3bf2b",
+  "headword": "Liquid-crystal display",
+  "sort_key": "liquid crystal display",
+  "entry": "[[Flat-panel display]] that uses the light-modulating properties of liquid crystals combined with [[Polarizer|polarizers]]. Liquid crystals do not emit light, so a liquid-crystal display (LCD) uses a backlight or reflector to produce images in color or monochrome. Each [[Pixel|pixel]] typically consists of a layer of [[Molecule|molecules]] aligned between two transparent electrodes and two polarizing filters; the voltage applied controls how much light passes. Arbitrary images are formed from a matrix of pixels, while simpler devices such as digital clocks show preset digits or words. LCDs are used in televisions, [[Computer monitor|computer monitors]], instrument panels, aircraft cockpit displays, signage, [[Calculator|calculators]], [[Watch|watches]], and [[Smartphone|smartphones]]. They replaced bulky cathode-ray tube displays in nearly all applications from the late 2000s to the early 2010s. LCDs are not subject to screen burn-in, but they are susceptible to image persistence."
+ },
+ {
+  "key": "Liquor_86045f",
+  "headword": "Liquor",
+  "sort_key": "liquor",
+  "entry": "Alcoholic drink produced by [[Distillation|distilling]] grains, fruits, vegetables, or sugar that have already undergone alcoholic [[Fermentation|fermentation]]. Also called spirit or distilled spirit, it contains significantly more alcohol than undistilled drinks such as [[Beer|beer]] and [[Wine|wine]], which typically top out at about 15% alcohol by volume. In North America \"hard liquor\" is sometimes used to distinguish it from undistilled drinks, while \"spirits\" is more common in the United Kingdom. A spirit without added sugar is usually 35–40% alcohol by volume; bottled with added sugar and flavorings, it is a liqueur. Examples include [[Vodka|vodka]], [[Rum|rum]], gin, and tequila. Many liquors are aged in barrels, as [[Brandy|brandy]], tequila, and whiskey are, and others, such as [[Absinthe|absinthe]], are infused with flavorings. Liquor is drunk neat, typically in servings of around 50 milliliters, or mixed into [[Cocktail|cocktails]]. Rapid consumption of a large amount can cause severe alcohol poisoning, which can be fatal, and all alcohol is classed as a Group 1 carcinogen by the International Agency for Research on Cancer."
+ },
+ {
+  "key": "Liquorice_e8b52d",
+  "headword": "Licorice",
+  "sort_key": "licorice",
+  "entry": "Sweet, aromatic flavoring extracted from the root of *Glycyrrhiza glabra*, a herbaceous perennial legume of the [[Fabaceae|bean family]]. The plant, native to [[West Asia]], tropical Asia, [[North Africa]], and southern Europe, grows to 1 m (40 in) in height. Its root contains glycyrrhizin, which has 30–50 times the sweetness of sugar. Licorice is used as a flavoring in confectionery, [[Tobacco|tobacco]], beverages, and pharmaceuticals, and is marketed as a [[Dietary supplement|dietary supplement]]; in many candies aniseed oil reinforces the taste, so the actual licorice content is low. Countries producing it include [[Turkey]], Greece, Iran, and Iraq. Extracts have been used in herbalism and [[Traditional medicine|traditional medicine]]. Excessive consumption (more than 2 mg/kg [0.91 mg/lb] per day of pure glycyrrhizinic acid) can have undesirable consequences, and overindulgence is suspected to cause unexplained [[Hypertension|hypertension]], low blood potassium, and muscle weakness. Licorice root extract should be avoided during pregnancy."
+ },
+ {
+  "key": "Lisbon_260b4e",
+  "headword": "Lisbon",
+  "sort_key": "lisbon",
+  "entry": "Capital and most populous city of [[Portugal]] (pop., 2025: 658,236), on the northern shore of the River Tagus in the western [[Iberian Peninsula]]. It is one of the oldest cities in the world and the second-oldest European capital, after [[Athens]]. Settled by pre-Celtic tribes and later founded by the [[Phoenicia|Phoenicians]], it was made a municipium by [[Julius Caesar]], ruled by Germanic tribes, most notably the [[Visigoths]], and captured by the [[Moors]] in the 8th century. Afonso Henriques conquered it in 1147, and in 1255 it replaced Coimbra as Portugal's capital. A 1755 earthquake, [[Tsunami|tsunami]], and fires devastated the city; its reconstruction under the Marquis of Pombal gave the downtown Baixa district its grid layout. Lisbon hosts the government, the Assembly of the Republic, the Supreme Court of Justice, and the residence of the head of state. Its metropolitan area has 3,353,000 people, the third largest in the Iberian Peninsula after Madrid and Barcelona."
+ },
+ {
+  "key": "Lise_Meitner_83838a",
+  "headword": "Meitner, Lise",
+  "sort_key": "meitner lise",
+  "entry": "Austrian and Swedish nuclear physicist. Meitner earned a doctorate in physics from the [[University of Vienna]] in 1906, becoming the second woman to do so there, and later became the first woman to be a full professor of physics in Germany. She lost her positions in 1935 under the anti-Jewish Nuremberg Laws of [[Nazi Germany]] and fled to the Netherlands in 1938, later living in [[Stockholm]]. In late December 1938 she and her nephew Otto Robert Frisch worked out the physics behind the barium that [[Otto Hahn]] and Fritz Strassmann had found when bombarding [[Uranium|uranium]] with neutrons, and in a February 1939 report in *Nature* they named the process fission. Hahn received the 1944 Nobel Prize in Chemistry for the discovery, and Meitner did not share it, though she had been nominated 19 times for the chemistry prize (1924–48) and 30 times for physics (1937–67). Several scientists and journalists have called her exclusion \"unjust.\" Element 109, meitnerium, was named for her in 1997."
+ }
+]
