@@ -7,3 +7,11 @@ E["Ploceidae_6912fb"] = """Family of small [[Passerine|passerine]] birds, many c
 # trims
 E["Plate_dishware_fd7801"] = E["Plate_dishware_fd7801"].replace("; vessels with no lip and a more rounded profile are likely to be considered bowls or dishes","").replace(", for which the main alternative is the bowl","").replace("Some South and Southeast Asian cultures use leaf plates, and East Asian cultures use parts of the bamboo plant and paper. ","Some Asian cultures use leaf plates, bamboo, or paper. ")
 E["Play_theatre_adbee8"] = E["Play_theatre_adbee8"].replace(" The writer is a playwright.","").replace("Farce is a subgenre of comedy, and satirical","Satirical")
+def R(k,a,b):
+    assert a in E[k],(k,a); E[k]=E[k].replace(a,b)
+R("Pleiades_3cfa96"," Astronomers estimate that the cluster will survive for approximately another 250 million years.","")
+R("Pleiades_3cfa96","; it appears on the Nebra sky disc, dated to around 1600 BC","")
+R("Pleiades_3cfa96","dominated by hot blue stars that formed within the last 100 million years, and the brightest six or seven are easily visible without a telescope","dominated by hot blue stars that formed within the last 100 million years")
+R("Pleasure_47fee7"," There is no general agreement on whether pleasure is a sensation, a quality of experiences, or an attitude to experiences.","")
+R("Pleurotus_ostreatus_d845ea"," Its other common names include gray oyster mushroom, oyster fungus, hiratake, and pearl oyster mushroom."," Other names include gray oyster mushroom and hiratake.")
+R("Pleurotus_ostreatus_d845ea"," The toxic *Omphalotus nidiformis* is a lookalike in Australia.","")
