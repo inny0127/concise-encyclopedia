@@ -1,0 +1,360 @@
+[
+ {
+  "key": "The_Handmaid_s_Tale_ae22d0",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The novel's central themes (subjugation of women, suppression of reproductive rights, resistance) are not mentioned."
+   }
+  ]
+ },
+ {
+  "key": "Pencil_b1e217",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "found at Borrowdale, Cumbria, England, in 1565",
+    "note": "Sources disagree on the date (1565, 'some sources say as early as 1500', Grokipedia c. 1564); a flat 1565 overstates certainty, 'c. 1565' would be safer."
+   },
+   {
+    "type": "prose",
+    "quote": "was thought to be a form of lead and was called plumbago, and graphite sticks were first wrapped in string or sheepskin",
+    "note": "Run-on sentence joining unrelated facts with 'and'."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The H/B hardness grading (HB) of graphite leads, given in the sources, is missing."
+   }
+  ]
+ },
+ {
+  "key": "Bengali_language_cf49f5",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not say that the 1952 killings of protesters on February 21 are why that date became International Mother Language Day."
+   },
+   {
+    "type": "prose",
+    "quote": "Bengali has developed over more than 1,400 years.",
+    "note": "Isolated vague sentence between script and history; could be merged with the history that follows."
+   }
+  ]
+ },
+ {
+  "key": "Concrete_c02221",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Nothing on the modern revival (Portland cement, Aspdin's 1824 patent) or on cement's 7–8% share of human CO₂ emissions, both in the sources."
+   },
+   {
+    "type": "prose",
+    "quote": "The word comes from the Latin *concretus*, \"compact\" or \"condensed.\"",
+    "note": "Etymology sits between the mortar comparison and ancient history, breaking the flow."
+   }
+  ]
+ },
+ {
+  "key": "Education_de7a22",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Evaluative or thick conceptions hold that education by nature leads to some improvement, whereas thin conceptions are value-neutral.",
+    "note": "Technical definitional theory (Peters, family resemblance, thick/thin) takes much space in a general entry."
+   },
+   {
+    "type": "prose",
+    "quote": "",
+    "note": "A roughly 500-word Level 2 entry printed as one unbroken paragraph; paragraph breaks (definition, types, functions, history) would help."
+   }
+  ]
+ },
+ {
+  "key": "Costa_Rica_5882b5",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of the economy (diversified from agriculture to services, pharmaceuticals, and ecotourism; high-income) or biodiversity."
+   },
+   {
+    "type": "prose",
+    "quote": "its population is around five million",
+    "note": "Style guide puts population in the opening as (pop., YEAR: N); here it is buried in the body without a year."
+   }
+  ]
+ },
+ {
+  "key": "Religious_architecture_eca9fc",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "is widely regarded as the greatest example of classical architecture",
+    "note": "Unattributed 'widely regarded' superlative, forbidden by the style guide."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Coverage is almost entirely Egyptian and Greek; no mention of churches/cathedrals, mosques, or Asian temple traditions beyond the opening list."
+   }
+  ]
+ },
+ {
+  "key": "Fantasy_f8e19b",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "from the twentieth century",
+    "note": "House style is '20th century'."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Jumps from antiquity to Tolkien; 19th-century foundations (fairy tales, Alice's Adventures in Wonderland) given by the sources are absent."
+   }
+  ]
+ },
+ {
+  "key": "Electricity_656e43",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "Electric potential is the work done to move a charge within an electric field",
+    "note": "Potential is work per unit charge; the sentence (copied from the source) is physically imprecise."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Basic quantities and laws (current in amperes, Ohm's law, power) are missing while the history section lists many names."
+   },
+   {
+    "type": "prose",
+    "quote": "in 1819–1820",
+    "note": "House range style is 1819–20."
+   },
+   {
+    "type": "prose",
+    "quote": "",
+    "note": "A 400-word Level 2 entry as one paragraph; concepts and history would read better split."
+   }
+  ]
+ },
+ {
+  "key": "Acid_ed84f0",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Common examples are [[Hydrochloric acid]], found in gastric acid",
+    "note": "Links display capitalized common nouns mid-sentence (Hydrochloric, Acetic, Sulfuric, Citric acid); should use lowercase display text."
+   }
+  ]
+ },
+ {
+  "key": "Buster_Keaton_bb8274",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "His Honorary Academy Award (1959) and *The Navigator* are not mentioned."
+   }
+  ]
+ },
+ {
+  "key": "History_of_Earth_5f53f3",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of the major mass extinctions (Permian–Triassic, Cretaceous–Paleogene asteroid impact) beyond a passing reference to the dinosaurs."
+   },
+   {
+    "type": "prose",
+    "quote": "starting 4,540 Ma (million years ago)",
+    "note": "Switches from 'billion years ago' to Ma notation for the same date; inconsistent."
+   }
+  ]
+ },
+ {
+  "key": "Crocodile_08593f",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "sometimes in [[Brackish water]] or saltwater",
+    "note": "Link displays a capital B mid-sentence; use [[Brackish water|brackish water]]."
+   },
+   {
+    "type": "prose",
+    "quote": "The [[Saltwater crocodile]] is the largest",
+    "note": "Link displays a capital S mid-sentence; use lowercase display text."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No physical description (snout, osteoderm armor, ambush hunting) although the sources give it."
+   }
+  ]
+ },
+ {
+  "key": "Protest_song_7c1cc4",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Joseph_Goebbels_9c588e",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "In accordance with Hitler's will he succeeded him as Chancellor of Germany, serving one day.",
+    "note": "Hitler's suicide (April 30, 1945) is never mentioned, so the succession is unexplained."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The 1933 takeover of media and his Total War measures are covered, but not that the 1944 measures were largely unsuccessful or the April 1945 move into Hitler's bunker."
+   }
+  ]
+ },
+ {
+  "key": "Vostok_programme_ade3e3",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "State_of_matter_d6c219",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "[[Degenerate matter|neutron- degenerate matter]]",
+    "note": "Stray space after the hyphen in the display text."
+   },
+   {
+    "type": "prose",
+    "quote": "has fifteen known crystal structures",
+    "note": "House style uses numerals for 10 and above (15)."
+   }
+  ]
+ },
+ {
+  "key": "Morgan_Freeman_0cd525",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "His distinctive voice (basis of his narration career) and major honors (Kennedy Center Honor, AFI Life Achievement Award) are omitted."
+   }
+  ]
+ },
+ {
+  "key": "Martin_Luther_135ef7",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "His excommunication remained in effect until his death.",
+    "note": "Weak closing sentence detached from the 1521 excommunication it refers to."
+   },
+   {
+    "type": "other",
+    "quote": "",
+    "note": "At about 300 words it exceeds the Level 3 target of 200–280 (within the hard max)."
+   }
+  ]
+ },
+ {
+  "key": "Roman_Republic_faf063",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "civil wars that broke the Republic, among them Marius and Sulla, and [[Julius Caesar]] and [[Pompey]] in 49 BC",
+    "note": "Lists people as if they were wars; should say 'between Marius and Sulla' etc."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Conflict of the Orders and the Social War (Italian citizenship), key internal developments in the sources, are absent."
+   }
+  ]
+ }
+]

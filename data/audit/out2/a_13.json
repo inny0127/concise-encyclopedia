@@ -1,0 +1,73 @@
+[
+{"key": "Fennec_fox_d30091", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Nocturnal habit and the desert adaptations of coat and kidneys (obtaining water from food) are omitted, though they are central to the species."}
+]},
+{"key": "Judy_Garland_e01503", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Major honors such as the Academy Juvenile Award and Special Tony Award are not mentioned."}
+]},
+{"key": "Jenna_Jameson_8be3cb", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "XRCO and AVN Halls of Fame", "note": "Abbreviations are not spelled out on first use (X-Rated Critics Organization, Adult Video News), as the style guide requires."},
+ {"type": "omission", "quote": "", "note": "Birth name Jenna Marie Massoli is not given although Jameson is a professional name."}
+]},
+{"key": "Pituitary_gland_baeaf1", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Weight (0.5-1 g) and its common description as the 'master gland' that, with the hypothalamus, controls much of the endocrine system are omitted."}
+]},
+{"key": "HIV_abc5a5", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "No mention of antiretroviral therapy, which suppresses the virus and prevents progression to AIDS; the entry gives only untreated survival."},
+ {"type": "omission", "quote": "", "note": "Origin from simian immunodeficiency viruses and the 1983 isolation by Montagnier and Barre-Sinoussi (Grokipedia) are absent."}
+]},
+{"key": "Nairobi_fc9389", "accuracy": 3, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "metropolitan area, 15.95 million", "note": "Sources conflict sharply (Wikipedia 15.95 million, Grokipedia about 5.8 million); the disputed metro figure should be omitted."},
+ {"type": "misleading", "quote": "It replaced [[Mombasa]] as Kenya's capital in 1907", "note": "Grokipedia gives 1905 for becoming the colonial capital; the conflicting date is stated as settled fact."},
+ {"type": "neutrality", "quote": "it is the only capital city in the world that hosts a national park within its boundaries", "note": "Superlative claim taken uncritically; Grokipedia says the park borders the city."}
+]},
+{"key": "Fringe_science_a1a328", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Continental drift was rejected for decades before [[Plate tectonics|plate tectonics]] was accepted.", "note": "The closing example is not tied to the point it illustrates (fringe ideas can later be accepted), so it reads as a non sequitur."}
+]},
+{"key": "Borax_1f869f", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "Novel_075084", "accuracy": 4, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "M. H. Abrams and [[Walter Scott]] argued that a novel realistically depicts the state of a society, as in *To Kill a Mockingbird*", "note": "Implies Abrams and Scott cited Lee's 1960 novel; Scott died long before it; the example is the source's, not theirs."},
+ {"type": "error", "quote": "from the Latin *novella*, a diminutive of *novus*", "note": "Source says novella is a noun use of novellus, which is the diminutive of novus."},
+ {"type": "omission", "quote": "", "note": "History stops at Robinson Crusoe; the 18th-19th-century rise of the novel (Richardson, Fielding, realism) and its modern forms are missing while much space goes to the novel/romance distinction."},
+ {"type": "other", "quote": "", "note": "About 300 words, above the Level 3 target of 200-280."}
+]},
+{"key": "Eazy_E_cc1242", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "N.W.A's landmark album Straight Outta Compton is not mentioned."},
+ {"type": "omission", "quote": "", "note": "His death from AIDS-related complications in 1995, shortly after announcing his diagnosis (Grokipedia), is omitted."}
+]},
+{"key": "Cisco_7b1d11", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Key products (e.g., Webex) and Dow Jones inclusion (2009) are omitted; acceptable at Level 5."}
+]},
+{"key": "Silesia_903707", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "about 8,000,000 inhabitants", "note": "Style guide writes large numbers as '8 million'."},
+ {"type": "omission", "quote": "", "note": "The forced population shifts of 1945-48 (expulsion of Germans) and Katowice as the main metropolitan area are omitted."}
+]},
+{"key": "Competition_economics_6b68a8", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "Economic scenario in which firms contend to obtain limited goods", "note": "Copies an awkward source phrasing; competition is rivalry among firms to sell to buyers (Grokipedia), not to obtain goods."},
+ {"type": "prose", "quote": "[[Country]]", "note": "Linking the generic word 'country' is not a meaningful cross-reference."}
+]},
+{"key": "Tukaram_d65fae", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Hindu Marathi poet-saint of the Varkari tradition, who lived in the 17th century, and devotee of the god Vithoba", "note": "Opening fragment is clumsy; 'abhangas' is italicized at first use but later roman, inconsistently with 'kirtan'."},
+ {"type": "omission", "quote": "", "note": "Birthplace Dehu, his Shudra farming family, and the Tukaram Gatha collection are not mentioned."}
+]},
+{"key": "Tyrant_flycatcher_e7b687", "accuracy": 4, "coverage": 5, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "which lack the vocal capabilities of [[Songbird|songbirds]]", "note": "Source says they lack the 'sophisticated' vocal capabilities; dropping the qualifier implies they cannot vocalize."}
+]},
+{"key": "Cell_biology_71764b", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "'small room'", "note": "Style guide requires double quotation marks."},
+ {"type": "omission", "quote": "", "note": "Cell reproduction (binary fission, mitosis, meiosis) and core functions such as metabolism are missing from a Level 2 entry."},
+ {"type": "prose", "quote": "The diploid cells that form the body of an animal or plant are called somatic cells, which excludes the haploid gametes.", "note": "Ends on a minor terminological point detached from the eukaryote discussion."}
+]},
+{"key": "Italy_national_football_team_329216", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Italy failed to qualify for the last three World Cups", "note": "'Last three' is time-relative; 'three consecutive World Cups' would not date."}
+]},
+{"key": "Chemical_synthesis_9bdc1c", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "Li_Bai_311b17", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "acclaimed as one of its best and, by some accounts, among the best in all of Chinese poetry", "note": "Repetitive opening, and the hedge 'by some accounts' is not in the sources."}
+]},
+{"key": "Timur_c37789", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "His origins are debated.", "note": "Sources say his Mongol ancestry is generally accepted; only direct descent from Genghis Khan is uncertain, so the sentence contradicts what follows."},
+ {"type": "omission", "quote": "", "note": "Signature events such as the sack of Delhi (1398) and the capture of Bayezid I at Ankara (1402) are missing."},
+ {"type": "prose", "quote": "Also known as Tamerlane, Timur was born", "note": "Alternative name is awkwardly attached to the birth sentence; belongs at the start."}
+]}
+]

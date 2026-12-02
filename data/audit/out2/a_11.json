@@ -1,0 +1,59 @@
+[
+{"key": "Pound_mass_99a5e7", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": []},
+{"key": "Harry_Houdini_b7e876", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "As president of the Society of American Magicians he campaigned against fraudulent spiritualist mediums", "note": "Sources present the anti-spiritualist crusade as personal; his SAM presidency concerned professional standards and fraudulent magicians, so the two are conflated."},
+ {"type": "omission", "quote": "", "note": "Signature acts named in the sources (Milk Can Escape 1908, Chinese Water Torture Cell 1913) are missing while the 1904 handcuff episode gets a full clause."}
+]},
+{"key": "Arctic_Ocean_c57f1d", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "The Thule, ancestors of the modern [[Inuit]], spread across the region from c. 200 BC.", "note": "Source says the Thule Tradition arose around the Bering Strait c. 200 BC and only later spread across Arctic North America."},
+ {"type": "prose", "quote": "Pytheas of Massilia recorded a journey north in 325 BC to a land he called \"Eschate Thule.\"", "note": "Minor antiquarian detail takes space that circulation (Atlantic and Pacific inflows) or ecology could use."}
+]},
+{"key": "History_of_science_75eaa3", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": []},
+{"key": "Fresno_California_dc14f3", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "other", "quote": "about 60 miles (100 km) to the north", "note": "Style guide puts metric units first; should be about 100 km (60 miles)."}
+]},
+{"key": "Flood_6593d0", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "more frequent and stronger,.", "note": "Stray comma before the period."},
+ {"type": "prose", "quote": "In the extremely flat Red River Valley of Minnesota, North Dakota, and Manitoba, where the river drops only 72 m over 890 km, a hybrid of river and areal flooding known locally as \"overland flooding\" can occur.", "note": "A local special case gets a long sentence in a general entry; space better spent on flood control or forecasting."},
+ {"type": "prose", "quote": "caused 218,353 deaths, and caused more than 1.3 trillion USD", "note": "Repeated verb \"caused\"."}
+]},
+{"key": "Louisiana_Purchase_81b2f9", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "misleading", "quote": "faced renewed war with Britain", "note": "Source speaks of the prospect of renewed warfare, not war already under way."},
+ {"type": "omission", "quote": "", "note": "France's 1800 reacquisition from Spain and Congress's ratification over Federalist opposition are not mentioned."}
+]},
+{"key": "Ronald_Reagan_9ce3af", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "neutrality", "quote": "The national debt nearly tripled during his presidency.", "note": "The only economic outcome given is negative; sources equally state reduced inflation, falling unemployment, and the longest peacetime expansion to that time."},
+ {"type": "omission", "quote": "", "note": "Military buildup, shift away from detente, and the sources' statement that his foreign policies contributed to the end of the Cold War are missing."}
+]},
+{"key": "Nvidia_2a21e2", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "other", "quote": "", "note": "Grokipedia alone reports Huang's resignation as CEO in November 2026 and a market-value fall; verify before deciding whether the entry's current status needs it."}
+]},
+{"key": "Istanbul_0ef8f8", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "a transcontinental megacity on the Bosphorus and its economic, cultural, and historical center", "note": "\"its\" grammatically points to the Bosphorus, not Turkey."},
+ {"type": "other", "quote": "Largest city (pop. over 15 million) of Turkey", "note": "Population is not in the house form (pop., year: figure); Grokipedia gives 15,754,053 for 2025."}
+]},
+{"key": "Inland_taipan_4b16af", "accuracy": 5, "coverage": 5, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "James_Joyce_c6ad88", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "His place in the modernist movement, stated in both leads, is not mentioned."}
+]},
+{"key": "Quantum_mechanics_e185f8", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "Under the Born rule, a probability is the square of the absolute value of a complex number, so the theory usually predicts only probabilities, not certain outcomes.", "note": "Reverses the logic: the theory is probabilistic, and the Born rule is how probabilities are computed from probability amplitudes; \"a complex number\" is left unexplained."},
+ {"type": "omission", "quote": "", "note": "Superposition and entanglement, named as central principles in the Grokipedia lead, are absent."}
+]},
+{"key": "Pregnancy_0b1e9b", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": []},
+{"key": "France_0309a6", "accuracy": 4, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "[[Paris]], the largest city, is the main cultural and economic center", "note": "Omits that Paris is the capital."},
+ {"type": "omission", "quote": "", "note": "Missing: medieval centralization (Philip II, Bouvines), the Renaissance and Wars of Religion, the Third Republic and Belle Epoque, and the size of the economy."},
+ {"type": "other", "quote": "632,702 km²", "note": "House style is sq km."}
+]},
+{"key": "Chinese_cuisine_0c1c3a", "accuracy": 4, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "in the north, wheat, millet, noodles, and bread are staples, while rice was cultivated in the south", "note": "Mixes crops with dishes and present with past; the rice clause comes from early history, not modern regional diet."},
+ {"type": "prose", "quote": "Cuisine varies with geography", "note": "Missing article and vague subject; should read \"The cuisine varies...\"."}
+]},
+{"key": "Osteoporosis_c9459d", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "Firearm_d2dca6", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "No mention of the main uses (military, hunting, self-defense) or of the regulation debate given in the Grokipedia lead."}
+]},
+{"key": "English_language_3e1aed", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": []},
+{"key": "Flag_of_Canada_462f51", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": []}
+]

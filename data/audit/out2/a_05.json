@@ -1,0 +1,73 @@
+[
+  {"key": "African_Americans_40ab66", "accuracy": 5, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+    {"type": "omission", "quote": "", "note": "Leaves out how the history began (16th-century slave trade, plantation slavery) and the Reconstruction and segregation era that the sources summarize."},
+    {"type": "prose", "quote": "The [[Civil rights movement]] sought political and social freedom.", "note": "Stands alone with no link to the group's history; it should say African Americans gained rights through the movement and the end of legal segregation."},
+    {"type": "prose", "quote": "about 12.63% of the total and the third-largest racial and ethnic group", "note": "Puts the group's rank inside a population-figure clause, so the sentence reads awkwardly; give the rank in its own clause."}
+  ]},
+  {"key": "Line_geometry_2354d2", "accuracy": 4, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+    {"type": "prose", "quote": "the [[Determinant|determinant]] of the matrix of their coordinates is zero,.", "note": "Stray comma before the period."},
+    {"type": "misleading", "quote": "the matrix of their coordinates", "note": "The source's matrix is the coordinates with an added column of 1s, not the bare coordinate matrix."},
+    {"type": "misleading", "quote": "In the plane a line may be written y = mx + b", "note": "Vertical lines cannot be written this way; it should say \"a nonvertical line\" or \"commonly.\""},
+    {"type": "omission", "quote": "", "note": "Leaves out the everyday sense (line segment) and the non-Euclidean and projective generalizations that the lead gives as context."},
+    {"type": "prose", "quote": "[[Euclid's Elements]] defines", "note": "The title should be italicized as a book title in the display text."}
+  ]},
+  {"key": "Barbara_Kingsolver_08ba21", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "omission", "quote": "", "note": "Could add that *Demon Copperhead* reimagines Dickens's *David Copperfield* and that each of her books since 1993 has been a New York Times best seller."}
+  ]},
+  {"key": "Kathy_Bates_c30010", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": []},
+  {"key": "Charles_III_6d57b7", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+    {"type": "omission", "quote": "", "note": "Leaves out his marriages to Diana (1981; divorced 1996) and Camilla (2005), his sons William and Harry, and his 2023 coronation."},
+    {"type": "prose", "quote": "As manager of the Duchy of Cornwall estates he supported [[Organic farming|organic farming]] and action on [[Climate change|climate change]] and has been a prominent critic", "note": "Mixed tenses, and the sentence wrongly ties his criticism of GM food to the Duchy role."}
+  ]},
+  {"key": "Polyethylene_terephthalate_b116f1", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "omission", "quote": "", "note": "Leaves out the invention and commercialization of the fiber (Whinfield; ICI's Terylene, 1940s; DuPont's Dacron)."}
+  ]},
+  {"key": "Tadpole_3b06a3", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": []},
+  {"key": "Benicio_del_Toro_b1cd9e", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "*Che* (2008), for which he won the Best Actor award at the Cannes Film Festival, and *Sicario* (2015)", "note": "The award clause sits inside a list of films and makes the list hard to read."}
+  ]},
+  {"key": "Luiz_In_cio_Lula_da_Silva_38ced1", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+    {"type": "neutrality", "quote": "in a controversial trial; the Supreme Federal Court later annulled his convictions", "note": "Calls the trial controversial without saying who disputes it, and leaves out the stated ground for annulment (the Curitiba court lacked jurisdiction)."},
+    {"type": "misleading", "quote": "His first presidency promoted social welfare programs such as *Bolsa Família*, which helped millions escape poverty, but was marked by the *Mensalão* vote-buying scandal", "note": "The source places the Mensalão scandal in his first term, not across the whole 2003–11 presidency."},
+    {"type": "omission", "quote": "", "note": "Leaves out his 2019 release, and that in 2022 he became the first person to defeat an incumbent Brazilian president seeking reelection."}
+  ]},
+  {"key": "Sheep_572b25", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+    {"type": "prose", "quote": "Sheep are [[Ruminant|ruminants]] and even-toed ungulates", "note": "Repeats \"ruminant\" from the opening fragment."},
+    {"type": "prose", "quote": "[[Carl Linnaeus]] named the species in the 1758 edition of *Systema Naturae*.", "note": "A minor fact placed between body weights and domestication; the order is jumbled, and the key wool fact comes only near the end."},
+    {"type": "misleading", "quote": "Spain's prized [[Merino]] breed made it a major wool exporter", "note": "Leaves out the period the source gives (the early modern period)."}
+  ]},
+  {"key": "Optics_beea0f", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+    {"type": "misleading", "quote": "require quantum mechanics, which models light as particles called [[Photon|photons]]", "note": "The source says light is modeled as photons when its particle-like properties are considered, not that quantum mechanics models light only as particles."},
+    {"type": "prose", "quote": "Lasers were developed in 1960.", "note": "An abrupt closing fragment of history that is not linked to the rest of the entry."}
+  ]},
+  {"key": "Gruiformes_80e423", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "is considered a true Gruiformes", "note": "Awkward number agreement; \"are considered true Gruiformes\" reads better."}
+  ]},
+  {"key": "Pulp_Fiction_ef62f8", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+    {"type": "neutrality", "quote": "It is regarded as Tarantino's magnum opus and a touchstone of postmodern film.", "note": "An unattributed evaluative claim; the source credits critics, so it should say \"critics regard it as...\"."}
+  ]},
+  {"key": "Battle_of_Thermopylae_f00cc2", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+    {"type": "omission", "quote": "", "note": "Leaves out the outcome and its consequences: the Persians took the pass, the Greek fleet withdrew from Artemisium, Athens was captured, and the Greeks won at Salamis."},
+    {"type": "omission", "quote": "", "note": "Leaves out the make-up of the rearguard (300 Spartans and 700 Thespians) and the battle's later fame as a last stand."},
+    {"type": "prose", "quote": "Modern scholars estimate the Persian army at 120,000 to 300,000 soldiers.", "note": "The army size comes after the ending; it belongs with the opposing forces."}
+  ]},
+  {"key": "Orlando_Florida_ba41f5", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+    {"type": "prose", "quote": "Orlando attracts tourism and conventions with major events and theme parks.", "note": "A vague filler sentence that the next sentences repeat."},
+    {"type": "omission", "quote": "", "note": "Could give that it is the fourth-most visited U.S. city and that Universal is the only theme park inside city limits, in place of the filler."}
+  ]},
+  {"key": "Polypropylene_fb1269", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+    {"type": "prose", "quote": "of the [[Propylene|propylene]] monomer, also known as polypropene", "note": "Misplaced modifier: \"also known as polypropene\" seems to name the monomer."},
+    {"type": "omission", "quote": "", "note": "Gives no uses (packaging, automotive parts, textiles, consumer goods) for one of the most widely used plastics."}
+  ]},
+  {"key": "Stevie_Nicks_af93f0", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+    {"type": "misleading", "quote": "for a solo career spanning over five decades", "note": "The source's \"over five decades\" covers her whole career; her solo career began in 1981."},
+    {"type": "omission", "quote": "", "note": "Could add that \"Dreams\" was the band's only U.S. number one and that *Rumours* is certified 21× platinum."}
+  ]},
+  {"key": "Ramakrishna_018462", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": []},
+  {"key": "Museum_68d282", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "other", "quote": "The American Alliance of Museums reports that U.S. museums contribute over 18 million instructional hours annually and $50 billion to GDP.", "note": "U.S.-only statistics take space in a general entry better used on museums as tourist attractions."}
+  ]},
+  {"key": "Martin_Scorsese_10f607", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "omission", "quote": "", "note": "Could name later major films (*The Irishman*, *Killers of the Flower Moon*) or major honors such as the AFI Life Achievement Award."}
+  ]}
+]

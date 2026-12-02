@@ -1,0 +1,62 @@
+[
+{"key": "John_Elway_2496d8", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Omits his standing at retirement (most wins by a starting quarterback, second-most passing yards) and that Super Bowl XXXIII was his last game."}
+]},
+{"key": "Adrenaline_abe1a4", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "increasing blood flow to muscles, increasing", "note": "Repeated 'increasing' in the list of effects reads clumsily."},
+ {"type": "omission", "quote": "", "note": "Does not identify it as a catecholamine, which the sources state and which defines its class."}
+]},
+{"key": "Ross_Perot_1e4594", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Omits his opposition to NAFTA and the Gulf War and the 1992 withdrawal and re-entry, which defined his campaign."}
+]},
+{"key": "Atlas_mythology_52da7c", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "condemned to hold up the heavens. After the Titanomachy, Zeus condemned Atlas", "note": "The second sentence repeats the opening's 'condemned' and its content; merge them."},
+ {"type": "omission", "quote": "", "note": "Parentage (son of Iapetus) and the Atlantic Ocean etymology are missing though given in the sources."}
+]},
+{"key": "Christopher_Plummer_f53706", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Plummer's career spanned seven decades in film, stage, and television.", "note": "Generic second sentence; space could hold a concrete fact such as his Stratford Festival work."}
+]},
+{"key": "Board_game_5ad19f", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "(1935) was the most popular game sold in this period", "note": "Monopoly (1935) falls outside the stated 1880s–1920s Golden Age; the source's inconsistency is reproduced and should be reworded."},
+ {"type": "prose", "quote": "c. 177 BC–c. 176 BC", "note": "House style would be 'c. 177–176 BC'."},
+ {"type": "omission", "quote": "", "note": "No mention of chess's precursor chaturanga or of Go, major historical board games named in the sources."}
+]},
+{"key": "Fishing_fb3436", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "and 35.5 percent of assessed stocks were fished at biologically unsustainable levels", "note": "The sentence ties this figure to 2024, but the source gives it undated ('in recent data')."},
+ {"type": "prose", "quote": "Grimsby grew to become the largest fishing port in the world by the mid-19th century", "note": "British trawling history takes disproportionate space for a general entry, at the expense of e.g. the protein-supply figure."}
+]},
+{"key": "Tim_Allen_a57720", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "After a 1978 cocaine conviction, he was released from prison in 1981 and returned to comedy.", "note": "'Returned to comedy' presupposes a stand-up career (begun 1975) that the entry never mentions; the tacked-on final sentence breaks chronology."}
+]},
+{"key": "In_the_Mood_for_Love_4084f0", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "Sea_d2379e", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": []},
+{"key": "National_flag_a52742", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Omits that most European states codified maritime flags as national flags in the 19th and early 20th centuries; the Union Jack dates get more space than the general development."}
+]},
+{"key": "Wasp_5a2121", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": []},
+{"key": "Sydney_Pollack_b9bc01", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": []},
+{"key": "Human_rights_2557ec", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Such rights are considered inherent and inalienable.", "note": "Largely restates the opening's 'belong to every person simply by virtue of being human'."},
+ {"type": "prose", "quote": "members of the School of Salamanca stated that certain natural rights exist", "note": "Vague; either say what they contributed (rights of body and spirit) or drop it."}
+]},
+{"key": "Sam_Cooke_9ac034", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "in 2015 [[Rolling Stone]] ranked him third", "note": "The source's '2015' belongs to the Billboard list; Rolling Stone's 200 Greatest Singers list is from 2023, so drop the year."},
+ {"type": "omission", "quote": "", "note": "No named hit besides 'A Change Is Gonna Come'; 'You Send Me' (his debut chart-topper) is in the sources."}
+]},
+{"key": "Lombardy_b0ea6e", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "Camouflage_4bd800", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "[[Radar|radar]] has largely made camouflage", "note": "Sentence begins with a lowercase word; display text should be 'Radar'."},
+ {"type": "prose", "quote": "A third approach, motion dazzle,", "note": "'Third' is hard to follow, placed after the ocean methods rather than next to the two approaches in the opening."}
+]},
+{"key": "World_Chess_Championship_ca4eeb", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Gukesh Dommaraju defeated Ding Liren in 2024.", "note": "Abrupt ending; should say he won the title (and the two-year cycle since 2014 is omitted)."}
+]},
+{"key": "Black_hole_05b337", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "The 1916 solution is not attributed to Karl Schwarzschild, whose name the sources give and readers expect."}
+]},
+{"key": "Performing_arts_0e20e3", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Western performing arts history spans Greek tragedy and comedy", "note": "Repeats Greek tragedy and comedy already covered two sentences earlier."},
+ {"type": "prose", "quote": "Opera originated in Italy at the end of the 16th century", "note": "Opera is introduced twice (under theater and again here); consolidate."},
+ {"type": "prose", "quote": "", "note": "A 490-word Level 2 entry in a single paragraph; split into forms and history paragraphs."}
+]}
+]

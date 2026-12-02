@@ -1,0 +1,72 @@
+[
+{"key": "Hezbollah_b0d1c2", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "Current status is missing: at war with Israel since October 2023, Nasrallah killed in 2024 after 32 years as leader, and military activities banned by the Lebanese government in March 2026."},
+ {"type": "omission", "quote": "", "note": "Attacks attributed to it (1983 Beirut embassy and barracks bombings, 2005 Hariri assassination) and its 2006 war are not mentioned, yet they are central to its profile and to the terrorist designations the entry cites."}
+]},
+{"key": "Inuit_d91736", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "displacing the Dorset culture with the help of dog transport and larger weapons", "note": "The source gives this as what researchers believe; the entry states it as plain fact."},
+ {"type": "omission", "quote": "", "note": "Nunavut's creation in 1999 as an Inuit-governed territory is missing; it would be more useful than the closing remark on terminology."}
+]},
+{"key": "U2_468482", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "Resplendent_quetzal_1f0164", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Small bird of the trogon family ([[Trogon|Trogonidae]]) found in tropical forests, particularly montane cloud forests, of [[Central America]] and southern [[Mexico]]. *Pharomachrus mocinno* is the largest trogon", "note": "Calling it a small bird and then the largest trogon reads as a contradiction, and the binomial is used as a sentence subject instead of being given in the opening."},
+ {"type": "prose", "quote": "hollowed out or made by [[Woodpecker|woodpeckers]]", "note": "Ambiguous: the source says the birds hollow the holes themselves or reuse holes made by woodpeckers."}
+]},
+{"key": "Indian_Ocean_fe6fc8", "accuracy": 4, "coverage": 5, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "preceded by the [[Tethys Ocean]], which fragmented into the Mediterranean Sea and the Indian Ocean only 20 million years ago", "note": "Suggests the ocean is only 20 million years old; the Grokipedia source dates the basin's formation to the breakup of Gondwana beginning about 180 million years ago."}
+]},
+{"key": "Army_b06662", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Says nothing about how armies are organized above unit specialties (corps, divisions, brigades, field armies) or about combined-arms operations."}
+]},
+{"key": "Jerusalem_0a5ed4", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "The Old City's four quarters (Armenian, Christian, Jewish, Muslim) are omitted."},
+ {"type": "prose", "quote": "In 2022, 60% of residents were Jews and almost 40% Palestinians.", "note": "Demographics come between the religious significance and the early history, which breaks the order."}
+]},
+{"key": "Minnesota_45009b", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Location is vague: no mention of borders with Canada or Lake Superior, or of rank by area."},
+ {"type": "prose", "quote": "\"Land of 10,000 Lakes\",", "note": "American style puts the comma inside the closing quotation mark."}
+]},
+{"key": "Statistics_c33e40", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "In the Mathematics Subject Classification it is class 62-XX.", "note": "Classification code is trivia that takes space in a general reference entry."},
+ {"type": "prose", "quote": "It is closely related to physics, chemistry, and geography", "note": "A list of related fields adds little; mathematics, the key relation, is already covered."}
+]},
+{"key": "Speed_of_light_0f6c66", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "The sources give 1676 for Rømer's demonstration and 1983 for the exact definition; both dates are missing."}
+]},
+{"key": "Goods_9b2cfa", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "A bad is the opposite of a good: its owner will pay to be rid of it", "note": "Bads are already defined in the first sentence; this second definition repeats it in the middle of the classification material."},
+ {"type": "omission", "quote": "", "note": "Normal versus inferior goods and complementary versus substitute goods (both in the sources) are missing, while space goes to examples."}
+]},
+{"key": "John_Locke_8f60c7", "accuracy": 4, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "His ties to [[Slavery|slavery]] remain debated", "note": "The ties themselves are documented; what scholars debate is how they fit with his theory of natural liberty."},
+ {"type": "prose", "quote": "Scholars continue to debate the contradiction with his theory of natural liberty.", "note": "Repeats the word \"debated\" from the previous sentence; the two sentences should be merged."},
+ {"type": "omission", "quote": "", "note": "His influence on theories of personal identity and on Hume and Kant is left out."}
+]},
+{"key": "Association_football_812712", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "particularly [[Rugby football]]", "note": "The link display text prints a capital R in the middle of a sentence; use [[Rugby football|rugby football]]."},
+ {"type": "omission", "quote": "", "note": "FIFA's founding in 1904 and its 211 member associations are missing."}
+]},
+{"key": "Entertainment_336fdc", "accuracy": 5, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "The technological history (film in the late 19th century, then radio, television, and streaming) is missing, yet the entry finds room for trivia."},
+ {"type": "prose", "quote": "one account holds that pole vaulting began in the Netherlands as a way of crossing wide canals", "note": "Anecdote of little value for a Level 2 entry."},
+ {"type": "prose", "quote": "which began as a radio comedy and became a novel, film, television series, stage show, comic, audiobook, LP record, adventure game, and online game", "note": "Long list of formats is padding; the second half reads as a string of loosely connected facts."}
+]},
+{"key": "Management_fe4dbc", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "It is the process of managing the resources of businesses, governments, and other organizations.", "note": "Circular definition (management is managing) that repeats the opening; delete it or replace it with the planning, organizing, leading, and controlling functions."},
+ {"type": "prose", "quote": "through business administration, nonprofit management, or [[Public administration|public administration]] respectively", "note": "The opening is clumsy and partly restates its own list."}
+]},
+{"key": "Heart_f4a6ce", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": []},
+{"key": "Austin_Texas_087c8f", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Location (Central Texas, on the Colorado River, in the Hill Country) is missing."},
+ {"type": "prose", "quote": "Emerging from a strong economic focus on government and education", "note": "Awkward phrase copied from the source."}
+]},
+{"key": "Greater_Manchester_2f07f1", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Its ten metropolitan boroughs and the Greater Manchester Combined Authority, which define how the county is governed, are not mentioned."}
+]},
+{"key": "Charles_de_Gaulle_43eee7", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Missing: the May 1968 protests and his two vetoes of British entry into the EEC; the interwar advocacy of armored warfare also goes unmentioned."}
+]},
+{"key": "Stereotype_8e15ee", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Stereotypes are the most cognitive component of intergroup attitudes; [[Prejudice|prejudice]] is the affective component.", "note": "The closing sentence is clipped; the source also names discrimination as the behavioral component, which would complete the set."}
+]}
+]
