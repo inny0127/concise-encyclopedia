@@ -1,0 +1,907 @@
+[
+ {
+  "key": "National_flag_a52742",
+  "fidelity": 4,
+  "terminology": 4,
+  "naturalness": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "[[Nation|민족]]을 대표하고",
+    "suggestion": "[[Nation|국가]]를 대표하고",
+    "note": "A flag represents a state/nation, not an ethnic group; 민족 is the wrong sense here."
+   },
+   {
+    "type": "translationese",
+    "quote": "전쟁 밖에서",
+    "suggestion": "전쟁 이외의 상황에서",
+    "note": "Literal rendering of 'outside warfare'."
+   },
+   {
+    "type": "mistranslation",
+    "quote": "해상 깃발과 함께 흔해졌다",
+    "suggestion": "선박에 다는 깃발이 쓰이면서 흔해졌다",
+    "note": "'with maritime flags' means through the use of ship flags, not alongside them."
+   }
+  ]
+ },
+ {
+  "key": "Wasp_5a2121",
+  "fidelity": 5,
+  "terminology": 4,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "[[Yellowjacket|땅벌]]과 말벌 같은 가장 잘 알려진 사회성 말벌",
+    "suggestion": "[[Yellowjacket|땅벌]]과 말벌속(Vespa) 같은 가장 잘 알려진 사회성 말벌",
+    "note": "'hornets' and the headword 'wasp' are both rendered 말벌, so the sentence is circular."
+   },
+   {
+    "type": "term",
+    "quote": "분기군을 이루지 않는다",
+    "suggestion": "단계통군을 이루지 않는다",
+    "note": "'do not form a clade' is normally expressed as not being monophyletic in Korean biology."
+   }
+  ]
+ },
+ {
+  "key": "Sydney_Pollack_b9bc01",
+  "fidelity": 4,
+  "terminology": 4,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "「그들은 말을 쏘지 않는가」",
+    "suggestion": "「그들은 말을 쏘았다」",
+    "note": "Established Korean release title of They Shoot Horses, Don't They?"
+   },
+   {
+    "type": "omission",
+    "quote": "[[Robert Redford|로버트 레드퍼드]]와 일곱 편의 영화를 함께했고",
+    "suggestion": "[[Robert Redford|로버트 레드퍼드]]를 일곱 편의 영화에서 감독했고",
+    "note": "English says he directed Redford; 'worked together' loses the directing relation."
+   }
+  ]
+ },
+ {
+  "key": "Human_rights_2557ec",
+  "fidelity": 4,
+  "terminology": 4,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "권리장전(1689년)",
+    "suggestion": "영국 권리장전(1689년)",
+    "note": "'English' Bill of Rights is dropped, which matters next to the U.S. Bill of Rights."
+   },
+   {
+    "type": "term",
+    "quote": "*Kouroukan Fouga*",
+    "suggestion": "『쿠루칸 푸가』",
+    "note": "A Korean transcription in title brackets reads better than italic Latin."
+   },
+   {
+    "type": "translationese",
+    "quote": "일부 실증 분석은 조약 비준이 국가의 준수에 미치는 영향이 제한적임을 발견한다",
+    "suggestion": "일부 실증 연구에서는 조약을 비준해도 국가의 실제 준수에 미치는 영향이 제한적인 것으로 나타났다",
+    "note": "'find' rendered literally as 발견한다."
+   }
+  ]
+ },
+ {
+  "key": "Sam_Cooke_9ac034",
+  "fidelity": 5,
+  "terminology": 4,
+  "naturalness": 5,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "정당 살인",
+    "suggestion": "정당방위에 의한 살인",
+    "note": "'justifiable homicide' is usually rendered via 정당방위 in Korean legal usage."
+   }
+  ]
+ },
+ {
+  "key": "Lombardy_b0ea6e",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "9,206 sq mi",
+    "suggestion": "9,206제곱마일",
+    "note": "Unit left as an English abbreviation."
+   }
+  ]
+ },
+ {
+  "key": "Camouflage_4bd800",
+  "fidelity": 5,
+  "terminology": 4,
+  "naturalness": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "운동 현혹",
+    "suggestion": "모션 대즐(운동 현혹)",
+    "note": "Coined rendering of 'motion dazzle'; may need the established loan form for recognition."
+   }
+  ]
+ },
+ {
+  "key": "World_Chess_Championship_ca4eeb",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "translationese",
+    "quote": "가장 오래 재위했다",
+    "suggestion": "가장 오래 타이틀을 보유했다",
+    "note": "재위 is for monarchs; a chess title is held."
+   }
+  ]
+ },
+ {
+  "key": "Black_hole_05b337",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "translationese",
+    "quote": "중력이 너무 강해서 빛을 포함한 어떤 것도 빠져나가지 못할 만큼 밀집된 천체",
+    "suggestion": "중력 때문에 빛을 포함한 어떤 것도 빠져나갈 수 없을 만큼 밀도가 높은 천체",
+    "note": "The definition mixes two result clauses (너무 ~해서 and ~만큼)."
+   }
+  ]
+ },
+ {
+  "key": "Performing_arts_0e20e3",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "상나라(기원전 1600~1046년경)",
+    "suggestion": "상나라(기원전 1600년경~1046년)",
+    "note": "'c.' applies to the start date, not the end."
+   },
+   {
+    "type": "translationese",
+    "quote": "춤과 연극의 원리를 새롭게 고쳤다",
+    "suggestion": "춤과 연극의 원리를 재정립했다",
+    "note": "고쳤다 is too colloquial for 'reworked'."
+   }
+  ]
+ },
+ {
+  "key": "Suzhou_5dd1ec",
+  "fidelity": 5,
+  "terminology": 4,
+  "naturalness": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "translationese",
+    "quote": "세계에서 가장 큰 비수도 도시였다",
+    "suggestion": "수도가 아닌 도시 가운데 세계에서 가장 컸다",
+    "note": "비수도 도시 is a calque."
+   },
+   {
+    "type": "term",
+    "quote": "곤곡 [[Opera|오페라]]",
+    "suggestion": "곤곡 [[Opera|가극]]",
+    "note": "Kunqu is a Chinese opera form; 곤곡 오페라 sounds like Western opera."
+   },
+   {
+    "type": "term",
+    "quote": "등록 주민",
+    "suggestion": "호적 인구",
+    "note": "Chinese 'registered residents' (户籍人口) is normally 호적 인구."
+   }
+  ]
+ },
+ {
+  "key": "The_Police_715e35",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Polychaete_28e50e",
+  "fidelity": 5,
+  "terminology": 4,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "1만 종이 넘게 기록되어 있고",
+    "suggestion": "1만 종이 넘게 기재되어 있고",
+    "note": "'described' species is 기재 in taxonomy."
+   },
+   {
+    "type": "term",
+    "quote": "기록되지 않은 작은 종",
+    "suggestion": "아직 기재되지 않은 작은 종",
+    "note": "'undescribed species' = 미기재 종."
+   },
+   {
+    "type": "term",
+    "quote": "흔히 보이는 갯지렁이류, 혈충, 모래갯지렁이",
+    "suggestion": "흔히 보이는 갯지렁이(lugworm), 참갯지렁이(bloodworm), 모래갯지렁이",
+    "note": "갯지렁이 already renders 'bristle worms' for the whole class, so the lugworm term is ambiguous."
+   }
+  ]
+ },
+ {
+  "key": "Motion_822658",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "translationese",
+    "quote": "제2법칙은 힘을 운동량의 변화와 관련짓는 것으로 질량이 일정할 때 질량 곱하기 가속도와 같고",
+    "suggestion": "제2법칙은 힘을 운동량의 변화와 관련지으며, 질량이 일정하면 힘은 질량과 가속도의 곱과 같다",
+    "note": "The subject of 'equal to mass times acceleration' is unclear."
+   },
+   {
+    "type": "translationese",
+    "quote": "원인과 무관하게 운동을 기술하는",
+    "suggestion": "원인은 고려하지 않고 운동을 기술하는",
+    "note": "'without reference to its cause' is not 'unrelated to its cause'."
+   }
+  ]
+ },
+ {
+  "key": "Adi_Shankara_8f66f8",
+  "fidelity": 3,
+  "terminology": 4,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "mistranslation",
+    "quote": "이 저작들은 그의 것으로 널리 인정되며, 그의 저작으로 전해지는 문헌은 300편이 넘는다",
+    "suggestion": "그의 저작으로 전해지는 문헌은 300편이 넘지만, 그의 진작으로 널리 인정되는 것은 이 저작들뿐이다",
+    "note": "The concessive 'though' and the restriction ('these are the works accepted') are lost."
+   },
+   {
+    "type": "term",
+    "quote": "하나의 [[Brahman|브라만]]의 여러 형태로",
+    "suggestion": "하나의 [[Brahman|브라흐만]]의 여러 형태로",
+    "note": "Clashes with the caste term 브라만 earlier and with 아트만-브라흐만 later in the same entry."
+   },
+   {
+    "type": "other",
+    "quote": "\"숨은 불교도\"",
+    "suggestion": "“숨은 불교도”",
+    "note": "Straight quotes; style guide requires “ ”."
+   }
+  ]
+ },
+ {
+  "key": "Antonio_Vivaldi_2d7984",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "[[Orphanage|버려진 아이들을 위한 시설]]인 피에타 고아원",
+    "suggestion": "[[Orphanage|버려진 아이들을 위한 시설]]인 오스페달레 델라 피에타",
+    "note": "Adding 고아원 duplicates the appositive description."
+   }
+  ]
+ },
+ {
+  "key": "European_colonization_of_the_Americas_d473dc",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "translationese",
+    "quote": "일부 설명은 그 폭력을 집단 학살로 규정하며",
+    "suggestion": "일부 연구자는 그 폭력을 집단 학살로 규정하며",
+    "note": "'accounts' rendered as 설명 reads oddly; same for 설명이 엇갈린다."
+   },
+   {
+    "type": "translationese",
+    "quote": "주요한 역학으로 남았고",
+    "suggestion": "주된 흐름으로 남았고",
+    "note": "역학 for 'dynamic' is a calque."
+   },
+   {
+    "type": "mistranslation",
+    "quote": "1530년대에는 다른 서유럽 열강도 참여하기 시작했다",
+    "suggestion": "1530년대에 이르러 다른 서유럽 열강도 참여하기 시작했다",
+    "note": "'By the 1530s' means by that time."
+   }
+  ]
+ },
+ {
+  "key": "Iron_cefa8a",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "translationese",
+    "quote": "질량으로 지구에서 가장 흔한 원소로",
+    "suggestion": "질량 기준으로 지구에서 가장 흔한 원소로",
+    "note": "Minor wording."
+   }
+  ]
+ },
+ {
+  "key": "Dinosaur_756fe9",
+  "fidelity": 5,
+  "terminology": 4,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "많은 집단이 네발 동물이 되었다",
+    "suggestion": "많은 집단이 네 발로 걷게 되었다",
+    "note": "네발동물 is the term for tetrapods; the English means quadrupedal gait."
+   },
+   {
+    "type": "term",
+    "quote": "조반목이 용각형아목보다 수각아목에 더 가깝다",
+    "suggestion": "조반목이 용각형류보다 수각류에 더 가깝다",
+    "note": "Inconsistent with 수각류/용각형류 used earlier in the entry."
+   },
+   {
+    "type": "translationese",
+    "quote": "비조류 공룡을 900개가 넘는 속과 1,000종이 넘는 종으로 확인했으며 모든 대륙에서 발견된다",
+    "suggestion": "모든 대륙에서 발견된 비조류 공룡을 900개가 넘는 속, 1,000종이 넘는 종으로 확인했다",
+    "note": "The subject of 발견된다 is unclear."
+   }
+  ]
+ },
+ {
+  "key": "Logistic_regression_72fc23",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "기준값을 두면",
+    "suggestion": "임곗값(절단값)을 두면",
+    "note": "'cutoff value' is usually 임곗값 or 절단값 in statistics."
+   }
+  ]
+ },
+ {
+  "key": "Alchemy_8722f0",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "translationese",
+    "quote": "질병의 만병통치약",
+    "suggestion": "만병통치약",
+    "note": "Redundant: 만병통치약 already means a cure for all diseases."
+   }
+  ]
+ },
+ {
+  "key": "Carolyn_Jones_204c13",
+  "fidelity": 5,
+  "terminology": 4,
+  "naturalness": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "「아담스 패밀리」에서 모티샤 애덤스를",
+    "suggestion": "「아담스 패밀리」에서 모티샤 아담스를",
+    "note": "Family name is spelled two ways in one sentence."
+   }
+  ]
+ },
+ {
+  "key": "Mascot_c2efd0",
+  "fidelity": 5,
+  "terminology": 4,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "의상을 입은 캐릭터",
+    "suggestion": "탈인형 캐릭터",
+    "note": "'costumed characters' are 탈인형 in Korean usage; also 의상 캐릭터, 의상 마스코트 later."
+   }
+  ]
+ },
+ {
+  "key": "Lee_Marvin_8c41d8",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Christianity_9f720d",
+  "fidelity": 5,
+  "terminology": 4,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "복고주의(3500만 명)",
+    "suggestion": "회복주의(3500만 명)",
+    "note": "Restorationism is called 회복주의 (회복 운동) in Korean, not 복고주의."
+   },
+   {
+    "type": "term",
+    "quote": "동방 교회와 오리엔트 정교회는",
+    "suggestion": "동방 교회(아시리아 동방 교회)와 오리엔트 정교회는",
+    "note": "The bare 동방 교회 reads as 'the Eastern Church' generally and can be confused with Eastern Orthodoxy."
+   },
+   {
+    "type": "translationese",
+    "quote": "그리스도(메시아)로서의 그의 도래는",
+    "suggestion": "그가 메시아(그리스도)로 오리라는 것은",
+    "note": "Stacked 로서의 그의; the gloss order is also flipped from the English."
+   }
+  ]
+ },
+ {
+  "key": "Great_white_shark_c66950",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "1974년 소설 「죠스」와 1975년 영화 각색은",
+    "suggestion": "1974년 소설 『죠스』와 이를 각색한 1975년 영화는",
+    "note": "A novel takes 『 』; 영화 각색 is a calque."
+   }
+  ]
+ },
+ {
+  "key": "Irish_language_dc5957",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "코노트 방언, 먼스터 방언, 얼스터 아일랜드어",
+    "suggestion": "코노트 방언, 먼스터 방언, 얼스터 방언",
+    "note": "The third item is not parallel with the first two."
+   },
+   {
+    "type": "term",
+    "quote": "자국어 문학",
+    "suggestion": "토착어 문학",
+    "note": "'vernacular literature' contrasts with Latin, so 토착어 is better."
+   }
+  ]
+ },
+ {
+  "key": "Roger_II_of_Sicily_0288f2",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Malaysia_3f0e49",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "translationese",
+    "quote": "동남아시아 대륙부의 말레이반도 말레이시아",
+    "suggestion": "동남아시아 대륙부의 반도 말레이시아(서말레이시아)",
+    "note": "말레이반도 말레이시아 reads as a stuttered compound."
+   }
+  ]
+ },
+ {
+  "key": "RNA_78c445",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "대부분의 생물학적 기능에 필수적이다.",
+    "suggestion": "대부분의 생물학적 기능에 필수적인 중합체 분자인 리보핵산.",
+    "note": "The opening must be a definitional fragment ending in a noun; here it is a full sentence."
+   },
+   {
+    "type": "translationese",
+    "quote": "모든 알려진 생명에",
+    "suggestion": "알려진 모든 생명체에",
+    "note": "English word order."
+   }
+  ]
+ },
+ {
+  "key": "Jim_Broadbent_f1dcc8",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "[[Game of Thrones|왕좌의 게임]]",
+    "suggestion": "[[Game of Thrones|「왕좌의 게임」]]",
+    "note": "TV series title lacks 「 」, unlike the sitcom beside it."
+   },
+   {
+    "type": "translationese",
+    "quote": "조연으로 아카데미상을 받았다",
+    "suggestion": "아카데미 남우조연상을 받았다",
+    "note": "Name the award category directly."
+   }
+  ]
+ },
+ {
+  "key": "History_of_artificial_intelligence_756534",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "현재 널리 인공지능이라 불리는 연구 분야의 발전사로, 고대 신화에서 대규모 언어 모델에 이르는 과정이다.",
+    "suggestion": "고대 신화에서 대규모 언어 모델에 이르기까지, 오늘날 흔히 인공지능이라 불리는 연구 분야가 발전해 온 과정.",
+    "note": "The opening should be a noun-ending definitional fragment."
+   }
+  ]
+ },
+ {
+  "key": "Suicide_a704d9",
+  "fidelity": 4,
+  "terminology": 5,
+  "naturalness": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "스스로 자신의 죽음을 일으키는 행위",
+    "suggestion": "의도적으로 자신의 목숨을 끊는 행위",
+    "note": "'intentionally' is dropped; 스스로 자신의 is redundant."
+   },
+   {
+    "type": "translationese",
+    "quote": "자살은 연간 74만 명이 넘는 사망을 차지하며, 2021년 전 세계 사망의 추정 1.1%이고",
+    "suggestion": "자살로 해마다 74만 명이 넘게 사망하며, 이는 2021년 전 세계 사망의 약 1.1%로 추정되고",
+    "note": "'accounts for deaths' rendered literally; 추정 1.1% is unnatural."
+   },
+   {
+    "type": "translationese",
+    "quote": "비율은 대체로 남성이 여성보다 높아",
+    "suggestion": "자살률은 대체로 남성이 여성보다 높아",
+    "note": "Bare 비율 is vague."
+   },
+   {
+    "type": "mistranslation",
+    "quote": "대부분의 종교는 이를 금한다",
+    "suggestion": "대부분의 종교는 이를 부정적으로 본다",
+    "note": "'disapprove of' is weaker than 'forbid'."
+   }
+  ]
+ },
+ {
+  "key": "Ninja_afb87b",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "translationese",
+    "quote": "용병과 첩자로 자신들의 용역을 팔았다",
+    "suggestion": "용병과 첩자로 고용되어 활동했다",
+    "note": "'sold their services' rendered literally."
+   }
+  ]
+ },
+ {
+  "key": "Shoal_94aff9",
+  "fidelity": 5,
+  "terminology": 4,
+  "naturalness": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "translationese",
+    "quote": "모래톱은 해양학과 지형학에서 모래톱, 사주, 자갈톱, 또는 바(bar)라고도 한다",
+    "suggestion": "해양학과 지형학에서는 사주, 자갈톱, 바(bar)라고도 한다",
+    "note": "Circular: the headword is listed as its own synonym."
+   },
+   {
+    "type": "translationese",
+    "quote": "물밑 바닥에서 수면 가까이까지 솟아오른 모래나 그 밖의 느슨한 물질로 이루어진 자연적인 물속 둔덕 또는 둑",
+    "suggestion": "물 바닥에서 수면 가까이까지 솟아오른, 모래나 그 밖의 느슨한 물질로 이루어진 자연적인 둔덕 또는 둑",
+    "note": "물밑 and 물속 are redundant."
+   }
+  ]
+ },
+ {
+  "key": "Quark_fdc0f4",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Cloud_c8e227",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "mistranslation",
+    "quote": "대류권 위의 구름은 통상적인 이름이 있으며",
+    "suggestion": "대류권 위의 구름은 라틴어 학명이 아닌 일반 명칭으로 불리며",
+    "note": "'common names' contrasts with the Latin nomenclature; 통상적인 이름 loses that."
+   }
+  ]
+ },
+ {
+  "key": "Amy_Grant_9298c8",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "가장 많이 팔린 앨범이 되었다",
+    "suggestion": "그녀의 앨범 가운데 가장 많이 팔렸다",
+    "note": "'her best-selling' becomes an unqualified 'best-selling album'."
+   },
+   {
+    "type": "other",
+    "quote": "3천만 장",
+    "suggestion": "3000만 장",
+    "note": "Number style differs from other entries (1000만, 3400만)."
+   }
+  ]
+ },
+ {
+  "key": "Ahmed_al_Sharaa_1ae1ec",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Lakshmibai_Rani_of_Jhansi_ce7f42",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "마을의 영국인 대부분을",
+    "suggestion": "시내의 영국인 대부분을",
+    "note": "Jhansi is a town/city; 마을 means a village."
+   }
+  ]
+ },
+ {
+  "key": "Providence_Rhode_Island_85a4d9",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Fungus_7367b2",
+  "fidelity": 4,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "mistranslation",
+    "quote": "[[Hypha|균사]]라고 하는 실 모양의 그물이며",
+    "suggestion": "[[Hypha|균사]]라는 실 모양 구조가 그물처럼 얽힌 것이며",
+    "note": "Hyphae are the threads, not the network; the network is the mycelium."
+   },
+   {
+    "type": "translationese",
+    "quote": "대부분의 균류의 영양체는",
+    "suggestion": "대부분 균류의 영양체는",
+    "note": "Stacked 의."
+   }
+  ]
+ },
+ {
+  "key": "Wind_52258b",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "translationese",
+    "quote": "짧은 돌풍이 있고,",
+    "suggestion": "짧게 몰아치는 바람은 돌풍이라 하고,",
+    "note": "The English defines gusts; the Korean only says they exist."
+   }
+  ]
+ },
+ {
+  "key": "Japanese_language_825bc2",
+  "fidelity": 5,
+  "terminology": 4,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "순수한 모음 체계",
+    "suggestion": "단모음 체계",
+    "note": "'pure vowel system' (no diphthongs) is 단모음 in Korean phonetics."
+   },
+   {
+    "type": "translationese",
+    "quote": "사용자가 약 1억 2,300만 명이며 주로 [[Japan|일본]]에 있고, 일본은 이 언어가 국어인 유일한 나라이다",
+    "suggestion": "주로 [[Japan|일본]]에서 약 1억 2,300만 명이 사용하며, 일본은 이 언어를 국어로 쓰는 유일한 나라이다",
+    "note": "Clumsy clause chaining that follows English order."
+   },
+   {
+    "type": "other",
+    "quote": "헤이안 시대(794–1185)",
+    "suggestion": "헤이안 시대(794~1185년)",
+    "note": "Range style differs from other entries (~ with 년)."
+   }
+  ]
+ },
+ {
+  "key": "0_cfcd20",
+  "fidelity": 4,
+  "terminology": 5,
+  "naturalness": 5,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "mistranslation",
+    "quote": "0이 아닌 모든 수의 0제곱은 1이지만",
+    "suggestion": "모든 수의 0제곱은 1이지만",
+    "note": "Adds a restriction ('nonzero') that the English does not make."
+   }
+  ]
+ },
+ {
+  "key": "Hinduism_fb859c",
+  "fidelity": 5,
+  "terminology": 4,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "term",
+    "quote": "해탈(구원)",
+    "suggestion": "목샤(해탈)",
+    "note": "Inconsistent with the transliterated 다르마, 아르타, 카마; 구원 adds a Christian sense to 'liberation'."
+   },
+   {
+    "type": "other",
+    "quote": "『우파니샤드』, 『푸라나』",
+    "suggestion": "우파니샤드, 푸라나",
+    "note": "These are genres or corpora, not single titled works."
+   }
+  ]
+ },
+ {
+  "key": "Metal_Gear_ec082e",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "[[Metal Gear Solid (video game)|메탈 기어 솔리드]](1998)",
+    "suggestion": "[[Metal Gear Solid (video game)|「메탈 기어 솔리드」]](1998)",
+    "note": "Game titles take 「 」 elsewhere in the entry."
+   }
+  ]
+ },
+ {
+  "key": "Scattering_b004a5",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Western_philosophy_766dfc",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "‘지혜에 대한 사랑’",
+    "suggestion": "“지혜에 대한 사랑”",
+    "note": "Style guide sets quotes as “ ”."
+   },
+   {
+    "type": "translationese",
+    "quote": "사람들의 정의, 아름다움, 진리, 덕에 대한 견해를 검토했다",
+    "suggestion": "정의, 아름다움, 진리, 덕에 관해 사람들이 지닌 견해를 검토했다",
+    "note": "Stacked 의 … 에 대한."
+   }
+  ]
+ },
+ {
+  "key": "Renaissance_art_8bb74a",
+  "fidelity": 5,
+  "terminology": 5,
+  "naturalness": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "유럽 [[Renaissance|르네상스]]의 회화, 조각, 장식 미술로, 서기 1400년경 [[Italy|이탈리아]]에서 독자적 양식으로 등장했다.",
+    "suggestion": "서기 1400년경 [[Italy|이탈리아]]에서 독자적 양식으로 등장한 유럽 [[Renaissance|르네상스]]의 회화, 조각, 장식 미술.",
+    "note": "The opening should end in a noun."
+   },
+   {
+    "type": "translationese",
+    "quote": "유화 물감은 [[Jan van Eyck|얀 반에이크]] 같은 화가들에 의해 개량되었다",
+    "suggestion": "[[Jan van Eyck|얀 반에이크]] 같은 화가들이 유화 물감을 개량했다",
+    "note": "Awkward 에 의해 passive."
+   }
+  ]
+ }
+]

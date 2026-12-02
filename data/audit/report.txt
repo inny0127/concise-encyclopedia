@@ -1,0 +1,12 @@
+== English: 300 entries
+ALL       n=300  accuracy 4.72  coverage 3.87  prose 3.83  ok/fix/rewrite 123/177/0  issues {'prose': 306, 'misleading': 79, 'omission': 283, 'other': 24, 'unsupported': 10, 'neutrality': 7, 'error': 10}
+haiku_L4  n=100  accuracy 4.65  coverage 3.64  prose 3.82  ok/fix/rewrite 35/65/0  issues {'prose': 84, 'other': 8, 'omission': 121, 'misleading': 33, 'unsupported': 5, 'error': 5, 'neutrality': 1}
+haiku_L5  n=100  accuracy 4.78  coverage 3.79  prose 3.89  ok/fix/rewrite 47/53/0  issues {'misleading': 21, 'prose': 86, 'omission': 90, 'neutrality': 2, 'other': 7, 'unsupported': 1, 'error': 1}
+sonnet    n=100  accuracy 4.72  coverage 4.17  prose 3.79  ok/fix/rewrite 41/59/0  issues {'prose': 136, 'misleading': 25, 'omission': 72, 'other': 9, 'unsupported': 4, 'neutrality': 4, 'error': 4}
+
+== Korean: 100 entries
+ALL       n=100  fidelity 4.81  terminology 4.63  naturalness 4.28  ok/fix/rewrite 42/58/0  issues {'translationese': 49, 'addition': 2, 'term': 43, 'other': 26, 'mistranslation': 12, 'omission': 6}
+haiku_L4  n= 31  fidelity 4.81  terminology 4.61  naturalness 4.29  ok/fix/rewrite 16/15/0  issues {'mistranslation': 4, 'translationese': 9, 'term': 16, 'other': 5, 'omission': 1}
+haiku_L5  n= 34  fidelity 4.88  terminology 4.76  naturalness 4.56  ok/fix/rewrite 19/15/0  issues {'addition': 1, 'translationese': 8, 'term': 8, 'other': 9, 'mistranslation': 1, 'omission': 2}
+sonnet    n= 35  fidelity 4.74  terminology 4.51  naturalness 4.00  ok/fix/rewrite 7/28/0  issues {'translationese': 32, 'term': 19, 'other': 12, 'addition': 1, 'mistranslation': 7, 'omission': 3}
+
