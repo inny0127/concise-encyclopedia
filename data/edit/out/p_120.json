@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Electrical_impedance_1fc76e",
+  "headword": "Electrical impedance",
+  "sort_key": "electrical impedance",
+  "entry": "Opposition to [[Alternating current|alternating current]] presented by the combined effect of resistance and reactance in a circuit. Impedance is the ratio of the complex representation of the sinusoidal voltage across a two-terminal element to that of the current through it, and it generally depends on [[Frequency|frequency]]. It is a [[Complex number|complex number]], usually written Z, with the same unit as resistance, the [[Ohm|ohm]] (Ω); unlike resistance, it has both magnitude and phase. Resistance forms its real part, and reactance, arising from [[Inductance|inductance]] and [[Capacitance|capacitance]], forms the imaginary part. Impedance relates sinusoidal voltages and currents by a simple linear law, which makes it useful for analyzing AC [[Electrical network|electrical networks]]. Its reciprocal, admittance, is measured in [[Siemens (unit)|siemens]]. Oliver Heaviside coined the term in July 1886; Arthur Kennelly published an influential paper on impedance in 1893, and Charles Proteus Steinmetz generalized his work to all AC circuits."
+ },
+ {
+  "key": "Electrical_network_0c0172",
+  "headword": "Electrical network",
+  "sort_key": "electrical network",
+  "entry": "Interconnection of electrical components, or a model of one, built from elements such as voltage sources, current sources, resistances, inductances, and capacitances. A circuit is a network with a closed loop that gives current a return path; networks without a closed loop are often called open circuits. A resistive network contains only [[Resistor|resistors]] and ideal current and voltage sources and is simpler to analyze than one containing capacitors and inductors. A network containing active electronic components such as [[Transistor|transistors]] is an electronic circuit, generally nonlinear. Networks are also classed as active or passive, according to whether they contain a source of [[Electromotive force|electromotive force]]; as linear, meaning their signals can be superimposed; and as lumped-element or distributed-element, the latter needed at high frequencies or in long circuits such as power transmission lines. Analysis uses Kirchhoff's current and voltage laws, under which the currents at a node and the voltages around a closed loop each sum to zero, and theorems such as superposition."
+ },
+ {
+  "key": "Electrical_resistance_and_conductance_3293c9",
+  "headword": "Electrical resistance and conductance",
+  "sort_key": "electrical resistance and conductance",
+  "entry": "Measure of an object's opposition to the flow of [[Electric current|electric current]], and its reciprocal, conductance. Resistance R is the ratio of the voltage across an object to the current through it, and conductance G is 1/R. The SI unit of resistance is the [[Ohm|ohm]] (Ω), and conductance is measured in [[Siemens (unit)|siemens]] (S). Resistance depends largely on material: insulators such as rubber have very high resistance, while metals such as [[Copper|copper]] have very low resistance. It also depends on shape, since a long, thin wire has higher resistance than a short, thick one. Superconductors have zero resistance. For ohmic materials, voltage and current are directly proportional, a relation known as [[Ohm's law]]. In a [[Diode|diode]], [[Transformer|transformer]], or [[Incandescent light bulb|incandescent light bulb]] they are not, so the ratio V/I (chordal or static resistance) or the derivative dV/dI (differential resistance) may be more useful. In metals, resistance typically rises linearly with temperature; in semiconductors it often falls."
+ },
+ {
+  "key": "Electrical_wiring_4f4da8",
+  "headword": "Electrical wiring",
+  "sort_key": "electrical wiring",
+  "entry": "Installation of cabling and associated devices, such as [[Switch|switches]], distribution boards, receptacles, outlets, and light fittings, in a structure. Wiring is subject to safety standards for design and installation. Allowable wire and cable types and sizes depend on the circuit's operating [[Voltage|voltage]] and [[Electric current|current]] capability, with further restrictions for environmental conditions such as ambient temperature, moisture, and exposure to sunlight and chemicals. Requirements differ with use: a single-family home needs simple wiring with low power demand, while heavy industry has very large currents, higher voltages, and corrosive, wet, or explosive atmospheres. Conductors are typically copper or aluminum, insulated to prevent short circuits. The International Electrotechnical Commission (IEC) sets international wire sizes in IEC 60228; North America uses the American Wire Gauge. Common cable types include non-metallic sheathed cable for residential use, armored cable, and rigid metal conduit for industrial environments. Wiring codes, including wire colors, vary by locality, country, or region, and the IEC is attempting to harmonize them, but significant variations remain."
+ },
+ {
+  "key": "Electricity_generation_510c26",
+  "headword": "Electricity generation",
+  "sort_key": "electricity generation",
+  "entry": "Process of generating electric power from sources of primary energy, carried out in [[Power station|power stations]]. Electricity is not freely available in nature, so other forms of energy are transformed into it, most often by electromechanical generators driven by heat engines fueled by [[Combustion|combustion]] or [[Nuclear fission|nuclear fission]], or by the kinetic energy of flowing water and wind. Other sources include solar photovoltaics and [[Geothermal power|geothermal power]]. [[Michael Faraday]] discovered the underlying principles in the 1820s and early 1830s: electricity is generated by moving a loop of wire between the poles of a magnet. Central stations became practical with [[Alternating current|alternating current]] transmission, and in 1882 a [[Steam engine|steam engine]] driving a dynamo at Pearl Street Station in New York powered public lighting. Global output exceeded 30,000 terawatt-hours in 2024, with fossil fuels such as [[Coal|coal]] and natural gas still around 60% of generation. Phasing out coal-fired power stations is an important part of the energy transformation required to limit climate change."
+ },
+ {
+  "key": "Electrocardiography_e46796",
+  "headword": "Electrocardiography",
+  "sort_key": "electrocardiography",
+  "entry": "Recording of the [[Heart|heart]]'s electrical activity, using electrodes placed on the skin to detect the small voltage changes caused by depolarization and repolarization of cardiac [[Muscle|muscle]]. The graph produced is an electrocardiogram (ECG or EKG). A conventional 12-lead ECG uses ten electrodes on the limbs and chest to measure the heart's electrical potential from twelve angles, usually over ten seconds. Each beat gives a P wave (atrial depolarization), a QRS complex (ventricular depolarization), and a T wave (ventricular repolarization). An ECG shows heart rate and rhythm and can reveal [[Arrhythmia|arrhythmias]] such as [[Atrial fibrillation|atrial fibrillation]], inadequate coronary blood flow including [[Myocardial infarction|myocardial infarction]], and electrolyte disturbances; it is also used to monitor pacemakers and assess risk before surgery. Augustus Waller recorded the first human ECG in 1887, and Willem Einthoven, who received the 1924 Nobel Prize in Physiology or Medicine, introduced the modern ECG in 1902. The standardized 12-lead system dates from 1954."
+ },
+ {
+  "key": "Electrochemistry_cf93d1",
+  "headword": "Electrochemistry",
+  "sort_key": "electrochemistry",
+  "entry": "Branch of physical chemistry concerned with the relationship between electrical potential difference and identifiable chemical change. In an electrochemical reaction, electrons move not directly between atoms, ions, or molecules but through an electronically conducting phase, typically an external circuit, between electrodes separated by an ionically conducting electrolyte. Electrolytic cells use external electrical energy to drive non-spontaneous reactions, as in [[Electrolysis|electrolysis]]; galvanic cells, such as [[Electric battery|batteries]], harness spontaneous [[Redox|redox]] reactions to generate electricity. The field began in the late 18th century, when [[Luigi Galvani]] published an essay on the effect of electricity on muscle in 1791. [[Alessandro Volta]] developed the voltaic pile in 1800, the first device to produce a steady current from chemical reactions, and [[Michael Faraday]] formulated quantitative laws in the 1830s. Applications include rechargeable lithium-ion batteries, fuel cells, electroplating, and prevention of [[Corrosion|corrosion]]."
+ },
+ {
+  "key": "Electrolysis_c26a21",
+  "headword": "Electrolysis",
+  "sort_key": "electrolysis",
+  "entry": "Technique that uses direct electric current to drive a non-spontaneous chemical reaction, typically decomposing an electrolyte into simpler substances. It takes place in an electrolytic cell, with oxidation at the anode and reduction at the cathode, and is commercially important in separating elements from ores. Its discovery followed the invention of the voltaic pile by [[Alessandro Volta]] in 1800, when William Nicholson and Anthony Carlisle decomposed water into [[Hydrogen|hydrogen]] and [[Oxygen|oxygen]] gases. [[Michael Faraday]] formulated the quantitative laws of electrolysis in 1833 and introduced the term in 1834. [[Humphry Davy]] isolated several alkali and alkaline earth metals by electrolyzing molten salts. Industrial uses include the chlor-alkali process, which produces [[Chlorine|chlorine]] and [[Sodium hydroxide|sodium hydroxide]]; the Hall-Héroult process for aluminum extraction from bauxite; and electrorefining of [[Copper|copper]]. Water electrolysis for green hydrogen has gained prominence as a route to decarbonizing sectors such as steelmaking and transportation, though cost-effective efficiency at scale remains a challenge."
+ },
+ {
+  "key": "Electromagnet_0c1692",
+  "headword": "Electromagnet",
+  "sort_key": "electromagnet",
+  "entry": "Magnet in which the magnetic field is produced by an electric current, usually flowing through a coil of [[Copper|copper]] wire. The coil is often wound around a ferromagnetic core, such as [[Iron|iron]], that concentrates the magnetic flux and makes a more powerful magnet. Unlike a [[Magnet|permanent magnet]], an electromagnet's field can be changed quickly by controlling the current and disappears when the current is turned off, but it needs a continuous supply of current to maintain the field. [[Hans Christian Ørsted]] discovered in 1820 that electric currents create magnetic fields, and William Sturgeon invented the electromagnet in 1824. Beginning in 1830, Joseph Henry improved it with silk-insulated wire wound in multiple layers, making magnets with thousands of turns, including one that could support 2,063 lb (936 kg). The first major use was in telegraph sounders. Electromagnets are used in [[Electric motor|motors]], generators, [[Relay|relays]], [[Loudspeaker|loudspeakers]], hard disks, MRI machines, and particle accelerators, and in industry for moving scrap iron and steel."
+ },
+ {
+  "key": "Electromagnetic_field_958ded",
+  "headword": "Electromagnetic field",
+  "sort_key": "electromagnetic field",
+  "entry": "Physical field, varying in space and time, that represents the electric and magnetic influences generated by and acting upon electric charges. Because the two fields are interrelated, a disturbance in one can create a disturbance in the other, producing an oscillation that propagates through space as an [[Electromagnetic radiation|electromagnetic wave]]. Mathematically it is a pair of vector fields whose behavior follows [[Maxwell's equations]]; the [[Lorentz force]] law gives the force on a charge moving through the field. [[Hans Christian Ørsted]] showed in 1820 that a current deflects a nearby compass needle, and [[Michael Faraday]] observed in 1831 that time-varying magnetic fields induce electric currents. [[James Clerk Maxwell]] then synthesized earlier work into a single mathematical theory and deduced that light is an electromagnetic wave. Classical electrodynamics describes many macroscopic phenomena accurately but could not explain the [[Photoelectric effect|photoelectric effect]]; that required quantization of the field and [[Quantum electrodynamics|quantum electrodynamics]]."
+ },
+ {
+  "key": "Electromagnetic_induction_6966c8",
+  "headword": "Electromagnetic induction",
+  "sort_key": "electromagnetic induction",
+  "entry": "Production of an [[Electromotive force|electromotive force]] (emf) across an electrical conductor in a changing magnetic field. [[Michael Faraday]] is generally credited with discovering it in 1831, and Joseph Henry discovered it independently in 1832. In Faraday's first demonstration, he wrapped two wires around opposite sides of an iron ring and saw a transient current in one wire whenever he connected or disconnected a battery on the other. He later generated a steady current by rotating a copper disk near a bar magnet, a precursor of the [[Electric generator|electric generator]]. Under [[Faraday's law of induction|Faraday's law]], the induced emf in a closed circuit equals the rate of change of the magnetic flux enclosed by it. Lenz's law, formulated in 1834, gives the direction of the induced emf and current, which oppose the change that produced them. Faraday's law was later generalized as the Maxwell–Faraday equation, one of [[Maxwell's equations]]. Applications include [[Inductor|inductors]], [[Transformer|transformers]], [[Electric motor|motors]], and generators."
+ },
+ {
+  "key": "Electromagnetic_spectrum_062afd",
+  "headword": "Electromagnetic spectrum",
+  "sort_key": "electromagnetic spectrum",
+  "entry": "Full range of [[Electromagnetic radiation|electromagnetic radiation]], organized by frequency or wavelength. From low to high frequency, the bands are [[Radio wave|radio waves]], [[Microwave|microwaves]], [[Infrared|infrared]], visible [[Light|light]], [[Ultraviolet|ultraviolet]], [[X-ray|X-rays]], and [[Gamma ray|gamma rays]]. Radio waves, at the low-frequency end, have the lowest photon energy and the longest wavelengths, thousands of kilometers or more, and are used in communications and broadcasting. Gamma rays, at the high-frequency end, have the highest photon energies and the shortest wavelengths. Gamma rays, X-rays, and extreme ultraviolet are ionizing radiation because their photons can ionize atoms; visible light is non-ionizing. All electromagnetic waves travel at the speed of light in a vacuum. Isaac Newton used the term spectrum in 1672 for the colors into which a prism splits white light, and William Herschel discovered infrared in 1800. Maxwell's equations predicted an infinite range of frequencies. Spectroscopy, which measures intensity as a function of frequency, is used to study how the waves interact with matter."
+ },
+ {
+  "key": "Electromotive_force_473be5",
+  "headword": "Electromotive force",
+  "sort_key": "electromotive force",
+  "entry": "Energy transfer to an electric circuit per unit of electric charge, measured in [[Volt|volts]] and denoted ℰ. Devices that convert other forms of energy into electrical energy provide an emf, including batteries, which convert chemical energy, generators, which convert mechanical energy, and [[Solar cell|solar cells]]. The conversion is achieved by physical forces doing work on charges, but emf itself is not a physical force, and ISO/IEC standards have deprecated the term in favor of source voltage. The emf of a two-terminal device can be measured as its open-circuit voltage, and it can drive a current if an external circuit is attached. Real sources have internal resistance, so their terminal voltage falls below the ideal emf as current flows. In [[Electromagnetic induction|electromagnetic induction]], the emf around a closed loop is the work done on a charge traveling once around it, governed by [[Faraday's law of induction|Faraday's law]]. [[Alessandro Volta]] introduced the term \"force motrice électrique\" in 1801."
+ },
+ {
+  "key": "Electron_configuration_d9e95a",
+  "headword": "Electron configuration",
+  "sort_key": "electron configuration",
+  "entry": "Distribution of electrons of an atom or molecule in atomic or molecular orbitals. For example, the configuration of neon is 1s² 2s² 2p⁶, meaning that the 1s, 2s, and 2p subshells hold two, two, and six electrons. An [[Electron shell|electron shell]] is the set of states sharing a principal quantum number n and can hold 2n² electrons; the factor of two arises from electron spin. The [[Pauli exclusion principle]] requires that no two electrons in an atom have the same four quantum numbers. Electrons fill orbitals from the lowest energy level upward (the Aufbau principle), producing the ground state, and occupy orbitals of equal energy singly with parallel spins before pairing (Hund's rule). An electron can move to another configuration by emitting or absorbing a [[Photon|photon]]. Knowledge of configurations helps explain the structure of the [[Periodic table|periodic table]], [[Chemical bond|chemical bonds]], molecular geometries, and the properties of lasers and semiconductors."
+ },
+ {
+  "key": "Electron_microscope_803de8",
+  "headword": "Electron microscope",
+  "sort_key": "electron microscope",
+  "entry": "Microscope that uses a beam of accelerated [[Electron|electrons]], rather than light, to produce magnified images. Electron optics, using electromagnetic lenses, control the beam, and because an electron's wavelength can be more than 100,000 times smaller than that of visible light, resolution reaches about 0.1 nm, compared with about 200 nm for light microscopes. The instrument operates in a [[Vacuum|vacuum]], with electrons generated by a tungsten filament and accelerated at 20 to 120 kV. In a transmission electron microscope (TEM), electrons pass through a specimen less than 0.5 μm thick, revealing internal atomic structure at magnifications exceeding 1 million times. A scanning electron microscope (SEM) scans a focused beam over a surface and detects secondary or backscattered electrons, giving three-dimensional topographic images at resolutions around 1 nm. Max Knoll and Ernst Ruska produced magnified images with the first electron microscope in 1931, and Manfred von Ardenne made a functional SEM prototype in 1937. Ruska received the 1986 [[Nobel Prize]] in Physics for the invention."
+ },
+ {
+  "key": "Electron_shell_bdd743",
+  "headword": "Electron shell",
+  "sort_key": "electron shell",
+  "entry": "Group of [[Atomic orbital|atomic orbitals]] that share the same principal quantum number, n, and so the same energy level and average distance from the nucleus. Shells are labeled 1, 2, 3, and so on, or K, L, M in X-ray notation, starting from the innermost. A shell can hold up to 2n² electrons: two in the first shell, eight in the second, and 18 in the third. Each shell consists of one or more subshells, and each subshell consists of one or more atomic orbitals. Electrons fill lower-energy shells first. The concept originated in the [[Bohr model]] of the atom, which [[Quantum mechanics|quantum mechanics]] now interprets as discrete energy states rather than fixed circular orbits. The outermost shell, the valence shell, holds the valence electrons responsible for bonding and reactivity; full valence shells, as in [[Noble gas|noble gases]], confer stability. Each period of the conventional [[Periodic table|periodic table]] represents an electron shell."
+ },
+ {
+  "key": "Electronic_dance_music_984950",
+  "headword": "Electronic dance music",
+  "sort_key": "electronic dance music",
+  "entry": "Broad range of percussive electronic music genres, also called dance music or club music, originally made for nightclubs, raves, and festivals. It is generally produced for playback by DJs. It emerged in the late 1970s and early 1980s from post-[[Disco|disco]] scenes in Chicago and Detroit, drawing on the synthesized sound of [[Kraftwerk]] and the Roland TR-808 drum machine, released in 1980. Tracks typically run at 120 to 160 beats per minute in 4/4 time, with build-ups, drops, and heavy bass. Rave culture brought it mainstream popularity in [[Europe]] and [[Japan]] in the late 1980s and early 1990s, but US media and the record industry remained hostile to it until the 1990s and beyond, and governments enacted laws against raves over a perceived association with drug culture. By the early 2010s the American music industry was promoting the term EDM, which now serves as an umbrella for genres including house, techno, trance, and electro, all of which predate it."
+ },
+ {
+  "key": "Electronic_music_83a941",
+  "headword": "Electronic music",
+  "sort_key": "electronic music",
+  "entry": "Group of music genres that employ electronic musical instruments, circuitry-based music technology, or general-purpose electronics such as [[Personal computer|personal computers]]. It includes electroacoustic music, made with electromechanical as well as purely electronic means. The first electronic musical devices were developed at the end of the 19th century, and the first compositions for electronic instruments were written in the 1920s and 1930s. Magnetic audio tape led to electroacoustic tape music in Egypt and France in the 1940s; *musique concrète*, based on editing recorded natural and industrial sounds, was created in Paris in 1948. Music produced solely from electronic generators was first produced in Germany in 1953 by [[Karlheinz Stockhausen]]. In the early 1970s Moog [[Synthesizer|synthesizers]] and drum machines helped popularize the form, which came to influence genres including [[Disco|disco]], [[Hip-hop|hip-hop]], and [[Electronic dance music|electronic dance music]]. Mass-produced digital synthesizers such as the Yamaha DX7 became popular in the early 1980s, alongside the development of MIDI. Contemporary electronic music ranges from experimental art music to popular forms."
+ },
+ {
+  "key": "Electronic_musical_instrument_ff4b4f",
+  "headword": "Electronic musical instrument",
+  "sort_key": "electronic musical instrument",
+  "entry": "Instrument, also called an electrophone, that produces sound using electronic circuitry, outputting an electrical or digital audio signal that is plugged into a power amplifier driving a [[Loudspeaker|loudspeaker]]. It may include a user interface, most commonly a musical keyboard, which resembles that of an acoustic [[Piano|piano]] but is linked to a synth module, computer, or other sound generator rather than to mechanical hammers. Increasingly the controller is separated from the sound generator, or synthesizer, the two communicating through protocols such as MIDI or Open Sound Control. Thaddeus Cahill patented the telharmonium, an early large-scale electrically generated instrument, in 1897, and Léon Theremin invented the theremin, the first instrument played without physical contact, in 1920. Robert Moog's modular synthesizer was introduced commercially in 1967, and the MIDI standard in 1983. Electronic instruments are now used in most styles of music; in electronic dance music, almost all instrument sounds are electronic."
+ },
+ {
+  "key": "Electronvolt_f152f2",
+  "headword": "Electronvolt",
+  "sort_key": "electronvolt",
+  "entry": "Unit of energy equal to the kinetic energy gained by a single [[Electron|electron]] accelerating through an electric potential difference of one [[Volt|volt]] in a vacuum; symbol eV. Under the 2019 revision of the SI, it equals exactly 1.602176634 × 10⁻¹⁹ [[Joule|joules]], the numerical value of the electron's charge in coulombs. It suits energies in particle physics, quantum mechanics, and spectroscopy, where values in joules would be impractically small, and it also expresses photon energies and binding energies in atoms and molecules. Multiples include keV (10³ eV), MeV (10⁶ eV), GeV (10⁹ eV), and TeV (10¹² eV), the last relevant to high-energy [[Particle accelerator|particle accelerators]] such as those at Fermilab. The unit was devised for electrostatic particle accelerator science, because a particle with charge q gains energy E = qV after passing through a voltage V."
+ }
+]
