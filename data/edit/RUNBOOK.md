@@ -8,6 +8,8 @@ On usage-limit failures: stop; the hourly scheduled task resumes. Replies: one s
 - Rolling queue, max 20 agents running. Sonnet, background:
   "Working directory: /home/user/concise-encyclopedia. Read data/edit/PROMPT_edit.md and follow it exactly.
    Your packet: data/edit/in/p_NNN.txt -> write data/edit/out/p_NNN.json."
+- Append "p_NNN <UTC time>" to data/edit/launched.txt for every launch. Only launch TODO packets that are not
+  running: a packet launched in the last 40 minutes without an output file counts as running.
 - Only launch packets that are in TODO and not already running. (data/edit/in is gitignored: `edit_pass.py prep`
   regenerates it in a fresh clone, but only BEFORE merge, since prep reads data/condensed.)
 - Content-filter refusal: retry once; then split by hand is not supported, so leave the packet (originals stay).
