@@ -1,0 +1,150 @@
+[
+{"key": "Insect_960c08", "fidelity": 5, "terminology": 5, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "translationese", "quote": "곤충은 세계 국가의 80%에서 약 3,000개 민족 집단이 먹는다", "suggestion": "세계 국가의 80%에서 약 3,000개 민족 집단이 곤충을 먹는다", "note": "Subject/object order makes the insects look like the eaters' topic awkwardly; object should be explicit."}
+]},
+{"key": "Flowers_in_the_Attic_b068bf", "fidelity": 5, "terminology": 4, "naturalness": 4, "verdict": "ok", "issues": [
+ {"type": "addition", "quote": "외할머니", "suggestion": "할머니", "note": "English says only grandmother; maternal is correct for the novel but is an added specification."}
+]},
+{"key": "Engineering_ab0268", "fidelity": 4, "terminology": 4, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "term", "quote": "공성 엔진을 만들거나 다루는 사람, 곧 “군용 엔진의 제작자”", "suggestion": "공성 병기를 만들거나 다루는 사람, 곧 “군사용 기계의 제작자”", "note": "Siege engine is 공성 병기/공성 무기; 엔진 is a calque."},
+ {"type": "term", "quote": "포술을 발전시켰다", "suggestion": "투석기 같은 포병 무기를 발전시켰다", "note": "Ancient artillery means torsion/projectile weapons; 포술 means gunnery."},
+ {"type": "other", "quote": "신아시리아 시대(기원전 911~609)", "suggestion": "신아시리아 시대(기원전 911~609년)", "note": "Year unit missing, unlike other ranges in the entry."}
+]},
+{"key": "Succubus_9e69cc", "fidelity": 5, "terminology": 5, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "translationese", "quote": "남성 짝은", "suggestion": "남성형은", "note": "Counterpart rendered as 짝 (mate) reads oddly."}
+]},
+{"key": "Shaivism_32f75f", "fidelity": 3, "terminology": 4, "naturalness": 3, "verdict": "fix", "issues": [
+ {"type": "mistranslation", "quote": "후기 베다 전통", "suggestion": "베다 이후의 전통", "note": "Post-Vedic means after the Vedic period, not the late Vedic period."},
+ {"type": "translationese", "quote": "신자인 시바파 신자는", "suggestion": "샤이바라고 불리는 신자는", "note": "Redundant repetition; the name Shaivas is lost."}
+]},
+{"key": "Franz_Liszt_455c0d", "fidelity": 4, "terminology": 4, "naturalness": 5, "verdict": "fix", "issues": [
+ {"type": "term", "quote": "“전사”", "suggestion": "“트랜스크립션(편곡)”", "note": "전사 is ambiguous; Korean music writing uses 트랜스크립션 or 편곡 for Liszt's transcriptions."},
+ {"type": "mistranslation", "quote": "교향시를 확립한 인물로 인정받으며", "suggestion": "교향시를 창시한 인물로 인정받으며", "note": "Credited with the symphonic poem means its invention, not establishment."}
+]},
+{"key": "Amy_Poehler_ad7600", "fidelity": 5, "terminology": 4, "naturalness": 5, "verdict": "fix", "issues": [
+ {"type": "term", "quote": "골든 글로브상 시상식", "suggestion": "골든글로브상 시상식", "note": "Spelled 골든글로브상 earlier in the same entry; keep one form."}
+]},
+{"key": "Sioux_Falls_South_Dakota_51a61b", "fidelity": 5, "terminology": 5, "naturalness": 4, "verdict": "ok", "issues": [
+ {"type": "term", "quote": "보건", "suggestion": "의료", "note": "Healthcare as an economic sector is usually 의료 or 의료 서비스."}
+]},
+{"key": "Glans_penis_35bfad", "fidelity": 5, "terminology": 4, "naturalness": 5, "verdict": "fix", "issues": [
+ {"type": "term", "quote": "[[Female|암컷]]의 음핵 귀두", "suggestion": "[[Female|여성]]의 음핵 귀두", "note": "Human anatomy context; 암컷 is used for animals."}
+]},
+{"key": "Jurisprudence_d7a5ba", "fidelity": 5, "terminology": 4, "naturalness": 4, "verdict": "ok", "issues": [
+ {"type": "translationese", "quote": "대륙법 관할권에서 이 용어는", "suggestion": "대륙법계 국가에서 이 용어는", "note": "관할권 is a calque of jurisdiction; 대륙법계 is the standard term."}
+]},
+{"key": "Metal_eaa57a", "fidelity": 5, "terminology": 4, "naturalness": 3, "verdict": "fix", "issues": [
+ {"type": "translationese", "quote": "광택이 나는 모습을 보이고 전기와 열을 비교적 잘 전도하는 물질로, 광택은 연마하거나 깨뜨렸을 때 나타난다.", "suggestion": "연마하거나 깨뜨렸을 때 광택이 나고 전기와 열을 비교적 잘 전도하는 물질.", "note": "Opening should be a noun-ending definitional fragment; the split clause is clumsy."},
+ {"type": "term", "quote": "도자기", "suggestion": "세라믹", "note": "Ceramics as a materials class is 세라믹, not 도자기 (pottery); occurs twice."},
+ {"type": "translationese", "quote": "일부 금속의 강도와 탄성은 고층 건물과 교량 건설, 대부분의 차량, 많은 가전제품, 공구, 배관, 철로에 자주 쓰이게 했다", "suggestion": "일부 금속은 강도와 탄성이 뛰어나 고층 건물과 교량 건설, 대부분의 차량, 많은 가전제품, 공구, 배관, 철로에 자주 쓰인다", "note": "English causative structure carried over."},
+ {"type": "translationese", "quote": "페르미 준위에 쓸 수 있는 전자", "suggestion": "페르미 준위에 이용 가능한 전자", "note": "쓸 수 있는 is too colloquial for the physics sense."}
+]},
+{"key": "Anne_of_Green_Gables_1474e1", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "fix", "issues": [
+ {"type": "other", "quote": "5000만 부", "suggestion": "5,000만 부", "note": "Number format inconsistent with the comma style used elsewhere."}
+]},
+{"key": "Indigenous_peoples_d7ab9d", "fidelity": 5, "terminology": 5, "naturalness": 4, "verdict": "ok", "issues": []},
+{"key": "Dynamite_b77a34", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": [
+ {"type": "other", "quote": "복제한 회사들은 곧바로 문을 닫았다", "suggestion": "복제한 회사들은 곧바로 폐업에 내몰렸다", "note": "English passive (were shut down) implies being forced; 문을 닫았다 hides the agency."}
+]},
+{"key": "Color_theory_fd5167", "fidelity": 4, "terminology": 5, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "mistranslation", "quote": "둘은 19세기 말까지 갈라졌으나", "suggestion": "둘은 19세기 말에 이르러 갈라졌으나", "note": "까지 suggests they kept diverging until then; English means divergence was complete by then."}
+]},
+{"key": "Rabies_9f3807", "fidelity": 5, "terminology": 4, "naturalness": 3, "verdict": "fix", "issues": [
+ {"type": "translationese", "quote": "사례의 95% 넘게가", "suggestion": "사례의 95% 이상이", "note": "Ungrammatical particle use."},
+ {"type": "term", "quote": "혼란으로 진행된다", "suggestion": "의식 혼란으로 진행된다", "note": "Medical confusion is 의식 혼란 or 착란."}
+]},
+{"key": "Norman_Borlaug_c3aab4", "fidelity": 4, "terminology": 5, "naturalness": 5, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "모두 받은 일곱 명 중 한 사람이다", "suggestion": "모두 받은 단 일곱 명 가운데 한 사람이다", "note": "Only is dropped."}
+]},
+{"key": "Alloy_6c8d4a", "fidelity": 4, "terminology": 4, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "addition", "quote": "구조에 따라 균질(단일 상)", "suggestion": "균질(단일 상)", "note": "English gives no criterion for the second classification; 구조에 따라 is added."},
+ {"type": "term", "quote": "티타늄", "suggestion": "타이타늄", "note": "Metal entry uses 타이타늄 (standard form); keep consistent."},
+ {"type": "translationese", "quote": "금속의 특성을 유지하는 것.", "suggestion": "대부분 적어도 하나는 금속이며 금속의 특성을 유지하는 화학 원소들의 혼합물.", "note": "Definitional fragment ending in 것 is clumsy."}
+]},
+{"key": "Caliphate_1be0e0", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": []},
+{"key": "Fata_Morgana_mirage_19251d", "fidelity": 5, "terminology": 5, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "translationese", "quote": "대기 덕트를 필요로 한다", "suggestion": "대기 덕트가 있어야 생긴다", "note": "필요로 한다 is a calque of requires."}
+]},
+{"key": "Serbo_Croatian_e9afac", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": []},
+{"key": "Vacuole_5583a3", "fidelity": 5, "terminology": 5, "naturalness": 4, "verdict": "ok", "issues": [
+ {"type": "other", "quote": "무기 분자와 유기 분자, [[Enzyme|효소]], 때로는 삼킨 고체를 포함한, 물로 찬 구획이다", "suggestion": "[[Enzyme|효소]]를 비롯한 무기 분자와 유기 분자, 때로는 삼킨 고체가 들어 있는 물로 찬 구획이다", "note": "English lists enzymes as among the molecules, not as a separate item."}
+]},
+{"key": "Petroleum_592220", "fidelity": 5, "terminology": 4, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "term", "quote": "지질 구조 속에서", "suggestion": "지층 속에서", "note": "Geological formations = 지층; 지질 구조 means geological structure."},
+ {"type": "other", "quote": "1600만 세제곱미터", "suggestion": "1,600만 세제곱미터", "note": "Number format inconsistent."},
+ {"type": "other", "quote": "('바위 기름')", "suggestion": "(“바위 기름”)", "note": "Style guide uses “ ” quotes."},
+ {"type": "translationese", "quote": "첫 번째 천 년기 말에는", "suggestion": "1천년기 말에는", "note": "Standard rendering of the first millennium."}
+]},
+{"key": "Physics_50ae99", "fidelity": 5, "terminology": 5, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "translationese", "quote": "생물 물리학과 양자화학과 겹친다", "suggestion": "생물물리학, 양자화학과 겹친다", "note": "Double 과 is awkward; spacing differs from 생물물리학 elsewhere."},
+ {"type": "other", "quote": "*physica*(‘자연 연구’)", "suggestion": "*physica*(“자연 연구”)", "note": "Style guide uses “ ” quotes (also for *phusikē*)."}
+]},
+{"key": "John_Oliver_9dd5ea", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": []},
+{"key": "Anthony_Eden_39f3a7", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": []},
+{"key": "Dew_point_756957", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": []},
+{"key": "Biomechanics_0b9895", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": []},
+{"key": "Adam_and_Eve_a97b3d", "fidelity": 5, "terminology": 5, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "translationese", "quote": "그는 아담에게도 일부를 준다", "suggestion": "하와는 아담에게도 열매를 나누어 준다", "note": "그 for Eve right after 뱀 is ambiguous."},
+ {"type": "term", "quote": "알레고리적 읽기", "suggestion": "우의적 해석", "note": "Established Korean term for allegorical reading."}
+]},
+{"key": "Persian_cat_b9e110", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": []},
+{"key": "Holocene_917504", "fidelity": 5, "terminology": 4, "naturalness": 5, "verdict": "ok", "issues": [
+ {"type": "term", "quote": "현재의 지질 시대", "suggestion": "현재의 지질 시대인 세(世)", "note": "Epoch has the specific rank term 세; 지질 시대 is generic."}
+]},
+{"key": "Zodiac_deaccc", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": []},
+{"key": "Universe_89af6c", "fidelity": 5, "terminology": 4, "naturalness": 5, "verdict": "fix", "issues": [
+ {"type": "term", "quote": "거시 공동", "suggestion": "거대 공동", "note": "Cosmic voids are 거대 공동 (보이드) in Korean astronomy."}
+]},
+{"key": "Tanzania_c03b11", "fidelity": 5, "terminology": 5, "naturalness": 4, "verdict": "ok", "issues": [
+ {"type": "translationese", "quote": "전적으로 적도 이남에 있는 나라", "suggestion": "영토 전체가 적도 이남에 있는 나라", "note": "전적으로 is a calque of entirely."}
+]},
+{"key": "Emotion_a3eb8a", "fidelity": 5, "terminology": 4, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "term", "quote": "열정과 동기에 대한 경쟁하는 이론", "suggestion": "정념과 동기에 관한 서로 다른 이론", "note": "Philosophical passions = 정념; 경쟁하는 이론 is translationese."},
+ {"type": "term", "quote": "“두려움, 욕망, 열정”", "suggestion": "“두려움, 욕망, 정념”", "note": "Hume's passions is standardly 정념."}
+]},
+{"key": "Feminism_3f64a6", "fidelity": 5, "terminology": 4, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "term", "quote": "교차 페미니즘", "suggestion": "교차성 페미니즘", "note": "Standard Korean term for intersectional feminism."},
+ {"type": "translationese", "quote": "특히 서양에서 여성 권리의 역사적 변화를 이끈 주된 힘이었다고 보며, 서양에서는", "suggestion": "특히 서양에서 여성 권리의 역사적 변화를 이끈 주된 힘이었다고 보며, 페미니즘 운동은 서양에서", "note": "Repeated 서양에서 and unclear subject of 공을 인정받는다."},
+ {"type": "translationese", "quote": "가부장제여서 남성의 시점을", "suggestion": "가부장적이어서 남성의 관점을", "note": "시점 is a narrative-perspective term; 관점 fits."}
+]},
+{"key": "Northern_Ireland_48a977", "fidelity": 5, "terminology": 4, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "term", "quote": "공화주의와 왕당파 준군사 조직, 국가 무력", "suggestion": "공화파와 왕당파 준군사 조직, 국가 보안군", "note": "Unparallel 공화주의/왕당파; state forces = 국가 보안군."}
+]},
+{"key": "Mary_Wollstonecraft_108d42", "fidelity": 5, "terminology": 5, "naturalness": 4, "verdict": "ok", "issues": [
+ {"type": "translationese", "quote": "딸 메리, 곧 훗날 [[Frankenstein|『프랑켄슈타인』]]의 작가가 되는 아이를 낳고", "suggestion": "훗날 [[Frankenstein|『프랑켄슈타인』]]의 작가가 되는 딸 메리를 낳고", "note": "Appositive structure copied from English."}
+]},
+{"key": "Hindustani_language_537cb9", "fidelity": 5, "terminology": 4, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "translationese", "quote": "힌디어-우르두어 벨트가 원산지인 인도아리아어", "suggestion": "힌디어-우르두어 벨트를 본거지로 하는 인도아리아어", "note": "원산지 is used for products, not languages."},
+ {"type": "term", "quote": "두 가지 표준 변종", "suggestion": "두 가지 표준 사용역", "note": "Register is 사용역 in linguistics; 변종 is variety."}
+]},
+{"key": "Representation_theory_0e0947", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": []},
+{"key": "John_Elway_2496d8", "fidelity": 4, "terminology": 5, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "translationese", "quote": "98야드, 동점 터치다운 드라이브를 이끌었고", "suggestion": "98야드짜리 동점 터치다운 드라이브를 이끄는 데 기여했고", "note": "Comma calque; helped engineer softened to sole credit."},
+ {"type": "other", "quote": "2연패를 했고", "suggestion": "2년 연속 우승했고", "note": "연패 is ambiguous (連霸 vs 連敗)."}
+]},
+{"key": "Adrenaline_abe1a4", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": []},
+{"key": "Ross_Perot_1e4594", "fidelity": 5, "terminology": 5, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "translationese", "quote": "[[Vietnam War|베트남 전쟁]] 전쟁 포로·실종자 문제", "suggestion": "[[Vietnam War|베트남 전쟁]]의 포로·실종자 문제", "note": "전쟁 전쟁 repetition."}
+]},
+{"key": "Atlas_mythology_52da7c", "fidelity": 3, "terminology": 4, "naturalness": 5, "verdict": "fix", "issues": [
+ {"type": "mistranslation", "quote": "플레이아데스 성단", "suggestion": "플레이아데스", "note": "In myth the Pleiades are nymph daughters, not the star cluster."}
+]},
+{"key": "Christopher_Plummer_f53706", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": []},
+{"key": "Board_game_5ad19f", "fidelity": 5, "terminology": 4, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "term", "quote": "선수의 실력", "suggestion": "플레이어의 실력", "note": "선수 means athlete; game player is 플레이어 or 게임하는 사람."},
+ {"type": "other", "quote": "『카탄의 개척자』", "suggestion": "「카탄의 개척자」", "note": "Games are not books; 『 』 is for books (same for 카르카손, 티켓 투 라이드, 캔디 랜드)."}
+]},
+{"key": "Fishing_fb3436", "fidelity": 4, "terminology": 4, "naturalness": 4, "verdict": "fix", "issues": [
+ {"type": "mistranslation", "quote": "동아시아 동부에 살던", "suggestion": "동아시아에 살던", "note": "Eastern Asia means East Asia; 동아시아 동부 narrows it."},
+ {"type": "translationese", "quote": "양식([[Aquaculture|양식업]])한 물고기를 수확하거나", "suggestion": "양식한 물고기([[Aquaculture|양식업]])를 수확하거나", "note": "Parenthesis splits the verb 양식한."},
+ {"type": "omission", "quote": "로열 독은 1854년", "suggestion": "그림즈비의 로열 독은 1854년", "note": "Its (Grimsby's) is dropped, leaving the dock unanchored."}
+]},
+{"key": "Tim_Allen_a57720", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": [
+ {"type": "other", "quote": "[[Toy Story|토이 스토리]] 시리즈", "suggestion": "[[Toy Story|「토이 스토리」]] 시리즈", "note": "Film title lacks 「 」 used for other films in the entry."}
+]},
+{"key": "In_the_Mood_for_Love_4084f0", "fidelity": 5, "terminology": 5, "naturalness": 5, "verdict": "ok", "issues": []},
+{"key": "Sea_d2379e", "fidelity": 5, "terminology": 4, "naturalness": 3, "verdict": "fix", "issues": [
+ {"type": "translationese", "quote": "넓은 소금물 덩어리", "suggestion": "넓은 염수 수역", "note": "Body of water as 덩어리 is a calque; same for 바닷물 덩어리."},
+ {"type": "other", "quote": "97.2퍼센트", "suggestion": "97.2%", "note": "Mixed 퍼센트 and % in one entry."}
+]}
+]
