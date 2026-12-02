@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Chaos_theory_380a98",
+  "headword": "Chaos theory",
+  "sort_key": "chaos theory",
+  "entry": "Branch of mathematics and interdisciplinary area of study concerned with deterministic [[Dynamical system|dynamical systems]] that are highly sensitive to initial conditions. Such systems follow fixed laws, so their future is fully determined by their initial conditions, yet small differences in those conditions, such as measurement or rounding errors, can yield widely diverging outcomes, making long-term prediction impossible in general. The [[Butterfly effect]] describes this sensitivity: a butterfly flapping its wings in [[Brazil]] can cause or prevent a [[Tornado|tornado]] in [[Texas]]. Edward Lorenz summarized the theory as: \"Chaos: When the present determines the future but the approximate present does not approximately determine the future.\" The time over which a chaotic system can be predicted depends on a scale called the Lyapunov time, about 1 millisecond for chaotic electrical circuits and 4 to 5 million years for the inner solar system. Chaotic behavior occurs in fluid flow, heartbeat irregularities, weather, and climate, and the theory is applied in [[Meteorology]], [[Economics]], and [[Ecology]]."
+ },
+ {
+  "key": "Characiformes_7261bd",
+  "headword": "Characiformes",
+  "sort_key": "characiformes",
+  "entry": "Order of ray-finned fishes comprising the characins and their allies, with more than 2,000 described species, among them the [[Piranha|piranha]] and the tetras, which are popular in aquaria for their bright colors and hardiness. Characins are most diverse in the Neotropics, where they live in lakes and rivers throughout most of [[South America]] and [[Central America]]; at least 209 species occur in Africa. Most are small shoaling forage fish, many under 3 cm, the smallest being the Bolivian pygmy blue characin at about 1.4–1.7 cm. A few, including the goliath tigerfish, golden dourado, and traíra, exceed 1 m in length and are important as food or game. Characins have a Weberian apparatus, a series of bony parts connecting the swim bladder and inner ear, and may have a small, fleshy adipose fin. They superficially resemble the related order [[Cypriniformes]], but most have teeth and well-defined scales."
+ },
+ {
+  "key": "Character_arts_60bec9",
+  "headword": "Character",
+  "sort_key": "character",
+  "entry": "Person or being in a narrative, such as a [[Novel|novel]], [[Play (theatre)|play]], or [[Film|film]]. A character may be entirely fictional or based on a real person. The English word, from the [[Ancient Greek]] for an engraved stamp or mark, dates from the Restoration but became widely used after its appearance in Henry Fielding's *Tom Jones* (1749); from it developed the sense of a part played by an actor. Since the 19th century the art of creating characters has been called characterization. A character who represents a particular class or group is a type; types include stock characters and more individualized figures. Authors may base characters on real people, as George Orwell does in *Animal Farm*, which portrays Soviet revolutionaries as pigs, or draw on archetypes and stock characters; [[William Shakespeare]] built John Falstaff on the boastful-soldier stock figure. The characters of *Hedda Gabler* (1891) by [[Henrik Ibsen]] and *Miss Julie* (1888) by [[August Strindberg]] represent positions in class and gender relations."
+ },
+ {
+  "key": "Character_encoding_be02e4",
+  "headword": "Character encoding",
+  "sort_key": "character encoding",
+  "entry": "Convention of using a numeric value to represent each character of a writing script. A character set can include natural-language symbols as well as codes with other functions, such as control characters and whitespace. The numerical values are called code points and together form a code space or code page. Early encodings originated with [[Telegraphy|telegraphy]]: [[Morse code]], introduced in the 1840s, used four symbols to generate codes of variable length, and the five-bit Baudot code, created by Émile Baudot in 1870, was standardized in 1930 as International Telegraph Alphabet No. 2. Later encodings include [[ASCII]], a 7-bit scheme of 128 characters developed in 1963; ISO/IEC 8859; and [[Unicode]] encodings such as [[UTF-8]] and UTF-16. Unicode, first published in 1991, assigned 159,801 characters from 172 scripts as of version 17.0 in 2025, and has replaced most earlier encodings. UTF-8 is used by 99.0% of surveyed web sites, as of September 2026, making it the most popular encoding on the [[World Wide Web]]."
+ },
+ {
+  "key": "Charcoal_545992",
+  "headword": "Charcoal",
+  "sort_key": "charcoal",
+  "entry": "Lightweight black residue made of carbon, produced by strongly heating wood or other plant and animal materials in minimal [[Oxygen|oxygen]] to remove water and volatile constituents. In the traditional process, called charcoal burning, a conical pile of wood or a kiln is ignited and heat comes from burning part of the material itself with limited air; the material can also be heated in a closed retort. The operation was delicate and was left to professional charcoal burners, who often lived alone in huts. Its properties depend on the material charred and the temperature of carbonization. Charcoal is used as fuel for cooking, heating, and industry, notably in [[Iron|iron]] and [[Steel|steel]] production, and in pyrotechnics, cosmetics, horticulture, and, as activated charcoal, medicine. Extensive production contributed to [[Deforestation]], particularly in [[Central Europe]], and as wood grew scarce charcoal gave way to [[Coal|coal]]. Modern retort methods are more efficient than traditional kilning. Illegal and unregulated production is prevalent in [[South America]] and [[Africa]]."
+ },
+ {
+  "key": "Chard_888be4",
+  "headword": "Chard",
+  "sort_key": "chard",
+  "entry": "Green leafy vegetable, *Beta vulgaris* subsp. *vulgaris* (Cicla and Flavescens groups), also called silver beet, perpetual spinach, and leaf beet. It is the same species as [[Beetroot|beetroot]] and [[Sugar beet|sugar beet]], all cultivated descendants of the sea beet. Chard was first described in 1753 by [[Carl Linnaeus]], and its taxonomic rank has changed many times. In the Flavescens Group, or Swiss chard, the leaf stalks are large and often prepared separately from the blade; the Cicla Group, spinach beet, is leafier. Blades are green or reddish, and stalks usually white, yellow, or red. Chard is a biennial and one of the hardier leafy greens, harvested continually, as most species produce three or more crops. The leaves and stalks are eaten raw in [[Salad|salads]] or boiled or sautéed, the bitterness fading with cooking. It is low in [[Calorie|calories]], about 7 per cup of raw leaves, and rich in vitamins A, C, and K, [[Iron|iron]], and [[Magnesium|magnesium]]."
+ },
+ {
+  "key": "Charge_coupled_device_3eed21",
+  "headword": "Charge-coupled device",
+  "sort_key": "charge coupled device",
+  "entry": "[[Integrated circuit]] containing an array of linked, or coupled, capacitors, each of which can transfer its electric charge to a neighbor under external control; a major technology in digital imaging. In a CCD image sensor, each pixel is a p-doped metal–oxide–semiconductor (MOS) capacitor that converts incoming [[Photon|photons]] into electron charges, which are then read out. Willard Boyle and George E. Smith invented the device in 1969 at Bell Labs while researching MOS technology and semiconductor bubble memory, having realized that electric charge was the analog of the magnetic bubble. They shared the 2009 Nobel Prize in Physics with Charles K. Kao. Fairchild Semiconductor produced the first commercial devices, and by 1974 had a 2D 100 × 100 pixel device. CCDs are widely used in professional, medical, and scientific applications, including [[Astronomy|astronomy]], where high-quality image data are required. Since the late 2010s CMOS sensors, long used in consumer and professional digital cameras, have been the dominant technology, having largely if not completely replaced CCD image sensors."
+ },
+ {
+  "key": "Chariot_88ba90",
+  "headword": "Chariot",
+  "sort_key": "chariot",
+  "entry": "Fast, light, open, two-wheeled vehicle with spoked wheels, usually drawn by two or more horses and driven by a charioteer; little more than a floor with a waist-high guard at the front and sides. The spoked [[Wheel|wheel]] was the critical invention that allowed light chariots. The oldest known chariots were found in burials of the Sintashta culture in modern-day Russia, dated to c. 1950–1880 BC, although some scholars classify these vehicles as [[Cart|carts]]. Chariots were used in warfare during the [[Bronze Age]] and Iron Age. The [[Hittites]] were renowned charioteers; their chariots carried three warriors: a driver, an archer, and a shield-bearer or close-combat fighter. Chariots played a major role in Late Bronze Age warfare, including the Battle of Kadesh (c. 1274 BC) between the Hittites and Egypt. After light and heavy [[Cavalry|cavalry]] superseded their military role, chariots continued in travel, processions, games, and races. In [[Ancient Rome]], a biga was a chariot requiring two horses, a triga three, and a quadriga four."
+ },
+ {
+  "key": "Charisma_a47211",
+  "headword": "Charisma",
+  "sort_key": "charisma",
+  "entry": "Personal quality of magnetic charm, persuasion, or appeal. In sociology, political science, psychology, and management, the term *charismatic* describes a type of leadership. The English word derives from the [[Ancient Greek]] *chárisma*, a \"favor freely given\" or \"gift of grace,\" from *charis*, grace and charm. In Christian [[Theology|theology]], charisma is a spiritual gift, an endowment with extraordinary power given by the [[Holy Spirit]]; [[Paul the Apostle]] introduced this meaning in 1 Corinthians, written c. AD 54. [[Max Weber]]'s typology of legitimate authority contrasts charismatic authority, which derives legitimacy from a leader's demonstrated heroic or supernatural capabilities during crises and demands personal loyalty from followers, with traditional and rational-legal authority. In [[Psychology|psychology]], charisma is studied as a multifaceted trait combining influence (persuasiveness, expressiveness) and affability (presence, warmth). Empirical studies suggest that moderate levels may enhance innovation and unity, while extremes risk overconfidence and emotional manipulation."
+ },
+ {
+  "key": "Charles_A_Beard_937a99",
+  "headword": "Beard, Charles A.",
+  "sort_key": "beard charles a",
+  "entry": "American historian and political scientist who wrote primarily in the first half of the 20th century. A history professor at [[Columbia University]], he influenced both history and political science. His most influential book, *An Economic Interpretation of the Constitution of the United States* (1913), argued that the framers of the [[Constitution of the United States|Constitution]] were motivated more by economics than by philosophical principles. It has been frequently criticized for its methodology and conclusions but prompted a wide-ranging reinterpretation of early American history. Beard resigned from Columbia in 1917 amid disputes over academic freedom during [[World War I]]. With his wife, Mary Ritter Beard, he wrote textbooks and multivolume histories such as *The Rise of American Civilization* (1927). An icon of the progressive school of historical interpretation, his reputation suffered during the [[Cold War]], when most U.S. historians dropped analyses of economic class conflict. The end of Cold War anticommunism has rekindled scholarly interest in his work."
+ },
+ {
+  "key": "Charles_Aznavour_74d510",
+  "headword": "Aznavour, Charles",
+  "sort_key": "aznavour charles",
+  "entry": "French and Armenian singer-songwriter, actor, and diplomat, known for his vibrato tenor voice, clear in its upper reaches with gravelly low notes. In a career of more than 70 years he recorded more than 1,200 songs in various languages and wrote or co-wrote more than 1,000 for himself and others; according to his record company, his recordings sold over 180 million units. One of France's most popular and enduring singers, he was dubbed France's [[Frank Sinatra]]. In 1960 Jean Cocteau cast him in *Le Testament d'Orphée*. In response to the 1988 Armenian earthquake he founded the charitable organization Aznavour for Armenia. From 1994 he was Armenia's ambassador and permanent delegate to [[UNESCO]]; in 2008 he was granted Armenian citizenship, and in 2009 he became ambassador to [[Switzerland]] and permanent delegate to the [[United Nations]] at [[Geneva]]. During the German occupation of France he and his sister Aida helped hide Jews, for which they received the Raoul Wallenberg Award in 2017."
+ },
+ {
+  "key": "Charles_Babbage_2a5ec9",
+  "headword": "Babbage, Charles",
+  "sort_key": "babbage charles",
+  "entry": "English polymath: mathematician, philosopher, inventor, and mechanical engineer who originated the concept of a digital programmable computer and is considered by some to merit the title \"father of the computer.\" Frustrated by errors in human-calculated tables, he conceived the difference engine in the 1820s; he is credited with inventing the first mechanical computer. By 1837 he had advanced to the analytical engine, which had an arithmetic unit, a memory, conditional control flow, and [[Punched card|punched card]] input, using a principle borrowed from the Jacquard loom; all the essential ideas of modern computers are found in it. [[Ada Lovelace]] wrote the first algorithms for it. He also designed the first computer printers. Babbage died before many of his designs were completely engineered. Parts of his incomplete mechanisms are in the Science Museum in London, and in 1991 a functioning difference engine was built from his original plans, indicating that his machine would have worked. He was Lucasian Professor of Mathematics at [[University of Cambridge|Cambridge]] from 1828."
+ },
+ {
+  "key": "Charles_Baudelaire_81fa5f",
+  "headword": "Baudelaire, Charles",
+  "sort_key": "baudelaire charles",
+  "entry": "French poet, essayist, translator, and art critic. His most famous work, the lyric collection *Les Fleurs du mal* (*The Flowers of Evil*, 1857), expresses the changing nature of beauty in Paris during Haussmann's mid-19th-century renovation; its publication led to an obscenity trial, a conviction and fine, and the censorship of six poems. His poems show mastery of rhythm and rhyme, an exoticism inherited from the Romantics, and close observation of real life. A voyage his stepfather arranged in 1841 ended at [[Mauritius]] and [[Réunion]], giving him impressions of the sea he later used in his poetry. He coined the term *modernité* (modernity) for the fleeting experience of life in an urban metropolis and the responsibility of artistic expression to capture it, and Marshall Berman credited him as the first Modernist. His prose poetry influenced Paul Verlaine, [[Arthur Rimbaud]], and [[Stéphane Mallarmé]], and his translations of [[Edgar Allan Poe]] introduced psychological depth to French audiences, shaping [[Symbolism (movement)|Symbolism]]."
+ },
+ {
+  "key": "Charles_Dickens_1aa60e",
+  "headword": "Dickens, Charles",
+  "sort_key": "dickens charles",
+  "entry": "English writer and journalist, regarded by many as the greatest novelist of the [[Victorian era]]. Born in Portsmouth, he left school at 12 to work in a boot-blacking factory when his father was jailed in a debtors' prison; after three years he returned to school and began his career as a journalist. He wrote 15 novels, 5 novellas, and hundreds of short stories and nonfiction articles, edited a weekly journal for 20 years, and campaigned for children's rights, education, and other social reforms. His literary success began with the 1836 serial publication of *The Pickwick Papers*. His novels, most published in monthly or weekly installments, pioneered the serial publication of narrative fiction, which became the dominant Victorian mode. *[[A Christmas Carol]]* (1843) remains especially popular; *Oliver Twist* and *[[Great Expectations]]* are frequently adapted; *Bleak House* (1853), a satire on the judicial system, helped support a reformist movement; and *[[A Tale of Two Cities]]* (1859) is his best-known historical fiction."
+ },
+ {
+  "key": "Charles_Hermite_ebe3fc",
+  "headword": "Hermite, Charles",
+  "sort_key": "hermite charles",
+  "entry": "French mathematician who worked in analysis, number theory, and algebra. One of his most remarkable achievements was the proof of the transcendence of the number [[E (mathematical constant)|*e*]], the base of the [[Natural logarithm|natural logarithm]], first given in 1873. In 1842 he published a simple proof of [[Niels Henrik Abel]]'s proposition that equations of the fifth degree have no algebraic solution. In papers of 1858, 1865, and 1866 he showed that roots of the quintic polynomial could be obtained using elliptic integrals. Deeply interested in Abelian and elliptic functions, he corresponded with [[Carl Gustav Jacob Jacobi]] on them. With [[Arthur Cayley]] and James Joseph Sylvester he developed the theory of invariants, in which he discovered the law of reciprocity, and the orthogonal polynomials now named after him are used in approximation theory and quantum mechanics. He was a member of the French Academy of Sciences and from 1869 professor of mathematics at the University of Paris until his death."
+ },
+ {
+  "key": "Charles_IV_Holy_Roman_Emperor_92a389",
+  "headword": "Charles IV",
+  "sort_key": "charles 4",
+  "entry": "Holy Roman Emperor (r. 1355–78) and, as Charles I, King of [[Bohemia]]. Born Wenceslaus in [[Prague]], the eldest son of John of Bohemia, he belonged to the House of Luxembourg on his father's side and the Bohemian Přemyslid dynasty on his mother's, which he emphasized. The prince-electors chose him King of the Romans in 1346 in opposition to Louis IV; he became King of Bohemia that year, and was crowned King of Italy and Holy Roman Emperor in 1355. With his coronation as King of Burgundy at Arles in 1365 he became the crowned ruler of all the kingdoms of the [[Holy Roman Empire]]. The Golden Bull of 1356, which enshrined the election of the emperor by seven prince-electors, marked a structural change in imperial politics. He founded Charles University in 1348 and made Prague a major European cultural and political hub. Several aspects of his legacy remain contentious; his image as a wise, pious, peace-loving king was partly constructed by Charles himself."
+ },
+ {
+  "key": "Charles_I_of_England_698ddb",
+  "headword": "Charles I",
+  "sort_key": "charles 1",
+  "entry": "King of England, Scotland, and Ireland (r. 1625–49). The second son of James VI of Scotland, he married Henrietta Maria of France in 1625. He believed in the divine right of kings and quarrelled with Parliament, which sought to curb his royal prerogative, notably over taxes levied without its consent. His religious policies and his marriage to a Catholic generated mistrust among [[Puritans]] and Scottish Covenanters. His attempt to force the Church of Scotland to adopt high Anglican practices led to the Bishops' Wars. From 1642 he fought Parliament's armies in the [[English Civil War]]. After his defeat in 1645 by the New Model Army he surrendered to a Scottish force, and he refused demands for a [[Constitutional monarchy|constitutional monarchy]]. Re-imprisoned on the [[Isle of Wight]], he was tried, convicted, and executed for high treason in January 1649. The monarchy was abolished and the Commonwealth of England established as a republic, until the monarchy was restored in 1660 under his son Charles II."
+ },
+ {
+  "key": "Charles_K_Kao_4dd341",
+  "headword": "Kao, Charles K.",
+  "sort_key": "kao charles k",
+  "entry": "[[Hong Kong]] electrical engineer who contributed to the development and use of fiber optics in telecommunications. Born in Shanghai, he grew up in Hong Kong and studied electrical engineering in London. In 1966, at Standard Telecommunication Laboratories in Harlow, England, he laid the groundwork for [[Optical fiber|fiber optics]] in communication; a paper written with George Hockham proposed that high-purity glass fibers could carry signals over long distances. In the 1960s he created methods of combining glass fibers with [[Laser|lasers]] to transmit digital data, which laid the groundwork for the evolution of the [[Internet]] and the [[World Wide Web]]. Known as the \"father of fiber optic communications,\" he shared the 2009 Nobel Prize in Physics with Willard S. Boyle and George E. Smith for achievements concerning the transmission of light in fibers for optical communication. He was knighted in 2010 and was a citizen of the United Kingdom and the United States."
+ },
+ {
+  "key": "Charles_Lindbergh_5761e1",
+  "headword": "Lindbergh, Charles",
+  "sort_key": "lindbergh charles",
+  "entry": "American aviator, military officer, and author. On May 20–21, 1927, he made the first solo nonstop flight from New York to [[Paris]], about 3,600 miles (5,800 km) in over 33 hours, in the *Spirit of St. Louis*. The achievement brought worldwide fame and spurred interest in commercial aviation, and [[Time (magazine)|*Time*]] named him its first Man of the Year. In 1931 he and French surgeon Alexis Carrel began work on the first perfusion pump, credited with making future heart surgeries and [[Transplantation (medicine)|organ transplantation]] possible. In 1932 his infant son was kidnapped and murdered, prompting the U.S. to make [[Kidnapping|kidnapping]] across state lines a federal crime. Before the U.S. entered [[World War II]] he supported the isolationist America First Committee; his statements about Jews and race led many to believe he was a Nazi sympathizer, though he never publicly stated support for the Nazis and condemned them several times. He later became a [[Pulitzer Prize]]-winning author and environmentalist."
+ },
+ {
+  "key": "Charles_Lyell_d8e3cc",
+  "headword": "Lyell, Charles",
+  "sort_key": "lyell charles",
+  "entry": "Scottish geologist who demonstrated the power of known natural causes in explaining the earth's history. His *Principles of Geology* (1830–33) presented to a wide audience the idea that the earth was shaped by the same natural processes still in operation. William Whewell dubbed this gradualistic view \"uniformitarianism\" and contrasted it with catastrophism, championed by [[Georges Cuvier]]. Building on the work of [[James Hutton]], Lyell favored an indefinitely long age for the earth. He gave a pioneering explanation of climate change based on shifting boundaries between oceans and continents, and a theory of gradual \"backed up-building\" of volcanoes. In [[Stratigraphy|stratigraphy]], his division of the Tertiary period into the Pliocene, Miocene, and Eocene was highly influential, and his separate period for human history, the \"Recent,\" is cited as a foundation for discussion of the [[Anthropocene]]. A close friend of [[Charles Darwin]], he contributed significantly to Darwin's thinking on evolution and helped arrange the 1858 publication of papers by Darwin and Alfred Russel Wallace on [[Natural selection|natural selection]]."
+ }
+]

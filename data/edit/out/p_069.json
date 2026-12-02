@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Central_limit_theorem_782909",
+  "headword": "Central limit theorem",
+  "sort_key": "central limit theorem",
+  "entry": "Theorem in [[Probability theory|probability theory]] stating that, under appropriate conditions, the distribution of a normalized sample mean converges to a [[Normal distribution|normal distribution]], even when the original variables are not normally distributed. Methods developed for normal distributions therefore apply to many other problems. Earlier versions of the theorem date back to 1811, but its modern form was precisely stated only in the 1920s. The common form requires independent and identically distributed random variables, a requirement that can be weakened under certain conditions. The earliest version, that the normal distribution may approximate the [[Binomial distribution|binomial distribution]], is the de Moivre–Laplace theorem. In [[Statistics|statistics]] the theorem justifies z-tests, t-tests, and confidence intervals without assuming population normality, and the Berry–Esseen theorem quantifies the rate of convergence to normality."
+ },
+ {
+  "key": "Central_nervous_system_6dd645",
+  "headword": "Central nervous system",
+  "sort_key": "central nervous system",
+  "entry": "Part of the nervous system consisting primarily of the [[Brain|brain]] and [[Spinal cord|spinal cord]], which integrates received information and coordinates the activity of all parts of the body in bilaterally symmetric, triploblastic animals. Only [[Arthropod|arthropods]], [[Cephalopod|cephalopods]], and [[Vertebrate|vertebrates]] have a true brain. In vertebrates both organs are enclosed in the meninges, which form a barrier to chemicals dissolved in the blood, and are bathed in cerebrospinal fluid. The brain, housed in the skull, has four main divisions: the [[Cerebrum|cerebrum]], the diencephalon, the [[Cerebellum|cerebellum]], and the [[Brainstem|brainstem]]. The spinal cord lies within the vertebrae and ends roughly level with the first or second lumbar vertebra. White matter consists of axons and oligodendrocytes, and gray matter of neurons and unmyelinated fibers. Glial cells support both; microglia, a specialized form of macrophage, are involved in the brain's immune function. The retina is also technically part of the CNS."
+ },
+ {
+  "key": "Central_processing_unit_af8440",
+  "headword": "Central processing unit",
+  "sort_key": "central processing unit",
+  "entry": "Primary processor of a computer, whose electronic circuitry executes the instructions of a [[Computer program|computer program]] by performing arithmetic, logic, control, and input/output operations. Its main parts are the arithmetic–logic unit (ALU), which performs arithmetic and logic operations; processor registers, which supply operands to the ALU and store its results; and a control unit that directs the fetching, decoding, and execution of instructions. Most modern CPUs are implemented on [[Integrated circuit|integrated circuits]], and chips containing several processor cores are called multi-core processors. Early computers such as [[ENIAC]] had to be physically rewired for each new task. In 1945 [[John von Neumann]] outlined the stored-program design in *First Draft of a Report on the EDVAC*, in which programs are held in memory rather than wired in. The term central processing unit has been in use since as early as 1955. In 1971 the [[Intel]] 4004 became the first commercially available single-chip microprocessor, capable of 92,000 instructions per second with 2,300 transistors."
+ },
+ {
+  "key": "Centrifuge_d4fbf7",
+  "headword": "Centrifuge",
+  "sort_key": "centrifuge",
+  "entry": "Device that spins a specimen at high speed to subject it to a specified constant force through [[Centrifugal force|centrifugal force]], for example to separate components of a fluid. Denser substances and particles move outward while less dense ones move toward the center, separating fluids of different densities or liquids from solids. In a laboratory sample tube, denser particles settle to the bottom while lighter substances rise to the top. Industrial centrifuges sediment suspended solids or separate immiscible liquids, and the cream separator in a [[Dairy|dairy]] is an example. Ultracentrifuges can separate fine particles down to the nano-scale and molecules of different masses. Large centrifuges simulate high-gravity environments, such as high-G training for test pilots, and medium-sized ones in [[Washing machine|washing machines]] draw water out of fabrics. Gas centrifuges separate [[Isotope|isotopes]], such as in enriching nuclear fuel. In 1864 Antonin Prandtl proposed a dairy centrifuge to separate cream from milk, and his brother Alexander exhibited a working machine in 1875."
+ },
+ {
+  "key": "Centriole_817eb8",
+  "headword": "Centriole",
+  "sort_key": "centriole",
+  "entry": "Cylindrical [[Organelle|organelle]] composed mainly of the protein tubulin, found in most [[Eukaryote|eukaryotic]] cells but absent from conifers, flowering plants, and most fungi. Centrioles typically consist of nine sets of short microtubule triplets arranged in a cylinder; crabs and *Drosophila melanogaster* embryos have nine doublets. A bound pair of centrioles surrounded by pericentriolar material forms a centrosome, the cell's primary microtubule-organizing center. Centrioles take part in forming cilia during interphase and in organizing the aster and mitotic spindle during cell division, although cells whose centrioles were removed by laser ablation can still progress through the G1 stage. Sperm centrioles are important for forming the sperm flagellum, for sperm motility, and for embryonic development; in humans the oocyte is acentriolar, and the [[Sperm|sperm]] donates two centrioles that contribute to the first centrosome in the zygote. Walther Flemming and Edouard Van Beneden discovered the centrosome in 1875 and 1876, and Theodor Boveri introduced the term \"centriole\" in 1895."
+ },
+ {
+  "key": "Centripetal_force_3bbc43",
+  "headword": "Centripetal force",
+  "sort_key": "centripetal force",
+  "entry": "Force that makes a body follow a curved path, always directed at right angles to the body's motion toward the center of curvature of the path. [[Isaac Newton]] coined the term, from the Latin *centrum* (center) and *petere* (to seek). It is not a fundamental interaction but is supplied by other forces. In Newtonian mechanics [[Gravity|gravity]] provides the centripetal force that causes astronomical orbits; the tension of a rope supplies it for an object swung in a horizontal plane, [[Friction|friction]] for a vehicle on a curve, and a wall's normal reaction for a wall of death. For uniform circular motion at tangential speed v on a path of radius r, the force has magnitude Fc = mv²/r and points toward the center of the circle. [[Christiaan Huygens]] derived this mathematical description in 1659. Centripetal force is distinct from the fictitious outward [[Centrifugal force|centrifugal force]] seen in a rotating frame of reference."
+ },
+ {
+  "key": "Cepheid_variable_1c8e3f",
+  "headword": "Cepheid variable",
+  "sort_key": "cepheid variable",
+  "entry": "Type of [[Variable star|variable star]] that pulsates radially, varying in both diameter and temperature. Its brightness changes with a well-defined, stable period, typically 1–100 days. A strong direct relationship exists between a Cepheid's luminosity and its pulsation period, so measuring the period gives the star's true luminosity and, by comparison with its observed brightness, its distance. The method is calibrated by the [[Parallax|parallax]] distances of the closest Cepheids, such as RS Puppis and [[Polaris]], and makes Cepheids benchmarks for the [[Cosmic distance ladder|cosmic distance ladder]]. Henrietta Swan Leavitt discovered the relationship in 1908 while studying thousands of variable stars in the Magellanic Clouds. In 1924 [[Edwin Hubble]] used Cepheids in the [[Andromeda Galaxy]] to show that it was not part of the [[Milky Way]]. The name comes from Delta Cephei, which John Goodricke found to be variable. Cepheids change brightness through the κ-mechanism, in which helium cycles between singly and more opaque doubly ionized states."
+ },
+ {
+  "key": "Ceramic_81fd1f",
+  "headword": "Ceramic",
+  "sort_key": "ceramic",
+  "entry": "Inorganic, nonmetallic solid made by shaping and then firing a material such as [[Clay|clay]] at high temperature; common examples are earthenware, [[Porcelain|porcelain]], and [[Brick|brick]]. Ceramics are hard, brittle, heat-resistant, and corrosion-resistant, strong in compression but weak in shearing and tension, and generally withstand temperatures of 1,000 °C to 1,600 °C (1,800 °F to 3,000 °F). Most are good thermal and electrical insulators, though some are [[Piezoelectricity|piezoelectric]] or [[Superconductivity|superconductive]]. The earliest human-made ceramics were fired clay bricks; pots, vessels, and figurines were hardened by sintering, and glazing later produced smooth, colored surfaces with less porosity. Ceramics now include domestic, industrial, and building products as well as advanced engineering materials such as [[Semiconductor|semiconductors]]. Many experts do not consider glass, which is amorphous, to be a ceramic. The word derives from the [[Ancient Greek]] *keramikos*, meaning \"of or for pottery.\""
+ },
+ {
+  "key": "Ceramic_art_fdcb18",
+  "headword": "Ceramic art",
+  "sort_key": "ceramic art",
+  "entry": "Art made from ceramic materials, including clay, in forms such as [[Pottery|pottery]], tiles, figurines, sculptures, and tableware. Some ceramic products are considered fine art, while others are decorative, industrial, or applied art; the term excludes glass and mosaics made from glass tesserae. Ceramic objects are often all the artistic evidence left from vanished cultures, and the [[China|Chinese]], Cretan, Greek, Persian, Mayan, [[Japan|Japanese]], and [[Korea|Korean]] cultures are especially noted for ceramics. The oldest known ceramic artifact is the Venus of Dolní Věstonice, a fired clay statuette from approximately 28,000 BC found in the [[Czech Republic]]. Its elements are the shape of the object, its decoration, and the glazing found on most ceramics. Modern ceramic art in Britain and the United States took its inspiration in the early 20th century from the [[Arts and Crafts movement]], which emphasized traditional non-industrial production, faithfulness to the material, and an absence of the excessive decoration typical of the Victorian era."
+ },
+ {
+  "key": "Cerebellum_3c2128",
+  "headword": "Cerebellum",
+  "sort_key": "cerebellum",
+  "entry": "Major feature of the hindbrain of all [[Vertebrate|vertebrates]], tucked beneath the [[Cerebrum|cerebrum]]; its name means \"little brain\" in Latin. Although usually smaller than the cerebrum, it may be as large as or larger than it in some animals, such as mormyrid fishes. Its cortex is a thin, continuous layer of tissue folded like an accordion, containing [[Neuron|neurons]] in a highly regular arrangement, chiefly Purkinje cells and granule cells, with almost all output passing through small deep nuclei. It contains approximately 80% of the brain's neurons despite occupying only 10% of total brain volume. In humans the cerebellum does not initiate movement but contributes to motor coordination, precision, and accurate timing, fine-tuning motor activity using input from the [[Spinal cord|spinal cord]] and other parts of the brain. It is also necessary for several types of motor learning and contributes to attention, language, and the regulation of fear and pleasure responses, although its movement-related functions are the most solidly established."
+ },
+ {
+  "key": "Cerebral_cortex_c3af58",
+  "headword": "Cerebral cortex",
+  "sort_key": "cerebral cortex",
+  "entry": "Outer layer of neural tissue of the [[Cerebrum|cerebrum]] in humans and other [[Mammal|mammals]]. It is the largest site of neural integration in the [[Central nervous system|central nervous system]] and plays a key role in attention, perception, awareness, thought, memory, language, and consciousness. The longitudinal fissure divides it into left and right parts, the two cerebral hemispheres, which are joined beneath the cortex by the corpus callosum. The six-layered neocortex makes up about 90% of the cortex, with the allocortex making up the remainder. In most mammals the cortex is folded into ridges (*gyri*) and grooves (*sulci*), which increase surface area within the cranium; in the human brain about two-thirds of the cortical surface is buried in the sulci. The four main lobes are the frontal, parietal, occipital, and temporal, with the insular cortex often included as the insular lobe. The human cerebral cortex has between 14 and 16 billion neurons. The motor cortex lies mainly in the precentral gyrus, and the visual cortex in the occipital lobe."
+ },
+ {
+  "key": "Cerebral_palsy_4a7cc3",
+  "headword": "Cerebral palsy",
+  "sort_key": "cerebral palsy",
+  "entry": "Group of movement disorders that appear in early childhood, caused by abnormal development or damage to the parts of the [[Brain|brain]] that control movement, balance, and posture, most often during pregnancy. Signs include poor coordination, stiff or weak muscles, and tremors; there may also be problems with sensation, vision, hearing, and speech, seizures, and problems with thinking or reasoning. Symptoms may become more noticeable over the first years of life, but the underlying problems do not worsen over time. Risk factors include preterm birth, being a [[Twin|twin]], certain infections, exposure to methylmercury during pregnancy, a difficult delivery, and head trauma in early childhood. Subtypes are spastic, ataxic, and dyskinetic. There is no known cure, but [[Physical therapy|physical therapy]], occupational and speech therapy, medications such as diazepam, baclofen, and [[Botulinum toxin|botulinum toxin]], and surgery may help. It is the most common movement disorder in children, occurring in about 2.1 per 1,000 live births. Its first known descriptions are in the work of [[Hippocrates]]."
+ },
+ {
+  "key": "Cerebrum_f40576",
+  "headword": "Cerebrum",
+  "sort_key": "cerebrum",
+  "entry": "Largest part of the [[Brain|brain]], also called the telencephalon or endbrain. It contains the [[Cerebral cortex|cerebral cortex]] of the two hemispheres, together with subcortical structures including the [[Hippocampus|hippocampus]], [[Basal ganglia|basal ganglia]], and olfactory bulb. It lies in front of or on top of the [[Brainstem|brainstem]], depending on the animal. In humans it is the uppermost region of the central nervous system and the largest and best-developed of the five major brain divisions. Its two C-shaped hemispheres are separated by the longitudinal fissure and joined by the corpus callosum, and each hemisphere mainly controls the opposite side of the body. The cortex, found only in mammals, is generally classified into frontal, parietal, occipital, and temporal lobes. With the assistance of the [[Cerebellum|cerebellum]], the cerebrum controls all voluntary actions, such as moving or talking. It develops prenatally from the forebrain."
+ },
+ {
+  "key": "Ceres_dwarf_planet_3adff7",
+  "headword": "Ceres",
+  "sort_key": "ceres",
+  "entry": "Dwarf planet in the main [[Asteroid belt|asteroid belt]] between the orbits of [[Mars]] and [[Jupiter]]. Giuseppe Piazzi discovered it on January 1, 1801, at the Palermo Astronomical Observatory in Sicily; it was the first object identified in the asteroid belt and was first announced as a new planet. It was later classified as an asteroid and then as a dwarf planet, the only one confirmed in the asteroid belt and the largest without a moon. Its mean diameter is approximately 940 km, about a quarter that of the [[Moon]], and its apparent magnitude ranges from 6.7 to 9.3. The robotic [[NASA]] spacecraft Dawn approached Ceres for its orbital mission in 2015 and found a surface of water, ice, and hydrated minerals such as carbonates and clay; bright spots in Occator Crater are deposits of sodium carbonate. Ceres likely has an internal ocean, and brines reach the surface, allowing cryovolcanoes such as Ahuna Mons to form roughly every fifty million years."
+ },
+ {
+  "key": "Cerium_32ff8b",
+  "headword": "Cerium",
+  "sort_key": "cerium",
+  "entry": "Soft, ductile, silvery-white metal and chemical element with symbol Ce and atomic number 58. It is the second element of the [[Lanthanide|lanthanide]] series and the most common of the lanthanides, with an estimated crustal abundance of 68 ppm. Cerium tarnishes in air and usually shows an oxidation state of +3, but its stable +4 state does not oxidize water. It occurs with other rare earths in minerals such as monazite and bastnäsite, but it is easy to extract because it can be oxidized to the +4 state in aqueous solution. It was the first lanthanide discovered, in 1803, by Jöns Jakob Berzelius and Wilhelm Hisinger in Sweden and independently by Martin Heinrich Klaproth in Germany, and it is named after [[Ceres (dwarf planet)|Ceres]]. William Francis Hillebrand first isolated the metal in 1875. Cerium(IV) oxide is used to polish glass and in [[Catalytic converter|catalytic converters]], and cerium metal in ferrocerium lighters. Cerium-doped YAG phosphor, used with blue [[Light-emitting diode|light-emitting diodes]], produces white light in most commercial LED sources."
+ },
+ {
+  "key": "Cerrado_4e2af9",
+  "headword": "Cerrado",
+  "sort_key": "cerrado",
+  "entry": "Vast tropical [[Savanna|savanna]] ecoregion in central [[Brazil]], centered on the [[Brazilian Highlands]]; its name means \"closed\" or \"dense.\" It accounts for 21% of Brazil's land area, the second-largest habitat type after the [[Amazon rainforest|Amazonian rainforest]], and extends marginally into Paraguay and Bolivia. Its climate is semi-humid tropical, with a very strong dry season during the southern winter. Habitats include forest savanna, wooded savanna, park savanna, gallery forests, and savanna wetlands. The World Wide Fund for Nature named it the biologically richest savanna in the world, with about 10,000 plant species and 10 endemic bird species; nearly 200 mammal species occur there, 14 of them endemic. About 75% of its 2 million km² is privately owned, which makes protection difficult. More than 50% of its original vegetation has been cleared for [[Soybean|soybean]] cultivation, cattle ranching, and other agriculture."
+ },
+ {
+  "key": "Cesare_Beccaria_510220",
+  "headword": "Beccaria, Cesare",
+  "sort_key": "beccaria cesare",
+  "entry": "Italian criminologist, jurist, philosopher, and economist. Born in [[Milan]], he was redirected from mathematics to economics by studying [[Montesquieu]], and through the Milan literary society known as the Academy of Fists he came to know French and British political philosophers. He is best remembered for the treatise *On Crimes and Punishments* (1764), which condemned torture and the death penalty, put forth some of the first modern arguments against capital punishment, and argued that criminal justice should conform to rational principles. It was a founding work of penology and of the classical school of [[Criminology|criminology]]. The treatise protests against torture to obtain confessions, secret accusations, arbitrary judicial power, unequal sentencing, and capital punishment for serious and even minor offenses. It was quickly translated into French and English. Beccaria is considered the father of modern [[Criminal law|criminal law]] and of criminal justice. According to John Bessler, his works had a profound influence on the Founding Fathers of the United States."
+ },
+ {
+  "key": "Cesare_Borgia_e4433f",
+  "headword": "Borgia, Cesare",
+  "sort_key": "borgia cesare",
+  "entry": "Italian-Spanish cardinal deacon and condottiero, illegitimate son of [[Pope Alexander VI]] and brother of Lucrezia Borgia. Made a cardinal at 18 after his father's election to the papacy, he resigned on August 17, 1498, to pursue a military career, and Louis XII of France named him duke of Valentinois the same day. As a condottiero for Louis around 1500, he occupied [[Milan]] and [[Naples]] during the [[Italian Wars]]. His campaigns from 1499 subjugated lordships in the Romagna and carved out a state in central Italy, but he was unable to retain power for long after his father's death in 1503. Several contemporaries suggested that he had killed his brother Giovanni in 1497, but his role has never been clear; his reputation for fratricide and poisonings, often amplified by partisan chronicles of rivals, has fueled enduring controversy. His quest for political power is documented in [[Niccolò Machiavelli]]'s treatise *The Prince*."
+ },
+ {
+  "key": "Cestoda_5bcf9a",
+  "headword": "Cestoda",
+  "sort_key": "cestoda",
+  "entry": "Class of parasitic [[Flatworm|flatworms]] in the phylum Platyhelminthes, all of whose members are parasites. Most species, including the best known, belong to the subclass Eucestoda, commonly known as tapeworms, whose ribbon-like adults consist of a scolex (head), a short neck, and a strobila formed of segments called proglottids, which are packages of eggs regularly shed into the environment. The subclass Cestodaria consists mainly of fish parasites. Cestodes have no mouth or gut and absorb nutrients through their tegument; the scolex, typically armed with hooks or suckers, anchors the worm to the host's intestine. All tapeworms are hermaphrodites. Many cestodes have complex life histories, with adults living in the digestive tracts of [[Vertebrate|vertebrates]] and one or two intermediate stages in which [[Larva|larvae]] develop in other hosts. Some six thousand species have been described; the beef tapeworm can grow up to 20 m and the whale tapeworm over 30 m. Humans can be infected by eating undercooked pork, beef, or fish, or in conditions of poor hygiene."
+ },
+ {
+  "key": "Cetacean_3a279f",
+  "headword": "Cetacean",
+  "sort_key": "cetacean",
+  "entry": "Infraorder of marine [[Mammal|mammals]] that includes [[Whale|whales]], [[Dolphin|dolphins]], and [[Porpoise|porpoises]]. Cetaceans have fully aquatic life cycles and streamlined, fish-like bodies; they propel themselves with up-and-down movements of a horizontal tail fluke, steer with flippers, and must surface periodically to breathe. They have large brains and song-like communication, and toothed whales use echolocation. About 90 living species are recognized: 75 toothed whales (Odontoceti) and 15 baleen whales (Mysticeti), which filter small invertebrates such as krill through baleen. The [[Blue whale|blue whale]] is the largest animal known to have existed, with a maximum confirmed length of 29.9 meters (98 feet). Genetic and fossil evidence places cetaceans within the [[Artiodactyla|even-toed ungulates]], most closely related to hippopotamids. Cetaceans were extensively hunted for meat, blubber, and oil after the Industrial Revolution. Although the International Whaling Commission agreed to halt [[Whaling|commercial whaling]], hunting continues under quotas and for scientific research."
+ }
+]
