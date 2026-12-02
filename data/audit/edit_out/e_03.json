@@ -3,13 +3,13 @@
   "key": "Suzhou_5dd1ec",
   "headword": "Suzhou",
   "sort_key": "suzhou",
-  "entry": "Prefecture-level city in [[Jiangsu]] province, eastern [[China]], and an industrial hub specializing in high-end manufacturing. Founded in 514 BC and known as the cradle of Wu culture, it flourished as a center of trade, arts, and intellectual life along the [[Grand Canal (China)|Grand Canal]]. From the 10th century onward it was an important economic, cultural, and commercial center, and it was the largest non-capital city in the world until it was overtaken by [[Shanghai]] in about 1850. Long admired for its classical gardens, [[Silk|silk]] production, and Kunqu [[Opera|opera]], it has been praised in Chinese poetry, along with [[Hangzhou]], as \"paradise on earth.\" The Classical Gardens of Suzhou were added to the list of UNESCO [[World Heritage Site|World Heritage Sites]] in 1997 and 2000. Since [[Reform and opening up|reform and opening up]] began in 1978, Suzhou has attained GDP growth rates of about 14% in 35 years, and it had 5 million registered residents in 2023."
+  "entry": "Prefecture-level city in [[Jiangsu]] province, eastern [[China]], and an industrial hub specializing in high-end manufacturing. Founded in 514 BC and known as the cradle of Wu culture, it flourished as a center of trade, arts, and intellectual life along the [[Grand Canal (China)|Grand Canal]]. From the 10th century onward it was an important economic, cultural, and commercial center, and it was the largest non-capital city in the world until it was overtaken by [[Shanghai]] in about 1850. Long admired for its classical gardens, [[Silk|silk]] production, and Kunqu [[Opera|opera]], it has been praised in Chinese poetry, along with Hangzhou, as \"paradise on earth.\" The Classical Gardens of Suzhou were added to the list of UNESCO [[World Heritage Site|World Heritage Sites]] in 1997 and 2000. Since [[Reform and opening up|reform and opening up]] began in 1978, Suzhou has attained GDP growth rates of about 14% in 35 years, and it had 5 million registered residents in 2023."
  },
  {
   "key": "The_Police_715e35",
   "headword": "The Police",
   "sort_key": "police",
-  "entry": "English rock band formed in [[London]] in 1977, with [[Sting (musician)|Sting]] (lead vocals, bass), Andy Summers (guitar), and Stewart Copeland (drums). Emerging from the British [[Punk rock|punk]] scene, it expanded into new wave and [[Reggae|reggae]] rock. Its album *Synchronicity* (1983) was number one in the UK, Canada, Australia, Italy, and the U.S., and its single \"Every Breath You Take\" was its only U.S. number one. The band disbanded in 1984 at the height of its fame and fully reunited in 2007 for the year's highest-grossing tour. It has sold over 75 million records and was inducted into the [[Rock and Roll Hall of Fame]] in 2003."
+  "entry": "English rock band formed in [[London]] in 1977, with [[Sting (musician)|Sting]], Andy Summers, and Stewart Copeland. Emerging from the British [[Punk rock|punk]] scene, it expanded into new wave and [[Reggae|reggae]] rock. Its album *Synchronicity* (1983) reached number one in five countries, and its single \"Every Breath You Take\" was its only U.S. number one. The band disbanded in 1984 at the height of its fame and fully reunited in 2007 for the year's highest-grossing tour. It was inducted into the [[Rock and Roll Hall of Fame]] in 2003."
  },
  {
   "key": "Polychaete_28e50e",
@@ -57,7 +57,7 @@
   "key": "Logistic_regression_72fc23",
   "headword": "Logistic regression",
   "sort_key": "logistic regression",
-  "entry": "Statistical model in which the log-odds of an event are a linear combination of independent variables, usually with a binary dependent variable. The logistic function converts log-odds into a probability between 0 and 1. Since about 1970 it has been the most commonly used model for binary regression. Its parameters are usually estimated by maximum likelihood, which has no closed-form expression, unlike [[Ordinary least squares|least squares]] in [[Linear regression|linear regression]]. Joseph Berkson developed and popularized the model from 1944, coining the term \"logit.\" The model does not classify by itself, but a cutoff value can turn it into a binary classifier."
+  "entry": "Statistical model in which the log-odds of an event are a linear combination of independent variables, usually with a binary dependent variable. The logistic function converts log-odds into a probability between 0 and 1. It has been the most commonly used model for binary regression since about 1970. Its parameters are usually estimated by maximum likelihood, which has no closed-form expression, unlike [[Ordinary least squares|least squares]] in [[Linear regression|linear regression]]. Joseph Berkson developed and popularized the model from 1944, coining the term \"logit.\""
  },
  {
   "key": "Alchemy_8722f0",
@@ -81,7 +81,7 @@
   "key": "Lee_Marvin_8c41d8",
   "headword": "Marvin, Lee",
   "sort_key": "marvin lee",
-  "entry": "American actor, known for his bass voice and prematurely white hair and best remembered for hardboiled \"tough guy\" roles. Initially typecast as a villain, he later gained prominence playing anti-heroes, such as Detective Lieutenant Frank Ballinger in the television series *M Squad*. He won the Academy Award for Best Actor for the comic Western *Cat Ballou* (1965), in which he played a dual role. Other films include *The Big Heat* (1953), *The Man Who Shot Liberty Valance* (1962), *The Dirty Dozen* (1967), and *Point Blank* (1967). He was also a decorated [[United States Marine Corps|Marine]] who served in the Pacific in World War II."
+  "entry": "American actor, best remembered for hardboiled \"tough guy\" roles. Initially typecast as a villain, he later gained prominence playing anti-heroes, such as Detective Lieutenant Frank Ballinger in the television series *M Squad*. He won the Academy Award for Best Actor for the comic Western *Cat Ballou* (1965), in which he played a dual role. Other films include *The Man Who Shot Liberty Valance* (1962) and *The Dirty Dozen* (1967). He was also a decorated [[United States Marine Corps|Marine]] who served in the Pacific in World War II."
  },
  {
   "key": "Christianity_9f720d",
