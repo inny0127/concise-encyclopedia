@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Nauru_d0c5ab",
+  "headword": "Nauru",
+  "sort_key": "nauru",
+  "entry": "Island country in [[Oceania]], in the [[Pacific Ocean|South Pacific Ocean]], within the [[Micronesia]] region. Its de facto capital is Yaren. At 21 sq km it is the third-smallest country in the world and, with about 12,000 people, the smallest member of the [[Commonwealth of Nations]] by both area and population. First settled by Micronesians, Nauru was annexed by the [[German Empire]] in the late 19th century, administered by Australia under a [[League of Nations]] mandate after World War I, occupied by Japan in World War II, and made a [[United Nations]] trust territory afterward. It gained independence from Australia in 1968. Its interior was strip-mined for [[Phosphate|phosphate]] for about a century from 1900, which brought wealth until viable reserves were exhausted in the 1990s; mismanagement of the wealth caused serious financial trouble through the 2000s. Since 2001 it has accepted Australian aid in exchange for hosting an offshore immigration detention facility. In 2026 it changed its official English name to Republic of Naoero."
+ },
+ {
+  "key": "Nautical_mile_ae9684",
+  "headword": "Nautical mile",
+  "sort_key": "nautical mile",
+  "entry": "Unit of length used in air, marine and space [[Navigation|navigation]] and for defining territorial waters. Historically, it was defined as the meridian arc length of one minute of [[Latitude|latitude]] at the [[Equator]], so that Earth's polar circumference is very near 21,600 nautical miles. The international nautical mile is now exactly 1,852 meters (about 6,076 feet, or 1.151 miles); it was standardized at that value by a hydrographic conference in Monaco in 1929, and the United States adopted it on July 1, 1954, and the United Kingdom in 1970. The derived unit of speed is the [[Knot (unit)|knot]], one nautical mile per hour. The nautical mile is not part of the [[International System of Units]], but remains in common use because it corresponds to geographic [[Coordinate system|coordinates]]. No single symbol is internationally agreed; NM is used by the International Civil Aviation Organization."
+ },
+ {
+  "key": "Navajo_504405",
+  "headword": "Navajo",
+  "sort_key": "navajo",
+  "entry": "Indigenous people of the Southwestern United States. The Navajo call themselves Diné (\"the people\") and speak *Diné bizaad*, a Southern Athabaskan language closely related to the languages of the Apache. Largely hunters and gatherers at first, they adopted farming from the Pueblo peoples and herding of [[Sheep|sheep]] and [[Goat|goats]] from the Spanish; women wove [[Wool|wool]] into blankets and clothing, and the Navajo have a rich artistic tradition in beadwork, painting, and dress. Most Diné are enrolled in the [[Navajo Nation]], the second-largest federally recognized tribe in the United States, with more than 427,414 enrolled citizens. Its reservation, the largest in the country, covers more than 27,325 square miles (70,770 sq km) in [[Arizona]], [[Utah]], and [[New Mexico]]. Around 400 Navajo Code Talkers used their language to send unbreakable encrypted messages for U.S. forces in the Pacific during World War II."
+ },
+ {
+  "key": "Naval_mine_6568f6",
+  "headword": "Naval mine",
+  "sort_key": "naval mine",
+  "entry": "Self-contained [[Explosive|explosive]] weapon placed in water to damage or destroy surface ships or [[Submarine|submarines]]. Left in place, a mine waits to be triggered by the approach of, or contact with, a vessel, through contact, magnetic, acoustic, or pressure sensors. Mines are drifting, moored, or bottom types, and some release a homing [[Torpedo|torpedo]] rather than explode. They can be used offensively to hamper shipping or defensively to protect friendly sea lanes and harbors. Mines have been used since the American Revolution. Modern mines use high explosives and complex electronic fuzes, whereas early mines relied on [[Gunpowder|gunpowder]] and physical ignition. They can be laid by aircraft, ships, submarines, or individual swimmers. Producing and laying a mine usually costs between 0.5% and 10% of the cost of removing it, and clearing a minefield can take up to 200 times as long as laying one. Minesweeping is the removal of mines, usually by a specially designed minesweeper ship."
+ },
+ {
+  "key": "Naval_warfare_12f023",
+  "headword": "Naval warfare",
+  "sort_key": "naval warfare",
+  "entry": "Combat in and on the sea, ocean, or other major body of water, the responsibility of a [[Navy|navy]]. Operations are broadly divided into riverine or littoral (brown-water), open-ocean (blue-water), and intermediate (green-water) applications. The strategic offensive purpose of naval warfare is projection of force by water, and its defensive purpose is to challenge enemy projection. Humankind has fought battles at sea for more than 3,000 years. The first recorded sea battle, c. 1175 BC, saw the Egyptians defeat the [[Sea Peoples]] near the Nile Delta. Through most of naval history, combat revolved around boarding and anti-boarding, until gunpowder technology led in the late 16th century to a focus on heavy ordnance. Later came steam propulsion, armored hulls, and rifled ordnance, and in the 20th century [[Aircraft carrier|aircraft carriers]], with carrier aviation proving decisive in World War II battles such as Midway. Many sea battles have left shipwrecks that aid underwater archaeology."
+ },
+ {
+  "key": "Navier_Stokes_equations_612f6c",
+  "headword": "Navier–Stokes equations",
+  "sort_key": "navier stokes equations",
+  "entry": "System of partial differential equations describing the motion of viscous fluids. They are named after Claude-Louis Navier and George Gabriel Stokes, who developed them from 1822 (Navier) to 1842–1850 (Stokes); [[Siméon Denis Poisson]] independently achieved the same results. They express [[Momentum|momentum]] balance for Newtonian fluids using the [[Conservation of mass|conservation of mass]], and generalize the Euler equations, which consider only inviscid flow. Their solution is a flow velocity, a vector field. In full or simplified forms they assist in the design of aircraft and cars, the study of blood flow, and the analysis of [[Pollution|pollution]], and, coupled with [[Maxwell's equations]], form the fundamentals of magnetohydrodynamics. The Navier–Stokes existence and smoothness problem asks whether solutions in three-dimensional [[Euclidean space]] are smooth and bounded or break down. It is one of seven [[Millennium Prize Problems]], for which the Clay Mathematics Institute offered $1 million prizes in 2000. In September 2026 OpenAI announced a claimed counterexample; it has yet to be independently verified."
+ },
+ {
+  "key": "Navy_13ad5a",
+  "headword": "Navy",
+  "sort_key": "navy",
+  "entry": "Branch of a state's armed forces designated for [[Naval warfare|naval]] and amphibious warfare. A navy conducts combat on lakes, rivers, coasts, and [[Ocean|oceans]], using surface ships, amphibious ships, [[Submarine|submarines]], and seaborne aviation. Its offensive role is projecting force beyond a country's shores, for example to protect sea-lanes, confront [[Piracy|piracy]], ferry troops, or attack other navies, ports, and shore installations. Its defensive role is to frustrate such projection by enemies, and it may include nuclear deterrence through submarine-launched ballistic missiles. Before cannon were carried aboard ships, combat centered on ramming and boarding, as in [[Ancient Greece]] and the [[Roman Empire]], where oared vessels such as triremes were built to ram and sink enemy ships. China's first official standing navy was established in the Southern [[Song dynasty|Song dynasty]] in the 12th century. Navies are often described as brown-water (riverine and littoral), blue-water (open-ocean), or green-water (in between), distinctions based more on strategic scope than on tactical division."
+ },
+ {
+  "key": "Nazi_Germany_afcfff",
+  "headword": "Nazi Germany",
+  "sort_key": "nazi germany",
+  "entry": "German state (1933–45) under [[Adolf Hitler]] and the [[Nazi Party]], a totalitarian dictatorship, officially the German Reich and later the Greater German Reich. The Nazis claimed succession to the Holy Roman Empire and the German Empire and called their state the Third Reich, or Thousand-Year Reich, but it lasted 12 years. After Hitler became chancellor in 1933, the party eliminated opposition and centralized power in his person. Heavy military spending, public works, and secret rearmament, financed by deficit spending, ended mass unemployment. Hitler's territorial demands led to the [[Anschluss]] of Austria in 1938 and the seizure of the Sudetenland region of Czechoslovakia; the invasion of Poland in 1939 began [[World War II]] in Europe. Racism and antisemitism were central to the regime, which imprisoned, deported, or murdered [[Jews]], Slavs, Romani people, and others; its racial policies culminated in the [[The Holocaust|Holocaust]]. After invading the Soviet Union in 1941, Germany lost the initiative in 1943 and capitulated in May 1945. Its leaders were tried at the [[Nuremberg trials]]."
+ },
+ {
+  "key": "Nazi_concentration_camps_a197e1",
+  "headword": "Nazi concentration camps",
+  "sort_key": "nazi concentration camps",
+  "entry": "System of internment camps operated by [[Nazi Germany]] from 1933 to 1945, in which most prisoners died from disease, malnutrition, forced labor, maltreatment, or execution. The first camps opened in March 1933, soon after [[Adolf Hitler]] became chancellor; after the 1934 purge of the SA, the [[Schutzstaffel|SS]] alone ran them. Early prisoners were mostly members of the Communist Party of Germany, but the camps later held \"habitual criminals,\" \"asocials,\" and [[Jews]], and from the start of World War II, people from German-occupied Europe. There were more than a thousand camps and subcamps. From 1941 an associated system of extermination camps was dedicated solely to systematic murder. About 1.65 million people were registered as prisoners, and about a million died, most in the second half of the war. The camps were gradually liberated in 1944 and 1945, although hundreds of thousands died on death marches. Many Germans approved of the camps while they operated, in part because Nazi propaganda depicted prisoners as dangerous criminals."
+ },
+ {
+  "key": "Nazism_9715fb",
+  "headword": "Nazism",
+  "sort_key": "nazism",
+  "entry": "Far-right, ultranationalist, racist, and totalitarian ideology associated with [[Adolf Hitler]] and the [[Nazi Party]], formally named National Socialism. It is a form of [[Fascism|fascism]] that emphasizes pseudo-scientific racial hierarchy, identifying ethnic Germans and Nordic-Aryans as a master race. Nazism opposes liberal democracy and advocates dictatorship, [[Antisemitism|antisemitism]], anti-communism, and eugenics. It aimed to create a racially homogeneous society and to gain land for expansion under the doctrine of *Lebensraum*. It rejected Marxist class conflict and universal equality, and in [[Mein Kampf|*Mein Kampf*]] Hitler outlined his antisemitism and his *Führerprinzip* (leader principle). Hitler was appointed chancellor in January 1933; using the Reichstag Fire Decree and the Enabling Act, the Nazis established a one-party state. During World War II, millions, including two-thirds of Europe's Jewish population, were exterminated in the [[The Holocaust|Holocaust]]. After Germany's defeat, Nazism became widely regarded as evil. Only fringe groups, usually called [[Neo-Nazism|neo-Nazis]], describe themselves as its followers, and use of Nazi symbols is illegal in many European countries."
+ },
+ {
+  "key": "Ne_Win_d50776",
+  "headword": "Ne Win",
+  "sort_key": "ne win",
+  "entry": "Burmese general and politician, military dictator of Burma from 1962 to 1988. He served as head of government in 1958–60 and 1962–74 and as head of state from 1962 to 1981. In the 1962 [[Coup d'état|coup d'état]] he overthrew the democratic Union Parliament of U Nu and, as founder and chairman of the Burma Socialist Programme Party, established a one-party socialist state under the Burmese Way to Socialism. His rule was characterized by isolationism, economic stagnation, and a non-aligned foreign policy: during the Cold War he followed a strictly neutralist line and took part in the [[Non-Aligned Movement]]. Relations with [[China]], initially excellent, were broken between 1967 and 1971 over Chinese support for the Communist insurgency and anti-Chinese riots, and were restored in March 1971. He resigned in July 1988 in response to the 8888 Uprising, and the military State Law and Order Restoration Council replaced his party. He died under house arrest in 2002, with no state funeral."
+ },
+ {
+  "key": "Neanderthal_dd930d",
+  "headword": "Neanderthal",
+  "sort_key": "neanderthal",
+  "entry": "Extinct group of archaic humans (*Homo neanderthalensis*) that inhabited Europe and Western and Central Asia during the Middle to Late Pleistocene. The timeline of their extinction is uncertain, but it is generally considered complete in Asia and most of Europe by 40,000 years ago, perhaps because early modern humans arrived; they seem to have survived longer in parts of the [[Iberian Peninsula]]. The first recognized [[Fossil|fossil]] was found in 1856 in the Neander Valley, Germany. Neanderthals had a long, low skull, a heavy brow ridge, strong teeth and jaws, a wide chest, and short limbs; the average male is estimated at 165 cm (5 ft 5 in) and 75 kg (165 lb). Brain volume averaged 1,640 cc (100 cu in) in males and 1,460 cc (89 cu in) in females, higher than any living human population, although brain organization differed in areas related to cognition and language. A 2010 genome revealed interbreeding with modern humans, and people with non-African ancestry carry small amounts of Neanderthal ancestry. Neanderthals made Mousterian stone tools, maintained fire, and buried their dead."
+ },
+ {
+  "key": "Nebuchadnezzar_II_eda931",
+  "headword": "Nebuchadnezzar II",
+  "sort_key": "nebuchadnezzar 2",
+  "entry": "Second king of the Neo-Babylonian Empire, reigning 605–562 BC. Often called Nebuchadnezzar the Great, he was the longest-reigning king of his dynasty, ruling for 43 years. Under his father he led armies in the Medo-Babylonian conquest of the Assyrian Empire and, at the Battle of Carchemish in 605 BC, defeated an Egyptian army under Pharaoh Necho II. His early reign saw few achievements, including a failed invasion of Egypt, and rebellion brewed among his vassals. In the 580s BC he campaigned against them in the [[Levant]]. He besieged [[Jerusalem]] in 587 BC, destroying it and the Kingdom of Judah, and deported much of its population in the [[Babylonian captivity]], which earned him notoriety in Jewish history. He also captured the [[Phoenicia|Phoenician]] city of Tyre. As a builder he erected many of [[Babylon]]'s religious buildings, including the Esagila and Etemenanki, and renovated its processional street and the Ishtar Gate. Because most of his inscriptions concern building, historians for a time saw him mostly as a builder rather than a warrior."
+ },
+ {
+  "key": "Nebula_9de3de",
+  "headword": "Nebula",
+  "sort_key": "nebula",
+  "entry": "Luminous part of the [[Interstellar medium|interstellar medium]], made of ionized, neutral, or molecular [[Hydrogen|hydrogen]] and cosmic dust. The word is Latin for \"cloud, fog.\" Many nebulae are star-forming regions, such as the Pillars of Creation in the [[Eagle Nebula]], where gas and dust clump into denser regions that become [[Star|stars]] and the remaining material may form planets. Most are of vast size, some hundreds of light-years in diameter, and far less dense than any vacuum made on Earth. Many glow through fluorescence from embedded hot stars; others are visible only with long exposures and special filters. Types include emission, reflection, and dark nebulae, planetary nebulae, and supernova remnants such as the [[Crab Nebula]]. The [[Orion Nebula]] is the brightest nebula in the sky and can be seen with the naked eye. Originally the term covered any diffuse object, including the [[Andromeda Galaxy]], until Vesto Slipher, [[Edwin Hubble]], and others confirmed the nature of galaxies in the early 20th century."
+ },
+ {
+  "key": "Nebular_hypothesis_1ad5b0",
+  "headword": "Nebular hypothesis",
+  "sort_key": "nebular hypothesis",
+  "entry": "Model of how the [[Solar System]] formed from gas and dust orbiting the Sun that accreted into planets; the most widely accepted model in cosmogony. [[Immanuel Kant]] published the theory in 1755 and [[Pierre-Simon Laplace]] modified it in 1796. Some original elements echo in modern theories, but most have been superseded. The modern solar nebular disk model explains the nearly circular, coplanar orbits of the planets and their motion in the direction of the Sun's rotation. Stars form in giant [[Molecular cloud|molecular clouds]], and star formation always produces a protoplanetary disk. A Sun-like star takes about 1 million years to form, and its disk evolves into a planetary system over the next 10–100 million years. Dust grains may coagulate into kilometer-sized planetesimals and then Moon- to Mars-sized embryos, which merge into a few terrestrial planets. [[Giant planet|Giant planets]] form beyond the frost line and accrete hydrogen–helium gas once they reach 5–10 Earth masses; [[Uranus]] and [[Neptune]] are thought to be failed cores that formed too late."
+ },
+ {
+  "key": "Nefertiti_2fb4f1",
+  "headword": "Nefertiti",
+  "sort_key": "nefertiti",
+  "entry": "Queen of [[Ancient Egypt]], great royal wife of Pharaoh [[Akhenaten]] in the 18th Dynasty. With her husband she carried out a radical overhaul of state religious policy, promoting Atenism, an exclusivist and possibly monotheistic religion centered on the sun disc, and their reign was arguably the wealthiest period of ancient Egyptian history. After Akhenaten's death, some scholars believe she briefly ruled as the female [[Pharaoh|pharaoh]] Neferneferuaten before [[Tutankhamun]] came to the throne, but this identification remains debated. If she did rule, her reign was marked by the fall of Amarna, and the capital returned to Memphis after her death. Her painted bust, attributed to the sculptor Thutmose and excavated in the early 20th century from his buried studio complex, is in Berlin's Neues Museum. It is one of the most copied works of ancient Egyptian art."
+ },
+ {
+  "key": "Negative_number_48cf1a",
+  "headword": "Negative number",
+  "sort_key": "negative number",
+  "entry": "Real number that is less than zero, usually written with a minus sign. Negative numbers are the opposite of positive real numbers and represent losses, deficiencies, and [[Debt|debts]], as well as temperatures below zero on the [[Celsius]] and [[Fahrenheit]] scales. The laws of arithmetic ensure that the opposite of an opposite returns the original value: −(−3) = 3. Every real number other than zero is either positive or negative, while zero has no sign. Negative numbers appear in the Nine Chapters on the Mathematical Art, which in its present form dates from the [[Han dynasty]] (202 BC–AD 220), and Liu Hui (c. 3rd century) established rules for adding and subtracting them. By the 7th century, Indian mathematicians such as [[Brahmagupta]] described their use, and Islamic mathematicians developed the rules for subtracting and multiplying them. [[Diophantus]] considered negative solutions \"false,\" and Western mathematicians such as Leibniz held that negative numbers were invalid but still used them."
+ },
+ {
+  "key": "Negligence_9980e6",
+  "headword": "Negligence",
+  "sort_key": "negligence",
+  "entry": "Failure to exercise the care expected in similar circumstances. In [[Tort|tort]] law, negligence is harm caused by violating a duty of care through a negligent act or failure to act. A plaintiff must generally establish that the defendant owed a duty, breached it and caused harm, and that the plaintiff suffered [[Damages|damages]], though some jurisdictions recognize three elements and others five. Losses may include physical injury, property damage, psychiatric illness and economic loss. The modern law dates from *Donoghue v Stevenson* (1932), in which a woman who found a decomposed snail in a bottle of ginger beer sued the manufacturer, because privity barred a [[Contract|contractual]] claim. Lord Atkin defined a \"neighbor\" as a person so closely affected by one's acts that one should reasonably have them in contemplation. In England, *Caparo Industries Plc v Dickman* (1990) set a three-part test of foreseeability, proximity and what is fair, just and reasonable."
+ },
+ {
+  "key": "Neighbourhood_3fe04b",
+  "headword": "Neighborhood",
+  "sort_key": "neighborhood",
+  "entry": "Geographically localized [[Community|community]] within a larger town, city, suburb, or rural area, sometimes a single street and the buildings lining it. Neighborhoods are often social communities with considerable face-to-face interaction. Researchers have not agreed on an exact definition, but one describes a neighborhood as a specific geographic area and a set of social networks in which residents seek to realize common values and maintain effective social control. Most of the earliest excavated cities show evidence of social neighborhoods. In some preindustrial traditions, neighborhoods informally handled protection, social regulation of births and marriages, and upkeep, as in historical Islamic cities, while in Tang-era Chang'an neighborhoods were districts closely controlled by state officials. Ethnic, religious, and economic groups often clustered in particular neighborhoods, and migrants tended to move in with relatives. Neighborhood sociology is a subfield of urban sociology, and some scholars view the neighborhood as a small-scale [[Democracy|democracy]] regulated by reciprocity among neighbors."
+ },
+ {
+  "key": "Neil_Armstrong_8a47a1",
+  "headword": "Armstrong, Neil",
+  "sort_key": "armstrong neil",
+  "entry": "American astronaut and aeronautical engineer, first person to walk on the Moon. He saw action as a naval aviator in the [[Korean War]], flying from an [[Aircraft carrier|aircraft carrier]], and later was a test pilot at the National Advisory Committee for Aeronautics, where he flew the North American X-15 seven times. Selected as an astronaut in 1962, he was command pilot of Gemini 8 in March 1966, becoming NASA's first civilian astronaut to fly in space. He performed the first docking of two spacecraft, and the mission was aborted after he used re-entry control fuel to stabilize a dangerous roll caused by a stuck thruster. As commander of [[Apollo 11]], he and [[Buzz Aldrin]] landed on the Moon on July 20, 1969. Stepping onto the surface, Armstrong said, \"That's one small step for [a] man, one giant leap for mankind,\" a broadcast seen live by an estimated 530 million viewers. After leaving NASA in 1971 he taught at the University of Cincinnati until 1979 and served on the Rogers Commission investigating the [[Space Shuttle Challenger disaster]]."
+ }
+]
