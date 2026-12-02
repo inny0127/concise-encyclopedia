@@ -18,7 +18,8 @@ For EACH entry, check the CURRENT ENTRY sentence by sentence against the sources
 2. Coverage: ask "what would a reader most expect to learn about this topic?" Add the most important facts the
    sources give that are missing (key people, works, events, defining features, current status). Make room by
    cutting minor details, trivia, and repetition. Stay inside the word target for the level (the TITLE line gives
-   it); never exceed the hard max.
+   it): the book's length is fixed, so go at most 10% above the target's upper end (Level 4: 165 words, Level 5: 100,
+   Level 3: 300, Level 1-2: 540) and never exceed the hard max. Prefer cutting a minor detail to running long.
 3. Prose: clear, precise, concise, logical order (usually: what it is; key features; history; significance).
    No filler ("plays an important role", "is widely regarded", "notable"), no repeated facts, no headword repeated
    needlessly, consistent pronouns. Contested topics: neutral, with attributed positions.
