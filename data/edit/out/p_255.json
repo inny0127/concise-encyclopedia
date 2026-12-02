@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Masturbation_427e96",
+  "headword": "Masturbation",
+  "sort_key": "masturbation",
+  "entry": "Form of autoeroticism in which a person sexually stimulates their own genitals for [[Sexual arousal|sexual arousal]] or other pleasure, usually to the point of [[Orgasm|orgasm]]. Stimulation may involve the hands, everyday objects, [[Sex toy|sex toys]], or, more rarely, the mouth. It may also be performed with a partner, known as mutual masturbation. It is frequent in both sexes, and clinicians consider it a healthy, normal part of sexual enjoyment. Religions vary in their views. In the 18th and 19th centuries, some European theologians and physicians described it in negative terms, but such taboos generally declined during the 20th century. The word was introduced in the 18th century, based on the Latin verb *masturbari*, which is of uncertain origin. Its legal status has varied through history, and masturbation in public is illegal in most countries. It has been observed in non-human animals in the wild and in captivity."
+ },
+ {
+  "key": "Materialism_3c6158",
+  "headword": "Materialism",
+  "sort_key": "materialism",
+  "entry": "Philosophical doctrine that matter is the fundamental substance of nature. Materialism is a form of [[Monism|monism]] holding that all things, including mind and [[Consciousness|consciousness]], arise from material interactions and depend on physical processes. It contrasts with [[Idealism|idealism]], which treats consciousness as fundamental, and is related to [[Naturalism (philosophy)|naturalism]] and to physicalism, which extends the view to forms of physicality beyond ordinary matter, such as spacetime and forces; some use the two terms interchangeably. Materialism developed, possibly independently, in several regions of Eurasia. In ancient India it arose around 600 BC with figures such as Kanada and the Cārvāka school, and in Greece [[Democritus]] and [[Epicurus]] explained all change through the motion of atoms. [[Thomas Hobbes]] advanced materialism in the modern era. A central controversy is the hard problem of consciousness: critics argue that material accounts fail to capture subjective experience, while proponents hold that it emerges from complex neural configurations."
+ },
+ {
+  "key": "Materials_science_8fbb97",
+  "headword": "Materials science",
+  "sort_key": "materials science",
+  "entry": "Interdisciplinary field concerned with the relationships between the structure of materials and their properties, and with using that knowledge to design materials for specific applications. A material's internal structure strongly influences its mechanical, electrical, thermal, and optical behavior. Practitioners use the processing–structure–properties–performance paradigm, in which processing determines structure, structure determines properties, and properties control performance in service. The field is one of the oldest forms of engineering and applied science, and it evolved directly from [[Metallurgy|metallurgy]]. Its intellectual origins lie in the [[Age of Enlightenment|Enlightenment]], when researchers began to apply chemistry, physics, and engineering to ancient observations. In the late 19th century, [[Josiah Willard Gibbs]] demonstrated that the thermodynamic properties of atomic structure in various phases are related to the physical properties of a material. The [[Space Race]] advanced the understanding of metallic alloys and of silica and carbon materials. It has been recognized as a distinct field since the 1940s and has contributed to biomaterials and [[Nanotechnology|nanotechnology]]."
+ },
+ {
+  "key": "Mathematical_constant_1ab468",
+  "headword": "Mathematical constant",
+  "sort_key": "mathematical constant",
+  "entry": "Number whose value is fixed by an unambiguous definition and often referred to by a special symbol or a mathematician's name. Constants arise in many areas of mathematics; e and [[Pi|π]] occur in geometry, number theory, statistics, and [[Calculus|calculus]]. Some constants arise from a fundamental principle or intrinsic property, as π does, while others are notable more for historical reasons. π, the ratio of a circle's circumference to its diameter, is irrational and transcendental and appears in many physics formulas. The square root of 2, known as Pythagoras' constant, is the length of a diagonal across a square with sides of one unit and is an [[Irrational number|irrational number]], possibly the first known as such. Euler's number e is intrinsically related to the [[Exponential function|exponential function]], and [[Jacob Bernoulli]] discovered that it arises in compound interest. The more popular constants have been computed to many decimal places. All named constants are definable numbers and usually also computable, Chaitin's constant being a significant exception."
+ },
+ {
+  "key": "Mathematical_induction_975fda",
+  "headword": "Mathematical induction",
+  "sort_key": "mathematical induction",
+  "entry": "Method of proof showing that a statement holds for every natural number. The proof has two parts. The base case establishes the statement for the first case, usually n = 0 or n = 1, and the induction step shows that if it holds for n = k, it also holds for n = k + 1. It is an inference rule in formal proofs and the foundation of most correctness proofs for computer programs. It extends to well-founded structures such as trees, a generalization known as structural induction, which is used in [[Mathematical logic|mathematical logic]] and computer science and is closely related to [[Recursion|recursion]]. Despite its name, it differs from [[Inductive reasoning|inductive reasoning]] in philosophy, because it gives a rigorous proof by a finite chain of deductive reasoning rather than a probable conclusion. Al-Karaji used an implicit form of the argument around 1000, and [[Pierre de Fermat]] employed it in number theory in the 17th century."
+ },
+ {
+  "key": "Mathematical_logic_70faae",
+  "headword": "Mathematical logic",
+  "sort_key": "mathematical logic",
+  "entry": "Subfield of mathematics that studies logic by means of formal systems, called formal logics, that define rules of reasoning and the axioms they satisfy. Its major subareas are model theory, proof theory, set theory, and [[Computability theory|recursion theory]]. Research addresses the mathematical properties of formal systems, such as their expressive or deductive power, and the use of logic to characterize correct mathematical reasoning and to establish foundations of mathematics. The field emerged in the mid-19th century from the confluence of formal philosophical logic and mathematics. In the early 20th century [[David Hilbert]] proposed a program to prove the consistency of mathematics. Results of [[Kurt Gödel]], Gerhard Gentzen, and others provided partial resolution and clarified the issues involved. Work in [[Zermelo–Fraenkel set theory|set theory]] showed that all mathematics can be formalized in terms of sets. This led eventually to proof assistants such as Lean, which may provide a complete verification of difficult proofs."
+ },
+ {
+  "key": "Mathematical_optimization_3f9b51",
+  "headword": "Mathematical optimization",
+  "sort_key": "mathematical optimization",
+  "entry": "Selection of a best element, by some criteria, from a set of available alternatives; also called mathematical programming. It is generally divided into discrete optimization, in which an integer, permutation, or graph must be found from a countable set, and continuous optimization, in which optimal arguments are sought from a continuous set. An optimization problem consists of maximizing or minimizing a real function by systematically choosing input values from an allowed set. The function is called an objective, cost, loss, or utility function, and a feasible solution that minimizes or maximizes it is an optimal solution. Because maximizing a function is equivalent to minimizing its negative, it suffices to solve minimization problems. Key techniques include [[Linear programming|linear programming]], [[Nonlinear programming|nonlinear programming]], and [[Gradient descent|gradient descent]]; Dantzig's simplex method for linear programming dates from 1947. Optimization problems arise in computer science, engineering, [[Operations research|operations research]], and [[Economics|economics]], and a cost function is used to evaluate models in [[Machine learning|machine learning]]."
+ },
+ {
+  "key": "Matrix_mathematics_72c0f0",
+  "headword": "Matrix",
+  "sort_key": "matrix",
+  "entry": "Rectangular array of numbers or other mathematical objects, called entries, arranged in rows and columns. A matrix with m rows and n columns is an m × n matrix, and one with equally many rows and columns is called square. Matrices are used in [[Linear algebra|linear algebra]] as linear maps, in geometry for transformations such as rotations, and in numerical analysis, where many computational problems are reduced to matrix computations. A square matrix is invertible if and only if its [[Determinant|determinant]] is nonzero, and its eigenvalues are the roots of its characteristic polynomial. Matrix theory began as a sub-branch of linear algebra but grew to include [[Graph theory|graph theory]], algebra, combinatorics, and statistics. The term was coined by James Joseph Sylvester in 1850, and [[Arthur Cayley]] formalized [[Matrix multiplication|matrix multiplication]] in the 1850s."
+ },
+ {
+  "key": "Matsuo_Bash_641d4d",
+  "headword": "Bashō, Matsuo",
+  "sort_key": "basho matsuo",
+  "entry": "Japanese poet of the [[Edo period]], recognized as the greatest master of [[Haiku|haiku]]. Born Matsuo Kinsaku in Iga Province, he served as a page to Tōdō Yoshitada, with whom he shared a love of *haikai no renga*, a form of collaborative linked verse. After Yoshitada's death in 1666 he left that service and later settled in Edo, where he became well known and made his living as a teacher. Haiku was then called hokku, the opening verse of a renga sequence; he refined it into a standalone form that emphasizes seasonal imagery and the feeling of a scene in a few simple elements. He renounced literary society to wander across Japan for inspiration and recorded his journeys in travel essays, including *Records of a Weather-Exposed Skeleton* and *Oku no Hosomichi* (*The Narrow Road to the Deep North*), his best known. He himself believed his best work lay in leading and taking part in linked verse. He died in Osaka during his final journey."
+ },
+ {
+  "key": "Matthias_Corvinus_133594",
+  "headword": "Matthias Corvinus",
+  "sort_key": "matthias corvinus",
+  "entry": "King of [[Kingdom of Hungary|Hungary]] and Croatia (r. 1458–1490). Son of the regent [[John Hunyadi]], he was proclaimed king at age 14, and took effective control within two weeks. He fought Czech mercenaries and Emperor Frederick III, occupying Lower Austria between 1482 and 1487 and adopting the title Duke of Austria in 1487. He conquered Moravia, Silesia, and Lusatia and was proclaimed King of [[Bohemia]] in 1469. After seizing fortresses from the [[Ottoman Empire|Ottomans]] in Bosnia in 1464, he gave up his anti-Ottoman policy for lack of aid from Christian powers. He established the Black Army of Hungary, one of the earliest professional standing armies of medieval Europe. His royal library, the Bibliotheca Corviniana, was one of the largest book collections in Europe. With his patronage, Hungary became the first country to embrace the [[Renaissance]] from Italy. He remains a folk hero in Hungarian and Slovak tales."
+ },
+ {
+  "key": "Maudgalyayana_290c42",
+  "headword": "Maudgalyāyana",
+  "sort_key": "maudgalyayana",
+  "entry": "Disciple of [[The Buddha|the Buddha]], considered one of his two foremost male disciples, together with [[Śāriputra]]. Born Kolita, he and Śāriputra became friends in childhood and spiritual wanderers in their youth, encountered the Buddhist teaching, and ordained as monks under the Buddha; Maudgalyāyana attained enlightenment shortly after. He is depicted in Buddhist art accompanying the Buddha, and he was known for the psychic powers he used in teaching. In many early Buddhist canons he helped reunite the monastic community after Devadatta caused a [[Schism|schism]]. He died at age 84, killed through the efforts of a rival sect; scriptures describe this as the karmic result of having killed his parents in a previous life. Post-canonical texts describe him transferring merit to his mother, which led to the ghost festival observed in many Buddhist countries. He was traditionally associated with meditation and the Dharmaguptaka school. Relics attributed to him, found in the 19th century, are widely venerated."
+ },
+ {
+  "key": "Mauna_Loa_a407b5",
+  "headword": "Mauna Loa",
+  "sort_key": "mauna loa",
+  "entry": "[[Shield volcano|Shield volcano]] with gentle slopes, one of five volcanoes that form the island of Hawaiʻi. It is Earth's largest active volcano by mass and volume, with an estimated volume of 18,000 cubic miles (75,000 km³), although its peak is about 125 ft (38 m) lower than that of its neighbor [[Mauna Kea]]. The submarine mountain Tamu Massif is larger. Its silica-poor lava is very fluid, and its eruptions tend to be non-explosive. Its magma comes from the Hawaii hotspot, and it has likely been erupting for at least 700,000 years. Its most recent eruption, from November 27 to December 13, 2022, was the first since 1984. Eruptions in 1926 and 1950 destroyed villages, and part of Hilo is built on late-19th-century lava flows. Mauna Loa is part of the Decade Volcanoes program, which encourages study of the world's most dangerous volcanoes, and has been monitored by the Hawaiian Volcano Observatory since 1912. The Mauna Loa Observatory, near the summit, observes the atmosphere."
+ },
+ {
+  "key": "Maunakea_Observatories_819e8e",
+  "headword": "Maunakea Observatories",
+  "sort_key": "maunakea observatories",
+  "entry": "Group of astronomical observatories at the summit of [[Mauna Kea]] on Hawaiʻi. The facilities are independent research sites in a 525-acre (212 ha) special land use zone, the Astronomy Precinct, within the Mauna Kea Science Reserve. The precinct was established in 1967. The summit's dark skies, low [[Humidity|humidity]], low atmospheric turbulence, clean air, and elevation of 4,207 m (13,802 ft) make it nearly ideal for astronomy. Gerard Kuiper, seeking an arid site for infrared studies, built a small telescope on Puʻu Poliʻahu, but the larger [[NASA]] project went to a University of Hawaii team led by John Jefferies. Construction of a 2.24-meter telescope began in 1967, and first light came in 1970. In 1973 [[Canada]] and [[France]] agreed to build the 3.6 m CFHT. The telescopes remain highly controversial, given the mountain's central place in Native Hawaiian religion and culture and environmental concerns."
+ },
+ {
+  "key": "Maurice_Ravel_fb78a2",
+  "headword": "Ravel, Maurice",
+  "sort_key": "ravel maurice",
+  "entry": "French composer, pianist, and conductor. Often associated with Impressionism along with [[Claude Debussy]], though both rejected the term, he was internationally regarded in the 1920s and 1930s as France's greatest living composer. At the Paris Conservatoire he was not well regarded by its conservative establishment, whose biased treatment of him caused a scandal. His style of great clarity incorporated modernism, baroque, neoclassicism, and, in later works, [[Jazz|jazz]]. Renowned for his orchestration, he made an orchestral version of Mussorgsky's *Pictures at an Exhibition* (1922), the best known of his arrangements. His best-known work, *Boléro* (1928), uses repetition in place of development. A slow and painstaking worker, he composed fewer pieces than many contemporaries and wrote no symphonies or church music. His works include *Gaspard de la nuit* (1908), *Daphnis et Chloé* (1912), two piano concertos, two operas, and eight song cycles. He was among the first composers to recognize the potential of recording to reach a wider public."
+ },
+ {
+  "key": "Mauritania_d7fe73",
+  "headword": "Mauritania",
+  "sort_key": "mauritania",
+  "entry": "Country in the Maghreb region of West Africa. It is bordered by the Atlantic Ocean, Western Sahara, Algeria, Mali, and Senegal, and 90% of its territory lies in the [[Sahara]]. Most of its 5.4 million people live in the south, and roughly a third live in the capital, [[Nouakchott]]. Berbers occupied the area by the 3rd century CE, and Arab tribes arriving in the late 7th century brought [[Islam]] and Arabic. [[France]] colonized the territory in the early 20th century as part of French West Africa; it became independent in 1960. Coups have recurred, including one in 2008, and the 2019 election brought what was considered the first peaceful transition of power since independence. Society is multiethnic: Haratin make up 40% of the population, Bidhan 30%, and sub-Saharan groups 30%. Arabic is the official language and Islam the state religion. The economy relies mainly on agriculture and fishing. The 2023 Global Slavery Index estimates about 149,000 slaves in the country."
+ },
+ {
+  "key": "Mauritius_07f3ca",
+  "headword": "Mauritius",
+  "sort_key": "mauritius",
+  "entry": "Island country in the Indian Ocean, east of [[Madagascar]]; the capital is Port Louis. It includes the main island, Rodrigues, Agaléga, and St. Brandon. A Dutch fleet took possession in 1598, naming the island after Maurice, Prince of Orange, and French colonization began in 1715. The [[United Kingdom]] seized it in 1810 and held it until independence in 1968; it became a republic in 1992 but kept the British Privy Council as its highest court of appeal. Long a sugar-dominated plantation colony, it is now classified by the World Bank as a high-income economy. Indo-Mauritians make up the bulk of the population, and [[Hinduism]] is the most practiced religion, the only such country in Africa. The main island was the only known home of the [[Dodo]], which became extinct soon after human settlement. In 1965 the United Kingdom split the Chagos Archipelago away from Mauritius; the [[International Court of Justice]] has ordered its return, and a 2025 agreement recognized Mauritian sovereignty over the islands."
+ },
+ {
+  "key": "Maurya_Empire_a821db",
+  "headword": "Maurya Empire",
+  "sort_key": "maurya empire",
+  "entry": "Iron Age empire of South Asia (c. 321–185 BC), based in Magadha. Founded by [[Chandragupta Maurya]] around 320 BC, it defeated the Nanda Empire and extended west to Afghanistan below the Hindu Kush and south to the northern Deccan. Its capital, Pataliputra (today Patna), lay in Magadha, and outside its core regions its extent depended on the loyalty of military commanders. Under [[Ashoka]] (c. 268–232 BC) the empire briefly controlled most of the subcontinent except the deep south. After the Kalinga War, Ashoka embraced [[Buddhism]] and promoted its tenets in edicts across South Asia; he sponsored missionaries to Sri Lanka, northwest India, and Central Asia. Roads, including the Uttarapath linking eastern Afghanistan to the capital, and coinage supported trade. The population of South Asia during the period is estimated at 15 to 30 million. In 1947 [[Jawaharlal Nehru]] proposed the Lion Capital of Ashoka at Sarnath as the State Emblem of India, and the proposal was accepted that December."
+ },
+ {
+  "key": "Max_Born_4facca",
+  "headword": "Born, Max",
+  "sort_key": "born max",
+  "entry": "German–British theoretical physicist, instrumental in developing [[Quantum mechanics|quantum mechanics]]. In 1925 he and [[Werner Heisenberg]] formulated its matrix mechanics representation, and the following year he formulated the now-standard probability interpretation of the wave function, for which he shared the 1954 Nobel Prize in Physics with Walther Bothe. He also contributed to [[Solid-state physics]] and [[Optics|optics]], and a discussion with Fritz Haber on how ionic compounds form led to the Born–Haber cycle. At the [[University of Göttingen]], which became one of the world's foremost centers for physics under him, he supervised students including Max Delbrück, Robert Oppenheimer, and Victor Weisskopf. After the [[Nazi Party]] came to power in 1933, he was suspended from his professorship because he was born into a Jewish family. He emigrated to the United Kingdom, became Tait Professor at the University of Edinburgh in 1936 and a British subject in 1939, and remained there until 1952. His textbook *Atomic Physics* became a standard text."
+ },
+ {
+  "key": "Max_Ernst_1e6684",
+  "headword": "Ernst, Max",
+  "sort_key": "ernst max",
+  "entry": "German-born painter, sculptor, printmaker, and poet. A pioneer of [[Dada]] and [[Surrealism]], Ernst had no formal artistic training, but his experimental attitude led him to invent frottage, which uses pencil rubbings of textured objects to create images, and grattage, in which paint is scraped across canvas to reveal the imprints of objects beneath. He also made novels and pamphlets using [[Collage|collage]]. His work often juxtaposed grotesque elements with cubist and expressionist motifs, and he often included his alter ego, Loplop, a bird. Born in Brühl, he began painting in 1909 while studying at the University of Bonn. He served as a soldier for four years in [[World War I]], an experience that left him shocked and critical of the modern world. During World War II he was designated an \"undesirable foreigner\" while living in France, where he had eventually settled. He achieved financial success in the 1950s."
+ },
+ {
+  "key": "Max_Planck_53e1a1",
+  "headword": "Planck, Max",
+  "sort_key": "planck max",
+  "entry": "German theoretical physicist, originator of quantum theory and one of the founders of modern physics. In December 1900 he derived a formula for the spectral energy density of [[Black-body radiation|black-body radiation]], positing that radiation is emitted and absorbed in discrete packets of energy proportional to frequency. The [[Planck constant]], h, is of foundational importance for quantum physics, and he used it to derive [[Planck units]], expressed in terms of physical constants. The Planck relation, E = hν, states that the energy of a [[Photon|photon]] is proportional to its frequency. He studied in Berlin with Hermann von Helmholtz and Gustav Kirchhoff, and he received the 1918 Nobel Prize in Physics for his discovery of energy quanta. Twice president of the Kaiser Wilhelm Society, he saw it renamed the Max Planck Society in 1948; it now includes 83 institutions."
+ }
+]
