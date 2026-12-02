@@ -1,0 +1,95 @@
+[
+{"key": "Suzhou_5dd1ec", "accuracy": 4, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "it had 5 million registered residents in 2023", "note": "Registered residents are not the population; Grokipedia gives a permanent population of 12.99 million (2024), which belongs in the opening as a pop. note."},
+ {"type": "prose", "quote": "Suzhou has attained GDP growth rates of about 14% in 35 years", "note": "Copies the source's garbled phrasing; the reader cannot tell this means an average annual rate over 35 years."},
+ {"type": "misleading", "quote": "it was founded in 514 BC and grew into a city along the Grand Canal", "note": "Implies the canal drove its growth from founding; the source says it was founded as the capital of Wu and grew by the Eastern Han mainly through migration from the north."},
+ {"type": "omission", "quote": "", "note": "No location detail (lower Yangtze, about 100 km west of Shanghai) and no mention that it began as the capital of the state of Wu."},
+ {"type": "prose", "quote": "Its gardens, [[Silk|silk]] production and Kunqu [[Opera|opera]] are long admired", "note": "Awkward tense (\"are long admired\") and missing serial comma."}
+]},
+{"key": "The_Police_715e35", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Omits sales of over 75 million records and the early hits (\"Roxanne\", \"Message in a Bottle\"), the band's main claims to note."},
+ {"type": "prose", "quote": "The Police disbanded in 1984 at the height of their fame", "note": "Switches from \"it/its\" to \"their\" for the band; also missing serial comma in \"Italy and the U.S.\""}
+]},
+{"key": "Polychaete_28e50e", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "No size information (generally under 10 cm, ranging from 1 mm to 3 m), which the sources give."},
+ {"type": "prose", "quote": "lugworms, bloodworms and sandworms", "note": "Missing serial comma required by the style guide."}
+]},
+{"key": "Motion_822658", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Basic kinds of motion (translational, rotational, oscillatory) are not mentioned, while a full restatement of Newton's three laws takes much of the space."}
+]},
+{"key": "Adi_Shankara_8f66f8", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "neutrality", "quote": "the foremost teacher of Advaita Vedanta", "note": "Sources call him a teacher (acharya) of Advaita Vedanta and say his historical influence is questioned; \"foremost\" is an unattributed evaluation."},
+ {"type": "prose", "quote": "He wrote influential commentaries on the Brahma sutras, ten principal [[Upanishads]], and the [[Bhagavad Gita]], and the *Upadeśasāhasrī*", "note": "Double \"and\" makes the Upadeśasāhasrī (an independent treatise) read as one more text commented on."},
+ {"type": "omission", "quote": "", "note": "Core doctrine is thin: Brahman as the sole non-dual reality and the world as maya are not stated."}
+]},
+{"key": "Antonio_Vivaldi_2d7984", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "more than fifty operas, which were staged in [[Venice]], Mantua, and [[Vienna]]", "note": "Source says he had some success with expensive stagings in those cities, not that all his operas were staged there; also \"fifty\" should be the numeral 50."},
+ {"type": "omission", "quote": "", "note": "Omits his move to Vienna seeking Charles VI's patronage and his death there in poverty, and that Venice was his native city."}
+]},
+{"key": "European_colonization_of_the_Americas_d473dc", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "No mention of plantation and encomienda systems or of enslaved African labor, a defining feature given by Grokipedia."},
+ {"type": "omission", "quote": "", "note": "Omits the lasting legacy the Wikipedia lead stresses: religions, political boundaries, and lingua francas of the Western Hemisphere descend from this period."},
+ {"type": "omission", "quote": "", "note": "Swedish and Danish colonies (New Sweden, Caribbean, Greenland) are left out though the sources list them among the colonial powers."}
+]},
+{"key": "Iron_cefa8a", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Molten iron freezes at 1538 °C", "note": "Repeats the melting point already given two sentences earlier."},
+ {"type": "prose", "quote": "mostly in [[Hemoglobin|hemoglobin]] and myoglobin, which carry and store oxygen, and in enzymes of cellular respiration", "note": "\"Mostly\" now seems to cover the enzymes too; the source treats the enzymes as a separate role."},
+ {"type": "prose", "quote": "melts at 1538 °C and boils at 2861 °C", "note": "Thousands separator used for 1,500 °C but not here; inconsistent within the entry."}
+]},
+{"key": "Dinosaur_756fe9", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "a diverse group of reptiles that dominated land ecosystems through most of the [[Mesozoic]] era", "note": "Wikipedia says they existed through most of the Mesozoic and became dominant only after 201.3 million years ago, as the next sentence itself states."},
+ {"type": "omission", "quote": "", "note": "No cause given for the non-avian extinction (asteroid impact with volcanism, per Grokipedia), and the fact that birds are feathered dinosaurs is not stated."},
+ {"type": "prose", "quote": "Mounted skeletons are major museum attractions.", "note": "Weak, tacked-on closing; space on the 2017 systematics proposal could go to cultural significance or extinction instead."}
+]},
+{"key": "Logistic_regression_72fc23", "accuracy": 4, "coverage": 4, "prose": 5, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "Joseph Berkson developed and popularized the model", "note": "Wikipedia says \"primarily\" by Berkson and Grokipedia credits David R. Cox (1958); the credit should be hedged."},
+ {"type": "omission", "quote": "", "note": "No mention of its main uses (medicine, economics, machine learning) or the multinomial extension."}
+]},
+{"key": "Alchemy_8722f0", "accuracy": 4, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "The philosopher's stone, alchemy's central concept in both sources, is absent."},
+ {"type": "omission", "quote": "", "note": "Omits the Arabic etymology (al-kīmiyā), four-element theory and secrecy, key figures (Jabir ibn Hayyan, Paracelsus), and decline with empirical science in the 17th–18th centuries."},
+ {"type": "misleading", "quote": "laboratory techniques and terms that are still in use", "note": "Source says only some of them are still in use."}
+]},
+{"key": "Carolyn_Jones_204c13", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "She shared a Golden Globe Award for New Star of the Year–Actress for *Marjorie Morningstar*.", "note": "Choppy run of short sentences; this film lacks the year (1958) given for the other films."}
+]},
+{"key": "Mascot_c2efd0", "accuracy": 3, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "error", "quote": "Sports teams often choose mascots related to their nicknames, such as the University of Alabama's elephant, Big Al, whose teams are the Crimson Tide.", "note": "Source cites Alabama as the example of a mascot unrelated to an abstract nickname, the opposite of how it is used here."},
+ {"type": "prose", "quote": "whose teams are the Crimson Tide", "note": "\"Whose\" grammatically refers to Big Al, not the university."},
+ {"type": "prose", "quote": "Human, animal or object", "note": "Serial comma missing here and in \"teams, companies and organizations\" and other lists."},
+ {"type": "omission", "quote": "", "note": "Etymology lacks the source's key dates: popularized by Audran's opera La mascotte (1880), entered English in 1881."}
+]},
+{"key": "Lee_Marvin_8c41d8", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Omits the TV series M Squad (1957–60), the anti-hero role that made his name."},
+ {"type": "prose", "quote": "*The Man Who Shot Liberty Valance* (1962) and *The Dirty Dozen* (1967)", "note": "Missing serial comma."}
+]},
+{"key": "Christianity_9f720d", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "neutrality", "quote": "his coming as the messiah (Christ) was prophesied in the Old Testament and chronicled in the New Testament", "note": "Split off by a semicolon, the prophecy claim is stated in the book's own voice rather than as Christian belief."},
+ {"type": "omission", "quote": "", "note": "Shared core beliefs are missing: the Trinity, salvation through Jesus' death and resurrection (the gospel), and the four canonical gospels."},
+ {"type": "omission", "quote": "", "note": "Early spread by the apostles (notably Paul) despite persecution is not mentioned."}
+]},
+{"key": "Great_white_shark_c66950", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "No distribution: tropical and temperate oceans worldwide, coastal and open water, highly migratory, concentrated off North America, southern Africa, and Oceania."},
+ {"type": "omission", "quote": "", "note": "Reproduction (pups hatch inside the female and are born live) is omitted."}
+]},
+{"key": "Irish_language_dc5957", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "No speaker figures: 1,873,997 claimed ability in 2022, but only 71,968 used it daily outside education; Gaeltacht not mentioned."},
+ {"type": "omission", "quote": "", "note": "Omits official EU status and that Middle Irish gave rise to Scottish Gaelic and Manx."},
+ {"type": "prose", "quote": "Ogham, dating from at least the 4th century AD, was replaced by the [[Latin script]]", "note": "Does not say that Ogham is a writing system, so the sentence is unclear to a lay reader."}
+]},
+{"key": "Roger_II_of_Sicily_0288f2", "accuracy": 5, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "The popes had long been suspicious of Norman power in southern Italy.", "note": "Out of place between his parentage and his inheritance; breaks the chronology."},
+ {"type": "omission", "quote": "", "note": "Omits that he was the first king of Sicily, crowned at Palermo on December 25, 1130, despite papal opposition, and that he built a centralized, multiethnic state (Arabs, Greeks, Lombards, Jews)."},
+ {"type": "other", "quote": "[[Calabria|Apulia and Calabria]]", "note": "Link display text covers Apulia too but targets only Calabria."},
+ {"type": "prose", "quote": "(1130–1154)", "note": "Style guide range form is 1130–54."}
+]},
+{"key": "Malaysia_3f0e49", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "Economy is entirely absent (shift from agriculture to manufacturing and services; electronics, petroleum, palm oil)."},
+ {"type": "omission", "quote": "", "note": "No land borders (Thailand, Indonesia, Brunei)."},
+ {"type": "prose", "quote": "(pop., over 34 million)", "note": "Population note lacks a year; Grokipedia gives 34.2 million for 2024."},
+ {"type": "prose", "quote": "The Federation of Malaya, restructured in 1948", "note": "Unclear what it was restructured from (the Malayan Union of 1946)."}
+]},
+{"key": "RNA_78c445", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Polymeric molecule, ribonucleic acid, essential for most biological functions", "note": "Awkward appositive opening; the expansion of the abbreviation should lead."}
+]}
+]
