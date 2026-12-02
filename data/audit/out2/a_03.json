@@ -1,0 +1,331 @@
+[
+ {
+  "key": "Suzhou_5dd1ec",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "it had 5 million registered residents in 2023",
+    "note": "Registered (hukou) residents understate the city; Grokipedia gives a permanent population of 12.99 million (2024), and the figure belongs in the opening per house style."
+   },
+   {
+    "type": "prose",
+    "quote": "Suzhou has attained GDP growth rates of about 14% in 35 years",
+    "note": "Garbled phrasing copied from the source; should read e.g. average annual GDP growth of about 14% over 35 years."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Location (lower Yangtze, about 100 km west of Shanghai, Yangtze Delta) is not given."
+   }
+  ]
+ },
+ {
+  "key": "The_Police_715e35",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of total sales (over 75 million records) or early hits such as \"Roxanne\" and \"Message in a Bottle.\""
+   }
+  ]
+ },
+ {
+  "key": "Polychaete_28e50e",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Body plans vary widely, reflecting burrowing, swimming, and tube-dwelling lifestyles.",
+    "note": "Weak closing sentence; feeding, ecological role, or reproduction (epitoky, trochophore larvae) would serve better."
+   }
+  ]
+ },
+ {
+  "key": "Motion_822658",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "Modern kinematics refers velocities to the speed of light and transforms them by Lorentz transformations",
+    "note": "Source says acceleration changes rapidity according to Lorentz transformations; the paraphrase is loose."
+   },
+   {
+    "type": "other",
+    "quote": "The first law states that a body at rest stays at rest",
+    "note": "Long restatement of Newton's three laws, which have their own entry, takes space from motion types (rest, relative motion, rotation, oscillation)."
+   }
+  ]
+ },
+ {
+  "key": "Adi_Shankara_8f66f8",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "Hagiographies of the 14th–17th centuries portray him as founding four monasteries (*mathas*), organizing the Dashanami monastic order, and reconciling the worship of five deities",
+    "note": "Source attributes only the founding of the four mathas to the hagiographies; the Dashanami and Pañcāyatana roles are attributed to later tradition generally."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The core Advaita doctrine (non-dualism; the world as maya) is only implied; also omits the alternative name Adi Shankaracharya and that the title Shankaracharya derives from his name."
+   }
+  ]
+ },
+ {
+  "key": "Antonio_Vivaldi_2d7984",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the scale of output (over 500 concertos per Grokipedia) and his nickname \"the Red Priest.\""
+   }
+  ]
+ },
+ {
+  "key": "European_colonization_of_the_Americas_d473dc",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of plantation economies and coerced African labor (encomienda, slavery), a central feature given in the sources."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The end of the period (19th-century independence movements) is not stated."
+   },
+   {
+    "type": "prose",
+    "quote": "c. 1000 AD",
+    "note": "House style places AD before the year (c. AD 1000)."
+   }
+  ]
+ },
+ {
+  "key": "Iron_cefa8a",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "melts at 1538 °C and boils at 2861 °C",
+    "note": "Inconsistent number formatting with \"1,500 °C\" in the next sentence (1,538 and 2,861)."
+   }
+  ]
+ },
+ {
+  "key": "Dinosaur_756fe9",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The likely cause of the non-avian extinction (asteroid impact plus volcanism, per Grokipedia) is missing, while space goes to the 2017 cladistic proposal."
+   },
+   {
+    "type": "misleading",
+    "quote": "though many groups became quadrupedal",
+    "note": "Source says many extinct groups included quadrupedal species and some could switch stance."
+   }
+  ]
+ },
+ {
+  "key": "Logistic_regression_72fc23",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not mention typical uses (e.g., medical risk prediction, building binary classifiers) or the multinomial extension."
+   }
+  ]
+ },
+ {
+  "key": "Alchemy_8722f0",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No key figures (Jabir ibn Hayyan, Paracelsus) or its decline with the rise of empirical chemistry (Boyle), all given by Grokipedia."
+   }
+  ]
+ },
+ {
+  "key": "Carolyn_Jones_204c13",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Her best-known role, Morticia Addams, comes last and without the show's run (1964–66); otherwise adequate for Level 5."
+   }
+  ]
+ },
+ {
+  "key": "Mascot_c2efd0",
+  "accuracy": 3,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "error",
+    "quote": "Sports teams often choose mascots related to their nicknames, such as the University of Alabama's elephant, Big Al, whose teams are the Crimson Tide.",
+    "note": "Source gives Alabama as an example of a mascot unrelated to an abstract nickname, the opposite of what the sentence implies."
+   },
+   {
+    "type": "prose",
+    "quote": "whose teams are the Crimson Tide",
+    "note": "Awkward relative clause attaches to the elephant rather than the university."
+   }
+  ]
+ },
+ {
+  "key": "Lee_Marvin_8c41d8",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Christianity_9f720d",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The doctrine of the Trinity, central to most denominations, is not mentioned."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Paul's mission to the Gentiles and the religion's role in shaping Western civilization are absent."
+   }
+  ]
+ },
+ {
+  "key": "Great_white_shark_c66950",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Reproduction (eggs hatch inside the female, live birth) and its highly migratory habits are omitted."
+   }
+  ]
+ },
+ {
+  "key": "Irish_language_dc5957",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits its old literary tradition (Ogham from at least the 4th century) and the Gaeltacht regions where it is a community language."
+   }
+  ]
+ },
+ {
+  "key": "Roger_II_of_Sicily_0288f2",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Nothing on his centralized administration (Arabic-speaking officials, navy, taxation) or succession by William I."
+   }
+  ]
+ },
+ {
+  "key": "Malaysia_3f0e49",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "The Federation of Malaya, restructured in 1948",
+    "note": "\"Restructured\" has no antecedent because the 1946 Malayan Union is omitted; reads as an error."
+   },
+   {
+    "type": "prose",
+    "quote": "(pop., over 34 million)",
+    "note": "House style wants a dated figure, e.g. (pop., 2024: 34.2 million) from Grokipedia."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Economy lacks concrete facts (electronics exports, petroleum, palm oil) that the sources give."
+   }
+  ]
+ },
+ {
+  "key": "RNA_78c445",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "a hydroxyl group at the 2' position of its ribose makes the backbone prone to cleavage",
+    "note": "Oversimplified: the source says the 2'-OH can cleave the backbone in flexible, non-helical regions and also causes A-form geometry."
+   }
+  ]
+ }
+]

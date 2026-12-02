@@ -1,0 +1,352 @@
+[
+ {
+  "key": "Jim_Broadbent_f1dcc8",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits his breakthrough in Mike Leigh's Life Is Sweet (1990) and the Volpi Cup for Topsy-Turvy, both given in the sources."
+   }
+  ]
+ },
+ {
+  "key": "History_of_artificial_intelligence_756534",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the 1981 Japanese government initiative and the Lighthill criticism that the sources name as the causes of the funding cuts and revival."
+   },
+   {
+    "type": "prose",
+    "quote": "[[Machine learning]] spread in the early 2000s, followed by [[Deep learning|deep learning]].",
+    "note": "Vague; the sources explain why machine learning succeeded (hardware, data sets, mathematical methods)."
+   }
+  ]
+ },
+ {
+  "key": "Suicide_a704d9",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Crisis hotlines, such as 988 in North America and 13 11 14 in Australia, are common",
+    "note": "Specific phone numbers will date in a printed reference and use space better spent elsewhere."
+   },
+   {
+    "type": "prose",
+    "quote": "It has also been used as a form of protest",
+    "note": "Repeats the protest point just made for seppuku; reads as a list of lead sentences rather than an organized entry."
+   },
+   {
+    "type": "prose",
+    "quote": "Suicidology is the scientific study of suicide.",
+    "note": "A definitional aside placed as the final sentence; belongs earlier or can be cut."
+   }
+  ]
+ },
+ {
+  "key": "Ninja_afb87b",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of ninjutsu or the manual Bansenshūkai, which the sources use to document ninja methods."
+   }
+  ]
+ },
+ {
+  "key": "Shoal_94aff9",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "rivers, streams or ocean currents",
+    "note": "Missing serial comma required by the style guide; same in \"gravelbars or bars\" and \"gravel, shingle or boulders\"."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the term shoal complex and that shoals can rise above the water surface."
+   }
+  ]
+ },
+ {
+  "key": "Quark_fdc0f4",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits color charge/strong interaction, antiquarks, and that baryons have three quarks and mesons a quark and an antiquark."
+   }
+  ]
+ },
+ {
+  "key": "Cloud_c8e227",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "Mid-level types take the prefix *alto-* and high-level types *cirro-*.",
+    "note": "Sources say only stratiform and stratocumuliform types take these prefixes; cirrus itself and vertical genera do not."
+   },
+   {
+    "type": "prose",
+    "quote": "The word derives from the Old English *clud* or *clod*",
+    "note": "Etymology and Aristotle are inserted between classification topics; order jumps between science, history, and climate."
+   },
+   {
+    "type": "prose",
+    "quote": "In meteorology a cloud is an [[Aerosol|aerosol]] composed primarily of water.",
+    "note": "Partly restates the opening definition."
+   }
+  ]
+ },
+ {
+  "key": "Amy_Grant_9298c8",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits her 2022 Kennedy Center Honors and 22 Dove Awards, more significant than the Walk of Fame star."
+   }
+  ]
+ },
+ {
+  "key": "Ahmed_al_Sharaa_1ae1ec",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "which governed Idlib Governorate",
+    "note": "Sources say HTS set up the Syrian Salvation Government in the territory it controlled in Idlib, not the whole governorate."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the five-year transitional constitutional declaration and the 2025 parliamentary election; ending only on the Alawite massacres (without the Druze clashes) gives a selective picture."
+   }
+  ]
+ },
+ {
+  "key": "Lakshmibai_Rani_of_Jhansi_ce7f42",
+  "accuracy": 4,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "fought several battles against the British until Major General Hugh Rose captured Jhansi",
+    "note": "Implies her fighting ended with the fall of Jhansi; she fought on at Kalpi and Gwalior, where she died."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits that her relations with the British were initially neutral before they treated her as an enemy."
+   }
+  ]
+ },
+ {
+  "key": "Providence_Rhode_Island_85a4d9",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "with 190,934 residents at the 2020 census",
+    "note": "Style guide puts population in the opening as (pop., 2020: 190,934)."
+   },
+   {
+    "type": "prose",
+    "quote": "machine tools, jewelry and silverware",
+    "note": "Missing serial comma."
+   }
+  ]
+ },
+ {
+  "key": "Fungus_7367b2",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Since the pioneering 18th and 19th century works",
+    "note": "Compound modifier should be \"18th- and 19th-century\"; closing classification sentence is long and run-on."
+   }
+  ]
+ },
+ {
+  "key": "Wind_52258b",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "spreads wildfires",
+    "note": "Source says wind affects the spread of wildfires; slight overstatement."
+   }
+  ]
+ },
+ {
+  "key": "Japanese_language_825bc2",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Principal language of the Japonic family, which also includes the Ryukyuan languages, with around 123 million speakers",
+    "note": "The speaker count grammatically attaches to the Ryukyuan languages/family rather than to Japanese; reorder the opening."
+   }
+  ]
+ },
+ {
+  "key": "0_cfcd20",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the Babylonian placeholder zero (c. 300 BC) mentioned in the sources as an earlier independent use."
+   }
+  ]
+ },
+ {
+  "key": "Hinduism_fb859c",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of Brahman or the principal deities (Vishnu, Shiva), which the sources give and readers expect."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the six Āstika schools of philosophy (including Vedanta and Yoga)."
+   }
+  ]
+ },
+ {
+  "key": "Metal_Gear_ec082e",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits Kojima's 2015 departure from Konami, a major turning point for the series."
+   }
+  ]
+ },
+ {
+  "key": "Scattering_b004a5",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Mostly history; omits diffuse vs. specular reflection, examples of scatterers or phenomena, and the cross section as the main quantity."
+   },
+   {
+    "type": "prose",
+    "quote": "with the discovery of subatomic particles, such as by [[Ernest Rutherford]] in 1911",
+    "note": "Awkward construction; long sentence carrying three ideas."
+   },
+   {
+    "type": "prose",
+    "quote": "Scattering theory is significant in [[Radar|radar]] sensing and [[Medical ultrasound|medical ultrasound]].",
+    "note": "Thin applications sentence that adds little."
+   }
+  ]
+ },
+ {
+  "key": "Western_philosophy_766dfc",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "Later phases include medieval integration of Aristotelian logic with Christian theology, early modern thought, Enlightenment empiricism, and divergence in the 19th and 20th centuries into analytic and continental traditions.",
+    "note": "Over two millennia compressed into one nameless sentence; Augustine, Aquinas, Descartes, Locke, Kant, and Hegel (in the sources) are absent while minor pre-Socratics get space."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Aristotle appears only as a polymath; his formalization of logic, given in the sources, is missing."
+   }
+  ]
+ },
+ {
+  "key": "Renaissance_art_8bb74a",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits linear perspective, Mannerism/Late Renaissance, and the Northern Renaissance (Dürer), all given in the sources."
+   },
+   {
+    "type": "prose",
+    "quote": "around AD 1400",
+    "note": "\"AD\" is unnecessary here per style guide (only when ambiguous)."
+   }
+  ]
+ }
+]

@@ -1,0 +1,381 @@
+[
+ {
+  "key": "Silk_a2a3a0",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Sources give the smuggling of silkworm eggs to Byzantium around 550, which ended China's monopoly; the entry leaves that monopoly story unfinished."
+   },
+   {
+    "type": "prose",
+    "quote": "Commercial silk is unraveled as one continuous thread from cocoons whose pupae are killed before the moths emerge, permitting a much stronger cloth than wild silks.",
+    "note": "The comparison is compressed: it is the continuous thread, not the cocoon, that gives stronger cloth than wild silk."
+   }
+  ]
+ },
+ {
+  "key": "Mumps_3c3061",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Leaves out that the MMR and earlier vaccines (by the 1970s) brought near-elimination where they were adopted, and that infection usually occurs at ages 5–9 without vaccination."
+   },
+   {
+    "type": "prose",
+    "quote": "caused by an RNA virus of the family Paramyxoviridae",
+    "note": "Does not name the mumps virus itself."
+   }
+  ]
+ },
+ {
+  "key": "Glucose_2c35c1",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not give the alternative name dextrose or say that insulin and glucagon regulate blood glucose, both of which the sources give."
+   }
+  ]
+ },
+ {
+  "key": "Pakistan_b9698b",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "[[Indus Valley Civilisation]]",
+    "note": "The displayed text uses British spelling and clashes with \"Gandhara civilization\" in the same sentence; use [[Indus Valley Civilisation|Indus Valley civilization]]."
+   },
+   {
+    "type": "prose",
+    "quote": "(pop. over 241.5 million)",
+    "note": "Does not follow the house format \"(pop., 2023: ...)\"."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The Grokipedia source names the military takeovers (1958, 1977, 1999) and the wars with India over Kashmir; the entry has only a vague phrase about alternating governments."
+   },
+   {
+    "type": "prose",
+    "quote": "In the following four decades governments alternated between civilian and military, democratic and authoritarian.",
+    "note": "Vague, and it dangles in time, since the source's \"four decades\" ends at no stated date."
+   }
+  ]
+ },
+ {
+  "key": "Balkan_Front_World_War_I_cd37c7",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Leaves out Italy's occupation of Albania and the 1918 offensive reaching the Hungarian border; minor at this length."
+   }
+  ]
+ },
+ {
+  "key": "Germany_d8b009",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "(pop. over 83 million)",
+    "note": "Does not follow the house population format \"(pop., year: ...)\"."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not mention Frankfurt as the financial center, the Ruhr, or Germany's status as a great power with many UNESCO sites; the opening also drops \"country\"."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not mention the German revolution of 1918 between the empire and the Weimar Republic."
+   }
+  ]
+ },
+ {
+  "key": "Softcore_pornography_e248f5",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Civilization_048ba9",
+  "accuracy": 4,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "The term is often applied to a larger and supposedly more advanced culture, in implied contrast to non-centralized tribal societies, nomadic pastoralists, Neolithic societies, and hunter-gatherers.",
+    "note": "Merges two separate source points: the \"more advanced\" contrast with smaller cultures and the general contrast with non-centralized societies."
+   },
+   {
+    "type": "prose",
+    "quote": "The traditional surplus model holds that stored grain surpluses allowed soldiers, artisans, priests, and other specialists to emerge.",
+    "note": "A long run of debate details (surplus model, the Journal of Political Economy study, hunter-gatherer surpluses) gets more space than broader history, such as the collapse of early civilizations."
+   }
+  ]
+ },
+ {
+  "key": "Saint_Martin_island_4975a8",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not name the main towns (Marigot, Philipsburg), the 1648 Treaty of Concordia, or tourism as the economic base."
+   }
+  ]
+ },
+ {
+  "key": "Public_health_8b4110",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "promotion of healthy behavior, such as hand-washing, breastfeeding, [[Vaccination|vaccination]], smoking cessation, and condom distribution",
+    "note": "Vaccination and condom distribution are initiatives, not behaviors; the source lists them as initiatives."
+   },
+   {
+    "type": "prose",
+    "quote": "is a landmark",
+    "note": "Evaluative wording with no attribution."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not mention the eradication of smallpox (1980), the field's best-known success, which the Grokipedia source gives."
+   }
+  ]
+ },
+ {
+  "key": "The_Canon_of_Medicine_d58ac3",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "became a standard textbook in European universities into the early modern period and through the 18th century",
+    "note": "Redundant and confusing double time span; keep one."
+   },
+   {
+    "type": "prose",
+    "quote": "Avicenna sought to fit this tradition, and thereby that of [[Hippocrates]], into [[Aristotle]]'s natural philosophy",
+    "note": "\"this tradition\" is unclear: in the source it means Galen's tradition, but the antecedent here is the whole of Islamic medical knowledge."
+   },
+   {
+    "type": "prose",
+    "quote": "completed in 1025 at Hamadan, after he began it in Gorganj and continued it in Rey",
+    "note": "Three place names in the opening sentence are minor details that crowd out the definition."
+   }
+  ]
+ },
+ {
+  "key": "European_Parliament_1c33ac",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "It has 720 members (MEPs) after the June 2024 elections.",
+    "note": "Awkward tense; \"since the June 2024 elections\" would read better."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not mention the administrative offices in Luxembourg or the Commission's accountability to Parliament beyond censure."
+   }
+  ]
+ },
+ {
+  "key": "Play_activity_f97be6",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "*Homo Ludens* (1944)",
+    "note": "The source says the book was \"first published in 1944\", but the original Dutch edition is generally dated 1938; check the date or drop it."
+   },
+   {
+    "type": "prose",
+    "quote": "The National Institute for Play describes seven patterns: attunement, body, creative, imaginative, object, social, and storytelling play. Another scheme distinguishes challenge play",
+    "note": "Two taxonomy lists are minor details that take space from developmental and evolutionary functions."
+   },
+   {
+    "type": "prose",
+    "quote": "Researchers report that unstructured play improves impulse control, language, and empathy in children.",
+    "note": "Vague attribution (\"Researchers report\")."
+   }
+  ]
+ },
+ {
+  "key": "Irish_War_of_Independence_51478d",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not mention the Black and Tans, the 1921 partition under the Government of Ireland Act, or the creation of the Irish Free State."
+   },
+   {
+    "type": "prose",
+    "quote": "disagreement over the treaty led to civil war",
+    "note": "Could name the Irish Civil War."
+   }
+  ]
+ },
+ {
+  "key": "Interstellar_medium_0abf5b",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "and behaves as a gas (more precisely a plasma, since it is at least slightly ionized)",
+    "note": "Drops the source's point that it behaves as a gas despite very low density because the mean free path is short on interstellar scales, so the remark seems trivial."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Gives no typical densities or temperatures, though the sources give figures such as 10⁶ K for hot gas."
+   }
+  ]
+ },
+ {
+  "key": "Montreal_0004b4",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not say that the city lies on the Island of Montreal in the Saint Lawrence, a basic geographic fact."
+   },
+   {
+    "type": "prose",
+    "quote": "The 2021 census recorded 1,762,949 residents",
+    "note": "Population is not in the house opening format \"(pop., 2021: 1,762,949)\"."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Leaves out bilingualism (58.5% speak both French and English)."
+   }
+  ]
+ },
+ {
+  "key": "Jacqueline_Kennedy_Onassis_48c3cc",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "neutrality",
+    "quote": "her cultural literacy improved the image of the United States during the [[Cold War]]",
+    "note": "An evaluative claim stated as fact; better attributed or softened."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not name the publishers she worked for (Viking Press, Doubleday)."
+   }
+  ]
+ },
+ {
+  "key": "Hindenburg_disaster_aff910",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "The [[Hydrogen|hydrogen]]-filled airship burned",
+    "note": "Repeats the \"fire that destroyed\" opening."
+   }
+  ]
+ },
+ {
+  "key": "Mississippian_period_archaeology_2d8827",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "they built flat-topped platform mounds, with summit structures more typical of the period",
+    "note": "Suggests that platform mounds were a Mississippian trait; the source says they date back to the Archaic period."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Leaves out that maize agriculture contrasted with the Woodland period's Eastern Agricultural Complex crops."
+   }
+  ]
+ },
+ {
+  "key": "Colossal_squid_c8b5fc",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not give its diet (fish such as the Patagonian toothfish)."
+   }
+  ]
+ }
+]

@@ -1,0 +1,68 @@
+[
+{"key": "Star_Trek_The_Next_Generation_d59d29", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "The 24th-century setting and the later series Star Trek: Picard (2020–2023) are not mentioned; the cast beyond Stewart is absent."}
+]},
+{"key": "Confucius_286bd9", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "he is known in Mandarin as Kongzi (\"Master Kong\"); the Latinized name was coined in the late 16th century by Jesuit missionaries", "note": "Implies 'Confucius' latinizes Kongzi; the source says it latinizes Kongfuzi ('Great Master Kong')."},
+ {"type": "omission", "quote": "", "note": "Core concepts ren (humaneness) and li (ritual propriety) and his career as a teacher of disciples are missing, while the text spends space on the father's garrison post."},
+ {"type": "prose", "quote": "His teachings, called [[Confucianism]], emphasized personal and governmental morality, harmonious social relationships, righteousness, kindness, sincerity, and a ruler's", "note": "Long stretches closely paraphrase the source lead as a list rather than condensing it."}
+]},
+{"key": "John_the_Baptist_9bd04b", "accuracy": 5, "coverage": 5, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "Stendhal_16a55b", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "*Le Rouge et le Noir* (1830) and *La Chartreuse de Parme* (1839)", "note": "English titles (The Red and the Black, The Charterhouse of Parma) given in the source are omitted, which an English reader needs."},
+ {"type": "prose", "quote": "*La Chartreuse de Parme*, set in Italy, was written in 52 days.", "note": "Trivia as the closing sentence, repeating a title already given; weak ending."},
+ {"type": "omission", "quote": "", "note": "Birthplace Grenoble and the self-proclaimed egotism ('Beylism') are omitted."}
+]},
+{"key": "Marshall_Islands_0d682c", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "No independence date or mention of the 1979 constitution/Compact of Free Association; the entry jumps from U.S. administration to free association."},
+ {"type": "prose", "quote": "Of its territory, 98.47% is lagoon waters.", "note": "Awkward and loses the point that this is the highest water-to-land proportion of any sovereign state."}
+]},
+{"key": "Handjob_8af19e", "accuracy": 5, "coverage": 5, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "Charlie_Chaplin_5172e8", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "misleading", "quote": "His career spanned more than 75 years.", "note": "Without the source's context (from his Victorian childhood to a year before his death) the figure reads as implausible."},
+ {"type": "prose", "quote": "English comic actor, filmmaker, singer, film editor, and composer who rose to fame", "note": "Overloaded opening list of roles; 'singer, film editor' are minor and clutter the definition."}
+]},
+{"key": "Rent_musical_03fc44", "accuracy": 5, "coverage": 5, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "Nicol_s_Maduro_4978ed", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "The disputed 2018 and 2024 reelections (evidence he lost 2024) and the economic collapse are omitted, though central to his presidency."}
+]},
+{"key": "Procter_Gamble_e7f043", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "No indication of scale (e.g., $87 billion net sales in fiscal 2026, 180+ countries, Fortune 500 rank)."},
+ {"type": "prose", "quote": "it began marketing Ivory, an inexpensive soap that floated, in the 1880s, and in 1911 Crisco", "note": "Clumsy elliptical sentence; the closing 51% sales figure is a weak ending."}
+]},
+{"key": "Treaty_of_Tordesillas_d867ce", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Spain and Portugal ratified it in 1494", "note": "Repeats the ratification already stated in the second sentence."},
+ {"type": "omission", "quote": "", "note": "The cause (dispute after Columbus's 1493 return) and the main consequence (Portuguese Brazil) are missing."}
+]},
+{"key": "Cancer_746354", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Treatment combines surgery, [[Radiation therapy|radiation therapy]], [[Chemotherapy|chemotherapy]], and targeted therapy", "note": "Overgeneralizes the source's 'often treated with some combination of'."}
+]},
+{"key": "T_E_Lawrence_0c58d5", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "His death after a motorcycle crash in Dorset in 1935 and the 1962 film Lawrence of Arabia are omitted."}
+]},
+{"key": "Modulo_4cde24", "accuracy": 4, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "error", "quote": "For [[Integer|integers]] the result ranges from 0 to m−1.", "note": "The variable m is never defined in the entry; also holds only for positive m."},
+ {"type": "prose", "quote": "It underlies [[Modular arithmetic]], used in", "note": "Link without display text prints a capitalized 'Modular arithmetic' mid-sentence; use [[Modular arithmetic|modular arithmetic]]."}
+]},
+{"key": "Arthropod_130818", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "with estimates of species ranging from 1,170,000 to 5–10 million and accounting for over 80 percent", "note": "'accounting' grammatically attaches to 'estimates'; the phylum, not the estimates, accounts for 80 percent."},
+ {"type": "prose", "quote": "The name comes from the Greek *arthron*, \"joint,\" and *pous*, \"foot.\"", "note": "Etymology placed mid-entry between anatomy and diversity breaks the logical order."}
+]},
+{"key": "James_Caan_1fe93e", "accuracy": 5, "coverage": 5, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "Gerald_Ford_50952b", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "(1974–1977)", "note": "House style for ranges is 1974–77."},
+ {"type": "omission", "quote": "", "note": "His long tenure as House minority leader and the Helsinki Accords are omitted."}
+]},
+{"key": "Mao_Zedong_882876", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "neutrality", "quote": "Critics describe his rule as a totalitarian regime responsible for tens of millions of deaths, mainly through famine", "note": "The death toll is a scholarly estimate given in both sources (e.g., 23–55 million famine deaths) and should be stated as fact; only 'totalitarian' is a judgment to attribute."},
+ {"type": "omission", "quote": "", "note": "The Hundred Flowers Campaign and its suppression are omitted."}
+]},
+{"key": "Community_7d6198", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Communities are usually small relative to personal social ties", "note": "Copied unclear source wording; the comparison is meaningless to a reader."},
+ {"type": "omission", "quote": "", "note": "Sociological usage (the field most associated with the term) is not covered, while ecology gets two sentences."}
+]},
+{"key": "Inca_Empire_8df2ba", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "The fall is reduced to dates: no Pizarro, Atahualpa's capture, or the Atahualpa–Huáscar civil war; Pachacuti's expansion is also missing."},
+ {"type": "prose", "quote": "and from 1438 to 1533 the Incas incorporated", "note": "Repeats the 1438–1533 span already given in the opening."}
+]}
+]

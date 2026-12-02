@@ -1,0 +1,81 @@
+[
+  {"key": "Java_d52387", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+    {"type": "omission", "quote": "", "note": "The island's area (about 132,644 sq km), a basic fact for an island entry, is given by the source but missing."},
+    {"type": "prose", "quote": "and is the 13th largest island", "note": "Should say 13th largest island in the world; as written the frame of comparison is unclear."},
+    {"type": "prose", "quote": "Java was the center of powerful Hindu-Buddhist empires and Islamic sultanates", "note": "Historical significance comes after languages and provinces; it belongs earlier, after the definition and population."}
+  ]},
+  {"key": "Andrea_Bocelli_ca85d6", "accuracy": 4, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+    {"type": "misleading", "quote": "His sight has been impaired since birth.", "note": "Grokipedia says he became completely blind after a football accident at 12; 'impaired' understates it, and the sentence is tacked on at the end."},
+    {"type": "omission", "quote": "", "note": "Does not say he is a classical crossover performer who brought classical music to the top of pop charts, his defining trait per both sources."},
+    {"type": "omission", "quote": "", "note": "The Celine Dion duet \"The Prayer\" (Golden Globe winner) is omitted."}
+  ]},
+  {"key": "History_of_Europe_381dfa", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+    {"type": "prose", "quote": "World War I (1914–1918)", "note": "House style for ranges is 1914–18; likewise 1939–45 and 1947–91."},
+    {"type": "omission", "quote": "", "note": "The Byzantine Empire's survival for another 1,000 years, the Black Death, and post-1993 events (EU enlargement, the Russian invasion of Ukraine) are left out."},
+    {"type": "prose", "quote": "The [[European Union]] was established in 1993.", "note": "The entry ends abruptly in 1993 and gives no 21st-century coverage."}
+  ]},
+  {"key": "Mechanical_engineering_8c7ebd", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "In the 17th century [[Christiaan Huygens]] invented the pendulum clock in 1657", "note": "The century is redundant with the exact year."},
+    {"type": "other", "quote": "The wedge and inclined plane were known since prehistoric times", "note": "A long list of ancient inventions takes space from the modern discipline (subfields, 19th-century engineering science, professional societies)."}
+  ]},
+  {"key": "Water_27634f", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "The word comes from [[Old English]] *wæter*", "note": "The etymology is wedged between solvent properties and molecular structure and breaks the logical order."},
+    {"type": "prose", "quote": "Water plays a major role in the world economy.", "note": "Vague filler sentence; the following facts make the point on their own."},
+    {"type": "omission", "quote": "", "note": "High specific heat and heat of vaporization (Grokipedia) are missing, while minor details such as diamagnetism are included."}
+  ]},
+  {"key": "Aung_San_8384ff", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "omission", "quote": "", "note": "His founding of the Burma Independence Army in 1941 with Japanese support, the basis of his role as father of the Tatmadaw, is missing."},
+    {"type": "omission", "quote": "", "note": "The common titles \"Father of the Nation\"/\"Father of Independence\" and the Panglong Agreement are omitted."}
+  ]},
+  {"key": "Ethanol_927377", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "omission", "quote": "", "note": "Natural occurrence and its long history as an intoxicant are not mentioned; a boiling point (78.2 °C, Grokipedia) would also help."}
+  ]},
+  {"key": "The_Troubles_6087b0", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "mostly Ulster Protestants, wanted to remain in the United Kingdom", "note": "Imprecise; it was Northern Ireland that they wanted to remain in the UK."},
+    {"type": "omission", "quote": "", "note": "The civil rights campaign that sparked the conflict and the main paramilitaries (Provisional IRA, UVF, UDA) are not named."}
+  ]},
+  {"key": "Camera_967d35", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "After World War I Germany led camera development, with the Leica.", "note": "Awkward phrasing; the trailing 'with the Leica' is vague."},
+    {"type": "omission", "quote": "", "note": "The daguerreotype is not attributed to Daguerre, and the rise of digital cameras is mentioned only through U.S. sales figures."}
+  ]},
+  {"key": "Asafoetida_58f556", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "omission", "quote": "", "note": "The common name hing and the strong sulfurous odor that mellows in cooking (the reason for its use) are not stated."}
+  ]},
+  {"key": "Personal_name_c8c233", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "Surnames came into common use in China beginning in the 3rd century BC, in France in the 13th century", "note": "A string of loosely connected facts; the second half reads like a list."},
+    {"type": "prose", "quote": "[[Björk]] Guðmundsdóttir", "note": "The link covers only part of the name the example needs."}
+  ]},
+  {"key": "Death_6097f8", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "Death can occur at any stage of development, and entropy, nature's tendency toward disorder, can contribute", "note": "Two unrelated points are joined in one sentence."},
+    {"type": "prose", "quote": "The most common reason is aging and the most common cause is", "note": "The referent is unclear after a sentence about cumulative human deaths; it should say reason for death."},
+    {"type": "omission", "quote": "", "note": "Reversible clinical death and near-death experience, and the legal role of brain death in humans, are given little or no space."}
+  ]},
+  {"key": "Grand_Rapids_Michigan_f77c4b", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "it is known as the \"Furniture City\" and \"Beer City USA\"", "note": "The reasons (furniture industry, craft breweries) are not given, so the nicknames are unexplained."}
+  ]},
+  {"key": "Foot_129e74", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "The word *foot* comes from [[Old English]] *fot*.", "note": "A trivial closing sentence; the space would be better used on function (e.g., flat feet or fallen arches)."}
+  ]},
+  {"key": "Salt_chemistry_2ae930", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "Also called an ionic compound, a salt may contain", "note": "The synonym belongs in the opening sentence, not the third."},
+    {"type": "omission", "quote": "", "note": "Salts containing hydroxide or oxide ions are classified as bases; this and everyday examples such as sodium chloride as table salt are missing."}
+  ]},
+  {"key": "Fraxinus_3a67fd", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "The genus name comes from the [[Latin]] *frāxinus*", "note": "Says only that the Latin name is Latin; the informative part (both words also meant spear) is dropped."}
+  ]},
+  {"key": "Ptolemy_d12eb0", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "prose", "quote": "Greco-Roman scholar who wrote about a dozen scientific treatises", "note": "Weak definitional opening; 'astronomer, mathematician, and geographer' names his role."},
+    {"type": "misleading", "quote": "originally titled *Mathematical Treatise*", "note": "An English translation is italicized as the title; the original title is *Mathēmatikḗ Syntaxis*."},
+    {"type": "omission", "quote": "", "note": "Does not say that his system held until the heliocentric model replaced it."}
+  ]},
+  {"key": "Rodney_King_c1dd48", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "omission", "quote": "", "note": "The 1993 federal civil rights trial, in which two officers were convicted, is omitted."}
+  ]},
+  {"key": "Bruce_Springsteen_fcbb41", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+    {"type": "omission", "quote": "", "note": "His Academy Award and the first top-five album in six consecutive decades are missing; *The Rising* gets more space than they would need."}
+  ]},
+  {"key": "T_34_4f31ae", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+    {"type": "misleading", "quote": "Its 76.2 mm gun was more powerful than many contemporaries'", "note": "The source limits this to when it was introduced and says its armor and armament were later surpassed; the qualifier is dropped."},
+    {"type": "omission", "quote": "", "note": "The 1944 T-34-85 upgrade and its status as mainstay of the Red Army are missing."}
+  ]}
+]
