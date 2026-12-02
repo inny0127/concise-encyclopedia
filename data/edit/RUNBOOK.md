@@ -20,3 +20,12 @@ On usage-limit failures: stop; the hourly scheduled task resumes. Replies: one s
 ## Phase C: Korean re-translation of data/edit/changed.json  (see RUNBOOK section added below)
 ## Phase D: rebuild English (build_book.py, 3 volumes + --light) and Korean (build_book_ko.py --volumes 3 + --light),
    send light PDFs to the user, update CLAUDE.md, disable the scheduled task.
+
+## Phase C detail: Korean re-translation (after phase B is complete and committed)
+1. `python3 scripts/ko_pipeline.py tr2-prep` -> data/ko/tr_in2/u_NNN.txt (40 changed entries each).
+2. Rolling queue, max 20, Sonnet, background:
+   "Working directory: /home/user/concise-encyclopedia. Read data/ko/PROMPT_tr2.md and follow it exactly with GROUP = u_NNN."
+   Progress: `ko_pipeline.py tr2-status`. Content-filter refusal: retry once, then leave it (old Korean stays).
+3. `ko_pipeline.py tr2-merge` (writes into data/ko/tr_out), `python3 scripts/ko_fix_links.py`, `ko_pipeline.py assemble`,
+   `python3 scripts/check_ko.py data/ko/translated`; real flags -> Sonnet fix agents (data/ko/PROMPT_fix.md style,
+   split by tr_out file), then assemble again.

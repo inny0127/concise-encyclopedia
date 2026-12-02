@@ -245,9 +245,56 @@ def assemble():
     print(f"{n} entries assembled")
 
 
+def tr2_prep():
+    """Re-translation after the English editor pass: data/edit/changed.json -> data/ko/tr_in2/u_NNN.txt.
+    Each entry also carries its previous Korean translation (of the older English text) for term consistency."""
+    heads, local, _, _ = load_gloss()
+    full = json.loads((KO / "glossary_full.json").read_text(encoding="utf-8"))
+    changed = set(json.loads((ROOT / "data" / "edit" / "changed.json").read_text()))
+    old = {}
+    for f in (KO / "tr_out").glob("t_*.json"):
+        for r in json.loads(f.read_text(encoding="utf-8")):
+            old[r["key"]] = r["entry"]
+    es = [e for e in entries() if e["key"] in changed]
+    for i, group in enumerate(chunks(es, TR_N)):
+        parts = []
+        for e in group:
+            h = heads.get(e["key"], {})
+            gl = terms_for(e, full, local)
+            lines = "\n".join(f"  {t} = {r['ko']}" for t, r in sorted(gl.items()))
+            parts.append(f"=== KEY: {e['key']}\nHEADWORD: {e['headword']} = {h.get('ko', '?')}\nLEVEL: {e['level']}\n"
+                         f"GLOSSARY:\n{lines}\nPREVIOUS KOREAN (older English version; reuse its good name/term choices only):\n"
+                         f"{old.get(e['key'], '')}\nENTRY:\n{e['entry']}\n")
+        write_lines(KO / "tr_in2" / f"u_{i:03d}.txt", "\n".join(parts))
+    print(f"{len(es)} entries, {i + 1} groups")
+
+
+def tr2_status():
+    todo, n = pending("tr_in2", "tr_out2", "u")
+    print(f"re-translation: done {n - len(todo)}/{n}; TODO: {' '.join(todo)}")
+
+
+def tr2_merge():
+    """Write re-translations from data/ko/tr_out2 back into data/ko/tr_out/t_*.json (by key)."""
+    new = {}
+    for f in (KO / "tr_out2").glob("u_*.json"):
+        for r in json.loads(f.read_text(encoding="utf-8")):
+            new[r["key"]] = r["entry"]
+    n = 0
+    for f in sorted((KO / "tr_out").glob("t_*.json")):
+        rows = json.loads(f.read_text(encoding="utf-8"))
+        hit = False
+        for r in rows:
+            if r["key"] in new and r["entry"] != new[r["key"]]:
+                r["entry"] = new[r["key"]]; n += 1; hit = True
+        if hit:
+            f.write_text("[\n" + ",\n".join(json.dumps(r, ensure_ascii=False) for r in rows) + "\n]\n", encoding="utf-8")
+    print(f"{n} entries replaced from {len(new)} re-translations")
+
+
 if __name__ == "__main__":
     if sys.argv[1] == "split":
         split(sys.argv[2], int(sys.argv[3]) if len(sys.argv) > 3 else 4)
     else:
         {"gloss-prep": gloss_prep, "merge": merge, "verify": verify, "tr-prep": tr_prep, "status": status,
-         "assemble": assemble}[sys.argv[1]]()
+         "assemble": assemble, "tr2-prep": tr2_prep, "tr2-status": tr2_status, "tr2-merge": tr2_merge}[sys.argv[1]]()
