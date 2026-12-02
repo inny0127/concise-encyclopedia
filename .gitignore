@@ -14,3 +14,4 @@ book/*_pages.json
 fonts/*.otf
 book/ko.json
 book/ko_*.json
+data/edit/in/

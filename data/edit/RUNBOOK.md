@@ -1,0 +1,22 @@
+# Quality pass runbook (autonomous; the owner asked for no questions and automatic resume)
+
+Main session only runs scripts, launches agents, reviews summaries. Never edit entries in the main session.
+Commit + push data/edit, data/condensed, data/ko, scripts to claude/amazing-allen-jc8lb3 after each step.
+On usage-limit failures: stop; the hourly scheduled task resumes. Replies: one short Korean line.
+
+## Phase A: English editor pass  (`python3 scripts/edit_pass.py status`)
+- Rolling queue, max 20 agents running. Sonnet, background:
+  "Working directory: /home/user/concise-encyclopedia. Read data/edit/PROMPT_edit.md and follow it exactly.
+   Your packet: data/edit/in/p_NNN.txt -> write data/edit/out/p_NNN.json."
+- Only launch packets that are in TODO and not already running. (data/edit/in is gitignored: `edit_pass.py prep`
+  regenerates it in a fresh clone, but only BEFORE merge, since prep reads data/condensed.)
+- Content-filter refusal: retry once; then split by hand is not supported, so leave the packet (originals stay).
+
+## Phase B: merge + checks (when status says todo 0)
+1. `edit_pass.py merge`; review data/edit/rejected.txt (originals kept) and headword_changes.txt (ignored).
+2. `scripts/americanize.py`; `scripts/validate.py`; `scripts/fact_check.py` (background, slow).
+3. Real flags -> Sonnet fix agents (one per condensed file group, like earlier waves). Fix validator false positives.
+
+## Phase C: Korean re-translation of data/edit/changed.json  (see RUNBOOK section added below)
+## Phase D: rebuild English (build_book.py, 3 volumes + --light) and Korean (build_book_ko.py --volumes 3 + --light),
+   send light PDFs to the user, update CLAUDE.md, disable the scheduled task.
