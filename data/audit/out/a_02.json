@@ -1,0 +1,63 @@
+[
+{"key":"John_Elway_2496d8","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"prose","quote":"The Broncos won back-to-back [[Super Bowl|Super Bowls]]","note":"No time anchor: the reader is not told these were Super Bowls XXXII and XXXIII in the 1997 and 1998 seasons, at the end of his career."},
+ {"type":"omission","quote":"","note":"Omits that he lost three earlier Super Bowls and retired with the most wins by a starting quarterback."}]},
+{"key":"Adrenaline_abe1a4","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"prose","quote":"The adrenal medulla contributes over 90% of circulating adrenaline, and a small number of neurons use it as a [[Neurotransmitter|neurotransmitter]].","note":"Physiology fact tacked on after side effects; it repeats the opening's source statement and belongs there."},
+ {"type":"omission","quote":"","note":"Never says what kind of substance it is (a catecholamine) or how it is administered (injection, inhalation)."}]},
+{"key":"Ross_Perot_1e4594","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"omission","quote":"","note":"Omits Perot Systems (founded 1988, sold to Dell in 2009 for $3.9 billion), his second major company."},
+ {"type":"prose","quote":"Perot also campaigned on the [[Vietnam War|Vietnam War]] POW/MIA issue","note":"Placed after the 1996 campaign although it predates his runs, and the link uses a redundant display text."}]},
+{"key":"Atlas_mythology_52da7c","accuracy":5,"coverage":3,"prose":3,"verdict":"fix","issues":[
+ {"type":"prose","quote":"condemned to hold up the heavens. After the Titanomachy, Zeus condemned Atlas","note":"Repeats \"condemned\" and the punishment in consecutive sentences."},
+ {"type":"omission","quote":"","note":"Omits the best-known legacy: Mercator's use of his name for a collection of maps, and the derivation of \"Atlantic\"; also his parentage (son of Iapetus, brother of Prometheus)."}]},
+{"key":"Christopher_Plummer_f53706","accuracy":5,"coverage":3,"prose":4,"verdict":"fix","issues":[
+ {"type":"omission","quote":"","note":"Names the Tony nominations but not his two Tony-winning roles (*Cyrano*, 1974; *Barrymore*, 1997)."},
+ {"type":"prose","quote":"He also received Tony nominations for [[Othello]] and [[King Lear]].","note":"Play titles should be italicized, and this is a weak closing sentence."}]},
+{"key":"Board_game_5ad19f","accuracy":4,"coverage":4,"prose":4,"verdict":"fix","issues":[
+ {"type":"misleading","quote":"The 1880s–1920s, called the Golden Age by American art historian Margaret Hofer, saw mass production make games cheaper and more available. [[Monopoly (game)|Monopoly]] (1935) was the most popular","note":"Presents a 1935 game as the most popular of an era said to end in the 1920s; the source has the same inconsistency, so the entry needs rewording."},
+ {"type":"prose","quote":"[[Monopoly (game)|Monopoly]] (1935)","note":"Not italicized, while *Catan*, *Carcassonne* and *Candy Land* are."},
+ {"type":"prose","quote":"in c. 177 BC–c. 176 BC","note":"Clumsy range; write c. 177–176 BC."},
+ {"type":"prose","quote":"under the labels table and board games or tabletop games","note":"Terms cited as labels should be in quotation marks."}]},
+{"key":"Fishing_fb3436","accuracy":5,"coverage":3,"prose":3,"verdict":"fix","issues":[
+ {"type":"other","quote":"The modern fishing trawler was developed in the 19th century at the English port of Brixham, whose sleek, gaff-rigged trawlers","note":"At 328 words the entry is at the hard maximum, and much of it is Victorian British trawler history (Brixham, Grimsby dock, David Allen) of minor weight in a general entry."},
+ {"type":"omission","quote":"","note":"Recreational fishing, which the source names as a common pastime, is missing, and so is the global catch (92 million tonnes in 2024)."},
+ {"type":"prose","quote":"about 40,000 years ago; isotopic analysis shows that Tianyuan man, a 40,000-year-old modern human","note":"Repeats the figure in consecutive clauses."}]},
+{"key":"Tim_Allen_a57720","accuracy":5,"coverage":4,"prose":3,"verdict":"fix","issues":[
+ {"type":"prose","quote":"Known for playing Tim \"The Toolman\" Taylor on the ABC [[Sitcom|sitcom]] *Home Improvement* (1991–1999), for which he won","note":"Sentence fragment in the body: it has no subject."},
+ {"type":"prose","quote":"played [[Santa Claus]] in the *Santa Clause* films","note":"Omits his character, Scott Calvin, who becomes Santa; also the date range should be 1991–99."}]},
+{"key":"In_the_Mood_for_Love_4084f0","accuracy":5,"coverage":4,"prose":5,"verdict":"ok","issues":[
+ {"type":"omission","quote":"","note":"The plot stops at the suspicion and leaves out the core: the two gradually develop feelings for each other."}]},
+{"key":"Sea_d2379e","accuracy":5,"coverage":4,"prose":4,"verdict":"fix","issues":[
+ {"type":"prose","quote":"about 97.2 percent of its known water and cover approximately 71 percent of its surface. Another 2.15% of Earth's water","note":"Mixes \"percent\" and \"%\" in consecutive sentences."},
+ {"type":"prose","quote":"The most abundant is [[Sodium chloride|sodium chloride]].","note":"\"Most abundant\" has no clear referent; say most abundant dissolved salt."},
+ {"type":"omission","quote":"","note":"Omits the law of the sea and marine pollution, both given in the lead."}]},
+{"key":"National_flag_a52742","accuracy":5,"coverage":3,"prose":3,"verdict":"fix","issues":[
+ {"type":"omission","quote":"","note":"Omits the central development: from the late 18th century, nationalism brought national flags into civilian use (U.S. flag, French Tricolor), followed by 19th-century codification. Also omits the symbolism of colors."},
+ {"type":"prose","quote":"The [[United States]] flag was first adopted as a naval ensign in 1777.","note":"The entry ends on an isolated example with no stated point; it reads like a list of flag trivia."}]},
+{"key":"Wasp_5a2121","accuracy":5,"coverage":4,"prose":3,"verdict":"fix","issues":[
+ {"type":"prose","quote":"neither a [[Bee]] nor an [[Ant]]","note":"Links display capitalized \"Bee\"/\"Ant\" mid-sentence; use [[Bee|bee]], [[Ant|ant]]. The same applies to [[Horticulture]]."},
+ {"type":"prose","quote":"The best-known social wasps, such as [[Yellowjacket|yellowjackets]] and hornets, are eusocial","note":"Near-tautology; the source says the best-known wasps (family Vespidae) are eusocial."},
+ {"type":"omission","quote":"","note":"Never says the suborder belongs to the order Hymenoptera, and never mentions the sting (a modified ovipositor in Aculeata)."}]},
+{"key":"Sydney_Pollack_b9bc01","accuracy":5,"coverage":4,"prose":5,"verdict":"ok","issues":[
+ {"type":"omission","quote":"","note":"Nothing on his producing career (e.g., *Michael Clayton*, *The Talented Mr. Ripley*), though there is room under the word limit."}]},
+{"key":"Human_rights_2557ec","accuracy":5,"coverage":5,"prose":4,"verdict":"ok","issues":[
+ {"type":"prose","quote":"The *Kouroukan Fouga*","note":"A charter is italicized here while Magna Carta and the Bill of Rights are not; the treatment is inconsistent."}]},
+{"key":"Sam_Cooke_9ac034","accuracy":4,"coverage":3,"prose":4,"verdict":"fix","issues":[
+ {"type":"misleading","quote":"In 2015, [[Rolling Stone]] ranked him third among its 200 Greatest Singers of All Time.","note":"In the source, \"In 2015\" introduces the Billboard ranking; attaching the year to the Rolling Stone list is a doubtful reading, so drop the year."},
+ {"type":"omission","quote":"","note":"Names none of his songs (e.g., \"You Send Me,\" \"A Change Is Gonna Come\"), which a reader would expect."}]},
+{"key":"Lombardy_b0ea6e","accuracy":5,"coverage":5,"prose":4,"verdict":"ok","issues":[
+ {"type":"prose","quote":"with about 10 million people, the most populous region in Italy","note":"Population is not in the house form (pop., year: ...); the phrasing is acceptable given that the source gives no year."}]},
+{"key":"Camouflage_4bd800","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"omission","quote":"","note":"Omits why military camouflage arose (the rifle's range and accuracy in the 19th century) and the ocean methods (transparency, silvering)."},
+ {"type":"prose","quote":"A third approach, motion dazzle","note":"\"Third\" refers back past an intervening sentence, which makes it hard to follow."}]},
+{"key":"World_Chess_Championship_ca4eeb","accuracy":5,"coverage":4,"prose":4,"verdict":"fix","issues":[
+ {"type":"prose","quote":"Gukesh Dommaraju defeated Ding Liren in 2024.","note":"Does not say this made him champion; the bare closing sentence reads as an afterthought."},
+ {"type":"omission","quote":"","note":"The 1993 split is given without its cause (Kasparov and Short broke away from FIDE)."}]},
+{"key":"Black_hole_05b337","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"omission","quote":"","note":"Omits the 1916 first relativistic solution (Schwarzschild) and the 1960s recognition that black holes are a generic prediction of general relativity."}]},
+{"key":"Performing_arts_0e20e3","accuracy":5,"coverage":4,"prose":3,"verdict":"fix","issues":[
+ {"type":"prose","quote":"Western performing arts history spans Greek tragedy and comedy, medieval mystery plays, the emergence of opera and ballet in the Renaissance","note":"Repeats Greek tragedy/comedy and the origin of opera, both already given; the history section jumps Greece to India to China and back to the West."},
+ {"type":"prose","quote":"theatrical forms appear in [[Ancient Greece]], India, and China","note":"Later paragraphs repeat this overview in detail, which wastes space."},
+ {"type":"omission","quote":"","note":"Film as a performance medium (camera acting, cinema as a mass medium) gets only a passing mention as a \"recorded format\"."}]}
+]

@@ -1,0 +1,68 @@
+[
+{"key":"Serbo_Croatian_e9afac","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"prose","quote":"four of the six republics of the Socialist Federal Republic","note":"Truncated state name is awkward; should read 'Socialist Federal Republic of Yugoslavia' or 'of socialist Yugoslavia'."},
+ {"type":"omission","quote":"","note":"Omits that it was the sole official language of the Kingdom of Yugoslavia and that the standards share the Shtokavian (Eastern Herzegovinian) base."},
+ {"type":"prose","quote":"Its grammar, evolved from Common Slavic, preserves seven grammatical cases","note":"Grammar sentence is tacked on after the political history; belongs with the description of the language."}]},
+{"key":"Vacuole_5583a3","accuracy":4,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"misleading","quote":"In animal cells vacuoles are smaller and more numerous","note":"Grokipedia says animal vacuoles are 'smaller and fewer'; sources conflict on number, so the detail should be omitted per house rule."},
+ {"type":"omission","quote":"","note":"Omits the tonoplast (vacuolar membrane) and the large central vacuole that can occupy most of a mature plant cell."},
+ {"type":"prose","quote":"present in plant, fungal and some protist, animal and bacterial cells","note":"Missing serial commas required by the style guide."}]},
+{"key":"Petroleum_592220","accuracy":5,"coverage":4,"prose":4,"verdict":"fix","issues":[
+ {"type":"other","quote":"By 347 CE oil was produced","note":"House style uses BC/AD, not CE; should be 'By AD 347' or 'By 347'."},
+ {"type":"prose","quote":"The word comes from Medieval Latin *petroleum* (\"rock oil\"), used in southern Italian monasteries","note":"Etymology is wedged between modern consumption figures and ancient history; breaks the logical order."},
+ {"type":"prose","quote":"Also called crude oil or simply oil, the term covers both unprocessed crude","note":"Dangling modifier: the participle attaches to 'the term' rather than to petroleum."}]},
+{"key":"Physics_50ae99","accuracy":5,"coverage":3,"prose":4,"verdict":"fix","issues":[
+ {"type":"omission","quote":"","note":"History stops at the 19th century; relativity and quantum mechanics appear only in a branch list, leaving modern physics essentially uncovered in a Level 2 entry."},
+ {"type":"prose","quote":"In the sixth century John Philoponus challenged the Aristotelian approach, and Isidore of Miletus compiled works of Archimedes.","note":"Minor medieval details take space better spent on core concepts or modern physics."},
+ {"type":"other","quote":"('study of nature')","note":"Glosses use single quotes; style guide requires double quotes."},
+ {"type":"prose","quote":"Physics is one of the oldest academic disciplines and one of the most fundamental sciences.","note":"Vague superlative without supporting fact."}]},
+{"key":"John_Oliver_9dd5ea","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"neutrality","quote":"a weekly program of extended investigative segments","note":"Grokipedia's characterization; Wikipedia notes Oliver rejects the journalism label, so 'long-form segments' would be safer."}]},
+{"key":"Anthony_Eden_39f3a7","accuracy":5,"coverage":3,"prose":4,"verdict":"fix","issues":[
+ {"type":"omission","quote":"","note":"Omits that he was foreign secretary three times, including most of World War II, which is central to his career."},
+ {"type":"misleading","quote":"he resigned two months after ending the operation, citing ill health","note":"Sources also give suspicion of misleading the Commons over collusion with France and Israel as a cause."},
+ {"type":"other","quote":"[[Neville Chamberlain]]’s","note":"Curly apostrophes here; other entries use straight ones."}]},
+{"key":"Dew_point_756957","accuracy":5,"coverage":4,"prose":5,"verdict":"ok","issues":[]},
+{"key":"Biomechanics_0b9895","accuracy":4,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"unsupported","quote":"most often for [[Animal locomotion|animal locomotion]]","note":"Source names locomotion and feeding as common areas, not locomotion as the most frequent."},
+ {"type":"omission","quote":"","note":"No history (Borelli, Galileo, Muybridge) or sports/ergonomics applications, all given in sources."},
+ {"type":"prose","quote":"structure, function and motion","note":"Missing serial commas throughout (also 'friction, wear and lubrication')."}]},
+{"key":"Adam_and_Eve_a97b3d","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"omission","quote":"","note":"Omits that Genesis contains two distinct creation narratives and that the pair underpins the belief that humanity is a single family."},
+ {"type":"other","quote":"[[Book of Genesis|Book of Genesis]]","note":"Redundant pipe; style calls for [[Book of Genesis]] when text matches (same for Garden of Eden)."}]},
+{"key":"Persian_cat_b9e110","accuracy":4,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"misleading","quote":"with a round face and petite muzzle","note":"Petite muzzle describes the traditional type; the modern show Persian is flat-faced, as the entry itself later says."},
+ {"type":"prose","quote":"longhaired cats","note":"Inconsistent with 'Long-haired' in the opening."}]},
+{"key":"Holocene_917504","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"prose","quote":"the Northgrippian (8,200 to 4,200 years ago) and the Meghalayan","note":"Missing serial comma."}]},
+{"key":"Zodiac_deaccc","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"prose","quote":"In the 2nd century AD, [[Ptolemy|Ptolemy]] described its construction in the *Almagest*.","note":"Historical fact placed at the end after modern usage; belongs with the Babylonian/Greek history."},
+ {"type":"other","quote":"[[Sun|Sun]]","note":"Redundant pipes (also Ptolemy, Astrology display forms)."}]},
+{"key":"Universe_89af6c","accuracy":5,"coverage":5,"prose":4,"verdict":"fix","issues":[
+ {"type":"prose","quote":"Matter's energy density overtook that of photons and neutrinos at around 47,000 years.","note":"Placed after the 377,000-year event, breaking chronological order."},
+ {"type":"prose","quote":"the photons released still form that background radiation","note":"'that background radiation' refers back to a mention many sentences earlier; name the cosmic microwave background here."}]},
+{"key":"Tanzania_c03b11","accuracy":5,"coverage":4,"prose":4,"verdict":"fix","issues":[
+ {"type":"omission","quote":"","note":"Religion is missing (Christianity largest, substantial Muslim minority), a basic country fact given in sources."},
+ {"type":"omission","quote":"","note":"Lake Malawi and the hominid fossil record are omitted while economic details are included."}]},
+{"key":"Emotion_a3eb8a","accuracy":4,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"misleading","quote":"and the modern concept emerged around the 1830s","note":"Source limits this to the English language; the qualifier is dropped."},
+ {"type":"prose","quote":"Earlier thinkers including [[Aristotle]], Plato, Descartes,","note":"History is placed after etymology and modern theories; ordering feels scattered."},
+ {"type":"omission","quote":"","note":"Omits the distinction from mood and the evolutionary/adaptive function of emotions given in sources."}]},
+{"key":"Feminism_3f64a6","accuracy":4,"coverage":4,"prose":4,"verdict":"fix","issues":[
+ {"type":"unsupported","quote":"a claim supporters dispute","note":"No source states this; the critique should simply be attributed, or the rebuttal dropped."},
+ {"type":"omission","quote":"","note":"The 'Big Three' are named without saying what liberal, socialist, and radical feminism each seek."}]},
+{"key":"Northern_Ireland_48a977","accuracy":5,"coverage":3,"prose":4,"verdict":"fix","issues":[
+ {"type":"omission","quote":"","note":"Does not name Belfast as the capital."},
+ {"type":"omission","quote":"","note":"Omits the unionist (mainly Protestant, British) vs. nationalist (mainly Catholic, Irish) division that defines its politics and the Troubles."},
+ {"type":"unsupported","quote":"Constituent part of the [[United Kingdom]]","note":"Sources say it is variously described as a country, province, or region; 'part of the United Kingdom' is the sourced wording."}]},
+{"key":"Mary_Wollstonecraft_108d42","accuracy":5,"coverage":5,"prose":3,"verdict":"fix","issues":[
+ {"type":"prose","quote":"[[Women's rights]]","note":"Capitalized mid-sentence; should be [[Women's rights|women's rights]]."},
+ {"type":"other","quote":"eleven days after giving birth","note":"Style requires numerals for 10 and above (11 days)."},
+ {"type":"prose","quote":"During her brief career she wrote novels, treatises, a travel narrative, a history of the [[French Revolution]], a conduct book, and a children's book. Among her earlier works are","note":"Genre list followed by a separate works list is repetitive; entry runs ~326 words, over the 280 target."},
+ {"type":"prose","quote":"amid Enlightenment debates and the revolution","note":"Vague 'the revolution'; specify the French Revolution."}]},
+{"key":"Hindustani_language_537cb9","accuracy":5,"coverage":5,"prose":4,"verdict":"ok","issues":[
+ {"type":"prose","quote":"It took shape as a Persianized vernacular under the [[Delhi Sultanate]] (1206–1526) and the Mughal Empire (1526–1858).","note":"Partly repeats the preceding Delhi Sultanate sentences; entry (~302 words) exceeds the 280 target."}]},
+{"key":"Representation_theory_0e0947","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+ {"type":"omission","quote":"","note":"Omits origins (Frobenius and Schur on finite groups) and irreducible representations/character theory, given by Grokipedia."},
+ {"type":"prose","quote":"In [[Physics|physics]], it describes how","note":"'it' is ambiguous after a sentence about a group; also 'has an impact on number theory' is vague (sources name automorphic forms and the Langlands program)."}]}
+]

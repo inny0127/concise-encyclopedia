@@ -1,0 +1,96 @@
+[
+{"key": "Insect_960c08", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "The name comes from Latin *insectum*, \"cut up\", introduced by [[Pliny the Elder]] as a translation of Aristotle's Greek term.", "note": "Etymology is wedged between diversity figures and physiology; it belongs at the start or end, not mid-anatomy."},
+ {"type": "prose", "quote": "The nervous system consists of a brain and a ventral nerve cord. Insects breathe through paired openings", "note": "Long run of short, list-like fact sentences with no grouping; reads as a checklist rather than organized prose."},
+ {"type": "misleading", "quote": "Four-stage [[Metamorphosis|metamorphosis]] includes a nearly immobile pupa", "note": "Source says such groups often have a nearly immobile pupa; the hedge was dropped."},
+ {"type": "omission", "quote": "", "note": "Grokipedia's origin about 400 million years ago (Devonian) and the hexapod/about 29 orders framing are absent, though a reader expects the group's age."}
+]},
+{"key": "Flowers_in_the_Attic_b068bf", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "misleading", "quote": "hidden in an attic room of Foxworth Hall", "note": "Source: the children are locked in a bedroom connected to the attic, not in an attic room."},
+ {"type": "prose", "quote": "The novel was popular but controversial", "note": "Vague; sources support 'a bestseller' (Wikipedia: over 4.5 million copies) and name the incest theme as the core controversy."}
+]},
+{"key": "Engineering_ab0268", "accuracy": 5, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "A definition by the American Engineers' Council for Professional Development, predecessor of ABET, describes it as the creative application of scientific principles", "note": "Second definition after the opening one is largely redundant and interrupts the flow from practice to history."},
+ {"type": "other", "quote": "The wedge and inclined plane were known in prehistoric times. The wheel and axle was invented in Mesopotamia during the 5th millennium BC, and the lever appeared in the Near East around 5,000 years ago. The shadoof, the first crane, appeared in Mesopotamia c. 3000 BC. Pulleys date to the early 2nd millennium BC, and the screw", "note": "Simple-machine chronology takes a large share of a Level 2 entry; these details belong in Simple machine, not here."},
+ {"type": "omission", "quote": "", "note": "History stops at the steam engine; nothing on medieval engineering or the emergence of the modern branches and professional education beyond one closing sentence."},
+ {"type": "prose", "quote": "a \"constructor of military engines\". Military", "note": "Period should go inside the closing quotation mark (American style)."}
+]},
+{"key": "Succubus_9e69cc", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "misleading", "quote": "Repeated encounters lead to sexual activity and can produce a hybrid child called a cambion, at the expense of the man's health, which may eventually lead to his death.", "note": "Stated in plain present tense as fact; should be framed as what folklore holds (\"were said to\")."},
+ {"type": "omission", "quote": "", "note": "Etymology (Late Latin succubare, \"to lie beneath\") is a standard reference fact given by both sources."}
+]},
+{"key": "Shaivism_32f75f", "accuracy": 4, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "mostly in [[India]], [[Sri Lanka]] and [[Nepal]]", "note": "Missing serial comma (house style); also in \"Indonesia, Cambodia and Vietnam\"."},
+ {"type": "other", "quote": "number about 385 million", "note": "Grokipedia gives over 250 million; sources disagree, so the figure should be attributed or hedged per the style guide."},
+ {"type": "omission", "quote": "", "note": "No mention of the main sub-traditions (Shaiva Siddhanta, Kashmir Shaivism/Trika, Kapalika, Lingayats) or the Agama scriptures, which both sources stress."},
+ {"type": "omission", "quote": "", "note": "Omits that it became the dominant tradition of several Hindu kingdoms in the 1st millennium AD."},
+ {"type": "prose", "quote": "the Pasupata movement of the early CE", "note": "Awkward and off house style (AD/centuries); e.g. \"of the 1st–2nd century AD\"."}
+]},
+{"key": "Franz_Liszt_455c0d", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Hungarian composer, virtuoso pianist, conductor and teacher of the Romantic period.", "note": "Missing serial comma; also \"[[Clara Schumann]] and [[Richard Wagner]]\"."},
+ {"type": "omission", "quote": "", "note": "No mention of his study with Czerny and Salieri, his Weimar years, or his taking minor orders as an abbé, all given in the sources."}
+]},
+{"key": "Amy_Poehler_ad7600", "accuracy": 4, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Poehler has voiced characters in the [[Pixar]] film *Inside Out* franchise.", "note": "Garbled (\"film ... franchise\"); say she voiced Joy in Pixar's *Inside Out* films."},
+ {"type": "prose", "quote": "American actress, comedian and podcaster.", "note": "Missing serial comma."},
+ {"type": "omission", "quote": "", "note": "Omits her Weekend Update co-anchor role on SNL and her Primetime Emmy (2016), more significant than some details included."}
+]},
+{"key": "Sioux_Falls_South_Dakota_51a61b", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "misleading", "quote": "The falls, created about 14,000 years ago during the last ice age, drew Indigenous peoples, including the [[Sioux]].", "note": "Source lists many peoples who first inhabited the region; singling out the Sioux and saying the falls 'drew' them overstates the source."},
+ {"type": "omission", "quote": "", "note": "Omits that the metro area (about 308,000) holds over one-third of the state's population."}
+]},
+{"key": "Glans_penis_35bfad", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "the spongy tissue surrounding the [[Urethra]]", "note": "Link renders a capitalized \"Urethra\" mid-sentence; should be [[Urethra|urethra]]."},
+ {"type": "misleading", "quote": "In uncircumcised men it is covered by the foreskin", "note": "Source: completely or partially covered."}
+]},
+{"key": "Jurisprudence_d7a5ba", "accuracy": 4, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "contemporary academic jurisprudence traces its origin to the early 17th century and the [[Age of Enlightenment]]. Among the oldest conceptions of law are", "note": "Chronology is out of order: modern origins come before the oldest conceptions."},
+ {"type": "misleading", "quote": "Thinkers including [[Confucius]] and [[Aristotle]] wrote on law", "note": "Source says jurisprudential thought appears in their writings on moral and political philosophy, not that they wrote on law as such."},
+ {"type": "omission", "quote": "", "note": "Omits the U.S. dominance of legal realism and socio-legal approaches and named later theories (e.g. Dworkin's interpretivism)."}
+]},
+{"key": "Metal_eaa57a", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "The English word derives from Ancient Greek *métallon*, \"mine, quarry, metal.\" These properties are associated", "note": "Etymology inserted between the definition and \"These properties\", so the reference now dangles."},
+ {"type": "prose", "quote": "Most metals are shiny, at least when polished or fractured.", "note": "Repeats the opening definition."},
+ {"type": "other", "quote": "in the fifth millennium BCE", "note": "House style uses BC, not BCE."},
+ {"type": "omission", "quote": "", "note": "No account of metals in the periodic table (most of the 118 elements, about 94 per Grokipedia; alkali, transition metals, etc.) or that mercury is liquid at room temperature."}
+]},
+{"key": "Anne_of_Green_Gables_1474e1", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "adapted as films, television series and musicals", "note": "Missing serial comma."},
+ {"type": "omission", "quote": "", "note": "Omits that it is set in the late 19th century and has been considered a classic children's novel since the mid-20th century."}
+]},
+{"key": "Indigenous_peoples_d7ab9d", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "", "note": "302 words, over the 200–280 Level 3 target; three sentences on the lack of a definition could be cut to one."},
+ {"type": "unsupported", "quote": "while supporters regard it as respecting the right of peoples to determine their own identity", "note": "Sources do not state this as a position of 'supporters'; it is inferred from the UN Declaration's wording."},
+ {"type": "omission", "quote": "", "note": "Omits that most Indigenous peoples are minorities in their states and face disproportionate poverty and lower life expectancy."}
+]},
+{"key": "Dynamite_b77a34", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Omits why stabilization was needed (nitroglycerin's shock sensitivity, the 1864 explosion that killed Emil Nobel) and the blasting cap."},
+ {"type": "prose", "quote": "He tightly controlled the patents, and unlicensed duplicating companies were quickly shut down.", "note": "Minor business detail taking space better used for its uses in mining and construction."}
+]},
+{"key": "Color_theory_fd5167", "accuracy": 5, "coverage": 2, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "97 words, below the Level 4 target; omits core content: primary colors and the RYB model, the color wheel, Newton's spectrum of white light, and the rise of Munsell color theory."},
+ {"type": "prose", "quote": "mixing, contrast, harmony and symbolism", "note": "Missing serial comma; also \"chemistry, astronomy and color reproduction\"."}
+]},
+{"key": "Rabies_9f3807", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "the eyes, mouth or nose", "note": "Missing serial comma; also \"violent movements, fear of water and confusion\"."},
+ {"type": "omission", "quote": "", "note": "Omits that more than 99% of human cases in dog-endemic countries come from dog bites while bats predominate in the Americas."}
+]},
+{"key": "Norman_Borlaug_c3aab4", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "American agronomist and plant pathologist who received the Nobel Peace Prize.", "note": "Nobel Peace Prize is mentioned three times (opening, award sentence, trio of honors); the opening should give his role instead."},
+ {"type": "prose", "quote": "Mexico, [[Pakistan|Pakistan]] and [[India|India]]", "note": "Missing serial comma."},
+ {"type": "omission", "quote": "", "note": "Omits that the work was done at CIMMYT and that he later extended these methods to Asia and Africa."}
+]},
+{"key": "Alloy_6c8d4a", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "misleading", "quote": "Each constituent has a saturation point", "note": "Source: each will usually have a saturation point."},
+ {"type": "prose", "quote": "Alloying changes mechanical behavior.", "note": "Restates the earlier sentence that alloys have properties differing from their constituents."},
+ {"type": "omission", "quote": "", "note": "Omits applications given in the lead (steel in buildings and vehicles, titanium alloys in aerospace)."}
+]},
+{"key": "Caliphate_1be0e0", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "the [[Umayyad Caliphate]] (661–750) and the [[Abbasid Caliphate]]", "note": "Missing serial comma; the Abbasid lacks dates while the other two have them (sources differ on the end date, but 750 start is undisputed)."},
+ {"type": "omission", "quote": "", "note": "Omits that the caliph was considered leader of the entire Muslim community (ummah) and the Shia-led Fatimid Caliphate."}
+]},
+{"key": "Fata_Morgana_mirage_19251d", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "the Arthurian enchantress by whose magic the mirages were described as fairy castles", "note": "Contorted clause; the sources say the mirages were described as fairy castles or false land conjured by her magic."},
+ {"type": "prose", "quote": "boats, islands and coastlines", "note": "Missing serial comma."}
+]}
+]
