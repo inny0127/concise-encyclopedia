@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Cardiac_arrest_67e4cc",
+  "headword": "Cardiac arrest",
+  "sort_key": "cardiac arrest",
+  "entry": "Sudden, unexpected cessation of effective heart function, also called sudden cardiac arrest. The heart stops beating or beats in a way that fails to produce a [[Pulse|pulse]], so blood flow to the brain and other organs falls, the person loses consciousness, and brain cells begin to die within minutes. [[Coma]] or [[Vegetative state|persistent vegetative state]] may result. It often occurs because of an [[Arrhythmia|arrhythmia]], most commonly recorded as ventricular fibrillation or ventricular [[Tachycardia|tachycardia]]. Common risk factors include age, [[Cardiovascular disease|cardiovascular disease]], and structural heart disease such as [[Coronary artery disease|coronary artery disease]]. Treatment aims to restore circulation rapidly through cardiopulmonary resuscitation (CPR), defibrillation, or pacing, and bystanders should call [[Emergency medical services|emergency medical services]] and begin CPR. According to 2015 American Heart Association guidelines, about 535,000 cases occur annually in the United States, 61% of them outside a hospital."
+ },
+ {
+  "key": "Cardiff_288a64",
+  "headword": "Cardiff",
+  "sort_key": "cardiff",
+  "entry": "Capital and largest city of [[Wales]] (pop., 2025: 381,516), on the River Taff in the southeast. A small town until the early 19th century, it grew rapidly as a port for coal exported from the South Wales valleys. It was ranked as a city in 1905 and proclaimed capital of Wales in 1955. It is the eleventh largest city in the [[United Kingdom]] and the main commercial center of Wales. Cardiff Bay, where former docks have been redeveloped, contains the Senedd (Welsh Parliament) and the Wales Millennium Centre arts complex. The city is a major center of television and film production, including the 2005 revival of *[[Doctor Who]]*, and is the most popular destination in Wales, with 21.3 million visitors in 2017."
+ },
+ {
+  "key": "Cardinal_Mazarin_fcbf1f",
+  "headword": "Mazarin, Jules",
+  "sort_key": "mazarin jules",
+  "entry": "Italian-born Catholic prelate, diplomat, and statesman. Made a cardinal in 1641, he served from 1642 until his death as chief minister to [[Louis XIII]] and then [[Louis XIV]] of France, having entered French service under [[Cardinal Richelieu]]. As head of government for the regent Anne of Austria, he also oversaw the young king's education. His early years in office saw French victories in the [[Thirty Years' War]] and the [[Peace of Westphalia]], whose principles of state sovereignty and legal equality among states became a basis of [[International law|international law]]. He faced the Fronde uprisings of 1648–1653 and returned triumphantly to Paris in 1653. Later diplomatic successes included the Treaty of the Pyrenees (1659), which added three provinces to France, and the 1660 marriage of Louis XIV to Maria Theresa of Spain. Mazarin introduced Italian opera on a grand scale to Paris, assembled an art collection now partly in the [[Louvre]], and founded the Bibliothèque Mazarine, the first true public library in France."
+ },
+ {
+  "key": "Cardinal_Richelieu_794f06",
+  "headword": "Richelieu, Armand Jean du Plessis",
+  "sort_key": "richelieu armand jean du plessis",
+  "entry": "French Catholic prelate and statesman, known as the Red Eminence. Consecrated a bishop in 1607, he became foreign secretary in 1616, a cardinal in 1622, and chief minister to [[Louis XIII]] in 1624, holding that office until his death, when Cardinal Mazarin succeeded him. He sought to consolidate royal power and restrain the nobility in order to make France a strong centralized state, and he suppressed the [[Huguenots|Huguenot]] rebellions of the 1620s. In foreign policy he aimed to check the Habsburgs and secure French dominance in the [[Thirty Years' War]], supporting Protestant states such as the Swedish Empire and the Dutch Republic. The Day of the Dupes (1630) showed that his power still depended on the king's confidence. He founded the Académie Française in 1635 as the learned society responsible for the [[French language]]. An advocate for [[New France]], he founded the Compagnie des Cent-Associés (1627) and negotiated the 1632 Treaty of Saint-Germain-en-Laye, which returned [[Quebec City]] to French rule."
+ },
+ {
+  "key": "Cardinal_direction_3eec30",
+  "headword": "Cardinal direction",
+  "sort_key": "cardinal direction",
+  "entry": "Any of the four main compass directions: north (N), east (E), south (S), and west (W). Their azimuths, the clockwise horizontal angles from north, are 0°, 90°, 180°, and 270°. The intercardinal, or ordinal, directions northeast, southeast, southwest, and northwest lie halfway between them, at 45°, 135°, 225°, and 315°. Further subdivision gives 16 named points evenly spaced around the compass, and then 32. The term comes from [[Latin]] *cardo*, meaning hinge or axis, reflecting their role as the basis for other directions. East is the direction of sunrise and west of sunset. Azimuths are a necessary step in navigational calculations and in the use of [[Global Positioning System|GPS]] receivers, and the directions underpin systems such as [[Latitude|latitude]] and [[Longitude|longitude]]. They may also be extended to vertical position (up and down), giving six directions along the axes of three-dimensional Cartesian coordinates."
+ },
+ {
+  "key": "Cardinality_6eab36",
+  "headword": "Cardinality",
+  "sort_key": "cardinality",
+  "entry": "Property of sets in mathematics that measures their size, roughly the number of objects they contain, which may be infinite. Two [[Set (mathematics)|sets]] have the same cardinality if their objects can be paired one-to-one, with none left unpaired. For finite sets it equals the usual count of elements. A set is countably infinite if it can be paired one-to-one with the [[Natural number|natural numbers]]; the even numbers and the [[Rational number|rational numbers]] are examples. The [[Real number|real numbers]] are uncountable, as shown by diagonal arguments, and Cantor's theorem extends these to an infinite hierarchy of infinities. Infinite cardinals are most commonly written as [[Aleph number|Aleph numbers]], with the natural numbers having cardinality ℵ₀. [[Georg Cantor|Cantor]] introduced cardinality formally to mathematics in the late 19th century. Whether the reals have cardinality ℵ₁ is the continuum hypothesis, which is neither provable nor disprovable in standard set theories such as [[Zermelo–Fraenkel set theory]]."
+ },
+ {
+  "key": "Cardiology_fd711c",
+  "headword": "Cardiology",
+  "sort_key": "cardiology",
+  "entry": "Branch of [[Medicine|medicine]] concerned with disorders of the [[Heart|heart]] and the cardiovascular system. A sub-specialty of internal medicine, it covers the diagnosis and treatment of congenital heart defects, [[Coronary artery disease|coronary artery disease]], [[Heart failure|heart failure]], valvular heart disease, and electrophysiology. Physicians in the field are called cardiologists. Surgery such as coronary artery bypass grafting and valve replacement belongs to cardiothoracic surgery, although cardiologists increasingly perform less invasive procedures, including cardiac catheterization and pacemaker implantation. Subspecialties include interventional cardiology, clinical cardiac electrophysiology, and advanced heart failure and transplant cardiology. In the United States, training consists of a three-year residency in internal medicine followed by a three-year fellowship in cardiology. Willem Einthoven's invention of the electrocardiograph in 1901 revolutionized noninvasive heart monitoring. [[Cardiovascular disease]] is the leading cause of death worldwide, responsible for an estimated 19.2 million deaths in 2023, about 32% of all global deaths."
+ },
+ {
+  "key": "Cargo_e9769d",
+  "headword": "Cargo",
+  "sort_key": "cargo",
+  "entry": "Goods transported by land, water, or air, while freight refers to their conveyance. In economics, freight is goods carried at a freight rate for commercial gain. Reusable multimodal containers are also called cargo, and the goods stored in them are termed containerized cargo. Marine cargo is either break-bulk (general) cargo, handled piecemeal in individual units, or bulk cargo, such as [[Salt|salt]], [[Oil|oil]], grain, and [[Gypsum|gypsum]], which is neither palletized nor containerized and is classified as liquid or dry. Since the 1960s, the volume of break-bulk cargo has declined enormously worldwide in favor of containers. Maritime shipping handles over 80% of internationally traded goods by volume. Aircraft were first used to carry mail as cargo in 1911, and large planes such as the [[Boeing 747]] carry standardized unit load devices. Trains move large numbers of containers from [[Port|ports]]."
+ },
+ {
+  "key": "Cargo_ship_0c4edf",
+  "headword": "Cargo ship",
+  "sort_key": "cargo ship",
+  "entry": "[[Merchant ship]] designed to transport goods, commodities, and materials across seas and oceans. Cargo ships range from small coastal vessels to ocean-going carriers and are typically specialized for particular types of cargo. Seaborne shipping accounts for over 80% of internationally traded goods by volume. Container ships carry all of their load in truck-size intermodal containers and now carry most seagoing non-bulk cargo. Bulk carriers transport unpackaged commodities, [[Tanker (ship)|tankers]] carry liquids or gases in bulk, and break-bulk ships carry individually counted units. Feeder vessels, with an average capacity of 300 to 1,000 twenty-foot equivalent units (TEU), collect containers from different ports and bring them to central terminals, where larger liners take them on. Ocean shipping is divided into liner service, on regularly published schedules, and tramp trade, arranged under a contract called a charter party. Modern cargo ships are built of welded steel and fitted with cranes or gantries; older ones were wood."
+ },
+ {
+  "key": "Caribbean_Sea_5277dd",
+  "headword": "Caribbean Sea",
+  "sort_key": "caribbean sea",
+  "entry": "Sea of the North [[Atlantic Ocean]] in the tropics of the Western Hemisphere. It is bounded by the [[Greater Antilles]] to the north, the [[Lesser Antilles]] to the east, [[South America]] to the south, and [[Central America]] and the Yucatán Peninsula to the west. The sea covers about 2,754,000 sq km (1,063,000 sq mi), and its deepest point, the Cayman Trough, lies 7,686 m (25,217 ft) below sea level. It has the world's second-largest barrier reef, the Mesoamerican Barrier Reef, which runs 1,000 km (620 mi) along the coasts of Mexico, Belize, Guatemala, and Honduras. The name derives from the Caribs, one of the region's dominant native peoples at the time of European contact. After [[Christopher Columbus]] landed in [[The Bahamas|the Bahamas]] in 1492, the area was colonized by Spain, then England, the Dutch Republic, France, Courland, and Denmark, and the sea became a busy route for trade and piracy."
+ },
+ {
+  "key": "Carina_Nebula_485053",
+  "headword": "Carina Nebula",
+  "sort_key": "carina nebula",
+  "entry": "Large, complex [[Nebula|nebula]] in the constellation Carina, also known as NGC 3372. It lies in the Carina–Sagittarius Arm of the Milky Way, about 8,500 light-years (2,600 pc) from [[Earth]], and is one of the largest diffuse nebulae in Earth's sky. It contains the Carina OB1 association and several open clusters with numerous [[Star|O-type stars]] and several [[Wolf–Rayet star|Wolf–Rayet stars]]. Although four times as large as and brighter than the [[Orion Nebula]], it is much less well known because of its location in the southern sky. Nicolas-Louis de Lacaille discovered it in 1752 from the [[Cape of Good Hope]]. Within it lies Eta Carinae, a hypergiant star with an estimated mass of 100 to 150 times that of the Sun; the small Homunculus Nebula around it is believed to have been ejected in an outburst in 1841. It was one of five cosmic objects in the [[James Webb Space Telescope|James Webb Space Telescope's]] first science images, which included the star-forming region NGC 3324 known as the Cosmic Cliffs."
+ },
+ {
+  "key": "Carl_Benz_d26a3a",
+  "headword": "Benz, Carl",
+  "sort_key": "benz carl",
+  "entry": "German engine designer and automotive engineer. His Benz Patent-Motorwagen of 1885, a three-wheeled vehicle, is considered the first practical modern [[Car|automobile]] and the first car put into series production. Benz received a [[Patent|patent]] for the motorcar in 1886, the year he first publicly drove it. His company, Benz & Cie., based in Mannheim, was the world's first automobile plant and the largest of its day. In 1888 his wife, Bertha Ringer, made the first long-distance automobile journey, 106 km (66 miles) from Mannheim to Pforzheim, without his prior knowledge, demonstrating the vehicle's reliability and generating publicity. In 1926 the company merged with Daimler Motoren Gesellschaft to form Daimler-Benz, which produces the [[Mercedes-Benz]] brand. Benz is widely regarded as the father of the car and of the automobile industry."
+ },
+ {
+  "key": "Carl_Gustaf_Emil_Mannerheim_f78d7b",
+  "headword": "Mannerheim, Carl Gustaf Emil",
+  "sort_key": "mannerheim carl gustaf emil",
+  "entry": "Finnish military commander and statesman, born a Swedish-speaking baron in the Grand Duchy of Finland. He made a career in the Imperial Russian Army, rising to lieutenant general by 1917. He led the White forces to victory in the 1918 Finnish Civil War and served as regent of [[Finland]] from December 1918 to July 1919. Finland's only field marshal (1933), he became commander-in-chief of the Finnish Defence Forces when the [[Soviet Union]] invaded in November 1939, starting the [[Winter War]], and held the post for five years. He then led the Finnish invasion of the Soviet Union alongside [[Nazi Germany]] in the Continuation War (1941–1944). In 1944 Parliament unanimously appointed him president, and he oversaw peace negotiations with the Soviet Union and the United Kingdom. He resigned in 1946 and died in a Swiss sanatorium, where he wrote his memoirs. Mannerheim has long been called the father of modern Finland, and a Finnish survey voted him the greatest Finn of all time."
+ },
+ {
+  "key": "Carl_Gustav_Jacob_Jacobi_9060e4",
+  "headword": "Jacobi, Carl Gustav Jacob",
+  "sort_key": "jacobi carl gustav jacob",
+  "entry": "German mathematician who made fundamental contributions to elliptic functions, dynamics, [[Differential equation|differential equations]], [[Determinant|determinants]], and [[Number theory|number theory]]. Born in Potsdam to a Jewish banking family, he earned a [[Doctor of Philosophy|doctorate]] at Berlin in 1825 and converted to Christianity. He became a tenured professor of mathematics at Königsberg in 1829 and held the chair until 1842. His *Fundamenta nova theoria functionum ellipticarum* (1829) developed the theory of elliptic functions independently of [[Niels Henrik Abel]] and introduced the Jacobi theta functions. In 1841 he introduced the Jacobian matrix for transforming variables in multiple integrals. After a breakdown from overwork in 1843, he lived in [[Berlin]] as a royal pensioner. His royal grant was cut off after his political involvement in the Revolution of 1848 but was soon restored through the intervention of [[Alexander von Humboldt]]. He died of a [[Smallpox|smallpox]] infection, and the crater Jacobi on the Moon is named after him."
+ },
+ {
+  "key": "Carl_Jung_83e503",
+  "headword": "Jung, Carl",
+  "sort_key": "jung carl",
+  "entry": "Swiss psychiatrist, psychotherapist, and founder of [[Analytical psychology|analytical psychology]]. He worked as a research scientist at the Burghölzli psychiatric hospital in [[Zurich]] under Eugen Bleuler. Initially a close colleague of [[Sigmund Freud]], who secured his appointment as president of the International Psychoanalytical Association, Jung found Freud's doctrine difficult to follow, parted from him, and developed analytical psychology as a system separate from [[Psychoanalysis|psychoanalysis]]. Central to it is individuation, the lifelong process of differentiating the self from its conscious and unconscious elements, which Jung considered the main task of human development. He created concepts including archetypes, the collective unconscious, synchronicity, the psychological complex, and [[Extraversion and introversion|extraversion and introversion]]. His 1926 treatment of the American businessman Rowland Hazard played a role in the chain of events leading to the founding of Alcoholics Anonymous. Many of his works were not published until after his death."
+ },
+ {
+  "key": "Carl_Lewis_50f954",
+  "headword": "Lewis, Carl",
+  "sort_key": "lewis carl",
+  "entry": "American former track and field athlete, a dominant sprinter and [[Long jump|long jumper]] whose career spanned 1979 to 1996. Lewis won nine Olympic gold medals and one silver, and 10 World Championships medals, including eight gold. At the 1984 Games in [[Los Angeles]] he won the 100 m, 200 m, long jump, and 4 × 100 m relay, matching [[Jesse Owens]] in 1936, and he won the long jump again in 1988, 1992, and 1996. He is one of two athletes to win gold in the same individual athletics event at four [[Olympic Games]], along with discus thrower Al Oerter. He set world records in the 100 m (9.86 seconds, 1991) and the 4 × 100 m and 4 × 200 m relays, and won 65 consecutive long jumps. Before the 1988 Games he tested positive three times for banned [[Stimulant|stimulants]]; U.S. Olympic Committee officials cleared him without public disclosure or penalty. The International Association of Athletics Federations voted him World Athlete of the Century."
+ },
+ {
+  "key": "Carl_Linnaeus_f0cd39",
+  "headword": "Linnaeus, Carl",
+  "sort_key": "linnaeus carl",
+  "entry": "Swedish biologist and physician who formalized [[Binomial nomenclature|binomial nomenclature]], the modern system of naming organisms, and is known as the father of modern [[Taxonomy|taxonomy]]. Born in Råshult in Småland, he studied at Uppsala University and began lecturing in botany there in 1730. During a stay abroad from 1735 to 1738 he published the first edition of *Systema Naturae* in the [[Netherlands]]. He then became professor of medicine and botany at Uppsala and in the 1740s was sent on several journeys through Sweden to find and classify plants and animals. His *Species Plantarum* appeared in 1753. His system organized living things in a hierarchy of classes, orders, genera, and species, and placed humans, as *Homo sapiens*, in the order [[Primate|Primates]] alongside apes and monkeys. He was ennobled in 1761 as Carl von Linné and is also considered one of the founders of modern [[Ecology|ecology]]."
+ },
+ {
+  "key": "Carl_Rogers_85ebd2",
+  "headword": "Rogers, Carl",
+  "sort_key": "rogers carl",
+  "entry": "American psychologist, one of the founders of [[Humanistic psychology|humanistic psychology]], known especially for person-centered [[Psychotherapy|psychotherapy]]. This approach emphasizes clients' capacity for self-actualization through empathy, unconditional positive regard, and congruence, and it was applied in counseling, education, organizations, and group settings. After training in child psychology, Rogers shifted toward nondirective counseling in the 1940s and pioneered recording therapy sessions with client consent. His books include *Client-Centered Therapy* (1951) and *On Becoming a Person* (1961). He is considered one of the founding figures of psychotherapy research and received the American Psychological Association's Award for Distinguished Scientific Contributions in 1956 and its Award for Distinguished Professional Contributions to Psychology in 1972. A 1982 survey of 422 U.S. and Canadian psychologists ranked him the most influential psychotherapist in history, ahead of [[Sigmund Freud]]. He was also one of several psychologists who worked on Project MK-Ultra, which developed techniques of psychological torture."
+ },
+ {
+  "key": "Carl_Sagan_cccc3a",
+  "headword": "Sagan, Carl",
+  "sort_key": "sagan carl",
+  "entry": "American astronomer, planetary scientist, and science communicator. He was David Duncan Professor of Astronomy and Space Sciences at [[Cornell University|Cornell University]], where he directed the Laboratory for Planetary Studies, and played an active role in [[NASA]]'s Mariner, Viking, and Voyager programs. He was a founding member and first president of the Planetary Society and had a major role in developing the Pioneer plaques and the [[Voyager Golden Record]], messages meant to be understood by any intelligence that might find them. He proposed the Pale Blue Dot photograph of Earth taken by *Voyager 1*. He published more than 600 scientific papers and articles and several popular books, including *The Dragons of Eden*, which won the Pulitzer Prize for General Nonfiction. He co-wrote and narrated the 1980 television series *Cosmos: A Personal Voyage*, seen by at least 500 million people in 60 countries, and wrote the novel *Contact*. In *The Demon-Haunted World* he promoted skepticism and [[Critical thinking|critical thinking]]."
+ },
+ {
+  "key": "Carl_Theodor_Dreyer_299047",
+  "headword": "Dreyer, Carl Theodor",
+  "sort_key": "dreyer carl theodor",
+  "entry": "Danish film director and screenwriter, widely considered one of the greatest filmmakers. His films are noted for emotional austerity, slow and stately pacing, and themes of social intolerance, the inseparability of fate and death, and the power of evil. He began as a journalist and joined Nordisk Film in 1913 as a writer of title cards for [[Silent film|silent films]] and then screenplays. After limited success as a director, he worked in France. His silent *The Passion of Joan of Arc* (1928), based on the trial transcripts of [[Joan of Arc]] and renowned for its [[Cinematography|cinematography]] and use of close-ups, was voted ninth-best film by critics in the 2012 *Sight & Sound* poll. Other well-known films include *Vampyr* (1932), *Day of Wrath* (1943), *Ordet* (1955), and *Gertrud* (1964). His sound films are marked by careful compositions, stark monochrome cinematography, and very long takes, and funding problems and perfectionism left long gaps between his features."
+ }
+]
