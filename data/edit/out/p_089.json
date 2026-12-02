@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Continuous_function_0ef133",
+  "headword": "Continuous function",
+  "sort_key": "continuous function",
+  "entry": "Mathematical function with no abrupt changes in value. A function is continuous if small changes in its argument produce at most small changes in its value, so that its graph can be drawn without lifting the pencil. Formally, a function is continuous at a point when the [[Limit (mathematics)|limit]] of the function there equals its value. Until the 19th century mathematicians relied largely on intuitive notions of continuity; a form of the epsilon–delta definition was first given by Bernard Bolzano in 1817, and [[Augustin-Louis Cauchy|Cauchy]] defined continuity in terms of infinitely small changes. Continuity is a core concept of [[Calculus|calculus]] and [[Mathematical analysis|mathematical analysis]], and all [[Polynomial|polynomial]] functions are continuous everywhere. The concept has been generalized to functions between [[Metric space|metric spaces]] and [[Topological space|topological spaces]], the basis of [[Topology|topology]]. The height of a growing flower over time is continuous, whereas the money in a bank account jumps at each deposit and is discontinuous."
+ },
+ {
+  "key": "Continuum_mechanics_e30137",
+  "headword": "Continuum mechanics",
+  "sort_key": "continuum mechanics",
+  "entry": "Branch of mechanics treating materials as continuous media rather than collections of discrete particles. It deals with deformable bodies and the transmission of forces through them. The model assumes that the substance completely fills the space it occupies, giving a sufficiently accurate description at length scales much greater than interatomic distances. Behavior is described by [[Differential equation|differential equations]] expressing conservation of mass, momentum, and energy, together with material-specific constitutive relationships. Physical properties are represented by [[Tensor|tensors]], which are independent of the coordinate system chosen. The theories of [[Elasticity (physics)|elasticity]], [[Plasticity (physics)|plasticity]], and [[Fluid mechanics|fluid mechanics]] rest on its concepts. Homogeneity (identical properties at all locations) and isotropy (directionally invariant properties) are often assumed in addition to continuity; where they do not hold globally, the material may be divided into sections where they do, or computational methods are used to solve the equations."
+ },
+ {
+  "key": "Contract_bridge_19ec51",
+  "headword": "Contract bridge",
+  "sort_key": "contract bridge",
+  "entry": "Trick-taking [[Card game|card game]] for four players in two partnerships, played with a standard 52-card deck. Each deal begins with an auction in which the players bid to take the contract, specifying how many tricks the declaring side must win; partners use their bids to exchange information about their hands, and no other means of conveying information is permitted. The cards are then played, the declaring side trying to fulfill the contract and the defenders trying to stop it. The game descended from whist through *Biritch*, whose first known rule book, dated 1886, was written by an English financier working in [[Constantinople]]. Auction bridge was developed in 1904, and contract bridge was formalized in 1925 by the American Harold S. Vanderbilt, who devised its distinctive scoring system. Rubber bridge is the most popular form for casual play, while most club and tournament play uses duplicate bridge, in which the same deal is played at several tables for comparative scoring."
+ },
+ {
+  "key": "Contract_f49498",
+  "headword": "Contract",
+  "sort_key": "contract",
+  "entry": "Agreement specifying legally enforceable rights and obligations between two or more parties. A contract typically involves consent to transfer [[Goods|goods]], services, or [[Money|money]], or a promise to do so at a future date. Common examples include contracts for the sale of goods and services, construction, carriage, software licenses, employment, insurance, and sales or leases of land. In the event of breach, the injured party may seek judicial remedies such as [[Damages|damages]] or equitable remedies such as specific performance or rescission. Contract law rests on the principle that agreements must be honored and varies between jurisdictions, which operate under [[Common law|common law]], [[Civil law (legal system)|civil law]], or mixed systems. Common law jurisdictions typically require consideration for a contract to be valid, whereas civil and most mixed-law jurisdictions require only a meeting of the minds. Contract law is distinguished from [[Tort|tort]] law, which deals with civil wrongs between parties not already in a legal relationship."
+ },
+ {
+  "key": "Contradiction_05f28a",
+  "headword": "Contradiction",
+  "sort_key": "contradiction",
+  "entry": "Logical incompatibility of a [[Proposition|proposition]] with itself, with established [[Fact|fact]], or with another proposition. The law of noncontradiction states that the same thing cannot at the same time both belong and not belong to the same object in the same respect. In modern formal logic, a contradiction is a proposition from which falsity can be derived, often denoted by the falsum symbol ⊥. In classical logic any proposition can then be proved, an inference called ex falso quodlibet, or the principle of explosion; paraconsistent logics reject it, and dialetheism holds that some contradictions are true. Proof by contradiction assumes the negation of a claim and derives a contradiction; a classic example is the proof that √2 is irrational. Contradiction is also used as a tool to detect disingenuous [[Belief|beliefs]] and [[Bias|bias]]. [[Plato]]'s *Euthydemus* uses a paradox to demonstrate the need for the notion."
+ },
+ {
+  "key": "Control_of_fire_by_early_humans_d2a11c",
+  "headword": "Control of fire by early humans",
+  "sort_key": "control of fire by early humans",
+  "entry": "Prehistoric technology critical to human evolution. Fire provided warmth and lighting, protection from predators, a way to create more advanced hunting tools, and a method of cooking food, enabling geographic dispersal and changes in diet and behavior. Using fire and making fire follow different timelines, since the earliest human fires were probably embers from lightning-ignited wildfires. Fire use has been found 1.79 million years ago in Wonderwerk Cave, [[South Africa]], and there is scholarly support for microscopic traces of wood ash as evidence of use by *Homo erectus* from about 1 million years ago. The oldest likely evidence of cooking, heated fish teeth at the Daughters of Jacob Bridge in the Golan Heights, dates to about 780,000 years ago. The oldest definitive evidence of fire-making, at a [[Neanderthal]] site in eastern [[England]], dates to about 400,000 years ago. Controlled fire becomes far more widespread 400–300,000 years ago, and nearly universal among anatomically modern humans around 125–120,000 years ago."
+ },
+ {
+  "key": "Control_theory_c84c20",
+  "headword": "Control theory",
+  "sort_key": "control theory",
+  "entry": "Field of control engineering and applied mathematics concerned with the control of [[Dynamical system|dynamical systems]]. It seeks a model or algorithm that applies system inputs to drive a system to a desired state, minimizing delay, overshoot, and steady-state error while keeping the system stable. A controller compares the controlled process variable with a set point, and the resulting error signal is fed back to generate a corrective action. Other aspects studied include controllability and observability. Control theory is used to design automation that has revolutionized manufacturing, aircraft, and communications and created new fields such as [[Robotics|robotics]]. It dates from the 19th century, when [[James Clerk Maxwell|James Clerk Maxwell]] first described the theoretical basis for the operation of governors; his *On Governors* appeared in 1868. Edward Routh and Adolf Hurwitz contributed stability criteria, and Nicolas Minorsky developed PID control theory from 1922 onward. As the general theory of feedback systems, it is useful in [[Economics|economics]], [[Operations research|operations research]], and the life sciences."
+ },
+ {
+  "key": "Controlled_access_highway_47bf42",
+  "headword": "Controlled-access highway",
+  "sort_key": "controlled access highway",
+  "entry": "Highway designed for high-speed traffic, with all ingress and egress regulated. Common terms include freeway, motorway, and expressway. A fully controlled-access highway has no traffic signals, intersections, or property access; other roads, railways, and paths cross over or under it, and slip roads at interchanges provide entry and exit. Opposing directions of travel are generally separated by a median strip, and the elimination of conflicts with other traffic improves safety while increasing capacity and speed. Such highways evolved in the first half of the 20th century. [[Italy]] was the first country to connect cities with them, opening the autostrada A8 between [[Milan]] and Varese in 1924. In 1932 [[Germany]] completed the first controlled-access autobahn without speed limits, between [[Cologne]] and [[Bonn]], and went on to build the first nationwide system. The first North American freeways, known as parkways, opened in the [[New York City]] area in the 1920s. Britain did not build its first motorway until 1958."
+ },
+ {
+  "key": "Convection_43b54c",
+  "headword": "Convection",
+  "sort_key": "convection",
+  "entry": "Movement of a fluid driven by differences in its properties, especially [[Density|density]], acting together with body forces. In fluid mechanics the term has this broad meaning, while in thermodynamics it often refers to [[Heat transfer|heat transfer]] by convection. In natural convection, [[Buoyancy|buoyancy]] makes less dense fluid rise and denser fluid sink, with density contrasts produced by differences in temperature or composition; in forced convection, an external agent such as a fan or pump drives the flow. Convection is common in the atmosphere and [[Ocean|oceans]], and it occurs in [[Earth's mantle|Earth's mantle]], in [[Star|stars]], and in some solid materials such as ice. It is important in ventilation, cooling, and [[Nuclear reactor|nuclear reactors]]. Whether natural convection develops depends on the relative effects of buoyancy, [[Viscosity|viscosity]], and diffusion, described by dimensionless numbers such as the Rayleigh number. Convective motion can organize itself into convection cells, as in Rayleigh–Bénard convection. The term was proposed in the 1830s in *The Bridgewater Treatises*."
+ },
+ {
+  "key": "Conversation_9c84e2",
+  "headword": "Conversation",
+  "sort_key": "conversation",
+  "entry": "Informal, interactive [[Communication|communication]] between two or more people. Conversational skills and [[Etiquette|etiquette]] are an important part of socialization, and conversational ability in a new language is a frequent focus of language teaching. No generally accepted definition exists beyond the involvement of at least two people, so the term is often defined by what it is not. A ritualized exchange such as a mutual [[Greeting|greeting]] is not a conversation, nor is an interaction with a marked status differential, such as a boss giving orders, or one with a tightly focused topic or purpose. Conversation is generally face to face and synchronous, unlike asynchronous written messages. Conversations follow rules of etiquette because they are social interactions, and specific rules arise from the cooperative principle; failure to adhere to them causes a conversation to deteriorate or end. Each contribution responds to what has previously been said. Conversation analysis, a branch of sociology, studies the structure and organization of human interaction, with a focus on conversational interaction."
+ },
+ {
+  "key": "Convex_set_e0ee92",
+  "headword": "Convex set",
+  "sort_key": "convex set",
+  "entry": "Geometric set of points containing every line segment between any two of its points. A solid cube is convex, but anything hollow or indented, such as a crescent shape, is not. The boundary of a convex set in the plane is always a convex curve. The intersection of all convex sets containing a given subset of [[Euclidean space]] is the convex hull of that subset, the smallest convex set containing it. A convex function is one whose epigraph, the set of points on or above its graph, is a convex set. Convex minimization, a subfield of [[Mathematical optimization|optimization]], studies minimizing convex functions over convex sets, and convex analysis studies their properties. The convex subsets of the [[Real number|real numbers]] are the intervals and points. Solid regular [[Polygon|polygons]] and [[Triangle|triangles]] are convex in the plane, and the Archimedean and [[Platonic solid|Platonic solids]] are convex in three dimensions; the Kepler–Poinsot polyhedra are not."
+ },
+ {
+  "key": "Cook_Islands_4cddaf",
+  "headword": "Cook Islands",
+  "sort_key": "cook islands",
+  "entry": "Self-governing island country in free association with [[New Zealand]], in [[Polynesia]], South [[Pacific Ocean|Pacific Ocean]] (pop., 2021: 14,987). It consists of 15 islands with a total land area of about 236.7 sq km (91 sq mi) and an exclusive economic zone of 1,960,027 sq km (756,771 sq mi). The capital is Avarua, on Rarotonga, the location of the main population centers. The islands were first settled around AD 1000 by Polynesians thought to have migrated from [[Tahiti]]. The first European contact came in 1595, and the islands as a whole are named after [[James Cook|James Cook]], who visited in the 1770s. Most Cook Islanders hold New Zealand citizenship. Since the start of the 21st century the country has conducted its own foreign and defense policy and customs regulations. Tourism is the leading element of the economy, with over 168,000 visitors in 2018, ahead of offshore banking, pearls, and marine and fruit exports."
+ },
+ {
+  "key": "Cook_Strait_4beebb",
+  "headword": "Cook Strait",
+  "sort_key": "cook strait",
+  "entry": "Strait separating the [[North Island|North Island]] and [[South Island|South Island]] of New Zealand. It connects the [[Tasman Sea|Tasman Sea]] to the northwest with the South [[Pacific Ocean|Pacific Ocean]] to the southeast and is 22 km (14 mi) wide at its narrowest point. It has been described as \"one of the most dangerous and unpredictable waters in the world.\" Strong tidal flows dominate its waters, and the tidal elevation at its two ends is almost exactly out of phase, so high water on one side meets low water on the other. A number of ships have been wrecked there with significant loss of life, including the *Maria* in 1851 and the TEV *Wahine* in 1968. Regular ferries run between Picton and [[Wellington]]. The strait is named after [[James Cook|James Cook]], the first European commander to sail through it, in 1770. [[Abel Tasman|Abel Tasman]], who first saw New Zealand in 1642, thought it was a bight closed to the east. Its Māori name is *Te Moana-o-Raukawa*."
+ },
+ {
+  "key": "Cooking_banana_b6f680",
+  "headword": "Cooking banana",
+  "sort_key": "cooking banana",
+  "entry": "Group of starchy [[Banana|banana]] cultivars of the genus *Musa*, generally cooked rather than eaten raw. Many are called plantains, though botanically the term refers only to true plantains of the AAB group. Cooking bananas are hybrids of *Musa acuminata* and *Musa balbisiana*, and all such cultivars are now named *Musa × paradisiaca*. They have more [[Starch|starch]] and less sugar than dessert bananas, and green plantains are typically boiled or fried; processed, they become flour used in cakes, bread, and pancakes. Cooking bananas are a major food staple in West and Central Africa, the Caribbean islands, Central America, and northern South America. Because they fruit all year, they are a reliable staple, and plantains rank as the 10th most important staple food in the world. In Africa, plantains and bananas provide more than 25 percent of the calories needed by over 70 million people. An average plantain provides about 920 kilojoules (220 kilocalories) and is a good source of [[Potassium|potassium]] and dietary fiber."
+ },
+ {
+  "key": "Cooking_oil_07532c",
+  "headword": "Cooking oil",
+  "sort_key": "cooking oil",
+  "entry": "Plant or animal liquid fat used in frying, [[Baking|baking]], and other cooking. Oil allows higher cooking temperatures than water, making cooking faster and more flavorful and reducing burning and uneven cooking; it is also used in dressings and bread dips. Plant oils include olive, palm, soybean, [[Rapeseed|canola]], corn, peanut, sesame, and sunflower oil; animal-based oils include [[Butter|butter]], ghee, schmaltz, and [[Lard|lard]]. Most are liquid at room temperature, but oils high in saturated fat, such as coconut, palm, and palm kernel oil, are solid. Meta-analyses link high saturated fat consumption to higher blood LDL cholesterol, a risk factor for [[Cardiovascular disease|cardiovascular disease]]. Trans fats from partially hydrogenated oils raise the risk of coronary heart disease, and in the U.S. they cannot be added to foods, including cooking oils, without special permission. Oils with more unsaturated [[Fatty acid|fatty acids]] oxidize more rapidly when heated in air, so an oil should be chosen to match its heat tolerance to the cooking method."
+ },
+ {
+  "key": "Cookware_and_bakeware_5d93fa",
+  "headword": "Cookware and bakeware",
+  "sort_key": "cookware and bakeware",
+  "entry": "Food preparation equipment, such as cooking pots, frying pans, and baking sheets, used in kitchens. Cookware is used on a stove or range cooktop and bakeware in an [[Oven|oven]], and some utensils serve as both. Materials differ in how well they conduct and retain heat, and surfaces may be non-stick or require seasoning; [[Copper|copper]] conducts heat well, [[Cast iron|cast iron]] retains it but needs seasoning, and [[Stainless steel|stainless steel]] resists corrosion. Handles and knobs of [[Bakelite|Bakelite]], plastic, or wood conduct little heat, making pots easy to pick up without oven gloves. The earliest pottery vessels, dating from 19,600 ± 400 years before present, were found in Xianrendong Cave in Jiangxi, China. Before pottery, heated stones could be placed in water-filled vessels such as a leaf-lined pit or an animal's stomach to boil water, turtle shells and large mollusk shells provided waterproof vessels, and [[Bamboo|bamboo]] tubes sealed with clay served as containers in Asia. Pottery made fireproof vessels possible in many shapes and sizes."
+ },
+ {
+  "key": "Cooling_tower_062e50",
+  "headword": "Cooling tower",
+  "sort_key": "cooling tower",
+  "entry": "Device that rejects waste heat to the atmosphere by cooling a coolant stream, usually water, to a lower temperature. Towers may use the [[Evaporation|evaporation]] of water to cool the fluid to near the wet-bulb air temperature, or, in dry cooling towers, rely solely on air and radiators. The main types are natural draft and induced draft towers. Common applications include cooling water in oil refineries, [[Petrochemical|petrochemical]] and [[Chemical plant|chemical plants]], [[Power station|thermal power stations]], nuclear power stations, and HVAC systems. Sizes range from small rooftop units to hyperboloid structures up to 200 m (660 ft) tall and 100 m (330 ft) in diameter; most towers are much smaller. Cooling towers originated in the 19th century with condensers for [[Steam engine|steam engines]]. Dutch engineers Frederik van Iterson and Gerard Kuypers patented the hyperboloid design on August 16, 1916. Warm towers can harbor *Legionella* bacteria, linked to [[Legionnaires' disease|Legionnaires' disease]], so they require disinfection and monitoring."
+ },
+ {
+  "key": "Cooperation_45de6e",
+  "headword": "Cooperation",
+  "sort_key": "cooperation",
+  "entry": "Joint action by a group of [[Organism|organisms]] for collective benefit rather than [[Competition|competition]] for selfish individual benefit. In biology, many [[Animal|animal]] and [[Plant|plant]] [[Species|species]] cooperate with members of their own species and with other species in symbiotic or mutualistic relationships. Fish, birds, and insects also show cooperative behavior such as teaching, helping, and self-sacrifice. Evolutionary explanations include kin selection, in which aid to genetic relatives enhances inclusive fitness, and direct reciprocity. In the iterated [[Prisoner's dilemma|prisoner's dilemma]], strategies such as tit-for-tat, which begins with cooperation and retaliates only to defection, emerge as robust. Humans cooperate for reasons shared with other animals, such as immediate benefit, genetic relatedness, and reciprocity, and also through honesty signaling, indirect reciprocity, and cultural group selection; language allows cooperation on a very large scale. Fairness affects human cooperation: in an ultimatum game, responders refused unfair offers from human partners at a higher rate than from a computer, and reputation promotes cooperation where direct reciprocity is unlikely."
+ },
+ {
+  "key": "Coordinate_system_a6e912",
+  "headword": "Coordinate system",
+  "sort_key": "coordinate system",
+  "entry": "System that uses one or more numbers, or coordinates, to determine uniquely the position of points or other geometric elements on a manifold such as [[Euclidean space|Euclidean space]]. Coordinates are taken to be real numbers in elementary mathematics but may be complex numbers or elements of a more abstract system such as a commutative ring. The simplest example is the number line, on which each point's coordinate is its signed distance from an origin. The [[Cartesian coordinate system|Cartesian system]] uses signed distances to perpendicular lines in the plane, or to three mutually orthogonal planes in space, and generalizes to n coordinates in n-dimensional space. Polar coordinates specify a point in the plane by a distance from a pole and an angle, and cylindrical and [[Spherical coordinate system|spherical coordinates]] extend them to three dimensions. A coordinate system allows problems in geometry to be translated into problems about numbers and vice versa, the basis of [[Analytic geometry|analytic geometry]]."
+ },
+ {
+  "key": "Coordinated_Universal_Time_8ef376",
+  "headword": "Coordinated Universal Time",
+  "sort_key": "coordinated universal time",
+  "entry": "Primary time standard used globally to regulate clocks and time, forming the basis for civil time and time zones. UTC is based on International Atomic Time (TAI), a weighted average of hundreds of [[Atomic clock|atomic clocks]] worldwide. It stays within about one second of mean solar time at 0° longitude, the [[Prime meridian|prime meridian]], and is not adjusted for [[Daylight saving time|daylight saving time]]. It is the effective successor to [[Greenwich Mean Time|Greenwich Mean Time]]. Time zones are expressed as offsets from UTC, from UTC−12 in the west to UTC+14 in the east. Coordination of time and frequency transmissions began on January 1, 1960, UTC was first officially adopted as a standard in 1963, and \"UTC\" became its official abbreviation in 1967. Leap seconds were added from 1972 to 2016. In 2022 the General Conference on Weights and Measures resolved to end leap seconds by 2035, and a 2026 resolution calls for continuous UTC from May 20, 2027."
+ }
+]
