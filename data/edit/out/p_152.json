@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Gene_Kelly_311b24",
+  "headword": "Kelly, Gene",
+  "sort_key": "kelly gene",
+  "entry": "American dancer, actor, singer, director, and choreographer, born in [[Pittsburgh]]. Known for an energetic, athletic style, Kelly sought to create a new form of American dance accessible to the general public, which he called \"dance for the common man.\" He made his film debut in *For Me and My Gal* (1942) with [[Judy Garland]] and received an [[Academy Awards|Academy Award]] nomination for Best Actor for *Anchors Aweigh* (1945). With Stanley Donen he co-directed *On the Town* (1949), in which he also starred, and directed and choreographed *[[Singin' in the Rain]]* (1952). *An American in Paris* (1951), in which he starred, won the Academy Award for Best Picture. His solo directorial debut, *Invitation to the Dance* (1956), was a commercial failure. Kelly received an Honorary Academy Award in 1952 and Kennedy Center Honors in 1982, and is credited with making ballet commercially acceptable to film audiences."
+ },
+ {
+  "key": "Gene_expression_fae894",
+  "headword": "Gene expression",
+  "sort_key": "gene expression",
+  "entry": "Process by which the information in a [[Gene|gene]] is used to produce a functional product, such as a [[Protein|protein]] or a functional [[RNA]] molecule. [[Transcription (biology)|Transcription]] copies the gene's sequence into RNA. In [[Bacteria|bacteria]] a single type of RNA polymerase does this, whereas in [[Eukaryote|eukaryotes]] three types act in the nucleus, and the primary transcript must be processed (5′ capping, polyadenylation, and splicing) to become mature RNA. For protein-coding genes, the resulting messenger RNA is [[Translation (biology)|translated]] into a chain of amino acids that folds into a protein, while non-coding genes yield RNA that itself performs a cellular role. Expression is regulated by transcription factors and by epigenetic modifications such as DNA methylation, although some genes are expressed continuously with little variation. Dysregulated expression underlies diseases including [[Cancer|cancers]]."
+ },
+ {
+  "key": "Genealogy_638f3a",
+  "headword": "Genealogy",
+  "sort_key": "genealogy",
+  "entry": "Study of [[Family|families]], family history, and the tracing of [[Lineage (anthropology)|lineages]]. Genealogists use oral interviews, historical records, genetic analysis, and other sources to demonstrate [[Kinship|kinship]] and pedigrees, presenting results as charts or narratives. In the narrow sense, a genealogy or family tree traces the descendants of one person, while a family history traces that person's ancestors, although the terms are often used interchangeably. Family history is broader, adding biography, traditions, and community history. Amateurs usually research their own ancestry, while professionals may research for others, publish books on methods, or produce databases; researchers may specialize in a clan, a surname, or a single community. Motives include curiosity about heritage, especially where records were lost through [[Adoption|adoption]] or [[Divorce|divorce]], scholarly or forensic work, and tracing legal next of kin under intestacy laws. Autosomal [[DNA]] analysis can confirm documentary links and identify unknown relatives through shared genomic segments."
+ },
+ {
+  "key": "General_Electric_b7dd93",
+  "headword": "General Electric",
+  "sort_key": "general electric",
+  "entry": "Former American multinational [[Conglomerate (company)|conglomerate]] (1892–2024). It was formed in 1892 by the merger of [[Thomas Edison]]'s Edison General Electric Company and the Thomson-Houston Electric Company, a consolidation orchestrated by financier [[J. P. Morgan]]. It played a role in the development of electric power, electric light, home appliances, aviation, and medical imaging, and its divisions covered aerospace, energy, healthcare, lighting, locomotives, appliances, and finance. Two employees, Irving Langmuir (1932) and Ivar Giaever (1973), won the [[Nobel Prize]]. From 1986 until 2013 GE owned the [[NBC]] television network. After the [[Great Recession]] it sold divisions, including appliances and financial capital, and in November 2021 its final CEO, Larry Culp, announced a breakup into three public companies. GE HealthCare was spun off in 2023, GE Vernova became the energy company, and GE Aerospace took the General Electric name and ticker symbols."
+ },
+ {
+  "key": "General_Motors_6d0c1e",
+  "headword": "General Motors",
+  "sort_key": "general motors",
+  "entry": "American multinational automotive manufacturer headquartered in [[Detroit]], Michigan. GM owns four core brands, [[Chevrolet]], Buick, GMC, and Cadillac, and operates plants in eight countries. By total sales it has been the largest automaker in the United States, and it was the largest in the world for 77 years before losing the title to [[Toyota]] in 2008. William C. Durant formed it in 1908 as a holding company for Buick, borrowing the naming convention from [[General Electric]]. Under Durant it acquired Olds, Cadillac, Oakland (the predecessor of Pontiac), and others; he co-founded Chevrolet in 1911, and Chevrolet was consolidated into GM in 1918. The current entity was established in 2009 after a Chapter 11 reorganization. As of 2024 GM ranked 25th on the Fortune 500 by total revenue. In 2021 it announced an intent to end production of [[Internal combustion engine|internal combustion engine]] vehicles by 2035, plans mostly scaled back in 2025."
+ },
+ {
+  "key": "General_relativity_fd1f68",
+  "headword": "General relativity",
+  "sort_key": "general relativity",
+  "entry": "Geometric theory of gravitation published by [[Albert Einstein]] in May 1916, accepted in modern physics as the description of gravitation of macroscopic objects. It generalizes [[Special relativity|special relativity]] and refines [[Isaac Newton]]'s law of universal gravitation, describing gravity as a geometric property of four-dimensional [[Spacetime|spacetime]]. The curvature of spacetime is directly related to the energy, momentum, and stress of whatever is present, through the [[Einstein field equations]]. Newton's law can be seen as a prediction of the theory for the almost flat spacetime around stationary masses. Predictions beyond Newtonian physics include gravitational time dilation, gravitational lensing, the gravitational redshift of light, and [[Black hole|black holes]]; gravitational waves have been observed directly by LIGO. So far all tests have agreed with the theory, which provides the modern framework for cosmology, including the [[Big Bang]] and the cosmic microwave background. No self-consistent theory of [[Quantum gravity|quantum gravity]] has been found, and gravity has not been unified with the strong, weak, and electromagnetic interactions."
+ },
+ {
+  "key": "General_topology_b620cd",
+  "headword": "General topology",
+  "sort_key": "general topology",
+  "entry": "Branch of mathematics, also called point-set topology, that deals with the basic set-theoretic definitions and constructions used in [[Topology|topology]]. Its fundamental concepts are continuity, compactness, and connectedness, defined by means of [[Open set|open sets]]. A topology on a set X is a family of subsets containing the empty set and X, closed under arbitrary unions and finite intersections, and a set with a topology is a [[Topological space|topological space]]. Different choices of open sets yield different notions of continuity. [[Metric space|Metric spaces]], in which a distance is defined between points, form an important class of topological spaces. A basis generates a topology, and subspace, product, and quotient topologies extend the construction. General topology emerged from the study of subsets of the real line, the manifold concept, and normed spaces, and took its present form around 1940. It is the foundation for [[Algebraic topology|algebraic topology]], differential topology, and geometric topology."
+ },
+ {
+  "key": "Generation_e6a79f",
+  "headword": "Generation",
+  "sort_key": "generation",
+  "entry": "All individuals born and living at about the same time, regarded collectively. The term also denotes the average period, generally considered to be about 20–30 years, during which children are born, grow up, and begin to have children. In kinship it designates the parent–child relationship. In demographics, marketing, and social science it is a synonym for birth cohort, people within a population who experience the same significant events in a given period. In developed nations the familial generation is in the high 20s, having lengthened since the late 18th century with [[Industrialisation|industrialization]], urbanization, and delayed first pregnancy, while in less-developed nations it remains in the low 20s. The idea of social generations did not gain currency in its present sense until the 19th century, when society came to be seen as divided by age. Some analysts regard generation as a fundamental social category, others rank it below class, gender, race, and education, and critics argue that generational differences often reflect age and period effects."
+ },
+ {
+  "key": "Genetic_code_320430",
+  "headword": "Genetic code",
+  "sort_key": "genetic code",
+  "entry": "Set of rules by which living cells translate information in [[DNA]] or [[RNA]] sequences into [[Protein|proteins]]. Codons, triplets of nucleotides, specify [[Amino acid|amino acids]]; the code can be expressed as a table of 64 entries, and with some exceptions each codon specifies a single amino acid. The [[Ribosome|ribosome]] links amino acids in the order specified by messenger RNA, using transfer RNA to carry them. The code is highly similar among all organisms, with variant codes such as those in [[Mitochondria|mitochondria]]. In 1955 [[Francis Crick]] presented an unpublished note proposing that the triplet code is carried not by amino acids but by an adaptor molecule, later identified as tRNA. In 1961 Marshall Nirenberg and J. Heinrich Matthaei showed that poly-uracil RNA codes for phenylalanine. Experiments in Severo Ochoa's laboratory and others determined most of the remaining codons, and Har Gobind Khorana identified the rest."
+ },
+ {
+  "key": "Genetic_drift_76e9e7",
+  "headword": "Genetic drift",
+  "sort_key": "genetic drift",
+  "entry": "Change in the frequency of an existing allele in a population due to chance, one of the four primary forces of [[Evolution|evolution]] along with natural selection, mutation, and gene flow. Drift may cause alleles to disappear, reducing genetic variation, or cause rare alleles to become frequent, possibly reaching fixation, where one allele displaces all others. Its effects are strongest in small populations, where fixation can occur within a few generations. [[Ronald Fisher]], who explained natural selection with Mendelian genetics, held that drift plays at most a minor role, and this remained the dominant view for several decades. In 1968 Motoo Kimura's neutral theory of molecular evolution revived the debate, claiming that most genetic changes spreading through populations result from drift acting on neutral [[Mutation|mutations]]. The founder effect and the bottleneck effect are prominent forms of drift, and both increase homozygosity and the risk of [[Inbreeding|inbreeding]] depression."
+ },
+ {
+  "key": "Genetic_engineering_fd79f2",
+  "headword": "Genetic engineering",
+  "sort_key": "genetic engineering",
+  "entry": "Modification of an organism's genes using technology, also called genetic modification. Recombinant [[DNA]] methods isolate and copy genetic material, or it is synthesized artificially, and the new DNA is inserted into a host organism; genes can also be knocked out. Paul Berg designed the first recombinant DNA molecule in 1972. Herbert Boyer and Stanley Cohen created the first [[Genetically modified organism|genetically modified organism]], a bacterium, in 1973. Genentech, founded in 1976, began producing human proteins, and genetically engineered human [[Insulin|insulin]] was produced in 1978. Genetically modified food has been sold since 1994, beginning with the Flavr Savr tomato. Genome editing with [[CRISPR]] has made modification simpler. Applications include research, where [[Model organism|model organisms]] of human disease are created, medicine such as gene therapy, and industrial enzymes. Concerns include food safety, gene flow, and [[Intellectual property|intellectual property]] rights; regulation began in 1975, and the Cartagena Protocol on Biosafety was adopted in 2000. Systems differ most between the [[United States]] and [[Europe]]."
+ },
+ {
+  "key": "Genetically_modified_organism_d7e54b",
+  "headword": "Genetically modified organism",
+  "sort_key": "genetically modified organism",
+  "entry": "Organism whose genetic material has been altered using [[Genetic engineering|genetic engineering]] techniques, usually in a way that does not occur naturally by mating or recombination. Modifications can introduce new genes, enhance or knock out existing genes, and transfer genes within a species, across species, or even across [[Kingdom (taxonomy)|kingdoms]]. Genome editing, notably [[CRISPR]], has made production much simpler. [[Bacteria]] are the easiest organisms to engineer and are used in research, food production, and drug manufacture. Most animals remain at the research stage. The first GMO was a bacterium made in 1973, and the Flavr Savr tomato, released in 1994, was the first commercialized GM food; AquAdvantage [[Salmon|salmon]] was the first GM animal approved for food use, in 2015. Crops are the most controversial GMOs publicly. Critics raise concerns about food safety, gene flow, contamination of non-GM food, control of the food supply, and patenting, though there is a scientific consensus that food from currently available GM crops poses no greater risk to human health than conventional food."
+ },
+ {
+  "key": "Geneva_3f6765",
+  "headword": "Geneva",
+  "sort_key": "geneva",
+  "entry": "City in [[Switzerland]] (pop., 2021: 203,856), the second most populous in the country and capital of the Republic and Canton of Geneva. It lies in the southwest where the Rhône leaves Lake Geneva. A global city and international financial center, it is also a worldwide center of diplomacy, which has led to its being called the \"Peace Capital.\" It hosts more international organizations than any other city, including agencies of the [[United Nations]], the International Committee of the Red Cross, and the [[World Health Organization]]. The [[Geneva Conventions]] were signed there, and after World War I it hosted the [[League of Nations]]. The [[Roman Republic]] took the Allobrogian border town in 121 BC. In 1541 the Protestant reformer [[John Calvin]] became the city's spiritual leader. The metropolitan area, which extends into France, had 1,053,436 residents in 2021."
+ },
+ {
+  "key": "Geneva_Conventions_5fb1f4",
+  "headword": "Geneva Conventions",
+  "sort_key": "geneva conventions",
+  "entry": "Series of four international treaties of 1949, with three additional protocols, forming the core of international humanitarian law. They set legal standards for the humane treatment of non-combatants in war, protecting civilians as well as former combatants such as prisoners of war and fighters rendered *hors de combat* by injury, illness, shipwreck, or surrender. Adopted in response to the inhumanities of [[World War II]], the four conventions updated earlier ones of 1864, 1906, and 1929 and cover the wounded and sick in the field, wounded and shipwrecked soldiers at sea, prisoners of war, and civilians. Two protocols adopted in 1977 extended the rules to international and non-international armed conflicts. The 1864 convention followed [[Henry Dunant]]'s observations of suffering. Aside from the UN Charter, they are among the most widely ratified international agreements, with 196 countries ratifying the 1949 conventions in whole or with reservations. Much of their content has become [[Customary law|customary law]], applying even to states that are not parties."
+ },
+ {
+  "key": "Genoa_5e59a4",
+  "headword": "Genoa",
+  "sort_key": "genoa",
+  "entry": "Port city (pop., 2026: 566,247), sixth largest in [[Italy]] and capital of the region of Liguria. It is the busiest port in Italy and the Mediterranean Sea and the twelfth-busiest in the [[European Union]]. The [[Republic of Genoa]] was a maritime power from the 11th century to 1797, and from the 12th to the 15th century the city played a leading role in European commerce and trade. [[Petrarch]] nicknamed it *la Superba*, \"the superb one.\" The Bank of Saint George, founded in 1407, is the oldest known state deposit bank in the world. The historic center, one of the largest and most densely populated in Europe, was inscribed on the UNESCO World Heritage List in 2006. Natives include [[Christopher Columbus]] and [[Niccolò Paganini]]. Genoa forms the southern corner of the Milan–Turin–Genoa industrial triangle, with shipyards, steelworks, and companies such as Fincantieri and Leonardo."
+ },
+ {
+  "key": "Genocide_denial_ab0bc2",
+  "headword": "Genocide denial",
+  "sort_key": "genocide denial",
+  "entry": "Attempt to deny or minimize the scale and severity of an instance of [[Genocide|genocide]]. Denial is considered an integral part of genocide, including secret planning, propaganda during the killings, and destruction of evidence, and is regarded as its final stage and a catalyst or indicator of future atrocities. Prominent examples include denial of the [[Armenian genocide]], the Bosnian, Cambodian, and [[Rwandan genocide|Rwandan]] genocides, and the [[The Holocaust|Holocaust]]. Scholars distinguish denial from historical revisionism by its techniques and motivations. Its main motives are evading moral or criminal responsibility and protecting perpetrators' reputations or justifying their actions. Strategies include questioning statistics, denying intent, definitional debates, blaming the victim, claiming self-defense, disinformation campaigns, and challenging the victims' group identity. Genocide scholar Adam Jones lists phrases such as \"Hardly anybody died\" and \"It wasn't intentional.\" Studies indicate that denial damages victims and their communities and sows the seeds of future conflict. Countermeasures include historical research, education, and, in some jurisdictions, laws penalizing overt denial."
+ },
+ {
+  "key": "Genre_91563b",
+  "headword": "Genre",
+  "sort_key": "genre",
+  "entry": "Style or form of communication and art in any mode, with socially agreed-upon elements, or conventions, developed over time; the word is French for \"kind\" or \"sort.\" In popular usage a genre is a category of literature, music, film, or other art, defined by stylistic or thematic criteria. Works often belong to several genres by borrowing and recombining conventions. The academic discipline is called genre studies. Critical discussion perhaps began with [[Aristotle]]'s *Poetics*, which classified poetry such as [[Ode|odes]] and epics, prose, and performance, and held that speech patterns for comedy would not suit [[Tragedy|tragedy]]. In art history, \"genre painting\" depicts figures without specific identity in scenes of everyday life, and the \"hierarchy of genres,\" strongest in France between the 17th and 19th centuries, ranked history painting above portraiture, genre painting, [[Landscape painting|landscape painting]], animal painting, and still life. Genres proliferate and develop in response to changes in audiences and creators."
+ },
+ {
+  "key": "Geochronology_590104",
+  "headword": "Geochronology",
+  "sort_key": "geochronology",
+  "entry": "Science of determining the age of rocks, fossils, and sediments using signatures inherent in the rocks themselves. Absolute geochronology relies on radioactive isotopes, while relative geochronology uses tools such as paleomagnetism and stable isotope ratios; combining several indicators improves the precision of an age. Biostratigraphy places rocks within an interval of time by their fossil assemblages but gives no direct absolute age. Radiometric methods measure the decay of a radioactive parent isotope with a known [[Half-life|half-life]]. Radiocarbon dating suits samples younger than about 60,000 years. Uranium–lead dating, often applied to the mineral [[Zircon]] in igneous rocks, is one of the two most commonly used methods for geologic dating, along with argon–argon dating, and works for samples older than about 1 million years. Uranium–thorium dating is used for [[Coral|corals]], speleothems, carbonates, and fossil bones. Geochronology is the prime tool of chronostratigraphy, which seeks the geologic history of Earth."
+ },
+ {
+  "key": "Geodesy_ce5bbc",
+  "headword": "Geodesy",
+  "sort_key": "geodesy",
+  "entry": "Science of measuring and representing the geometry, gravity, and spatial orientation of Earth in time-varying three-dimensional space. The word derives from [[Ancient Greek]] *geodaisia*, \"division of Earth.\" Through highly accurate observations, geodesy provides the scientific basis for mapping, navigation, and positioning, and supports infrastructure development, natural resource management, and mineral exploration. Its measurements underpin the geospatial reference frames used in transportation, satellite systems, global trade, and timekeeping. Geodynamic studies cover crustal motion, tides, and polar motion. The [[Geoid]], an idealized equilibrium surface of seawater, is irregular, so computations use a reference ellipsoid. The 1980 Geodetic Reference System (GRS 80), with a semi-major axis of 6,378,137 m and a flattening of 1:298.257, is the basis for [[Global Positioning System|GPS]] positioning. Geomatics, including [[Surveying|surveying]], applies geodesy at local and regional scales."
+ },
+ {
+  "key": "Geodetic_datum_6cc239",
+  "headword": "Geodetic datum",
+  "sort_key": "geodetic datum",
+  "entry": "Reference frame for unambiguously representing the position of locations on Earth. Datums are crucial to [[Geodesy|geodesy]], navigation, surveying, geographic information systems, remote sensing, and cartography. A horizontal datum measures position across Earth's surface as latitude and longitude, and a vertical datum measures elevation or depth relative to a standard origin such as [[Sea level|mean sea level]]. A standard datum consists of a model of Earth's shape (a reference ellipsoid or [[Geoid|geoid]]), an origin tied to a monumented location, and control points measured from that origin. The relationship between coordinates in different datums is undefined and can only be approximated; with local datums the disparity can reach kilometers, a discrepancy called datum shift. Since the rise of the [[Global Positioning System|global positioning system]], the WGS 84 datum has supplanted most others in many applications, although local datums such as OSGB36 approximate particular areas more closely."
+ }
+]

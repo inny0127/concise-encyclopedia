@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Game_theory_edd608",
+  "headword": "Game theory",
+  "sort_key": "game theory",
+  "entry": "Branch of applied mathematics that models interactions between multiple agents as games of strategy between players. Game theory describes, predicts, and evaluates choices, often to maximize payoffs for one or more players. A game is defined by its players, the actions available to each, the payoff each receives for every possible strategy, and the information each has when deciding. The field originated with the 1944 book *Theory of Games and Economic Behavior* by mathematicians [[John von Neumann]] and Oskar Morgenstern. It was first used in economics to describe the behavior of firms, markets, and consumers and has since spread to [[Biology|biology]], [[Computer science|computer science]], law, logic, political science, [[International relations|international relations]], and philosophy. In 1950 John Nash proved that a [[Nash equilibrium]] exists in non-cooperative games with any finite number of players. In 1994 the Nobel Prize in economics went to Nash, John Harsanyi, and Reinhard Selten for their work in game theory."
+ },
+ {
+  "key": "Gamelan_095982",
+  "headword": "Gamelan",
+  "sort_key": "gamelan",
+  "entry": "Traditional ensemble music of the Javanese, Sundanese, and Balinese peoples of [[Indonesia]], made up predominantly of percussive instruments. The name comes from the Javanese *gamel*, referring to playing percussion instruments or striking with a mallet. The most common instruments are metallophones played with mallets, gongs, and a set of hand drums called *kendang*, which keep the beat. Others include [[Xylophone|xylophones]], bamboo flutes, and the bowed string instrument *rebab*, and vocalists may also feature. Tuning follows the slendro or pelog systems. Gamelan accompanies religious [[Ritual|rituals]], ceremonies, dance, and wayang puppet theater and is also played at official cultural, corporate, and government events, though its popularity has declined slightly since modern popular music arrived in Indonesia. In 2014 gamelan traditions were recognized as part of Indonesia's National Intangible Cultural Heritage, and on December 15, 2021, gamelan was inscribed on the UNESCO Representative List of the Intangible Cultural Heritage of Humanity."
+ },
+ {
+  "key": "Gametophyte_b096e7",
+  "headword": "Gametophyte",
+  "sort_key": "gametophyte",
+  "entry": "Haploid, multicellular phase in the life cycle of plants and algae. The gametophyte develops from a haploid spore and bears sex organs that produce gametes. Gametes fuse in fertilization to form a diploid zygote, which develops into the [[Sporophyte|sporophyte]]; the sporophyte produces haploid spores by [[Meiosis|meiosis]] that germinate into new gametophytes. In [[Bryophyte|bryophytes]] (mosses, liverworts, and hornworts) the gametophyte is the most visible stage, longer lived and nutritionally independent, and the sporophyte is attached to it and depends on it. In most [[Fern|ferns]] the gametophyte is a photosynthetic, free-living structure called a prothallus, which maintains the sporophyte during its early development. All vascular plants are sporophyte dominant, and as land plants evolved reproduction by seeds, the female gametophyte became smaller and more dependent on the sporophyte. In seed plants the male gametophyte develops as the [[Pollen|pollen]] grain."
+ },
+ {
+  "key": "Gamma_function_a0bb1f",
+  "headword": "Gamma function",
+  "sort_key": "gamma function",
+  "entry": "Most common extension of the factorial function to [[Complex number|complex numbers]]. Denoted by Γ, it is defined for all complex numbers except non-positive integers and satisfies Γ(n) = (n−1)! for every positive integer n. [[Daniel Bernoulli]] first studied it; the notation is due to Legendre. For complex numbers with positive real part it is given by the convergent improper integral Γ(z) = ∫₀^∞ t^(z−1) e^(−t) dt, and analytic continuation extends it to a meromorphic function with simple poles at zero and the negative integers. It satisfies Γ(z+1) = zΓ(z) and has no zeros, so its reciprocal is an entire function. Other analytic functions also extend the factorial, but the Bohr–Mollerup theorem shows that the gamma function is the unique logarithmically convex one on the positive reals. It appears in probability distributions and in formulas in probability, statistics, [[Analytic number theory]], and [[Combinatorics|combinatorics]]."
+ },
+ {
+  "key": "Gamma_ray_a2948d",
+  "headword": "Gamma ray",
+  "sort_key": "gamma ray",
+  "entry": "Penetrating form of [[Electromagnetic radiation|electromagnetic radiation]] arising from high-energy interactions such as the [[Radioactive decay|radioactive decay]] of atomic nuclei or astronomical events like solar flares. The French chemist and physicist Paul Villard discovered gamma radiation in 1900 while studying radiation emitted by [[Radium|radium]]; in 1903 [[Ernest Rutherford]] named it gamma rays for its relatively strong penetration of matter. Gamma rays overlap the upper end of [[X-ray|X-ray]] energies. In some fields of physics they are distinguished by origin, gamma rays arising from nuclear decay, while in astrophysics they are conventionally defined as having photon energies above 100 keV. Gamma rays from radioactive decay have energies from ten kiloelectronvolts (keV) to 10 megaelectronvolts (MeV), and their energy spectrum can identify the decaying radionuclides. As ionizing radiation they can cause DNA mutations and cancer, and shielding against them requires dense materials such as [[Lead|lead]] or [[Concrete|concrete]]."
+ },
+ {
+  "key": "Gamma_ray_burst_1bb8b5",
+  "headword": "Gamma-ray burst",
+  "sort_key": "gamma ray burst",
+  "entry": "Extremely energetic explosion in a distant galaxy, releasing a brief flash of [[Gamma ray|gamma rays]]. Gamma-ray bursts are the brightest and most powerful class of explosion in the universe, second only to the [[Big Bang]] as the most energetic and luminous phenomena known; a typical burst releases as much energy in a few seconds as the [[Sun]] will in its 10-billion-year lifetime. A burst lasts from a few milliseconds to several hours and is followed by a longer-lived afterglow. The radiation of most observed bursts is thought to be released during a [[Supernova|supernova]] as a high-mass star implodes to form a [[Neutron star|neutron star]] or [[Black hole|black hole]], while short-duration bursts originate from mergers of binary neutron stars. The Vela satellites, built to detect covert nuclear weapons tests, first detected them in 1967; the 1997 detection of afterglows and measurement of redshifts placed them in distant galaxies. A burst in the [[Milky Way]] pointed at Earth would likely cause a mass extinction."
+ },
+ {
+  "key": "Ganesha_6e8187",
+  "headword": "Ganesha",
+  "sort_key": "ganesha",
+  "entry": "Hindu deity identified by his elephant head and four arms, also known as Ganapati, Vinayaka, and Pillaiyar. He is revered as the remover of obstacles and bringer of good luck, the patron of arts and sciences, and the deity of logic, intellect, and wisdom. As the god of beginnings he is honored at the start of rites and ceremonies and is invoked during writing as a patron of letters and learning. Hindu texts identify him as the son of [[Parvati]] and [[Shiva]], though he is a pan-Hindu god worshipped across denominations and the Supreme Being in the Ganapatya tradition. He is mentioned in Hindu texts between the 1st century BC and the 2nd century AD, and images from the 4th and 5th centuries AD have been documented. Devotion to him extends to Jains and Buddhists and beyond [[India]]. Principal texts on him include the *Ganesha Purana*, the *Mudgala Purana*, and the *Ganapati Atharvasirsha*."
+ },
+ {
+  "key": "Gang_0b49d1",
+  "headword": "Gang",
+  "sort_key": "gang",
+  "entry": "Group of individuals that engage in illegal and violent behavior. Members usually encourage and glorify an aggressive and antisocial lifestyle, and many gangs are composed of lifelong friends or relatives; criminologists and law enforcement define gangs and their features in varying ways. Gangs arose in the United States by the middle of the 19th century, largely attributed to rural migration to cities, and [[Chicago]], for example, had over 1,000 gangs in the 1920s. By 2011 gang presence in the United States was estimated at 1.4 million active members in about 33,000 gangs. Many criminal organizations, such as the Italian Cosa Nostra, Japanese [[Yakuza|yakuza]], Russian Bratva, and Chinese triads, have existed for centuries. In El Salvador, the rival gangs [[MS-13]] and Barrio 18 have dominated the criminal landscape. In the 2020s gangs in [[Haiti]] expanded their control of Port-au-Prince, and in 2025 the [[United Nations Security Council]] authorized the Gang Suppression Force to support Haitian security forces."
+ },
+ {
+  "key": "Ganglion_aab2ab",
+  "headword": "Ganglion",
+  "sort_key": "ganglion",
+  "entry": "Group of neuron cell bodies in the [[Peripheral nervous system|peripheral nervous system]]. Ganglia are made up primarily of cell bodies and dendritic structures and provide relay points between structures such as the peripheral and [[Central nervous system|central]] nervous systems. Among vertebrates there are three major groups: dorsal root (spinal) ganglia, which contain the cell bodies of sensory neurons; cranial nerve ganglia, which contain those of cranial nerve neurons; and autonomic ganglia, which include sympathetic and parasympathetic ganglia. In the autonomic system, fibers from the central nervous system to the ganglia are preganglionic, and those from the ganglia to the effector organ are postganglionic. In the brain, the [[Basal ganglia|basal ganglia]] are a group of nuclei interconnected with the [[Cerebral cortex|cerebral cortex]], thalamus, and [[Brainstem|brainstem]], a name that survives as a historical artifact; the Terminologia Anatomica recommends \"basal nuclei,\" though this usage has not been generally adopted. A pseudoganglion looks like a ganglion but has only nerve fibers."
+ },
+ {
+  "key": "Gangnam_Style_1ff180",
+  "headword": "Gangnam Style",
+  "sort_key": "gangnam style",
+  "entry": "K-pop song by South Korean singer Psy, released on July 15, 2012, as the lead single from his sixth studio album, *Psy 6 (Six Rules), Part 1*. The title is a neologism for the nouveau riche lifestyle associated with the Gangnam district of [[Seoul]], and Psy has said he intended it as a joke. The music video, featuring his horse-trot dance, went viral in August 2012, and on December 21, 2012, it became the first [[YouTube]] video to reach a billion views. The song peaked at number two on the Billboard Hot 100, then the highest position for a South Korean artist, topped the charts of more than 30 countries by the end of 2012, and won Best Video at the MTV Europe Music Awards. In 2013 U.S. President [[Barack Obama]] cited its success as an example of the Korean Wave of culture."
+ },
+ {
+  "key": "Gangrene_6e3a49",
+  "headword": "Gangrene",
+  "sort_key": "gangrene",
+  "entry": "Type of tissue death caused by a lack of blood supply. Symptoms may include a change in skin color to red or black, numbness, pain, swelling, and coolness, most often in the feet and hands. Risk factors include [[Diabetes|diabetes]], peripheral arterial disease, [[Smoking|smoking]], major trauma, alcoholism, HIV/AIDS, and frostbite. Infection can also cause gangrene, which may present with fever or [[Sepsis|sepsis]]. Types include dry, wet, gas, and internal gangrene, as well as necrotizing fasciitis. Dry gangrene results from chronic ischemia without infection, while wet gangrene is infected and carries a poorer prognosis because of the risk of sepsis. Diagnosis is based on symptoms and supported by tests such as [[Medical imaging|medical imaging]]. Treatment may involve surgery to remove dead tissue, including [[Amputation|amputation]], antibiotics for infection, and bypass surgery or angioplasty for the underlying cause. In some cases hyperbaric oxygen therapy may be useful."
+ },
+ {
+  "key": "Ganymede_moon_1c9f4a",
+  "headword": "Ganymede",
+  "sort_key": "ganymede",
+  "entry": "Natural satellite of [[Jupiter]] and the largest and most massive moon in the [[Solar System]], larger than the planet Mercury though with somewhat less surface gravity. Ganymede orbits Jupiter in roughly seven days and is composed of silicate rock and water in approximately equal proportions, with an iron-rich liquid metallic core. It is the only natural satellite in the Solar System to possess an internally generated magnetic field, probably created by convection within its core. Its internal ocean potentially contains more water than all of Earth's oceans combined, and it has a thin oxygen atmosphere. Lighter regions crossed by grooves and ridges cover two-thirds of the surface, and darker regions are saturated with impact craters. Simon Marius and [[Galileo Galilei]] both observed it in 1610, as the third of the [[Galilean moons]], and Marius named it after a Trojan prince who became cupbearer to the gods. The Galileo spacecraft discovered its underground ocean and magnetic field."
+ },
+ {
+  "key": "Garage_residential_6d2a28",
+  "headword": "Garage",
+  "sort_key": "garage",
+  "entry": "Walled, roofed structure with a door for storing a vehicle or vehicles, either attached to a home or a separate outbuilding. Residential garages typically have space for one or two cars, though three-car garages are used. An attached garage typically has an entry door into the house, in contrast with the wider and taller garage door for vehicles. A garage protects a vehicle from precipitation and, if it has a locking door, from theft and vandalism; a carport, which is roofed but not completely enclosed, does not protect against theft or vandalism. Most garages also serve as workshops, and some are used for storage or entertainment. Some garage doors open and close electrically at the press of a [[Remote control|remote control]]. In northern climates an uninsulated attached garage can fall to freezing temperatures in winter, and poor insulation allows [[Heat transfer|heat transfer]] between the garage and adjoining living areas. The word garage, introduced to English in 1902, comes from the French *garer*, meaning shelter."
+ },
+ {
+  "key": "Gardenia_c4fe22",
+  "headword": "Gardenia",
+  "sort_key": "gardenia",
+  "entry": "Genus of flowering plants in the [[Rubiaceae|coffee family]], native to the tropical and subtropical regions of Africa, Asia, [[Madagascar]], the Pacific Islands, and Australia. The genus was named by [[Carl Linnaeus]] and John Ellis after the Scottish naturalist Alexander Garden; the name was first proposed to Linnaeus in 1753 by Jane Colden. Species typically grow as shrubs or small trees, though some native to New Guinea may reach 20–30 m tall. In the species most commonly grown in gardens, the flowers may be large and showy, white, cream, or pale yellow, with a strong scent that may be more noticeable at night. *Gardenia jasminoides*, the type species, is grown as a houseplant and demands high humidity, bright but not direct light, and acidic, well-drained soil. Its fruit is used in [[Traditional Chinese medicine|traditional Chinese medicine]]. As of July 2022, *Plants of the World Online* recognized 128 species in the genus."
+ },
+ {
+  "key": "Gardening_45e064",
+  "headword": "Gardening",
+  "sort_key": "gardening",
+  "entry": "Practice of growing plants for their vegetables, fruits, flowers, herbs, or ornamental purposes within a designated space. Gardens serve many purposes, including aesthetically pleasing areas, medicines, cosmetics, dyes, foods, poisons, wildlife habitats, and saleable goods. Gardening ranges in scale from the 800-hectare Versailles gardens to container gardens grown indoors. Evidence from the Ohalo II hunter-gatherer site suggests cultivation of pre-domesticated crop species as early as 23,000 years ago. Practices respond to cultural moments: victory gardens were grown during World War II, and biodiversity-focused gardening, such as native plant gardening, has developed in reaction to biodiversity loss. Gardening can be difficult to distinguish from [[Agriculture|farming]], though farming prioritizes saleable goods and may include livestock production, while gardening often prioritizes aesthetics and leisure and generally happens on a much smaller scale. People garden for therapeutic, health, educational, cultural, and environmental benefits."
+ },
+ {
+  "key": "Garlic_26f556",
+  "headword": "Garlic",
+  "sort_key": "garlic",
+  "entry": "Species of bulbous flowering plant in the genus *Allium*. Garlic (*Allium sativum*) is native to Central Asia, northeastern Iran, and the foothills of the Himalayas and has naturalized in many other parts of the world, including Mediterranean Europe and [[China]]. Its close relatives include the [[Onion|onion]], shallot, [[Leek|leek]], and chives. It grows from a bulb typically made up of 10 to 20 cloves, and there are two subspecies and hundreds of varieties. Garlic has been used for thousands of years as a seasoning, culinary ingredient, and traditional remedy, and was known to the Babylonians, Egyptians, Jews, Romans, and Chinese. Sulfur compounds give it a pungent odor and flavor; allicin is most responsible for the hot sensation of raw garlic, and cooking removes it. Clinical evidence indicates that consuming garlic has health benefits. China was the largest producer in 2024, accounting for 73% of the world's supply, according to the [[United Nations]] FAOSTAT."
+ },
+ {
+  "key": "Garry_Kasparov_7f7307",
+  "headword": "Kasparov, Garry",
+  "sort_key": "kasparov garry",
+  "entry": "Russian [[Chess|chess]] grandmaster, political activist, and writer. Kasparov became the youngest undisputed world champion in 1985, at age 22, by defeating Anatoly Karpov, and defended the title against him in 1986, 1987, and 1990. A dispute with FIDE in 1993 led him to set up the rival Professional Chess Association, and he held the \"Classical\" title until he lost to Vladimir Kramnik in 2000. He was ranked world No. 1 for a record 255 months, and his peak FIDE rating of 2851, achieved in 1999, was the highest recorded until [[Magnus Carlsen]] surpassed it in 2013. In 1997 he became the first world champion to lose a match to a computer under standard time controls, when he was defeated by the [[IBM]] supercomputer Deep Blue. He retired from regular competitive chess in 2005 and turned to writing, including the book series *My Great Predecessors*, and to politics, opposing the policies of [[Vladimir Putin]]. He left Russia in 2013 out of fear of persecution."
+ },
+ {
+  "key": "Garter_snake_cb3c9d",
+  "headword": "Garter snake",
+  "sort_key": "garter snake",
+  "entry": "Common name for small to medium-sized snakes of the genus *Thamnophis* in the family Colubridae, native to North and Central America from central [[Canada]] south to [[Costa Rica]]. About 37 species and 52 subspecies are recognized, though taxonomists disagree on classification. Garter snakes are highly variable in appearance; they generally have large round eyes, a slender build, keeled scales, and longitudinal stripes that may or may not include spots, and they range in length from 18 to 51 in (46 to 130 cm). They live in forests, woodlands, fields, grasslands, and lawns, never far from water. Amphibians are a large part of their diet, along with fish and earthworms, and they find other snakes by following pheromone-scented trails. Garter snakes may retain toxins from their amphibian prey in the liver, making them among the few snakes that can be both venomous and poisonous. Mass emergences from communal [[Hibernation|hibernation]] in spring facilitate mating."
+ },
+ {
+  "key": "Gas_turbine_engine_8dc643",
+  "headword": "Gas-turbine engine",
+  "sort_key": "gas turbine engine",
+  "entry": "Continuous-flow [[Internal combustion engine|internal combustion engine]] in which air is compressed, fuel is burned in the compressed air, and the hot gas expands through a turbine. The turbine shaft drives the compressor and, depending on design, may also produce thrust, shaft power, or both. Gas turbines with constant-pressure combustion operate on the Brayton cycle and are used in aircraft propulsion, electric power generation, marine propulsion, industrial machinery, and pumps. In aircraft the same core may drive turbojets, [[Turbofan|turbofans]], turboprops, or turboshafts. A turbocharger contains a turbine but is not a gas-turbine engine, because it lacks a combustor. An early precursor was the smoke jack drawn by [[Leonardo da Vinci]] in 1500, in which hot air turned a roasting spit. John Barber, an Englishman, was granted a patent in 1791 for the first complete gas-turbine design. In 1903 the Norwegian Ægidius Elling built the first gas turbine to produce more power than it needed to run its own components."
+ },
+ {
+  "key": "Gasoline_6c2a49",
+  "headword": "Gasoline",
+  "sort_key": "gasoline",
+  "entry": "Transparent, yellowish, flammable [[Petrochemical|petrochemical]] liquid used as a fuel for spark-ignited [[Internal combustion engine|internal combustion engines]]. Called petrol in other English-speaking countries, it consists of organic compounds derived from the fractional [[Distillation|distillation]] of petroleum, later chemically enhanced with additives, and is produced in [[Oil refinery|oil refineries]]. Roughly 72 liters (19 U.S. gal) of gasoline is derived from a 160-liter (42 U.S. gal) barrel of crude oil. The bulk of a typical gasoline is a mixture of paraffins (alkanes), olefins (alkenes), naphthenes, and aromatics with four to twelve carbon atoms per molecule. Its [[Octane rating|octane rating]] measures resistance to premature ignition, which causes knocking. [[Tetraethyllead|Tetraethyl lead]] was once widely used to raise octane but is not used in modern automotive gasoline because of its health hazard, though aviation, off-road vehicles, and some racing engines still use leaded gasolines. Oxygen-containing chemicals such as [[Ethanol|ethanol]], MTBE, or ETBE may be added to improve combustion."
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Gaspard_Monge_09e48e",
+  "headword": "Monge, Gaspard",
+  "sort_key": "monge gaspard",
+  "entry": "French mathematician and engineer, commonly presented as the inventor of descriptive geometry, the mathematical basis of [[Technical drawing|technical drawing]], and as the father of [[Differential geometry|differential geometry]]. Born in Beaune, he became a teacher of physics at the Collège de la Trinité in [[Lyon]] at seventeen, then worked as a draftsman at the military engineering school in Mézières, where he developed descriptive geometry for fortification design. During the [[French Revolution]] he served as Minister of the Marine, contributed to the metric system, and helped found the École Polytechnique with Lazare Carnot and Lamblardie. With [[Pierre-Simon Laplace]] and others he also contributed to the establishment of Arts et Métiers ParisTech. His *Géométrie descriptive* was published in 1798, the year he accompanied [[Napoleon]] to [[Egypt]] and founded the Institut d'Égypte."
+ },
+ {
+  "key": "Gastroenterology_9f93d5",
+  "headword": "Gastroenterology",
+  "sort_key": "gastroenterology",
+  "entry": "Branch of [[Medicine|medicine]] focused on the digestive system and its disorders. The digestive system moves material through the [[Gastrointestinal tract|gastrointestinal tract]] by peristalsis, digests it, absorbs nutrients, and removes waste. Gastroenterologists manage conditions including gastroesophageal reflux disease, gastrointestinal bleeding, [[Irritable bowel syndrome]], inflammatory bowel disease (including [[Crohn's disease]] and ulcerative colitis), peptic ulcer disease, [[Hepatitis|hepatitis]], and colon polyps and cancer. [[Galen]]'s concept of the stomach having four faculties was widely accepted until the 17th century. In 1823 William Prout discovered that stomach juices contain [[Hydrochloric acid|hydrochloric acid]], and in 1868 Adolf Kussmaul developed the gastroscope. Barry Marshall and Robin Warren of Australia were awarded the 2005 Nobel Prize in Physiology or Medicine for their discovery of [[Helicobacter pylori]]."
+ },
+ {
+  "key": "Gastrointestinal_tract_4f549c",
+  "headword": "Gastrointestinal tract",
+  "sort_key": "gastrointestinal tract",
+  "entry": "Passageway of the digestive system that leads from the [[Mouth]] to the [[Anus]], also called the GI tract, digestive tract, gut, or alimentary canal. In humans it consists of the [[Esophagus|esophagus]], [[Stomach|stomach]], and intestines, and is divided into upper and lower tracts; with the accessory organs (tongue, salivary glands, [[Pancreas|pancreas]], [[Liver|liver]], and gallbladder) it forms the complete digestive system. Food is digested to extract nutrients and energy, and waste is expelled at the anus as feces. The whole human tract is about nine meters (30 feet) long at autopsy but shorter in a living body, because the intestines maintain muscle tone. Most animals have a through-gut, though [[Sponge|sponges]] and [[Cnidaria|cnidarians]] have simpler arrangements. The human gut microbiota comprises around 4,000 different strains of bacteria, archaea, viruses, and eukaryotes, and enteroendocrine cells release hormones that regulate digestion."
+ },
+ {
+  "key": "Gastropod_bf667d",
+  "headword": "Gastropod",
+  "sort_key": "gastropod",
+  "entry": "Class of [[Mollusca|mollusks]] comprising the animals commonly known as [[Snail|snails]] and slugs. With an estimated 65,000 to 80,000 living species, gastropods are the second-largest animal class after [[Insect|insects]]. Their fossil record extends back to the Late Cambrian. Gastropods live in marine, freshwater, and terrestrial environments, from gardens and deserts to the deep sea and [[Hydrothermal vent|hydrothermal vents]]. Snails have a large external shell into which the body can fully retract; slugs have no shell or a small internal one. Marine forms include [[Abalone|abalones]], conches, periwinkles, whelks, and cowries, whose shells are usually coiled in adulthood, while limpets coil theirs only as larvae. The name comes from Greek words for stomach and foot, referring to the foot lying below the guts. [[Georges Cuvier]] described the group as \"gasteropodes\" in 1795."
+ },
+ {
+  "key": "Gaudapada_417944",
+  "headword": "Gaudapada",
+  "sort_key": "gaudapada",
+  "entry": "Early medieval [[Hinduism|Hindu]] philosopher and scholar of the [[Vedanta|Advaita Vedanta]] school of [[Hindu philosophy]]. Details of his life are uncertain; estimates range from the early 6th to the 7th century, largely because he is dated through [[Adi Shankara]], whose teacher is presumed to have been Gaudapada's direct disciple. Shankara called him *paramaguru* (highest teacher). Gaudapada is credited as author or compiler of the *Māṇḍūkya Kārikā*, a concise verse explanation of the Mandukya Upanishad in four chapters. Its fourth chapter uses [[Buddhism|Buddhist]] terminology, showing Buddhist influence, but its doctrine is Vedantic, not Buddhist. The first three chapters have been influential in Advaita Vedanta, and the Dvaita and Vishistadvaita schools have considered parts of the first chapter a valid scriptural source. According to Sarma, the text is the earliest extant systematic treatise on Advaita Vedanta."
+ },
+ {
+  "key": "Gauge_boson_23a018",
+  "headword": "Gauge boson",
+  "sort_key": "gauge boson",
+  "entry": "Bosonic elementary particle that acts as the force carrier for [[Fermion|fermions]]. In the [[Standard Model]], photons carry the electromagnetic interaction, [[W and Z bosons]] the weak interaction, and [[Gluon|gluons]] the strong interaction. All known gauge bosons have spin 1 and are therefore vector bosons, unlike the [[Higgs boson]], which has spin zero. In a quantized [[Gauge theory|gauge theory]], gauge bosons are quanta of the gauge fields, and there are as many as there are generators of the gauge group: [[Quantum electrodynamics]] has one, the photon, while quantum chromodynamics has eight gluons. Isolated gluons do not occur because of color confinement. The W and Z bosons gain mass through the Higgs mechanism. Whether the hypothetical [[Graviton]] would be a gauge boson is unknown."
+ },
+ {
+  "key": "Gauge_theory_e6729e",
+  "headword": "Gauge theory",
+  "sort_key": "gauge theory",
+  "entry": "Type of [[Field (physics)|field theory]] in which the Lagrangian, and hence the dynamics of the system, is invariant under local transformations belonging to a Lie group, the gauge group. For each group generator a corresponding gauge field arises, and when the theory is quantized its quanta are called [[Gauge boson|gauge bosons]]. Local symmetry is a stronger constraint than global symmetry and is the cornerstone of the theory. [[Hermann Weyl]] originated the concept and name in 1918, in an attempt to extend the ideas of general relativity to include [[Electromagnetism|electromagnetism]]. [[Quantum electrodynamics]] is an abelian gauge theory with symmetry group U(1) and one gauge boson, the photon. The [[Standard Model]] is a non-abelian gauge theory with symmetry group U(1) × SU(2) × SU(3) and twelve gauge bosons: the photon, three weak bosons, and eight gluons. The usual example of a non-abelian theory is [[Yang–Mills theory]]."
+ },
+ {
+  "key": "Gaur_1358a8",
+  "headword": "Gaur",
+  "sort_key": "gaur",
+  "entry": "Large wild bovine, *Bos gaurus*, also called the Indian bison, native to the [[Indian subcontinent]] and [[Southeast Asia]]. It is the largest living member of the [[Bovidae|bovid]] family and of the wild cattle. The gaur is massively built, with a high convex ridge on the forehead between the horns, a prominent ridge along the back, very large ears, and a distinct dewlap. Adult males are dark brown, approaching black in very old individuals; cows and young bulls are paler. Both sexes have horns. Listed as Vulnerable on the IUCN Red List since 1986, the species had a global population estimated at a maximum of 21,000 mature individuals in 2016, mostly in India. The domesticated gayal, or mithun, originated partly from the wild gaur and is most common in the border regions of Northeast India, Bangladesh, Myanmar, and Yunnan, China."
+ },
+ {
+  "key": "Gaussian_elimination_a67074",
+  "headword": "Gaussian elimination",
+  "sort_key": "gaussian elimination",
+  "entry": "[[Algorithm]], also known as row reduction, for solving systems of linear equations by a sequence of row operations on the matrix of coefficients; named after [[Carl Friedrich Gauss]]. The three elementary row operations are swapping two rows, multiplying a row by a nonzero number, and adding a multiple of one row to another; they do not change the solution set. Forward elimination reduces the [[Matrix (mathematics)|matrix]] to row echelon form, which shows whether a system has no solution, a unique solution, or infinitely many, and back substitution then finds the solution. Any matrix can be transformed into a unique reduced row echelon form, and carrying the process that far is sometimes called Gauss–Jordan elimination. The method can also compute the rank of a matrix, the [[Determinant|determinant]] of a square matrix, and the inverse of an invertible matrix. For an n × n system, it has cubic time complexity, O(n³)."
+ },
+ {
+  "key": "Gaza_Strip_b9d2a1",
+  "headword": "Gaza Strip",
+  "sort_key": "gaza strip",
+  "entry": "Smaller of the two Palestinian territories, with the [[West Bank]], that make up the State of [[Palestine]]. The strip, bordered by [[Egypt]] and [[Israel]], covers 365 sq km. Its boundaries date from the 1949 Armistice Agreements, when Egypt controlled the area. Israel captured it in the 1967 Arab–Israeli War and withdrew its forces and settlements in 2005. [[Hamas]], an Islamist organization designated a terrorist group by the United States and the European Union, took over governance in 2007, and Israel and Egypt have blockaded the strip since. In 2010 it had just over 2 million people, mostly Palestinian refugees and their descendants, making it one of the most densely populated territories in the world. The Hamas-led attack of October 7, 2023, which killed over 1,200 Israelis, was followed by an Israeli war in Gaza causing large-scale loss of life and displacement; scholars and human-rights organizations have described it as genocide. A ceasefire took effect in October 2025."
+ },
+ {
+  "key": "Gazelle_98993e",
+  "headword": "Gazelle",
+  "sort_key": "gazelle",
+  "entry": "Any of many relatively small [[Antelope|antelope]] species, mostly in the genus *Gazella*. Gazelles live in herds in the deserts, grasslands, and [[Savanna|savannas]] of Africa and in southwest and central Asia and the [[Indian subcontinent]], eating fine, easily digestible plants and leaves. They are generally fawn-colored, most standing 60–110 cm (2–3.5 ft) high at the shoulder, and some can run in bursts of up to 100 km/h (60 mph) or sustain 50 km/h (30 mph). Taxonomy is unsettled: *Gazella* is widely considered to contain about 10 species, with two related genera, *Eudorcas* and *Nanger*. One species, the Queen of Sheba's gazelle, is extinct, and most surviving species are threatened to varying degrees. When threatened by predators such as [[Cheetah|cheetahs]], [[Lion|lions]], and [[Hyena|hyenas]], Thomson's gazelle performs stotting, running and jumping high before fleeing. Fossils of *Gazella* date to the [[Miocene]]; the earliest are around 14 million years old."
+ },
+ {
+  "key": "Gaziantep_f64079",
+  "headword": "Gaziantep",
+  "sort_key": "gaziantep",
+  "entry": "Major city in south-central [[Turkey]], capital of Gaziantep Province, on the Sajur River 97 km (60 mi) north of [[Aleppo]], Syria. Historically known as Aintab, it is thought to occupy the site of the ancient Antiochia ad Taurum. It rose to prominence in the 14th century, was besieged by [[Timur]] in 1400, and fell to the [[Ottoman Empire]] in 1516. Its honorific prefix *Gazi* commemorates resistance to a French siege in the Franco-Turkish War. At the end of 2025 the province had 2,222,415 inhabitants, about 1.9 million of them in the urban area, making the city the fifth-most populous in Turkey. Its economy includes textiles, food processing, and [[Pistachio|pistachio]] farming, and it is known for [[Baklava|baklava]]. Designated a [[UNESCO]] Creative City of Gastronomy in 2015, it was the first such city in Turkey. In the 2023 Turkey–Syria earthquake, 944 buildings collapsed in the province, and the city became a regional hub for relief work."
+ },
+ {
+  "key": "Gda_sk_daca6d",
+  "headword": "Gdańsk",
+  "sort_key": "gdansk",
+  "entry": "Port city (pop., 2025: 489,328) on the [[Baltic Sea]] coast of northern [[Poland]], capital of Pomeranian Voivodeship, historically known as Danzig. It lies at the mouth of the Motława River and forms the Tricity metropolitan area of about 1.5 million people with Gdynia and Sopot. First mentioned in 997, it joined the [[Hanseatic League]] in the [[Middle Ages]] and was the Polish Crown's principal seaport and largest city until the early 18th century. Prussia annexed it in 1793, and it was integrated into the [[German Empire]] in 1871. It was a free city from 1807 to 1814 and from 1920 to 1939. A military clash at Westerplatte on September 1, 1939, was one of the first events of [[World War II]]. In the 1980s Gdańsk was the birthplace of the Solidarity trade union, led by [[Lech Wałęsa]], which helped precipitate the collapse of communism in Europe. It became a [[UNESCO]] City of Literature in 2025."
+ },
+ {
+  "key": "Gear_fb8457",
+  "headword": "Gear",
+  "sort_key": "gear",
+  "entry": "Rotating machine part with teeth that engage with compatible teeth of another gear or part to transmit rotational motion or [[Torque|torque]]. Two or more meshing gears form a gear train, and the smaller of a pair is often called the pinion. When a small gear drives a larger one, torque increases while rotational speed falls, in proportion to the ratio of tooth counts; the reverse happens when a large gear drives a small one. Most vehicles use a gearbox to vary the torque applied to the wheels without changing engine speed. The earliest surviving gears date to the 4th century BC in China, during the [[Warring States period]]. [[Aristotle]] mentioned gears around 330 BC, and [[Archimedes]] greatly developed them. The [[Antikythera mechanism]], which predicted astronomical positions and [[Eclipse|eclipses]], contains the earliest surviving gears in Europe, estimated to date from between 150 and 100 BC."
+ },
+ {
+  "key": "Gecko_d21fd7",
+  "headword": "Gecko",
+  "sort_key": "gecko",
+  "entry": "Small, mostly carnivorous [[Lizard|lizard]] of the suborder Gekkota, found in warm climates on every continent except [[Antarctica]]. Geckos are the most species-rich group of lizards, with nearly 2,000 species, and range from 1.6 to 67 cm long. They are unique among lizards for vocalizations that differ from species to species. Most are nocturnal, and their low-light color vision is 350 times more sensitive than human eyes. Geckos other than the Eublepharidae lack eyelids; instead, a transparent membrane covers each eye, and they lick it clean. Many species have specialized toe pads that let them climb smooth vertical surfaces and cross ceilings. Like most lizards, they can shed their tail defensively. House geckos feed on insect pests, including [[Moth|moths]] and [[Mosquito|mosquitoes]]. The largest species, *Gigarcanum delcourti*, 60 cm long, is known from a single stuffed specimen in [[Marseille]], France; the smallest, the Jaragua sphaero, is 16 mm long."
+ },
+ {
+  "key": "Gediminas_808e6d",
+  "headword": "Gediminas",
+  "sort_key": "gediminas",
+  "entry": "Grand Duke of [[Grand Duchy of Lithuania|Lithuania]] (r. c. 1316–41), traditionally regarded as the founder of [[Vilnius]]. His origins are obscure and debated: later chronicles made him either a hostler to his predecessor Vytenis or Vytenis' son. His rule extended from the [[Baltic Sea]] to the [[Black Sea]], and the Gediminid dynasty he founded later ruled Poland, Hungary, and [[Bohemia]]. Facing raids by the Teutonic Knights and the Livonian Order, he allied with the [[Tatars]] in 1319 and opened talks with the [[Holy See]], writing to Pope John XXII in 1322 for protection. In 1323 he invited settlers from Hanseatic towns, offering free access and their own laws, and undertook to be baptized once papal legates arrived, with the support of the archbishop of [[Riga]]. Peace with the Livonian Order was concluded in October 1323."
+ },
+ {
+  "key": "Gel_123271",
+  "headword": "Gel",
+  "sort_key": "gel",
+  "entry": "Semi-solid material that is mostly liquid by mass yet behaves like a solid because of a three-dimensional cross-linked network within the liquid. Gels range from soft and weak to hard and tough, and show no flow in the steady state, although the liquid phase may still diffuse through them. The network gives a gel its structure (hardness) and its tack, and may arise from physical bonds such as polymer chain entanglements or from chemical bonds. Virtually any fluid can be used, including water (hydrogels), oil, and air (aerogels). Hydrogels are highly absorbent [[Polymer|polymer]] networks that can contain over 90 percent water; edible jelly is a common example. [[Colloid|Colloidal]] gels are networks of particles in a fluid and have been explored for drug release. The word *gel* was coined by the 19th-century Scottish chemist Thomas Graham, clipped from [[Gelatin|gelatin]]."
+ },
+ {
+  "key": "Gel_electrophoresis_57f3fb",
+  "headword": "Gel electrophoresis",
+  "sort_key": "gel electrophoresis",
+  "entry": "Laboratory method for separating and analyzing [[Biomolecule|biomolecules]] such as [[DNA]], [[RNA]], and [[Protein|proteins]] by size and charge as they move through a gel under an [[Electric field]]. Negatively charged nucleic acids migrate through a gel matrix, usually agarose or polyacrylamide, which acts as a sieve: shorter molecules move faster and farther, forming distinct bands. The gel also suppresses thermal convection and preserves the separation so that bands can be stained, for example with ethidium bromide under ultraviolet light. Proteins are separated mainly by charge in agarose, whose pores are too large to sieve them. Agarose, a [[Carbohydrate|carbohydrate]] from [[Seaweed|seaweed]], suits large DNA fragments, while polyacrylamide gives finer resolution for small DNA, RNA, and proteins. DNA gel electrophoresis is usually analytical, often after [[Polymerase chain reaction|PCR]] amplification, but can also prepare samples for mass spectrometry or cloning."
+ },
+ {
+  "key": "Gemstone_a62565",
+  "headword": "Gemstone",
+  "sort_key": "gemstone",
+  "entry": "Piece of [[Mineral|mineral]] crystal that, when cut or polished, is used to make jewelry or other adornments. Certain rocks, such as [[Lapis lazuli]] and [[Obsidian]], and occasionally organic materials, such as [[Amber]], jet, and pearl, are also considered gemstones. Most gemstones are hard, though some softer minerals are used for their color or luster. Traditionally, emerald, ruby, sapphire, and [[Diamond|diamond]] are called precious and all others semiprecious; all four are very hard, rating 8 to 10 on the [[Mohs scale]]. The distinction does not always reflect modern values: a green garnet called tsavorite can be worth far more than a mid-quality emerald. Gemologists first identify a gem by chemical composition: diamonds are carbon, while sapphires and rubies are aluminum oxide. Ruby is the red variety of the species [[Corundum|corundum]], and any other color of corundum is sapphire. The colored gemstone industry was estimated at US$1.55 billion in 2023 and is projected to reach $4.46 billion by 2033."
+ },
+ {
+  "key": "Gender_equality_fb13a1",
+  "headword": "Gender equality",
+  "sort_key": "gender equality",
+  "entry": "State of equal ease of access to resources and opportunities regardless of [[Gender|gender]], including economic participation and decision-making, and of valuing different behaviors, aspirations, and needs equally. [[UNICEF]] defines it as women and men, girls and boys enjoying the same rights, resources, opportunities, and protections, without requiring that they be treated alike. It is Goal 5 of the [[United Nations]] Sustainable Development Goals, and gender inequality is measured annually in the Human Development Reports. UNFPA states that women remain more likely than men to be poor and illiterate, with less access to property, credit, training, and employment. Early advocates included [[Christine de Pizan]], who argued in *The Book of the City of Ladies* (1405) that the oppression of women rested on irrational prejudice, and the [[Shakers]], who paired each elder with an eldress. Analysts differ on the causes of remaining gaps such as the gender pay gap: some attribute raw differences largely to occupation, hours worked, and career interruptions, while others point to discrimination."
+ }
+]

@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Geoffrey_Chaucer_9420cb",
+  "headword": "Chaucer, Geoffrey",
+  "sort_key": "chaucer geoffrey",
+  "entry": "English poet and civil servant, best known for *The Canterbury Tales*. Called the \"father of English literature,\" he was the first writer buried in what became Poets' Corner in [[Westminster Abbey]]. The son of a wine merchant with a royal appointment, he became a page in the household of Elizabeth de Burgh, Countess of Ulster, in 1357. In 1359, early in the [[Hundred Years' War]], he served with the English army in France, and in 1360 he was captured at the siege of Reims and ransomed by the king. He later worked as a courtier, diplomat, and shire knight for [[Kent]], and was Clerk of the King's Works from 1389 to 1391. His other works include *The Book of the Duchess*, *The House of Fame*, and *Troilus and Criseyde*. His writing helped legitimize [[Middle English]] as a literary language when Anglo-Norman French and Latin still dominated. Almost 2,000 English words are first attested in Chaucerian manuscripts."
+ },
+ {
+  "key": "Geographic_coordinate_system_f34cb4",
+  "headword": "Geographic coordinate system",
+  "sort_key": "geographic coordinate system",
+  "entry": "Spherical or geodetic system for measuring and communicating positions on Earth as [[Latitude|latitude]] and [[Longitude|longitude]]. It is the simplest, oldest, and most widely used type of spatial reference system and forms the basis for most others. Because its measurements are angles rather than positions on a plane, it is not a [[Cartesian coordinate system]]. A full specification includes a [[Geodetic datum]], since different datums yield different coordinates for the same location. The system is generally credited to [[Eratosthenes|Eratosthenes of Cyrene]], who composed his now-lost *Geography* at the Library of Alexandria in the 3rd century BC. [[Hipparchus]] determined latitude from stellar measurements and longitude from timings of lunar eclipses, and the 2nd-century *Geography* of [[Ptolemy]] measured latitude from the equator. At the International Meridian Conference of 1884, 22 of the 25 nations represented agreed to adopt the longitude of the Royal Observatory at Greenwich, England, as zero. France adopted [[Greenwich Mean Time]] in 1911."
+ },
+ {
+  "key": "Geographic_information_system_4f0054",
+  "headword": "Geographic information system",
+  "sort_key": "geographic information system",
+  "entry": "Integrated computer hardware and software that store, manage, analyze, edit, output, and visualize geographic data. A [[Database|spatial database]] is common but not essential, and in a broader sense a GIS includes human users, procedures, and institutions. GIS relates previously unrelated information through location as the \"key index variable,\" with places recorded by longitude, latitude, and elevation, along with date and time. It is used in engineering, [[Urban planning|planning]], transport, insurance, telecommunications, and business, as well as in [[Forestry]], ecology, and Earth science. Roger Tomlinson first coined the phrase in the mid-1960s, though many underlying methods are older. Early examples come from epidemiology: in 1832 the French cartographer Charles Picquet mapped cholera deaths across 48 districts of Paris, and in 1854 [[John Snow]] traced the source of a [[Cholera]] outbreak in London by plotting casualties' residences against water sources. GIScience, the academic study of these systems, is often considered a subdiscipline of [[Technical geography]]."
+ },
+ {
+  "key": "Geoid_c6a1e8",
+  "headword": "Geoid",
+  "sort_key": "geoid",
+  "entry": "Shape Earth would have if covered by an ocean responding only to gravity and rotation, with winds and tides absent, the surface being extended through the continents. [[Carl Friedrich Gauss]], who first described it, called it the \"mathematical figure of the Earth.\" It is a smooth but irregular surface whose shape results from the uneven distribution of mass within and on Earth, and it can be known only through extensive gravitational measurements and calculations. It was not defined precisely until satellite geodesy in the mid-20th century, when the mathematician Gladys West was the first to synthesize a high-fidelity geoid from satellite data. The geoid is considerably smoother than Earth's physical surface; its deviation from a reference ellipsoid ranges from +85 m (Iceland) to −106 m (southern India), less than 200 m in total. All its points have the same geopotential, and gravity acts perpendicular to it. It serves as a reference surface for heights and is an essential component of [[Global Positioning System|satellite-based global positioning systems]]."
+ },
+ {
+  "key": "Geologic_time_scale_21225a",
+  "headword": "Geologic time scale",
+  "sort_key": "geologic time scale",
+  "entry": "System of chronological measurement that divides geologic time into standardized intervals and relates rock strata to them. It places rock sequences in relative age order using chronostratigraphy and principles such as the law of superposition, and uses [[Geochronology]], such as radiometric dating, to date the boundaries between them. The scale covers about 4.54 ± 0.05 billion years of Earth history and is hierarchical: eons, eras, periods, epochs, and ages. The four eons are the [[Hadean]], [[Archean]], [[Proterozoic]], and [[Phanerozoic]]; the Phanerozoic is divided into the [[Paleozoic]], [[Mesozoic]], and [[Cenozoic]] eras. International units are defined by the International Commission on Stratigraphy (ICS), a constituent body of the International Union of Geological Sciences, which ratifies boundaries through Global Boundary Stratotype Sections and Points (GSSPs), reference rock layers. The base of the Quaternary was adjusted to 2.58 million years ago in 2009 on climatic and glacial evidence."
+ },
+ {
+  "key": "Geological_history_of_Earth_4542ca",
+  "headword": "Geological history of Earth",
+  "sort_key": "geological history of earth",
+  "entry": "Sequence of major geological events in Earth's past, dated by the [[Geologic time scale|geologic time scale]]. Earth formed about 4.54 billion years ago by accretion from the solar nebula, a disk of dust and gas left from the formation of the [[Sun]]. Initially molten, its outer layer cooled into a solid crust. The [[Moon]] formed soon afterward, possibly after a protoplanet struck Earth. Condensing water vapor, augmented by ice from asteroids, produced the oceans. The Precambrian, comprising the Hadean, Archean, and Proterozoic eons, includes about 90% of geologic time and ended about 539 million years ago with the start of the [[Cambrian]]. Continents formed, broke apart, and recombined into [[Supercontinent|supercontinents]]. The earliest known, Rodinia, began to break apart about 750 million years ago; Pannotia formed 600 to 540 million years ago, and then [[Pangaea]], which broke apart 200 million years ago. The present pattern of [[Ice age|ice ages]] began about 40 million years ago, and the Last Glacial Period ended about 10,000 years ago."
+ },
+ {
+  "key": "Geometer_moth_b00494",
+  "headword": "Geometer moth",
+  "sort_key": "geometer moth",
+  "entry": "Family (Geometridae) of moths in the order [[Lepidoptera]], with around 23,000 described species, named for the looping gait of its caterpillars. The name derives from Greek *geo* (\"earth\") and *metron* (\"measure\"), because the larvae, called inchworms, loopers, or spanworms, appear to measure the ground as they move. Their prolegs are reduced to two or three pairs at the rear instead of the usual five. Many are green, gray, or brownish and hide by fading into the background or resembling twigs. Adults have slender abdomens and broad wings usually held flat, which makes them look [[Butterfly|butterfly]]-like, though they are typical moths; most fly at night, and males often have feathered antennae. Many show intricate, wavy wing patterns that blend into the background. The family includes the peppered moth, *Biston betularia*, which has been the subject of numerous studies in population genetics, and several notorious pests, among them the fall cankerworm and winter moth."
+ },
+ {
+  "key": "Geomorphology_1f7046",
+  "headword": "Geomorphology",
+  "sort_key": "geomorphology",
+  "entry": "Scientific study of the origin and evolution of topographic and bathymetric features generated by physical, chemical, or biological processes at or near Earth's surface. Geomorphologists explain why landscapes look as they do and predict change through field observations, physical experiments, and numerical modeling. Surface processes include the action of water, wind, ice, wildfire, and life, along with soil-forming reactions and gravity; geologic processes such as mountain uplift, volcanic growth, and the formation of sedimentary basins also shape landscapes. Many geomorphologists are interested in possible feedbacks between climate and tectonics. Subfields include [[Glacier|glacial]] geomorphology, which studies [[Moraine|moraines]] and other deposits, and fluvial geomorphology, which studies how rivers transport [[Sediment|sediment]] and cut bedrock. Practitioners work within disciplines such as physical geography, [[Geology]], [[Geodesy]], archaeology, and [[Climatology]]."
+ },
+ {
+  "key": "Geophysics_432d78",
+  "headword": "Geophysics",
+  "sort_key": "geophysics",
+  "entry": "Physical science concerned with the processes and properties of Earth and its surrounding space environment, studied by quantitative and observational methods. It focuses on Earth's shape, its gravitational, magnetic, and electromagnetic fields, and its internal structure and dynamics, including [[Plate tectonics|tectonics]] and volcanism. The field also covers the oceans, atmosphere, [[Cryosphere]], ionosphere, and magnetosphere, and analogous processes on the [[Moon]] and other planets. One of the oldest sciences, it dates to early seismometers and magnetic compasses and later to Newtonian analyses of [[Tide|tides]]. Methods include field measurements, laboratory experiments, remote sensing, numerical modeling, and signal processing. Seismic waves recorded at several locations can locate earthquakes, which informs knowledge of plate tectonics and mantle convection. Applications include mineral and energy exploration, natural hazard mitigation, and groundwater studies."
+ },
+ {
+  "key": "Georg_Cantor_853f35",
+  "headword": "Cantor, Georg",
+  "sort_key": "cantor georg",
+  "entry": "German mathematician who played a pivotal role in the creation of [[Set theory|set theory]], now a fundamental theory in mathematics. He established the importance of one-to-one correspondence between sets, defined infinite and well-ordered sets, and proved that the [[Real number|real numbers]] are more numerous than the [[Natural number|natural numbers]]. His method implies an infinity of infinities, and he defined cardinal and ordinal numbers and their arithmetic. His theory of transfinite numbers, originally regarded as counterintuitive, met resistance from contemporaries including Leopold Kronecker, who attacked him publicly and personally, and [[Henri Poincaré]], and later from Hermann Weyl and L. E. J. Brouwer; [[Ludwig Wittgenstein]] raised philosophical objections. [[David Hilbert]] defended the work, declaring, \"No one shall expel us from the paradise that Cantor has created.\" The Royal Society awarded Cantor its Sylvester Medal in 1904. A devout Lutheran, he believed the theory had been communicated to him by God. His recurring depression from 1884 has been blamed on hostile reception, though some have attributed it to bipolar disorder."
+ },
+ {
+  "key": "Georg_Ohm_00a53b",
+  "headword": "Ohm, Georg",
+  "sort_key": "ohm georg",
+  "entry": "German mathematician and physicist. As a school teacher, Ohm began research with the new electrochemical cell invented by Italian scientist [[Alessandro Volta]]. Using equipment of his own creation, he found that the potential difference (voltage) applied across a conductor is directly proportional to the resulting electric current, a relation known as [[Ohm's law]]. He published this in *Die galvanische Kette, mathematisch bearbeitet* (1827), but the work initially met resistance, partly because of its emphasis on mathematical modeling over empirical description. He taught at the Jesuit Gymnasium of [[Cologne]] from 1817, where his experiments began, and in 1852 was appointed to the chair of physics at the University of [[Munich]]. His studies also extended to acoustics and molecular physics. The Royal Society awarded him the Copley Medal in 1841. The unit of electrical resistance, the [[Ohm]], was adopted internationally in 1881."
+ },
+ {
+  "key": "Georg_Wilhelm_Friedrich_Hegel_a0a5dc",
+  "headword": "Hegel, Georg Wilhelm Friedrich",
+  "sort_key": "hegel georg wilhelm friedrich",
+  "entry": "German philosopher and a major figure of German idealism. Born in [[Stuttgart]], Hegel lived through the transition from the Enlightenment to Romanticism, and his thought was shaped by the [[French Revolution]] and the [[Napoleonic Wars]]. His principal achievement was a comprehensive system of absolute idealism in which reality is a unified whole, centered on *Geist* (\"spirit\"), humankind coming to know itself through rational historical development. His [[Dialectic|dialectical]] method reveals the contradictions in concepts and resolves them in a higher unity that both cancels and preserves the earlier stage. The *Phenomenology of Spirit* (1807) and *Science of Logic* (1812–16) set out this system. In his political philosophy he asserted that \"world history is progress in the consciousness of freedom.\" He held the chair of philosophy at the University of Berlin. His followers then split into Right and Left Hegelian camps; the Left, including [[Karl Marx]], adapted his method for materialist critiques of religion and society. His thought became a major reference point for [[Existentialism]]."
+ },
+ {
+  "key": "George_Balanchine_a63e71",
+  "headword": "Balanchine, George",
+  "sort_key": "balanchine george",
+  "entry": "Russian-American ballet choreographer of Georgian descent. Born in [[Saint Petersburg|Saint Petersburg]], Balanchine trained at the Imperial Ballet School and fused classical technique with styles he encountered on Broadway and in Hollywood to create his \"neoclassical style.\" Invited to the [[United States]] in 1933 by arts patron Lincoln Kirstein, he co-founded the School of American Ballet in 1934 and the New York City Ballet in 1948, remaining its artistic director for more than 35 years. His works are often plotless ballets with minimal costume and décor, set to classical and neoclassical music. Known for his musicality, he worked closely with [[Igor Stravinsky]] and created more than 465 ballets, including *Serenade* (1934), *Agon* (1957), and *Jewels* (1967), his first full-length plotless ballet. He is styled the father of American ballet."
+ },
+ {
+  "key": "George_Berkeley_e77121",
+  "headword": "Berkeley, George",
+  "sort_key": "berkeley george",
+  "entry": "Anglo-Irish philosopher and bishop. Berkeley is regarded as the founder of immaterialism, later known as subjective idealism, which denies the existence of material substance and holds that familiar objects are ideas perceived by the mind and cannot exist without being perceived. He set out this view in *A Treatise Concerning the Principles of Human Knowledge* (1710) and, after its poor reception, rewrote it as *Three Dialogues Between Hylas and Philonous* (1713), in which Hylas represents his opponents, in particular [[John Locke]]. He also criticized abstraction, and in *De Motu* (1721) argued against [[Isaac Newton]]'s doctrine of absolute space, time, and motion. In *The Analyst* (1734) he criticized the foundations of [[Calculus]]. His ideas influenced [[David Hume]] and [[Immanuel Kant]]. He served as Bishop of Cloyne from 1734 and pursued a failed plan for a missionary college in [[Bermuda]]. The city of Berkeley, California, and [[University of California, Berkeley|the University of California, Berkeley]] are named after him."
+ },
+ {
+  "key": "George_Bernard_Shaw_6c079b",
+  "headword": "Shaw, George Bernard",
+  "sort_key": "shaw george bernard",
+  "entry": "Irish playwright, critic, polemicist, and political activist. Born in Dublin, Shaw moved to London in 1876, became a respected theater and music critic by the mid-1880s, and joined the gradualist Fabian Society, becoming its most prominent pamphleteer. Influenced by [[Henrik Ibsen|Ibsen]], he sought to bring a new realism to English-language drama, using his plays to disseminate political, social, and religious ideas. His first public success was *Arms and the Man* (1894). He wrote more than 60 plays, including *Man and Superman* (1902), *Pygmalion* (1913), and *Saint Joan* (1923), and won the 1925 Nobel Prize in Literature and an Academy Award for the 1938 film version of *Pygmalion*. His views were often contentious: he promoted [[Eugenics|eugenics]] and alphabet reform, opposed vaccination and organized religion, denounced both sides in the First World War as equally culpable, and in later years wrote favorably of dictatorships, expressing admiration for both [[Benito Mussolini|Mussolini]] and [[Joseph Stalin|Stalin]]."
+ },
+ {
+  "key": "George_Boole_69b8ec",
+  "headword": "Boole, George",
+  "sort_key": "boole george",
+  "entry": "English mathematician and philosopher. The son of a shoemaker, he was largely self-taught in mathematics and became the family breadwinner at 16 by teaching. In *The Mathematical Analysis of Logic*, which introduced symbolic logic, and in *The Laws of Thought* (1854), he transformed [[Logic|logic]] from a philosophical study of language into a mathematical system of algebraic equations using binary values and logical operators. In 1847 he developed [[Boolean algebra]]. In 1849 he became the first professor of mathematics at Queen's College, [[Cork (city)|Cork]], in Ireland, where he worked mainly on differential equations and algebraic logic. [[Claude Shannon]] and Victor Shestakov later used Boolean algebra to optimize the design of electromechanical relay systems, a step that led to modern electronic digital computers, and Boolean logic is credited with helping to lay the foundations of the [[Information Age]]. Boole received the Keith Medal and honorary degrees from the Universities of Dublin and Oxford."
+ },
+ {
+  "key": "George_C_Marshall_c3f7b6",
+  "headword": "Marshall, George C.",
+  "sort_key": "marshall george c",
+  "entry": "American military officer and diplomat. As Chief of Staff of the U.S. Army under Franklin D. Roosevelt and Harry S. Truman, he worked with Secretary of War Henry L. Stimson to organize the largest military expansion in U.S. history, coordinated Allied operations in Europe and the Pacific, and was promoted to five-star rank as General of the Army. [[Winston Churchill]] praised him as the \"organizer of victory\" in [[World War II]]. In 1945–47 he was a special envoy to China, seeking unsuccessfully to form a coalition between the Nationalists of [[Chiang Kai-shek]] and the Communists of [[Mao Zedong]]. As Secretary of State from 1947 to 1949, he advocated a U.S. commitment to European recovery, and the Marshall Plan bears his name; for this work he won the 1953 Nobel Peace Prize, the only Army general to receive it. As Secretary of Defense after the [[Korean War]] began, he worked to restore the military's confidence and morale."
+ },
+ {
+  "key": "George_Carlin_beae66",
+  "headword": "Carlin, George",
+  "sort_key": "carlin george",
+  "entry": "American stand-up comedian, satirist, social critic, actor, and author. His routines combined dark comedy with commentary on politics, the English language, psychology, and religion, and from the late 1980s focused on sociocultural criticism of American society. His \"seven dirty words\" routine was central to the 1978 Supreme Court case *FCC v. Pacifica Foundation*, in which a 5–4 decision affirmed the government's power to censor indecent material on public airwaves. He was a frequent performer and guest host on *The Tonight Show Starring Johnny Carson* and hosted the first episode of [[Saturday Night Live]] in 1975. He made 14 stand-up specials for [[HBO]] and won five [[Grammy Awards]] for Best Comedy Album. He was posthumously awarded the Mark Twain Prize for American Humor in 2008. *Rolling Stone* ranked him second among the 50 best stand-up comedians of all time in 2017, behind Richard Pryor."
+ },
+ {
+  "key": "George_Curzon_1st_Marquess_Curzon_of_Kedleston_c7a57d",
+  "headword": "Curzon, George Nathaniel",
+  "sort_key": "curzon george nathaniel",
+  "entry": "British statesman, Conservative politician, explorer, and writer. He traveled widely in [[Russia]], Central Asia, and the Far East, and wrote books underlining the perceived Russian threat to British control of [[India]]. As Viceroy of India from 1899 to 1905, he pursued administrative reforms, undertook the restoration of the [[Taj Mahal]], and sent an expedition to Tibet to counter Russian ambitions. In 1905 he presided over the partition of Bengal and resigned that year after a clash with Lord Kitchener over military organization. During the First World War he served in H. H. Asquith's coalition cabinet and in the war cabinet of [[David Lloyd George]]. As Foreign Secretary from 1919 to 1924, he was chief Allied negotiator of the 1922 Treaty of Lausanne, which defined the borders of modern [[Turkey]]; his name was given to the Curzon Line, Britain's proposed Soviet-Polish boundary. Created a marquess in 1921, he was passed over for prime minister in 1923 in favor of Stanley Baldwin."
+ },
+ {
+  "key": "George_Eastman_573a43",
+  "headword": "Eastman, George",
+  "sort_key": "eastman george",
+  "entry": "American innovator and entrepreneur, founder of the Eastman Kodak Company. He helped bring roll film into the mainstream. After a decade of experiments he patented and sold a roll-film camera, making amateur photography accessible to the general public. The Kodak camera of 1888 was sold loaded with enough film for 100 exposures; the photographer mailed it back to the company, which processed the film and returned the camera with prints. As treasurer and later president of Kodak, he oversaw the expansion of the company and of the [[Film industry|film industry]]. A major philanthropist, he established the Eastman School of Music, the [[Rochester, New York|Rochester]] Philharmonic Orchestra, and schools of dentistry and medicine at the University of Rochester, and made large gifts to the [[Massachusetts Institute of Technology]], Tuskegee University, and Hampton University. He also funded clinics for low-income residents in London and other European cities."
+ }
+]
