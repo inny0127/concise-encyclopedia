@@ -39,7 +39,7 @@
   "key": "Louisiana_Purchase_81b2f9",
   "headword": "Louisiana Purchase",
   "sort_key": "louisiana purchase",
-  "entry": "Acquisition of the Louisiana territory from France by the United States in 1803. For $15 million the United States nominally acquired 828,000 sq mi (2,140,000 km²), nearly doubling the country's size. After France failed to suppress a revolt in Saint-Domingue and faced renewed war with Britain, [[Napoleon]] offered to sell. [[Thomas Jefferson]] sent James Monroe and Robert R. Livingston to buy [[New Orleans]]; they agreed to buy the entire territory when it was offered. Since France controlled little of the land, the United States in effect bought the preemptive right to obtain Indian lands by treaty or conquest. Jefferson and James Madison persuaded Congress to ratify the treaty over Federalist opposition."
+  "entry": "Acquisition of the Louisiana territory from France by the United States in 1803. For $15 million the United States nominally acquired 828,000 sq mi (2,140,000 km²), nearly doubling the country's size. After France failed to suppress a revolt in Saint-Domingue and faced renewed war with Britain, [[Napoleon]] offered to sell. [[Thomas Jefferson]] sent James Monroe and Robert R. Livingston to buy [[New Orleans]]; they agreed to buy the entire territory when it was offered. Since France controlled little of the land, the United States in effect bought the right to obtain Indian lands by treaty or conquest."
  },
  {
   "key": "Ronald_Reagan_9ce3af",
@@ -51,7 +51,7 @@
   "key": "Nvidia_2a21e2",
   "headword": "Nvidia",
   "sort_key": "nvidia",
-  "entry": "American multinational technology company headquartered in Santa Clara, California. Founded in 1993 by [[Jensen Huang]], Chris Malachowsky, and Curtis Priem, it originally focused on [[Graphics processing unit|graphics processing units]] (GPUs) for gaming and later broadened into professional visualization, supercomputing, and [[Artificial intelligence|artificial intelligence]]. It develops GPUs, systems on chips, and application programming interfaces for gaming, data science, high-performance computing, and mobile and automotive applications; its GeForce line serves gaming and creative workloads. In 2025 it became the first company to surpass US$4 trillion and US$5 trillion in market capitalization, driven largely by the [[AI boom|AI boom]] and demand for its AI data center hardware."
+  "entry": "American multinational technology company headquartered in Santa Clara, California. Founded in 1993 by [[Jensen Huang]], Chris Malachowsky, and Curtis Priem, it originally focused on [[Graphics processing unit|graphics processing units]] (GPUs) for gaming and later broadened into professional visualization, supercomputing, and [[Artificial intelligence|artificial intelligence]]. It also develops systems on chips and application programming interfaces for data science and automotive applications. In 2025 it became the first company to surpass US$4 trillion and US$5 trillion in market capitalization, driven largely by the [[AI boom|AI boom]] and demand for its AI data center hardware."
  },
  {
   "key": "Istanbul_0ef8f8",
@@ -63,7 +63,7 @@
   "key": "Inland_taipan_4b16af",
   "headword": "Inland taipan",
   "sort_key": "inland taipan",
-  "entry": "Extremely venomous snake (*Oxyuranus microlepidotus*, family Elapidae) of semiarid central-eastern [[Australia]], also called the western taipan, small-scaled snake, or fierce snake. First described in 1879, it remained poorly known for almost 90 years until its rediscovery in 1972. Judged by the median lethal dose of its venom in laboratory mice, it is widely regarded as the most venomous snake in the world, and a single bite is estimated to contain enough venom to kill more than 100 adult humans. It preys on [[Mammal|mammals]] and is usually shy and reclusive, rarely meeting people because it inhabits remote areas. \"Fierce\" refers to its venom, not its temperament."
+  "entry": "Extremely venomous snake (*Oxyuranus microlepidotus*, family Elapidae) of semiarid central-eastern [[Australia]], also called the fierce snake. First described in 1879, it remained poorly known until its rediscovery in 1972. Judged by the median lethal dose of its venom in laboratory mice, it is widely regarded as the most venomous snake in the world, and a single bite is estimated to contain enough venom to kill more than 100 adult humans. It preys on [[Mammal|mammals]] and is usually shy and reclusive, rarely meeting people because it inhabits remote areas. \"Fierce\" refers to its venom, not its temperament."
  },
  {
   "key": "James_Joyce_c6ad88",
@@ -99,7 +99,7 @@
   "key": "Osteoporosis_c9459d",
   "headword": "Osteoporosis",
   "sort_key": "osteoporosis",
-  "entry": "Systemic skeletal disorder marked by low bone mass and porous bone, which increases the risk of fracture. With age, bone resorption outpaces formation, so bones lose density; there are typically no symptoms until a bone breaks, commonly in the spine, forearm, wrist, or hip. It is the most common reason for broken bones among the elderly. Bone loss accelerates after menopause as [[Estrogen|estrogen]] declines. Risk factors include smoking, a sedentary lifestyle, and medications such as [[Chemotherapy|chemotherapy]] and glucocorticosteroids. It is defined as a bone density 2.5 standard deviations below that of a young adult, measured by a DXA scan. Bisphosphonates reduce future fractures in people who have already broken bones."
+  "entry": "Systemic skeletal disorder marked by low bone mass and porous bone, which increases the risk of fracture. With age, bone resorption outpaces formation, so bones lose density; there are typically no symptoms until a bone breaks, commonly in the spine, forearm, wrist, or hip. Bone loss accelerates after menopause as [[Estrogen|estrogen]] declines. Risk factors include smoking, a sedentary lifestyle, and medications such as [[Chemotherapy|chemotherapy]] and glucocorticosteroids. It is defined as a bone density 2.5 standard deviations below that of a young adult, measured by a DXA scan. Bisphosphonates reduce future fractures in people who have already broken bones."
  },
  {
   "key": "Firearm_d2dca6",
@@ -117,6 +117,6 @@
   "key": "Flag_of_Canada_462f51",
   "headword": "Flag of Canada",
   "sort_key": "flag of canada",
-  "entry": "National flag, popularly called the Maple Leaf, with a white square centered between red bands in a 1:2:1 ratio and a red 11-pointed maple leaf. It was the first flag adopted by both houses of Parliament and officially proclaimed by the Canadian monarch. After Prime Minister Lester B. Pearson formed a committee in 1964 to resolve the lack of an official flag, George Stanley's maple leaf design, based on the flag of the Royal Military College of Canada, was chosen from three options. It first appeared on February 15, 1965, a date now celebrated as National Flag of Canada Day. It replaced the Canadian Red Ensign, in unofficial use since the 1860s. The [[Union Jack]] remains an official flag, symbolizing allegiance to the monarch and membership in the [[Commonwealth of Nations]]."
+  "entry": "National flag, popularly called the Maple Leaf, with a white square centered between red bands in a 1:2:1 ratio and a red 11-pointed maple leaf. It was the first flag adopted by both houses of Parliament and proclaimed by the Canadian monarch. A committee formed by Prime Minister Lester B. Pearson in 1964 chose George Stanley's design, based on the flag of the Royal Military College of Canada, from three options. The flag first appeared on February 15, 1965, replacing the Canadian Red Ensign. The [[Union Jack]] remains an official flag, symbolizing allegiance to the monarch."
  }
 ]
