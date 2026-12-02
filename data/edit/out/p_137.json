@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Fibonacci_sequence_a7067d",
+  "headword": "Fibonacci sequence",
+  "sort_key": "fibonacci sequence",
+  "entry": "Sequence in which each number is the sum of the two preceding ones. It begins 0, 1, 1, 2, 3, 5, 8, 13, 21, 34, 55, 89, 144, and its terms are called Fibonacci numbers, commonly denoted Fₙ. The numbers were first described in Indian mathematics as early as 200 BC, in work by Pingala on enumerating patterns of [[Sanskrit]] poetry formed from syllables of two lengths. They are named after [[Fibonacci|Leonardo of Pisa]], who introduced the sequence to Western European mathematics in his 1202 book *Liber Abaci*. The ratio of consecutive terms tends to the [[Golden ratio|golden ratio]] as n increases. Applications include the Fibonacci search technique, the Fibonacci heap [[Data structure|data structure]], and Fibonacci cubes for interconnecting parallel and distributed systems. The numbers also appear in biological settings, such as branching in trees, the fruit sprouts of the [[Pineapple|pineapple]], and the flowering of the [[Artichoke|artichoke]], though not in all species."
+ },
+ {
+  "key": "Ficciones_17177d",
+  "headword": "Ficciones",
+  "sort_key": "ficciones",
+  "entry": "Short story collection by Argentine writer [[Jorge Luis Borges]]. Originally written and published in Spanish between 1941 and 1956, *Ficciones* (\"Fictions\") grew from Borges's 1941 collection *The Garden of Forking Paths*, which contained eight stories. A section called \"Artifices,\" with six stories, was added in 1944, and three more stories were added to it in the 1956 edition. The style calls attention to the stories' fictional nature, and the labyrinth is a recurring motif, used as a metaphor for the complexity of worlds and systems, human enterprises, and abstract concepts such as time. The stories include \"Tlön, Uqbar, Orbis Tertius,\" \"The Library of Babel,\" and \"Funes the Memorious.\" Thirteen stories appeared in English in the anthology *Labyrinths* (1962); in that year Grove Press published the entire book, edited by Anthony Kerrigan. It became Borges's most famous book and made him known worldwide."
+ },
+ {
+  "key": "Fictional_universe_4457a3",
+  "headword": "Fictional universe",
+  "sort_key": "fictional universe",
+  "entry": "Internally consistent fictional setting used in a narrative or work of art. Also called an imagined universe, constructed universe, or diegetic world, the concept is most commonly associated with [[Fantasy|fantasy]] and [[Science fiction|science fiction]] and appears in novels, [[Comics|comics]], films, [[Television show|television shows]], and [[Video game|video games]]. In science fiction, a universe may be a remote alien planet or galaxy with little apparent relationship to the real world, as in [[Star Wars]]; in fantasy, it may be a greatly fictionalized or invented version of Earth's distant past or future, as in [[The Lord of the Rings]]. In a 1970 article, comics historian Don Markstein defined a universe by continuity: characters who have met in a story share one, though real people cannot serve as the link. Some universes are shared by several authors; Larry Niven's Known Space has an approximately 135-year period in which other writers may tell stories about the Man-Kzin Wars."
+ },
+ {
+  "key": "Ficus_sycomorus_6216b2",
+  "headword": "Ficus sycomorus",
+  "sort_key": "ficus sycomorus",
+  "entry": "Species of [[Fig|fig]] tree, also called the sycamore fig or fig-mulberry because its leaves resemble those of the mulberry. It grows to 20 meters (66 ft) tall with a dense, round crown and, like all figs, contains a latex. Its heart-shaped leaves are dark green above, and its large edible figs, 2–3 cm in diameter, ripen from buff-green to yellow or red; flowering and fruiting occur year-round. The species is native to [[Africa]] south of the Sahel and north of the Tropic of Capricorn, excluding central-west rainforest areas, and also grows naturally in [[Lebanon]], the southern Arabian Peninsula, [[Cyprus]], very localized areas of [[Madagascar]], Palestine, and [[Egypt]]. It is a protected tree in Israel. Botanists Daniel Zohary and Maria Hopf note that cultivation was almost exclusively by the [[Ancient Egypt|ancient Egyptians]]; remains appear in predynastic times and in quantity from the start of the third millennium BC, and it was the ancient Egyptian tree of life."
+ },
+ {
+  "key": "Fidel_Castro_7ff5d4",
+  "headword": "Castro, Fidel",
+  "sort_key": "castro fidel",
+  "entry": "Cuban revolutionary and politician; leader of [[Cuba]] from 1959 to 2011. A Marxist–Leninist and Cuban nationalist, he took a key role in the [[Cuban Revolution]] by leading a guerrilla war from the Sierra Maestra against Fulgencio Batista. After Batista's overthrow in 1959 he served as prime minister until 1976, president from 1976 to 2008, and first secretary of the Communist Party of Cuba from 1965 until 2011. Under his administration Cuba became a one-party communist state, and industry and business were nationalized. Opposed by the United States, he aligned Cuba with the [[Soviet Union]] and allowed it to place nuclear weapons there, resulting in the [[Cuban Missile Crisis]] of 1962. After the [[Dissolution of the Soviet Union]] in 1991, Cuba entered the economic downturn of the \"Special Period.\" In 2006 he transferred his responsibilities to his brother [[Raúl Castro]]. Supporters view him as a champion of socialism and anti-imperialism; critics view him as a dictator whose administration oversaw human rights abuses and the exodus of many Cubans."
+ },
+ {
+  "key": "Field_hockey_201e64",
+  "headword": "Field hockey",
+  "sort_key": "field hockey",
+  "entry": "Fast-paced team sport in which two teams of eleven players, ten field players and one goalkeeper, use curved sticks to maneuver a small, hard ball into the rival team's goal; the team with the most goals wins. Matches are played on grass, watered turf, or artificial turf; indoor hockey is played on a hard court and beach field hockey on sand. Sticks, once wooden, are now typically made of carbon fiber, fiberglass, and aramid. Only the flat face of the stick may play the ball, and only goalkeepers may touch it with any part of the body, inside their shooting circle. Depictions of stick-and-ball play survive from [[Ancient Egypt]] and [[Ancient Greece]], but the modern game was developed at public schools in 19th-century England. The International Hockey Federation (FIH) governs it, and men and women compete internationally in events including the Olympic Games and World Cup. In Sweden and Finland it is called landhockey and maahockey, meaning \"ground\" hockey, in contrast to [[Ice hockey]]."
+ },
+ {
+  "key": "Field_mathematics_187cdc",
+  "headword": "Field",
+  "sort_key": "field",
+  "entry": "[[Algebraic structure]] consisting of a set on which addition, subtraction, multiplication, and division are defined and behave as they do for rational numbers. Formally, it is a set with two commutative operations such that it is a group under addition, the nonzero elements form a group under multiplication, and multiplication distributes over addition; equivalently, it is a [[Commutative ring|commutative ring]] in which 0 ≠ 1 and all nonzero elements are invertible under multiplication. The best-known fields are the rational numbers, real numbers, and complex numbers; others include finite fields, p-adic fields, and algebraic number fields, studied in [[Number theory]] and algebraic geometry. Any field may serve as the scalars of a [[Vector space]], the standard setting of linear algebra. Finite fields are used for [[Coding theory|error correction codes]] and [[Cryptography]]. Field theory is a crucial ingredient in proofs that angle trisection and squaring the circle cannot be done with compass and straightedge alone, and [[Galois theory]] gives a proof of the Abel–Ruffini theorem that general quintic equations cannot be solved in radicals."
+ },
+ {
+  "key": "Field_physics_f62c1a",
+  "headword": "Field",
+  "sort_key": "field",
+  "entry": "Physical quantity, represented by a scalar, vector, spinor, or tensor, that has a value for each point in space and time. A weather map of surface temperatures is an example of a scalar field, and a map of surface winds is a vector field. Field theories, mathematical descriptions of how field values change in space and time, are ubiquitous in physics. The strength of most fields diminishes with distance; the Newtonian gravitational field and the electrostatic field are inversely proportional to the square of the distance from the source. In [[Quantum field theory]], a field occupies space, contains energy, and precludes a classical \"true vacuum.\" The concept arose when the gravitational field was devised in the 18th century to simplify the bookkeeping of forces under [[Isaac Newton]]'s law of universal gravitation. The independent concept of a field began in the 19th century with the theory of electromagnetism, largely through the work of [[Michael Faraday]] and [[James Clerk Maxwell]]."
+ },
+ {
+  "key": "Field_research_2f53a8",
+  "headword": "Field research",
+  "sort_key": "field research",
+  "entry": "Collection of raw data outside a laboratory, library, or workplace setting. Methods vary across disciplines: biologists may simply observe animals interacting with their environments, while social scientists may interview or observe people in their natural environments to learn their languages, folklore, and social structures. Methods include informal interviews, direct observation, participation in the life of the group, collective discussions, analyses of personal documents, and life-histories. The approach is generally characterized as qualitative but may include quantitative dimensions. Cultural [[Anthropology|anthropologists]] have long used it to study other cultures, and [[Bronisław Malinowski]] and Alfred Radcliffe-Brown were early anthropologists who set the models for later work. Ethologists such as [[Jane Goodall]] also conduct it. Social scientists are taught to be free from [[Ethnocentrism|ethnocentrism]], the belief in the superiority of one's own ethnic group, and keeping field notes is a key part of the ethnographic record. Participant observation and survey research are contrasted with experimental or laboratory research."
+ },
+ {
+  "key": "Fig_09fa85",
+  "headword": "Fig",
+  "sort_key": "fig",
+  "entry": "Edible [[Fruit|fruit]] of *Ficus carica* (the common fig), a deciduous [[Tree|tree]] or large shrub in the flowering plant family [[Moraceae]], native to the Mediterranean region and to western and southern Asia. It has been cultivated since ancient times. *Ficus carica* is the type species of the genus *Ficus*, which comprises over 800 tropical and subtropical plant species. The plant grows up to 7–10 m (23–33 ft) tall, with smooth white bark and leaves with three to five deep lobes. The fruit, a syconium, is teardrop-shaped, 3–5 cm (1–2 in) long, and ripens from green toward purple or brown. The milky sap irritates human skin, but figs can be eaten fresh or dried or processed into jam and other desserts; because ripe figs are easily damaged in transport, most commercial production is dried or processed. In 2020 world production of raw figs was 1.26 million tonnes, led by [[Turkey]] (25% of the total), [[Egypt]], [[Morocco]], and [[Algeria]], which together accounted for 62%."
+ },
+ {
+  "key": "Fighter_aircraft_3ec4fb",
+  "headword": "Fighter aircraft",
+  "sort_key": "fighter aircraft",
+  "entry": "Manned military aircraft designed primarily for air-to-air combat. Fighters establish air superiority, which allows [[Bomber|bombers]] and [[Attack aircraft|attack aircraft]] to strike enemy targets. Key performance features are firepower, high speed, and maneuverability relative to the target aircraft. Many modern fighters also have ground-attack capabilities, and fighter-bombers are designed for both roles. Early fighters of [[World War I]] were small, lightly armed, mostly wood-and-fabric biplanes with a maximum airspeed of about 100 mph (160 km/h). By [[World War II]] most were all-metal monoplanes armed with [[Machine gun|machine guns]] or cannon, some approaching 400 mph (640 km/h), and by the war's end turbojet engines were replacing piston engines. Radar-homing missiles in the 1950s let fighters engage aircraft from any aspect, in bad weather, and at longer range. Air-to-air missiles largely replaced guns in the early 1960s, but the [[Vietnam War]] showed that guns still had a role, and most fighters built since then carry cannon as well as missiles."
+ },
+ {
+  "key": "Figure_skating_b1a63b",
+  "headword": "Figure skating",
+  "sort_key": "figure skating",
+  "entry": "Sport in which individuals, pairs, or groups perform jumps, spins, and dance moves on ice, wearing figure skates. It was the first winter sport included in the [[Olympic Games]], at the 1908 Olympics in London. The Olympic disciplines are men's singles, women's singles, pair skating, and ice dance; the four are also combined into a team event, first included in the Winter Olympics in 2014. Non-Olympic disciplines include synchronized skating, Theater on Ice, and four skating. From intermediate through senior level, skaters generally perform two programs, the short program and the free skate, which may include spins, jumps, moves in the field, lifts, throw jumps, and death spirals. Figure skates differ from [[Ice hockey]] skates in having toe picks, large jagged teeth on the front of the blade used primarily in jumping. The International Skating Union (ISU) regulates international judging and competitions, including the Winter Olympics, World Championships, and Grand Prix series. Major competitions conclude with exhibition galas, and many skaters also perform in ice shows."
+ },
+ {
+  "key": "Fiji_55b0c4",
+  "headword": "Fiji",
+  "sort_key": "fiji",
+  "entry": "Archipelagic country in [[Melanesia]], [[Oceania]], in the [[Pacific Ocean|South Pacific Ocean]], about 2,000 km (1,300 mi) north-northeast of [[New Zealand]]; capital, Suva. It comprises more than 330 islands, about 110 of them permanently inhabited, and more than 500 islets, with a land area of about 18,300 sq km. About 87% of the population live on the two major islands, Viti Levu and Vanua Levu. Most of the islands were formed by volcanic activity starting around 150 million years ago. Humans have lived there since the second millennium BC, first [[Austronesian peoples|Austronesians]] and later Melanesians. The British established the Colony of Fiji in 1874, and the country gained independence in 1970. After a series of coups, the military government declared a republic in 1987, and Commodore Frank Bainimarama seized power in a 2006 coup. His FijiFirst party won 59.2% of the vote in the 2014 election, which international observers deemed credible. The economy is based mainly on [[Tourism|tourism]], with sugar cane, remittances, and bottled water exports also important."
+ },
+ {
+  "key": "File_system_53b936",
+  "headword": "File system",
+  "sort_key": "file system",
+  "entry": "Method by which an [[Operating system|operating system]] organizes and provides access to files on storage. A local file system services applications on the same computer, while a distributed file system is a protocol providing file access between networked computers. A file system lets applications share mass storage; without one, applications could access storage in incompatible ways that cause resource contention, data corruption, and data loss. Designs differ in speed, flexibility, security, and size. File systems exist for [[Hard disk drive|hard disk drives]], [[Solid-state drive|solid-state drives]], [[Magnetic tape|magnetic tapes]], and [[Optical disc|optical discs]], and part of main memory can serve as a RAM disk. A local file system is typically layered: a logical layer offers an [[API]] for operations such as open, close, read, and write, and a physical layer provides low-level access to the storage device. File names are generally unique within a directory, most systems limit their length, and most modern systems allow a wide range of [[Unicode]] characters. Directories, also called folders, group files."
+ },
+ {
+  "key": "Filippo_Brunelleschi_2f115c",
+  "headword": "Brunelleschi, Filippo",
+  "sort_key": "brunelleschi filippo",
+  "entry": "Italian architect, designer, goldsmith, and sculptor, considered a founding father of [[Renaissance architecture]]. Born in [[Florence]], he trained as a goldsmith and sculptor and in 1401 competed against Lorenzo Ghiberti for the Florence Baptistery doors, which he did not win. He later abandoned sculpture for architecture and optics. He is most famous for designing the dome of the [[Florence Cathedral]], built without temporary scaffolding, and for the mathematical technique of linear [[Perspective (graphical)|perspective]], which governed pictorial depictions of space until the late 19th century. In 1421 he became the first person to receive a patent in the Western world. He is recognized as the first modern engineer, planner, and sole construction supervisor, and his accomplishments also include sculpture, mathematics, and ship design. Most surviving works are in Florence."
+ },
+ {
+  "key": "Filling_station_44961b",
+  "headword": "Filling station",
+  "sort_key": "filling station",
+  "entry": "Facility that sells fuel and engine lubricants for motor vehicles. Known as a gas station in the [[United States]] and Canada and as a petrol station in the [[United Kingdom]] and Australia, it receives fuel from refineries by tank truck, stores it in typically underground tanks, and sells it to motorists at a price that varies daily. Fuel dispensers pump the fuel and calculate the amount due. The most common products are [[Gasoline|gasoline]] and [[Diesel fuel|diesel fuel]], along with liquefied petroleum gas, kerosene, and alcohol fuels such as methanol and ethanol. Many stations have convenience stores selling food, beverages, tobacco products, lottery tickets, newspapers, and magazines. Early motor fuel was sold like other organic solvents; Bertha Benz bought Ligroin at a pharmacy in Wiesloch for the first automobile trip, from Mannheim to Pforzheim in 1888. The first filling station as now understood appears to have been that opened in 1905 in [[St. Louis]], Missouri."
+ },
+ {
+  "key": "Film_festival_8d3692",
+  "headword": "Film festival",
+  "sort_key": "film festival",
+  "entry": "Organized, extended presentation of [[Film|films]] in one or more cinemas or screening venues, usually annually and in a single city or region. Festivals may be competitive or non-competitive, and may focus on a format such as documentary, a runtime such as short films, a genre such as [[Horror film|horror]], a category of filmmakers, a production region, or a subject. They are often regarded within the film industry as launchpads for new filmmakers and independent films and as boosters for established filmmakers and studio productions. Audiences may see films months before their commercial release. The Venice Film Festival, begun in 1932, is the oldest still running. The \"Big Five,\" listed by date of foundation, are Venice, Cannes, Berlin, Toronto, and Sundance. The [[San Francisco]] International Film Festival, held in March 1957, emphasized feature-length dramatic films and played a major role in introducing foreign films to American audiences; its first year included *Throne of Blood* by [[Akira Kurosawa]] and *Pather Panchali* by [[Satyajit Ray]]."
+ },
+ {
+  "key": "Film_industry_5dedca",
+  "headword": "Film industry",
+  "sort_key": "film industry",
+  "entry": "Technological and commercial institutions of [[Filmmaking|filmmaking]], including production companies, studios, film festivals, distribution, and actors. Production quickly concentrated under standing production companies, though affordable equipment and outside investment have allowed independent production to evolve. The global box office had annual revenue of $42.2 billion in 2019 and declined to $33.5 billion in 2025; including home entertainment, the industry's revenue was $136 billion in 2018 and $112.93 billion in 2025. Hollywood is the world's oldest national film industry and the largest by box office gross, while the [[Cinema of India|cinema of India]] is the largest in feature films produced and ticket sales. As of 2019 the largest markets by box office were, in decreasing order, the [[United States]], China, Japan, South Korea, the [[United Kingdom]], France, and India, and India and the United States had the most film productions. The [[Cinema of China|cinema of China]] began in 1896, and China became the second-largest market in 2012. Significant European production centers are [[France]], [[Germany]], Spain, Italy, and the United Kingdom."
+ },
+ {
+  "key": "Filmmaking_8655a6",
+  "headword": "Filmmaking",
+  "sort_key": "filmmaking",
+  "entry": "Process of creating a motion picture, such as a feature film, streaming or broadcast series, commercial, animation, music video, or documentary. The process is generally nonlinear: the filmmaker typically shoots the script out of sequence, repeats shots as needed, and assembles them through editing later. A production typically has five major stages. Development explores the initial idea, may secure rights to [[Intellectual property|intellectual property]], produces the screenplay, and obtains financing. Pre-production prepares the shoot, including hiring cast and crew, scouting locations, and constructing sets. Production records the raw footage. In post-production the footage is edited, sound is mixed, visual effects are added, and a score is composed and recorded. Distribution releases the finished film, with marketing and promotion, to cinemas, home video, streaming services, cable, or television. Films were originally recorded on [[Photographic film|photographic film]], but most modern filmmaking is digital. Independent filmmaking outside the mainstream system has become more accessible with affordable digital technology and streaming platforms."
+ },
+ {
+  "key": "Filter_signal_processing_7ecf75",
+  "headword": "Filter",
+  "sort_key": "filter",
+  "entry": "Device or process that removes unwanted components or features from a [[Signal processing|signal]]. Its defining feature is the complete or partial suppression of some aspect of the signal, most often some [[Frequency|frequencies]] or frequency bands, though in image processing filters may act on other targets. Filters are widely used in [[Electronics]], telecommunications, [[Radio|radio]], television, audio recording, [[Radar|radar]], control systems, music synthesis, and [[Computer graphics]]. They may be classified as linear or non-linear, time-variant or time-invariant, causal or non-causal, and analog or digital, with no simple hierarchical classification. Common families of linear continuous-time filters include the Chebyshev filter, the best approximation to the ideal response for a specified order and ripple; the Butterworth filter, with a maximally flat passband response; the Bessel filter, with maximally flat phase delay; and the elliptic filter, with the steepest cutoff. Bandforms include low-pass, high-pass, band-pass, band-stop, notch, comb, and all-pass. Discrete-time filters are classed as finite impulse response (FIR) or infinite impulse response (IIR)."
+ }
+]
