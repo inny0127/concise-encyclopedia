@@ -1,0 +1,339 @@
+[
+ {
+  "key": "Serbo_Croatian_e9afac",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No speaker estimate (Grokipedia: about 16 million native speakers) and no mention of the post-1990s dispute over whether the standards are separate languages."
+   },
+   {
+    "type": "prose",
+    "quote": "Pluricentric, it has four mutually intelligible standard varieties",
+    "note": "Stilted adjective-fronted construction; \"It is pluricentric, with four...\" reads better."
+   }
+  ]
+ },
+ {
+  "key": "Vacuole_5583a3",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "In plant cells they store water, maintain the turgor pressure that supports leaves and flowers, hold waste products, and maintain an acidic internal pH",
+    "note": "Source lists waste containment and acidic pH as general vacuole functions, not plant-specific ones."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of the large central vacuole of plant cells (80–90% of cell volume) or its membrane, the tonoplast."
+   }
+  ]
+ },
+ {
+  "key": "Petroleum_592220",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "By 347 CE",
+    "note": "Style guide requires BC/AD, not CE (\"by AD 347\")."
+   },
+   {
+    "type": "misleading",
+    "quote": "thousands of other petrochemicals used in plastics, fertilizers, pesticides, and pharmaceuticals",
+    "note": "Source lists fertilizers, pesticides, and pharmaceuticals as petroleum products themselves; plastics are made from reagents."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "History jumps from 9th-century Baku to industrialization; nothing on the rise of the modern oil industry in the 19th century."
+   }
+  ]
+ },
+ {
+  "key": "Physics_50ae99",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "('study of nature')",
+    "note": "Style guide requires double quotes for glosses; single quotes also used for 'natural science'."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "History stops at the 19th century; a Level 2 entry should at least note that relativity and quantum physics reshaped the field in the 20th century (branches are named but not placed historically)."
+   },
+   {
+    "type": "prose",
+    "quote": "Physics is one of the oldest and most fundamental academic disciplines.",
+    "note": "Merges two source claims; source calls it one of the most fundamental scientific disciplines, a judgment without facts."
+   }
+  ]
+ },
+ {
+  "key": "John_Oliver_9dd5ea",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits his three Primetime Emmys for writing for The Daily Show and his 2013 stint as its guest host."
+   }
+  ]
+ },
+ {
+  "key": "Anthony_Eden_39f3a7",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "He resigned on grounds of ill health.",
+    "note": "Source says he resigned both on grounds of ill health and because he was widely suspected of misleading the Commons over collusion with France and Israel."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits his third term as foreign secretary in the early 1950s and that he is generally ranked among the least successful 20th-century prime ministers."
+   },
+   {
+    "type": "prose",
+    "quote": "Eden, foreign secretary at 38, resigned",
+    "note": "Awkward appositive; repeating the surname right after the opening is unnecessary."
+   }
+  ]
+ },
+ {
+  "key": "Dew_point_756957",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Biomechanics_0b9895",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Biofluid mechanics studies gas and liquid flows ... Biotribology studies ... Comparative biomechanics applies ... computational biomechanics uses",
+    "note": "Subfield sentences read as a list with no framing sentence introducing the subfields."
+   }
+  ]
+ },
+ {
+  "key": "Adam_and_Eve_a97b3d",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not mention that Genesis contains two distinct creation narratives, a key point in the sources."
+   },
+   {
+    "type": "prose",
+    "quote": "Neither is mentioned elsewhere in the Hebrew scriptures",
+    "note": "Sits between the Christian-doctrine sentence and the Islamic version, breaking the flow of the comparison across religions."
+   }
+  ]
+ },
+ {
+  "key": "Persian_cat_b9e110",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "with a round face and petite muzzle",
+    "note": "Opening describes only the traditional type; reader then learns most modern Persians are flat-faced, which feels contradictory without a qualifier."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of the long dense coat requiring extensive grooming or of the Himalayan/Exotic Shorthair variants."
+   }
+  ]
+ },
+ {
+  "key": "Holocene_917504",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Zodiac_deaccc",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "[[Ptolemy]] described the zodiac's construction in the *Almagest* in the 2nd century AD.",
+    "note": "Historical fact placed after the modern-usage sentence; belongs with the Babylonian/Greek history."
+   }
+  ]
+ },
+ {
+  "key": "Universe_89af6c",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "The nature of dark energy remains unknown, a persistent discrepancy known as the Hubble tension separates early-universe and late-universe determinations",
+    "note": "Run-on closing sentence joining three unrelated open problems with commas."
+   }
+  ]
+ },
+ {
+  "key": "Tanzania_c03b11",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of Kilimanjaro's status as the highest free-standing mountain or of Lake Malawi; economy section lacks the source's lower-middle-income classification."
+   },
+   {
+    "type": "prose",
+    "quote": "(pop., 2024: 67,462,121)",
+    "note": "Population given to the single person for a model estimate (Grokipedia); Wikipedia's rounded 67.5 million is better suited to print."
+   }
+  ]
+ },
+ {
+  "key": "Emotion_a3eb8a",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Theorizing about the evolutionary origin of emotion dates to [[Charles Darwin]].",
+    "note": "Historical material (Darwin, etymology, Aristotle, Hume) is scattered after the theory survey rather than grouped in a logical order."
+   }
+  ]
+ },
+ {
+  "key": "Feminism_3f64a6",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "[[Mary Wollstonecraft]] is seen by many as a founder of feminism",
+    "note": "History (Wollstonecraft, etymology) is wedged between theory and achievements, and the waves come later; order is disjointed."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The \"Big Three\" are named without saying what distinguishes liberal, socialist, and radical feminism, which the source explains briefly."
+   }
+  ]
+ },
+ {
+  "key": "Northern_Ireland_48a977",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "Part of the [[United Kingdom]] (pop., 2021: 1,903,175)",
+    "note": "Population parenthesis follows \"United Kingdom\" and reads as the UK's population; place it after the headword's type phrase."
+   },
+   {
+    "type": "misleading",
+    "quote": "with a unionist majority, generally Protestant, while Irish nationalists, generally Catholic, wanted a united independent Ireland",
+    "note": "Omits that nationalists were the majority in Southern Ireland and a significant minority in the North, so the contrast is unclear."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the discrimination against Catholics and the civil-rights campaign that sparked the Troubles, and the 1920–22 violence at partition."
+   }
+  ]
+ },
+ {
+  "key": "Mary_Wollstonecraft_108d42",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Hindustani_language_537cb9",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Scholars trace its first written poetry, in Old Hindi, to the [[Delhi Sultanate]] era around the 12th and 13th centuries.",
+    "note": "History sentences are a chain of short facts in mixed chronological order; slightly list-like."
+   }
+  ]
+ },
+ {
+  "key": "Representation_theory_0e0947",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "One of its most general forms is in [[Category theory|category theory]].",
+    "note": "Source says one of its most general generalizations is in category theory (algebraic objects as categories, representations as functors); \"forms\" is vague."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of irreducible representations, character theory, or founders Frobenius and Schur given in the sources."
+   }
+  ]
+ }
+]

@@ -1,0 +1,69 @@
+[
+{"key": "Mediterranean_Sea_980a86", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "misleading", "quote": "Mild winters and warm summers, with most precipitation in the cooler months, give name to the [[Mediterranean climate]]", "note": "The source credits the sea's mild winter and warm summer water temperatures, not the region's winters and summers in general."},
+ {"type": "prose", "quote": "Countries bordering the sea or its marginal seas run from Spain, France, and Italy to Egypt, Libya, and Morocco", "note": "A vague partial list that gives no count and no clear order; it tells the reader little."}
+]},
+{"key": "Antisemitism_77a9e3", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "the Nazi [[The Holocaust|Holocaust]], which murdered six million Jews", "note": "Makes the event the agent; 'in which the Nazis murdered six million Jews' is more precise."},
+ {"type": "omission", "quote": "", "note": "The range of manifestations, from individual discrimination to pogroms and genocide, is missing."}
+]},
+{"key": "Employment_a3a5ef", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "other", "quote": "a company commissioning work from a contractor does not own the [[Copyright|copyright]] unless it secures a written work-for-hire contract", "note": "U.S. copyright detail spends space in a Level 4 entry on a minor point."}
+]},
+{"key": "Gambling_12fe6f", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "where instances of strategy are discounted", "note": "Awkward phrase copied from the source; it is unclear to a general reader."},
+ {"type": "prose", "quote": "By one estimate, roughly 46% of adults gamble in a year", "note": "This is a modern statistic placed between the 2009 market figure and the Paleolithic history, which breaks the order."}
+]},
+{"key": "Navajo_Nation_aaeebb", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "tribal membership reached 399,494 in 2020, surpassing the Cherokee Nation", "note": "Does not say in what it surpassed the Cherokee Nation (largest tribe by enrollment)."},
+ {"type": "omission", "quote": "", "note": "The source says fewer than half of members live on the reservation (173,667 of 332,129 in 2010); this is left out."}
+]},
+{"key": "Gilligan_s_Island_1eff7e", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "The seven castaways are not identified (Skipper, the Howells, Ginger, the Professor, Mary Ann), and the rest of the cast is not named."}
+]},
+{"key": "Puberty_2ea377", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Leaves out the trend toward earlier puberty since the 19th century (then 15 for females, 17 for males) and the debate over it."}
+]},
+{"key": "Goose_6f001f", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "other", "quote": "Goose-like birds are also known from subfossil remains on the [[Hawaiian Islands]].", "note": "A minor detail ends the entry, while diet (herbivorous grazing) is left out."}
+]},
+{"key": "Series_mathematics_34238f", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "The terms may be numbers, functions, matrices, or anything else that can be added, written a₁ + a₂ + a₃ + ⋯.", "note": "'written' attaches grammatically to the terms rather than to the series."}
+]},
+{"key": "Dakar_08ec2b", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "settled no later than the 15th century by the Lebu people and colonized by the Portuguese in the early 15th century", "note": "Two 15th-century dates in one clause read oddly and blur the sequence."},
+ {"type": "omission", "quote": "", "note": "Dakar's present role as Senegal's political and economic center and major port is not stated."}
+]},
+{"key": "Cardinalidae_d016f0", "accuracy": 4, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "misleading", "quote": "with stout bills", "note": "The source says only some species have large, heavy bills; Granatellus and buntings have small bills."},
+ {"type": "prose", "quote": "The family comprises 56 species in 13 genera", "note": "The basic size and range of the family come late, after nesting details."}
+]},
+{"key": "Steve_McQueen_cc61f8", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "He also took part in motor races.", "note": "A weak sentence; the sources give specifics (alias Harvey Mushman, 1970 Sebring class win)."}
+]},
+{"key": "History_of_the_Peloponnesian_War_bdd16e", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "neutrality", "quote": "J. B. Bury saw an objective, scientific history, and Ernst Badian argued for a strong pro-Athenian bias", "note": "Badian's minority view gets equal weight, but the source says the account is often regarded as generally unbiased; that is left out."}
+]},
+{"key": "Delirium_tremens_5d7e88", "accuracy": 5, "coverage": 5, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "Diplomacy_d38f4a", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Relations with the [[Ottoman Empire]] were particularly important to Italian states such as Genoa and Venice.", "note": "The order jumps from etymology to modern professionalization to ancient history and ends on a loose early-modern detail; it is not chronological."},
+ {"type": "omission", "quote": "", "note": "Resident ambassadors arising in Renaissance Italy, the root of modern permanent missions, are not mentioned."}
+]},
+{"key": "Wood_6e4dd7", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Known wooden constructions date back ten thousand years.", "note": "Placed after the Neolithic longhouses, which breaks the order of the history sentences."}
+]},
+{"key": "Consent_1bbdf1", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Consent may be express, unmistakably stated orally, in writing or by a clear gesture, or implied, inferred from actions and circumstances.", "note": "The nested appositives make the sentence hard to parse."},
+ {"type": "omission", "quote": "", "note": "Consent as a legal defense (e.g., against battery) and sexual consent are barely treated, though both sources stress them."}
+]},
+{"key": "Eagles_band_457e38", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "With five number-one singles, six number-one albums, and six [[Grammy Awards]], the Eagles have sold more than 200 million records worldwide.", "note": "False causal link: the chart and award record does not explain the sales figure."},
+ {"type": "omission", "quote": "", "note": "No signature songs (\"Hotel California,\" \"Take It Easy\") and no 2017 re-formation after Frey's death in 2016."}
+]},
+{"key": "Holy_Spirit_b4bd5a", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": []},
+{"key": "Dark_web_d0bbb9", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Darknets such as [[Tor (network)|Tor]], and I2P let users", "note": "Stray comma before 'and' in a two-item list."},
+ {"type": "prose", "quote": "It hosts illicit marketplaces;", "note": "Unclear 'It' (Tor sites or the dark web)."},
+ {"type": "neutrality", "quote": "It hosts illicit marketplaces;", "note": "Gives only criminal uses and leaves out the privacy uses (journalists, activists) that the source also names."}
+]}
+]

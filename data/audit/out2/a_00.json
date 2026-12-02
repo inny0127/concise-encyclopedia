@@ -1,0 +1,54 @@
+[
+{"key": "Insect_960c08", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "The name comes from Latin *insectum*, \"cut up\", introduced by [[Pliny the Elder]] as a translation of Aristotle's Greek term.", "note": "Etymology sits between species counts and anatomy, breaking the logical order."},
+ {"type": "omission", "quote": "", "note": "Senses (compound eyes plus ocelli, tympanal hearing, smell via antennae) and social/aquatic habits are only partly covered while the etymology gets a full sentence."}]},
+{"key": "Flowers_in_the_Attic_b068bf", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "The central premise (the children are products of incest and hidden so the mother can regain her inheritance) is missing, though it explains the controversy."}]},
+{"key": "Engineering_ab0268", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "predecessor of ABET", "note": "Abbreviation not spelled out on first use, as the style guide requires."},
+ {"type": "prose", "quote": "The wedge and inclined plane were known in prehistoric times. The wheel and axle was invented in Mesopotamia", "note": "Long run of simple-machine dates is overly detailed for the entry and crowds out the medieval-to-modern history, which jumps from ancient Greece straight to the Industrial Revolution."}]},
+{"key": "Succubus_9e69cc", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Etymology (Latin succubare, \"to lie beneath\") and the Malleus Maleficarum's author and date (Heinrich Kramer, 1486) are not given."}]},
+{"key": "Shaivism_32f75f", "accuracy": 5, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "One of the major [[Hinduism|Hindu]] traditions, worshipping [[Shiva]] as the supreme being; with [[Vaishnavism]], [[Shaktism]], and Smartism it is counted among the major Hindu denominations.", "note": "Opening repeats \"major Hindu\" twice and runs the fragment into a full clause."},
+ {"type": "omission", "quote": "", "note": "No sub-traditions are named (Puranic vs. Agamic/Tantric, Shaiva Siddhanta, Kashmir Shaivism/Trika), and the Agamas as scripture are missing; these are core to the topic."},
+ {"type": "omission", "quote": "", "note": "Its roots in Vedic Rudra worship are mentioned, but not that Rudra is its earliest traceable root or the close relationship with Shaktism."}]},
+{"key": "Franz_Liszt_455c0d", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "No biographical anchors (birth in Doborján/Raiding, Kingdom of Hungary; Weimar years; later minor orders in Rome), so the entry reads as a list of achievements."}]},
+{"key": "Amy_Poehler_ad7600", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Her films with Tina Fey (e.g., *Mean Girls*) and the book *Yes Please* are omitted, although the source treats them as prominent work."}]},
+{"key": "Sioux_Falls_South_Dakota_51a61b", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Chartered in 1856 on the banks of the Big Sioux River.", "note": "Verbless fragment in the body; only the opening may be a fragment."},
+ {"type": "misleading", "quote": "The river's falls, created about 14,000 years ago during the last ice age, drew Indigenous peoples, including the [[Sioux]].", "note": "The source lists about a dozen peoples who inhabited the region but does not say the falls drew them; singling out the Sioux makes it look like a namesake explanation."}]},
+{"key": "Glans_penis_35bfad", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "other", "quote": "[[Female|females]]", "note": "Trivial cross-reference; style guide asks for meaningful links only."}]},
+{"key": "Jurisprudence_d7a5ba", "accuracy": 4, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "Ancient philosophers such as [[Confucius]] and [[Aristotle]] wrote on moral and political philosophy, and contemporary academic jurisprudence traces its origin", "note": "Drops the point of the source (their writings show early jurisprudential thought), so the clause is a non sequitur, joined awkwardly to an unrelated 17th-century claim."},
+ {"type": "omission", "quote": "", "note": "Missing the U.S. dominance of legal realism and socio-legal approaches, and Dworkin's interpretivism, both named in the source as major strands."},
+ {"type": "prose", "quote": "when philosophers rejected religious conceptions of law", "note": "Names none of the Enlightenment thinkers (Hobbes, Locke, Montesquieu, Rousseau) the source gives."}]},
+{"key": "Metal_eaa57a", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "The English word derives from Ancient Greek *métallon*, \"mine, quarry, metal.\" These properties are associated", "note": "Etymology is wedged between the definition and \"These properties\", which then has no clear antecedent; move it later."},
+ {"type": "prose", "quote": "Metals conduct electricity because, when a voltage is applied, some electrons shift to slightly higher-momentum states, which are available at energies near the highest occupied levels; by the [[Pauli exclusion principle]], no two electrons can occupy the same quantum state.", "note": "The causal chain is garbled: the Pauli principle is the reason empty states are needed, but it is tacked on afterward."},
+ {"type": "omission", "quote": "", "note": "Nothing on metals in the periodic table (most elements are metals) or the common groupings, which a general reader expects."}]},
+{"key": "Anne_of_Green_Gables_1474e1", "accuracy": 5, "coverage": 5, "prose": 5, "verdict": "ok", "issues": []},
+{"key": "Indigenous_peoples_d7ab9d", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "the UN Permanent Forum on Indigenous Issues holds", "note": "The source attributes the statement to the Forum's Secretariat; minor imprecision."},
+ {"type": "omission", "quote": "", "note": "That most Indigenous peoples are minorities in their states and have experienced domination by other groups is omitted."}]},
+{"key": "Dynamite_b77a34", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "other", "quote": "obtained [[Patent|patents]]", "note": "Trivial cross-reference."},
+ {"type": "omission", "quote": "", "note": "The 1864 factory explosion that killed his brother Emil and drove the search for a stabilizer is omitted, as is the mention of kieselguhr as diatomaceous earth's other name."}]},
+{"key": "Color_theory_fd5167", "accuracy": 5, "coverage": 2, "prose": 4, "verdict": "rewrite", "issues": [
+ {"type": "omission", "quote": "", "note": "The entry is entirely a history list; it says nothing about the content of color theory (color wheel, primary/secondary/tertiary colors, hue/value/saturation, harmony schemes, additive vs. subtractive models) that the sources give."},
+ {"type": "omission", "quote": "", "note": "Applications (art, design, camouflage) and the rise of Munsell color theory are missing."},
+ {"type": "prose", "quote": "By the end of the 19th century a schism had formed between color theory, which tends to be subjective with artistic applications, and color science", "note": "The basic theory/science distinction is buried in the last sentence instead of near the definition."}]},
+{"key": "Rabies_9f3807", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Survival after symptoms is nearly unknown (14 documented by 2016), and the two forms (furious and paralytic/dumb) are not mentioned."}]},
+{"key": "Norman_Borlaug_c3aab4", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "In [[Mexico]] he developed semi-dwarf, high-yield, disease-resistant [[Wheat|wheat]] varieties, and he led their introduction, with modern agricultural techniques, to Mexico,", "note": "Mexico repeated in one sentence; the research institution (CIMMYT) is not named."},
+ {"type": "omission", "quote": "", "note": "\"Father of the Green Revolution\" epithet and later work in Asia and Africa are missing."}]},
+{"key": "Alloy_6c8d4a", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Alloying changes mechanical behavior.", "note": "Repeats the earlier statement that alloys have properties different from their constituents."}]},
+{"key": "Caliphate_1be0e0", "accuracy": 5, "coverage": 4, "prose": 5, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Shia-led caliphates such as the Fatimid Caliphate (909–1171) are not mentioned, though the entry contrasts Sunni and Shia views."}]},
+{"key": "Fata_Morgana_mirage_19251d", "accuracy": 5, "coverage": 5, "prose": 5, "verdict": "ok", "issues": []}
+]

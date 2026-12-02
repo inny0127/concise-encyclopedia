@@ -1,0 +1,351 @@
+[
+ {
+  "key": "Johannes_Gutenberg_04f7b8",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not say when he developed printing (the 1440s, per the sources), which is the key date for the topic."
+   },
+   {
+    "type": "prose",
+    "quote": "A letter of March 1434 places him in [[Strasbourg]], where he appears to have been enrolled in the militia as a goldsmith, and in 1437 he was teaching a wealthy tradesman to polish gems.",
+    "note": "Minor biographical details take space better given to the invention's chronology."
+   }
+  ]
+ },
+ {
+  "key": "Brain_tumor_b03663",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits that brain tumors are the second most common childhood cancer after acute lymphoblastic leukemia, and the ~250,000 primary cases a year."
+   }
+  ]
+ },
+ {
+  "key": "Ceuta_b14c38",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits its location on the Strait of Gibraltar and its mixed Christian and Muslim population, both central to the topic."
+   },
+   {
+    "type": "prose",
+    "quote": "[[Phoenicia|Phoenicians]] founded a settlement there.",
+    "note": "Bare sentence with no date or name; the Roman, Byzantine, and Islamic periods are skipped."
+   }
+  ]
+ },
+ {
+  "key": "Billy_Bob_Thornton_833c35",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No film roles beyond Sling Blade (e.g., A Simple Plan, with its Oscar nomination, Monster's Ball, Bad Santa), which are what most readers know him for."
+   },
+   {
+    "type": "prose",
+    "quote": "He is vocalist of the rock band the Boxmasters.",
+    "note": "Missing article: \"the vocalist\"."
+   }
+  ]
+ },
+ {
+  "key": "Extinction_astronomy_22a6c9",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Armenia_a00c27",
+  "accuracy": 4,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No population figure and no neighbors (Turkey, Georgia, Azerbaijan, Iran), basic facts for a country entry."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits Urartu (860 BC), the first Armenian state, and the 2023 exodus of over 100,000 ethnic Armenians from Nagorno-Karabakh."
+   },
+   {
+    "type": "misleading",
+    "quote": "was incorporated into the [[Soviet Union]] by 1920",
+    "note": "The Soviet Union was formed in 1922; the 1920 event was Sovietization as the Armenian SSR. The phrasing is copied from the source but is anachronistic."
+   }
+  ]
+ },
+ {
+  "key": "Millennium_Prize_Problems_43ed4a",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Seven unsolved mathematical problems",
+    "note": "Contradicts the later statement that one has been solved; \"unsolved when selected\" would be precise."
+   }
+  ]
+ },
+ {
+  "key": "Central_America_ec70c3",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the 20th-century dictatorships, U.S. interventions, and Cold War insurgencies that the sources give as defining modern history."
+   },
+   {
+    "type": "prose",
+    "quote": "The region continues to face poverty, violence, corruption, and natural disasters.",
+    "note": "Vague closing sentence."
+   }
+  ]
+ },
+ {
+  "key": "Physical_disability_2b109a",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "The term is very broad.",
+    "note": "Empty filler sentence."
+   }
+  ]
+ },
+ {
+  "key": "Bridge_de8504",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits that concrete was perfected in the early 19th century and that arch bridges are now built mainly of concrete or steel."
+   }
+  ]
+ },
+ {
+  "key": "Shock_circulatory_7e1ce5",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the diagnostic clue of decreased pulse pressure and fast heart rate, and the exception to laying the person down when a head or back injury is suspected."
+   }
+  ]
+ },
+ {
+  "key": "Andrea_Palladio_4d9939",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Names none of his buildings (Villa La Rotonda, Basilica Palladiana, San Giorgio Maggiore, Il Redentore, Teatro Olimpico), all given in the sources."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not mention Palladianism, the style named after him, or Inigo Jones."
+   },
+   {
+    "type": "misleading",
+    "quote": "Trained as a stonemason in Vicenza",
+    "note": "He was apprenticed as a stonecutter in Padua before moving to Vicenza."
+   }
+  ]
+ },
+ {
+  "key": "Tribadism_f9a2f3",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the common name \"scissoring\" and the etymology from Greek tribō, \"rub\"."
+   },
+   {
+    "type": "prose",
+    "quote": "*frot*",
+    "note": "English slang, not a foreign term, so it should not be italicized."
+   }
+  ]
+ },
+ {
+  "key": "Mohammad_Zahir_Shah_7eab2c",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "His long reign was marked by peace until the onset of the [[Afghan conflict]].",
+    "note": "Implies that the conflict began during his reign; the sources say peace was lost after his overthrow."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits his 1963 assumption of direct power, his dismissal of Daoud, and the year of the constitution (1964)."
+   },
+   {
+    "type": "prose",
+    "quote": "Last king of Afghanistan, reigning from 1933 to 1973. He took the throne in 1933",
+    "note": "The year 1933 is repeated; the house form would be \"(r. 1933–73)\"."
+   }
+  ]
+ },
+ {
+  "key": "Lakshadweep_3ebf55",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the land area (32.62 sq km), the official and spoken languages, and the near-total Muslim population."
+   }
+  ]
+ },
+ {
+  "key": "Anime_d4fda0",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits its signature trait of large, emotive eyes and that it accounted for 60% of the world's animated TV shows in 2016."
+   },
+   {
+    "type": "prose",
+    "quote": "Compared with Western animation, anime generally focuses less on movement",
+    "note": "A defining stylistic point is placed last, after industry statistics."
+   }
+  ]
+ },
+ {
+  "key": "Chemical_reaction_18c5ad",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "The Haber process (1909–1910) synthesized ammonia. The phlogiston theory, proposed in 1667",
+    "note": "History is out of chronological order: 1909 comes before 1667, 1785, and 1828."
+   },
+   {
+    "type": "prose",
+    "quote": "Combustion, fermentation, and the reduction of ores to metals were known since antiquity.",
+    "note": "Tense error; should be \"had been known\" or \"have been known\"."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits conservation of mass and the industrial importance of reactions (e.g., the lead chamber and Leblanc processes)."
+   }
+  ]
+ },
+ {
+  "key": "Ligament_bb8e90",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "About 900 ligaments are found in an average adult human body.",
+    "note": "A stray fact at the end; it belongs near the definition."
+   }
+  ]
+ },
+ {
+  "key": "DNA_396c98",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Under the genetic code, RNA copies of DNA (transcription) specify the sequence of amino acids in [[Protein|proteins]] (translation).",
+    "note": "Compresses two processes into one confusing sentence; the parenthetical labels are misplaced."
+   }
+  ]
+ },
+ {
+  "key": "Resistor_858963",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Under [[Ohm's law]], the voltage across a resistor is proportional to the current",
+    "note": "The basic governing law comes last; it reads better right after the definition."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the tolerance markings, color codes, and series/parallel behavior that the sources give."
+   }
+  ]
+ }
+]
