@@ -1,0 +1,66 @@
+[
+{"key":"Johannes_Gutenberg_04f7b8","accuracy":5,"coverage":4,"prose":4,"verdict":"fix","issues":[
+{"type":"omission","quote":"","note":"Never says when he developed printing (the 1440s per the sources); the only date for the invention is the workshop 'by about 1450'."},
+{"type":"prose","quote":"A letter of March 1434 places him in [[Strasbourg]], where he appears to have been enrolled in the militia as a goldsmith, and in 1437 he was teaching a wealthy tradesman to polish gems.","note":"Minor biographical details come before the invention, which pushes the main subject into the middle of the entry."}]},
+{"key":"Brain_tumor_b03663","accuracy":5,"coverage":3,"prose":4,"verdict":"fix","issues":[
+{"type":"omission","quote":"","note":"No symptoms (headaches, seizures, vision problems, vomiting, mental changes), though the entry is under the Level 4 target and has room."},
+{"type":"omission","quote":"","note":"Leaves out causes and risk factors (most unknown; ionizing radiation, inherited syndromes), medulloblastoma as the commonest childhood type, and the incidence of about 250,000 primary tumors a year."}]},
+{"key":"Ceuta_b14c38","accuracy":5,"coverage":4,"prose":4,"verdict":"fix","issues":[
+{"type":"omission","quote":"","note":"The opening has no population figure, which the house style requires and the source gives (pop., 2025: 83,567)."},
+{"type":"omission","quote":"","note":"Does not say it lies on the Strait of Gibraltar, the main reason the city matters."}]},
+{"key":"Billy_Bob_Thornton_833c35","accuracy":5,"coverage":3,"prose":4,"verdict":"fix","issues":[
+{"type":"omission","quote":"","note":"Leaves out his best-known film roles (A Simple Plan, which earned an Oscar nomination; Monster's Ball; Bad Santa), his Golden Globe for Goliath, and his music career with the Boxmasters, while finding room for his marriages."},
+{"type":"prose","quote":"American actor, filmmaker and singer-songwriter.","note":"Serial comma missing, here and in 'wrote, directed and starred'."}]},
+{"key":"Extinction_astronomy_22a6c9","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"misleading","quote":"Near the plane of the [[Milky Way|Milky Way]], visual extinction is roughly 1.8 magnitudes per kiloparsec.","note":"The source limits this figure to stars within a few thousand parsecs of Earth."},
+{"type":"omission","quote":"","note":"Does not say that extinction also comes from Earth's atmosphere and from circumstellar dust, nor mention the color excess E(B−V) used to measure it."}]},
+{"key":"Armenia_a00c27","accuracy":5,"coverage":3,"prose":4,"verdict":"fix","issues":[
+{"type":"omission","quote":"","note":"The Armenian genocide during World War I (up to 1.5 million killed) is left out, a major omission for this country."},
+{"type":"omission","quote":"","note":"Gives no neighbors (Turkey, Georgia, Azerbaijan, Iran) and no population figure, though Grokipedia gives about 3.08 million (2025)."}]},
+{"key":"Millennium_Prize_Problems_43ed4a","accuracy":5,"coverage":4,"prose":4,"verdict":"fix","issues":[
+{"type":"misleading","quote":"Seven unsolved mathematical problems","note":"The next sentences say one problem has been solved; 'selected as unsolved in 2000' would avoid the contradiction."},
+{"type":"other","quote":"As of 2026,","note":"This refers to the current year, which the style guide forbids; tie the statement to the 2010 award instead."},
+{"type":"omission","quote":"","note":"Names only three of the seven problems; a reader of a reference book expects the full list."}]},
+{"key":"Central_America_ec70c3","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"prose","quote":"Spain began colonization from 1502 and began conquering the Maya kingdoms in 1523.","note":"'Began' appears twice in one sentence."},
+{"type":"prose","quote":"The Panama Canal opened in 1914.","note":"A stand-alone fact that is not tied to the economy sentence before it."},
+{"type":"omission","quote":"","note":"Leaves out the 20th-century dictatorships, interventions, and Cold War insurgencies that the Grokipedia lead covers."}]},
+{"key":"Physical_disability_2b109a","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"prose","quote":"The term is very broad.","note":"Filler sentence that adds nothing."},
+{"type":"omission","quote":"","note":"Leaves out that people with physical disabilities may face persecution and discrimination, which the lead states."}]},
+{"key":"Bridge_de8504","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"misleading","quote":"In Renaissance Europe, scientific and engineering advances produced wider spans, truss bridges, and stone segmental arches. The [[Industrial Revolution]] brought mass-produced [[Steel|steel]], which enabled truss and cantilever bridges","note":"Truss bridges are said to arise in two different eras without explanation; the second mention should say 'steel truss'."},
+{"type":"omission","quote":"","note":"Leaves out concrete, perfected in the early 19th century, as the main modern material for arch bridges."}]},
+{"key":"Shock_circulatory_7e1ce5","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"omission","quote":"","note":"Gives first-aid steps only and no medical treatment (fluids, vasopressors); also omits that hypovolemic shock is the most common type."},
+{"type":"misleading","quote":"while waiting the person should be kept warm, with legs raised if possible","note":"Leaves out the source's advice to lay the person down, which does not apply to suspected head or back injuries."}]},
+{"key":"Andrea_Palladio_4d9939","accuracy":5,"coverage":3,"prose":4,"verdict":"fix","issues":[
+{"type":"omission","quote":"","note":"Names none of his buildings (Villa La Rotonda, Villa Godi, Basilica Palladiana, San Giorgio Maggiore, Il Redentore, Teatro Olimpico) and never mentions Palladianism."},
+{"type":"prose","quote":"Trained as a stonemason in Vicenza, he was employed in 1538–1539","note":"His early career comes after his treatise and legacy, which makes the order confusing."}]},
+{"key":"Tribadism_f9a2f3","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"prose","quote":"*frot*","note":"Frot is an English term, not a foreign word or a title, so it should not be italic."},
+{"type":"omission","quote":"","note":"Omits the Greek root tribō, 'rub', and that the practice is commonly known by the scissoring position."}]},
+{"key":"Mohammad_Zahir_Shah_7eab2c","accuracy":4,"coverage":4,"prose":4,"verdict":"fix","issues":[
+{"type":"misleading","quote":"His long reign was marked by peace until the onset of the [[Afghan conflict]].","note":"Implies the peace ended during his reign; the sources say it was lost after he was overthrown."},
+{"type":"omission","quote":"","note":"Does not say he became king at 19 after his father, Nadir Shah, was assassinated."},
+{"type":"prose","quote":"Ruling for almost 40 years,","note":"Repeats what the 1933–1973 dates in the previous sentence already show."}]},
+{"key":"Lakshadweep_3ebf55","accuracy":5,"coverage":3,"prose":4,"verdict":"fix","issues":[
+{"type":"omission","quote":"","note":"Omits the population (pop., 2011: 64,473), the capital Kavaratti, and the location off the Malabar Coast."},
+{"type":"prose","quote":"The name means one hundred thousand islands in Malayalam and Sanskrit.","note":"The literal meaning should be in quotation marks."},
+{"type":"other","quote":"1500 BCE","note":"House style is BC, not BCE."}]},
+{"key":"Anime_d4fda0","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"prose","quote":"Compared with Western animation, anime generally focuses less on movement and more on the detail of settings","note":"The defining style traits come last, after the industry statistics; this belongs near the opening."},
+{"type":"omission","quote":"","note":"Leaves out the large, emotive eyes and the 2016 figure that Japanese animation was 60% of the world's animated TV shows."}]},
+{"key":"Chemical_reaction_18c5ad","accuracy":5,"coverage":4,"prose":3,"verdict":"fix","issues":[
+{"type":"prose","quote":"Medieval alchemists tried to convert lead into gold. The Haber process (1909–1910) synthesized ammonia.","note":"The history is a string of disconnected one-line facts; the Haber process sits among theory milestones with no context."},
+{"type":"other","quote":"(1909–1910)","note":"House style writes this range as 1909–10."},
+{"type":"omission","quote":"","note":"No reaction types (combination, decomposition, displacement) and no conservation of mass or stoichiometry."}]},
+{"key":"Ligament_bb8e90","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"prose","quote":"Joint instability can over time wear the cartilage","note":"Brings in instability without the source's link to broken ligaments."},
+{"type":"omission","quote":"","note":"Leaves out hypermobility (double-jointedness) and that some ligaments are not articular (peritoneal, periodontal)."}]},
+{"key":"DNA_396c98","accuracy":5,"coverage":5,"prose":4,"verdict":"ok","issues":[
+{"type":"prose","quote":"it was published in *Nature*","note":"'It' is ambiguous after a sentence that names both the model and the X-ray data."}]},
+{"key":"Resistor_858963","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"prose","quote":"Under [[Ohm's law]], the voltage across a resistor is proportional to the current through it","note":"The basic operating principle comes last, after the applications."},
+{"type":"omission","quote":"","note":"Leaves out the fixed vs. variable distinction, manufacturing tolerance, and color-code marking."}]}
+]

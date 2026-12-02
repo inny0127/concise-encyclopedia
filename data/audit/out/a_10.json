@@ -1,0 +1,90 @@
+[
+{"key": "Mediterranean_Sea_980a86", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "The name *Mare Mediterrāneum*, Latin for \"in the middle of land,\" is first attested in the 6th century.", "note": "Source says Solinus apparently used it in the 3rd century; the 6th century (Isidore of Seville) is only the earliest extant witness."},
+ {"type": "unsupported", "quote": "Twenty countries border the sea or its marginal seas", "note": "Count is derived by the condenser (Grokipedia says 21) and includes Palestine (Gaza Strip); safer to omit the number or say the list is clockwise."},
+ {"type": "prose", "quote": "from Spain, France, and Italy to Egypt, Libya, and Morocco", "note": "Arbitrary selection that reads as a geographic span but is not one; Morocco is in the west next to Spain."},
+ {"type": "prose", "quote": "Today the sea faces", "note": "Time-relative wording the style guide discourages; state the pressures without \"Today\"."},
+ {"type": "omission", "quote": "", "note": "The sea's role in naming the Mediterranean climate type (mild wet winters) is given in the sources and missing."}
+]},
+{"key": "Antisemitism_77a9e3", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Hostility, prejudice or discrimination against Jews.", "note": "House style requires the serial comma (\"prejudice, or discrimination\")."},
+ {"type": "omission", "quote": "", "note": "Sources note the sharp rise of antisemitism in the Arab world since the early 20th century and that the term was coined by Wilhelm Marr; one of these would aid coverage."}
+]},
+{"key": "Employment_a3a5ef", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "a not-for-profit organization, a co-operative or another entity", "note": "Serial comma missing here and in \"by piecework or by annual salary\", \"housing and disability insurance\", \"sector conditions and the parties' bargaining power\"."},
+ {"type": "misleading", "quote": "Some states require employers to contribute", "note": "\"States\" here means countries, but directly before a U.S. passage readers may take it as U.S. states."}
+]},
+{"key": "Gambling_12fe6f", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "where instances of strategy are discounted", "note": "Opaque phrase copied from the source; a reader cannot tell what it means."},
+ {"type": "prose", "quote": "[[Elizabeth I]] chartered a lottery drawn in 1569.", "note": "Isolated trivia in a sequence of world-history firsts; space would be better used for problem gambling or the house edge."},
+ {"type": "omission", "quote": "", "note": "Social costs of problem gambling (bankruptcy, crime, suicide) and the operator's mathematical edge, both in the Grokipedia lead, are missing apart from the 2% figure."}
+]},
+{"key": "Navajo_Nation_aaeebb", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Its official language is Navajo, and tribal membership reached 399,494 in 2020, surpassing the Cherokee Nation.", "note": "Two unrelated facts joined; \"surpassing the Cherokee Nation\" omits what was surpassed (largest tribal group by enrollment)."},
+ {"type": "prose", "quote": "At about 17,544,500 acres", "note": "Metric area (71,000 sq km) given in the source should be used per house style."},
+ {"type": "prose", "quote": "northwestern [[New Mexico]] and southeastern", "note": "Serial comma missing."}
+]},
+{"key": "Gilligan_s_Island_1eff7e", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Most episodes turn on conflicts among the castaways and their attempts to escape, and their rescue attempts are typically thwarted", "note": "Repetitive (\"attempts to escape\" ... \"rescue attempts\")."},
+ {"type": "omission", "quote": "", "note": "No cast member is named; Bob Denver as Gilligan at least would be expected."}
+]},
+{"key": "Puberty_2ea377", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "Development of secondary sex characteristics, the central feature of puberty in both sources, is not mentioned."},
+ {"type": "omission", "quote": "", "note": "The lower average age of puberty compared with the 19th century (15 for females, 17 for males) and its debated causes are missing."},
+ {"type": "prose", "quote": "Females reach reproductive maturity about four years after the first physical changes, whereas males keep growing for about six years after theirs.", "note": "Timing facts placed after the etymology sentence; belongs with the age data."},
+ {"type": "prose", "quote": "skin, breasts and sex organs", "note": "Serial comma missing."}
+]},
+{"key": "Goose_6f001f", "accuracy": 4, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "chiefly the [[Genus|genera]] *Anser* (gray geese and white geese) and *Branta* (black geese)", "note": "True geese are exactly these two genera; \"chiefly\" blurs the distinction from Tadorninae birds called geese, which the entry then assumes with \"true geese\"."},
+ {"type": "omission", "quote": "", "note": "Domestication (over 7,000 years ago from greylag and swan geese, raised for meat, eggs and feathers) is missing."},
+ {"type": "omission", "quote": "", "note": "Diet (herbivorous grazing) and the collective noun gaggle are missing while the subfossil Hawaiian remains are included."},
+ {"type": "prose", "quote": "family *Anatidae*", "note": "Family names are not italicized; only genera and binomials are."}
+]},
+{"key": "Series_mathematics_34238f", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Sum of infinitely many terms added one after another.", "note": "Calling a series a \"sum\" clashes with the later definition of its sum as a limit that may not exist; source says \"addition\"."},
+ {"type": "prose", "quote": "[[Taylor series]] approximate smooth functions by polynomials with infinitely many terms.", "note": "Out of place between the convergence definition and the history; no example such as the geometric series 1 + 1/2 + 1/4 + ⋯ = 2 is given."}
+]},
+{"key": "Dakar_08ec2b", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "France took the island in 1677 and, after annexing the mainland in the 19th century, Dakar grew into a major port", "note": "Dangling construction: the subject shifts from France to Dakar after the participle."},
+ {"type": "omission", "quote": "", "note": "Capital of the Mali Federation (1959–60) and early Portuguese colonization of Cap-Vert in the 15th century are omitted; Gorée's base has no date."}
+]},
+{"key": "Cardinalidae_d016f0", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "cardinals, grosbeaks and buntings", "note": "Serial comma missing here and in \"red, yellow or blue\"."},
+ {"type": "omission", "quote": "", "note": "Size range (11–28 cm) and stout, heavy bills, the family's main field marks, are not given."}
+]},
+{"key": "Steve_McQueen_cc61f8", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "His motor racing (alias Harvey Mushman, 1970 Sebring class win) is a defining trait in both sources and missing."},
+ {"type": "prose", "quote": "*Bullitt* (1968) and *The Towering Inferno*", "note": "Serial comma missing."}
+]},
+{"key": "History_of_the_Peloponnesian_War_bdd16e", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "including the funeral oration of [[Pericles]] in Book 2, which classicists doubt reproduce the words actually spoken", "note": "Grammatically attaches the doubt to the funeral oration specifically; the source says the speeches in general are suspect and some probably composed."},
+ {"type": "omission", "quote": "", "note": "The belligerents (Sparta-led Peloponnesian League vs Athens-led Delian League) are not named."}
+]},
+{"key": "Delirium_tremens_5d7e88", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Who is affected (prolonged heavy drinkers after sharply reduced intake) and mortality (15–40% untreated, 1–4% treated) are missing."}
+]},
+{"key": "Diplomacy_d38f4a", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Relations with the [[Ottoman Empire]] were particularly important to Italian states such as Genoa and Venice.", "note": "Stated without saying why it matters (new forms of diplomacy and statecraft)."},
+ {"type": "omission", "quote": "", "note": "Resident ambassadors in Renaissance Italy and diplomatic immunity, key steps toward modern diplomacy, are missing."}
+]},
+{"key": "Wood_6e4dd7", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": []},
+{"key": "Consent_1bbdf1", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Consent may be express, unmistakably stated orally, in writing or by a clear gesture, or implied, inferred from actions and circumstances.", "note": "Comma-stacked appositives make the express/implied distinction hard to parse."},
+ {"type": "prose", "quote": "[[Research|research]] and sexual contexts", "note": "Serial comma missing here and in several other lists."},
+ {"type": "omission", "quote": "", "note": "Its legal role as a defense (e.g., against battery) and unanimous consent are omitted, while the GDPR detail is included."}
+]},
+{"key": "Eagles_band_457e38", "accuracy": 4, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "With five number-one singles and six number-one albums, the band sold more than 200 million records worldwide.", "note": "False causal link between chart hits and total sales."},
+ {"type": "omission", "quote": "", "note": "*Hotel California* (1976), their best-known album and song, and \"Take It Easy\" are not mentioned."},
+ {"type": "omission", "quote": "", "note": "Breakup in 1980 and reunion in 1994 (*Hell Freezes Over*) are missing."},
+ {"type": "prose", "quote": "Founding members Glenn Frey, Don Henley, Bernie Leadon, and Randy Meisner had all been recruited by [[Linda Ronstadt]] before forming the band.", "note": "Founding lineup should come early, not as the closing sentence."}
+]},
+{"key": "Holy_Spirit_b4bd5a", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Concept within [[Abrahamic religions]], also known as the Holy Ghost.", "note": "Weak definitional opening; says nothing about what the concept is (the spirit or power of God)."},
+ {"type": "omission", "quote": "", "note": "The East–West dispute over the procession of the Spirit (Filioque) is a major Christian point given in the sources."}
+]},
+{"key": "Dark_web_d0bbb9", "accuracy": 4, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "Its use for illicit marketplaces (Silk Road, 2011–13) and for privacy by journalists and activists, both in the sources, is missing."},
+ {"type": "misleading", "quote": "Darknets such as [[Tor (network)|Tor]], I2P and Hyphanet let users communicate anonymously, because traffic passes through many intermediate servers under layers of encryption", "note": "Layered onion routing is described in the sources for Tor specifically, not for all darknets."}
+]}
+]

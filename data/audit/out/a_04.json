@@ -1,0 +1,410 @@
+[
+ {
+  "key": "Jim_Broadbent_f1dcc8",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "sitcom Only Fools and Horses",
+    "note": "TV series title should be italicized like *Iris* and *Longford*."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "At 59 words there is room for his breakthrough in Mike Leigh's *Life Is Sweet* (1990) and the BAFTA for Harold Zidler in *Moulin Rouge!* (2001)."
+   },
+   {
+    "type": "prose",
+    "quote": "His television work includes the [[BBC]] sitcom",
+    "note": "Order jumps from film award to TV to film franchise to TV award; grouping film and TV would read better."
+   }
+  ]
+ },
+ {
+  "key": "History_of_artificial_intelligence_756534",
+  "accuracy": 4,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "[[Deep learning]] and the transformer architecture, introduced in 2017,",
+    "note": "Reads as if deep learning was also introduced in 2017; only the transformer was."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the 1974 funding cuts after Lighthill's criticism, the 1980s expert-systems boom, and 2000s machine learning, the core of the timeline."
+   },
+   {
+    "type": "omission",
+    "quote": "where the Logic Theorist program was presented",
+    "note": "Presenters Allen Newell and Herbert A. Simon are not named."
+   }
+  ]
+ },
+ {
+  "key": "Suicide_a704d9",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "and are generally highest over age 70",
+    "note": "Drops the source's caveat that in some countries those aged 15 to 30 are at highest risk."
+   },
+   {
+    "type": "prose",
+    "quote": "Risk factors include [[Mental disorder|mental disorders]], neurodevelopmental disorders, physical disorders, and substance abuse.",
+    "note": "Much of the entry is a close paraphrase of a list-heavy lead; acceptable but dense."
+   }
+  ]
+ },
+ {
+  "key": "Ninja_afb87b",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Despite popular belief, there is little evidence that ninja were assassins, and popular culture has often romanticized",
+    "note": "Repeats \"popular\" and joins two separate points into one sentence."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The meaning of *shinobi* (\"to steal away; to hide\") would explain the name cheaply."
+   }
+  ]
+ },
+ {
+  "key": "Shoal_94aff9",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "They are typically composed",
+    "note": "\"Typically\" already used two sentences earlier (\"Shoals are typically long and narrow\")."
+   },
+   {
+    "type": "prose",
+    "quote": "sandbanks, sandbars, gravelbars or bars",
+    "note": "Missing serial comma required by the style guide (also \"gravel, shingle or boulders\")."
+   }
+  ]
+ },
+ {
+  "key": "Quark_fdc0f4",
+  "accuracy": 3,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "unsupported",
+    "quote": "the phrase \"Three quarks for Muster Mark\"",
+    "note": "Sources say only that the name was inspired by a line in *Finnegans Wake*; the quoted line is not in them."
+   },
+   {
+    "type": "misleading",
+    "quote": "the only particles in the [[Standard Model]] to experience all four fundamental interactions",
+    "note": "Source says \"only elementary particles\"; dropping \"elementary\" makes the claim inexact."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits fractional electric charge, the 1968 SLAC deep inelastic scattering evidence, and the 1995 top-quark discovery."
+   },
+   {
+    "type": "prose",
+    "quote": "charm, strange, top and bottom",
+    "note": "Missing serial comma."
+   }
+  ]
+ },
+ {
+  "key": "Cloud_c8e227",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Clouds affect [[Climate]].",
+    "note": "Link renders as capitalized \"Climate\" mid-sentence; use [[Climate|climate]]. Sentence is also vague."
+   },
+   {
+    "type": "prose",
+    "quote": "Visible mass of liquid droplets, ice crystals, or other particles suspended in the atmosphere of a planetary body. In meteorology a cloud is an aerosol composed primarily of water droplets and crystals.",
+    "note": "Second sentence largely restates the opening."
+   },
+   {
+    "type": "prose",
+    "quote": "The word derives from the Old English *clud* or *clod*",
+    "note": "Etymology interrupts the formation/classification sequence and spends space on a minor detail."
+   },
+   {
+    "type": "misleading",
+    "quote": "Mid-level types take the prefix *alto-* and high-level types *cirro-*.",
+    "note": "Source limits this to stratiform and stratocumuliform types (cirrus has no prefix)."
+   }
+  ]
+ },
+ {
+  "key": "Amy_Grant_9298c8",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "was her best-selling, selling five million copies",
+    "note": "Awkward \"best-selling, selling\" repetition."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits that *Heart in Motion* produced the no. 1 \"Baby Baby,\" her 22 Dove Awards, and the 2022 Kennedy Center Honors."
+   }
+  ]
+ },
+ {
+  "key": "Ahmed_al_Sharaa_1ae1ec",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "An 11-day offensive launched in November 2024 captured [[Damascus]]",
+    "note": "Does not say he led or launched it, which is the key fact of his rise."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits his al-Qaeda in Iraq service and 2005–11 imprisonment, and the five-year transitional constitutional declaration."
+   }
+  ]
+ },
+ {
+  "key": "Lakshmibai_Rani_of_Jhansi_ce7f42",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Providence_Rhode_Island_85a4d9",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "other",
+    "quote": "with 190,934 residents at the 2020 census",
+    "note": "Style guide puts population in the opening as \"(pop., 2020: 190,934)\"."
+   },
+   {
+    "type": "prose",
+    "quote": "machine tools, jewelry and silverware",
+    "note": "Missing serial comma."
+   }
+  ]
+ },
+ {
+  "key": "Fungus_7367b2",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "The study of fungi is called [[Mycology|mycology]]; once regarded as a branch of botany, it is now known that fungi",
+    "note": "Dangling modifier: \"once regarded as a branch of botany\" attaches to \"it is now known\"."
+   },
+   {
+    "type": "prose",
+    "quote": "Most plants depend on mycorrhizal symbiosis",
+    "note": "Source gives a precise figure (over 90% of plants); \"most\" loses it."
+   }
+  ]
+ },
+ {
+  "key": "Wind_52258b",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Japanese_language_825bc2",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Japanese is agglutinative and mora-timed",
+    "note": "Mora-timing was already stated two sentences earlier."
+   },
+   {
+    "type": "prose",
+    "quote": "with particles marking grammatical function and sentence structure that is topic–comment",
+    "note": "Awkward coordination; reads as if particles mark sentence structure."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not say the Japonic family also includes the Ryukyuan languages."
+   }
+  ]
+ },
+ {
+  "key": "0_cfcd20",
+  "accuracy": 4,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "error",
+    "quote": "from the Venetian *zevero*, a contraction of *zefiro*",
+    "note": "Source: Italian *zero* is a contraction of *zevero*, which is the Venetian form of *zefiro*; the entry misassigns the contraction."
+   },
+   {
+    "type": "prose",
+    "quote": "Some sports have their own words for a zero score, such as \"love\" in [[Tennis|tennis]] and \"duck\" in cricket.",
+    "note": "Trivia as the closing sentence; space better spent elsewhere."
+   }
+  ]
+ },
+ {
+  "key": "Hinduism_fb859c",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the endonym Sanātana Dharma (\"eternal dharma\"), given by both sources."
+   },
+   {
+    "type": "prose",
+    "quote": "Six Āstika schools of philosophy accept the authority of the Vedas, among them Vedanta.",
+    "note": "Naming one of six adds little; list them or drop the clause."
+   }
+  ]
+ },
+ {
+  "key": "Metal_Gear_ec082e",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "the first game, Metal Gear, released",
+    "note": "Game titles are not italicized (also \"Metal Gear Solid\"), unlike other works in the book."
+   },
+   {
+    "type": "prose",
+    "quote": "The franchise has sold 66.4 million units as of June 2026. [[Metal Gear Solid (video game)|Metal Gear Solid]] (1998) marked",
+    "note": "Sales figure interrupts the chronology; history should come before current status."
+   }
+  ]
+ },
+ {
+  "key": "Scattering_b004a5",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "with the discovery of subatomic particles, such as by [[Ernest Rutherford]] in 1911, the term broadened",
+    "note": "Clumsy construction; \"such as by\" does not parse well."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Mostly history; omits examples (cosmic rays, neutron scattering in reactors), diffuse vs. specular reflection, and how scattering is quantified (cross section, mean free path)."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Rayleigh scattering and the blue sky, the best-known example, is in the sources but absent."
+   }
+  ]
+ },
+ {
+  "key": "Western_philosophy_766dfc",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "Later phases include medieval integration of Aristotelian logic with Christian theology, early modern thought, Enlightenment empiricism",
+    "note": "Over 2,500 years compressed to one sentence with no names; sources give Augustine, Aquinas, Descartes, Locke, Kant, Hegel."
+   },
+   {
+    "type": "omission",
+    "quote": "[[Aristotle]] wrote on all of these",
+    "note": "Aristotle appears only in passing; his logic and systematization are central and are in the sources."
+   }
+  ]
+ },
+ {
+  "key": "Renaissance_art_8bb74a",
+  "accuracy": 5,
+  "coverage": 2,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of the High Renaissance or of Leonardo, Michelangelo, Raphael, or linear perspective, all given in the sources."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits that scholars no longer see an abrupt break with medieval art (Early Renaissance art ran parallel with Late Medieval art)."
+   },
+   {
+    "type": "prose",
+    "quote": "around AD 1400",
+    "note": "\"AD\" is unnecessary here per the style guide."
+   },
+   {
+    "type": "prose",
+    "quote": "Painting, sculpture and decorative arts",
+    "note": "Missing serial comma (also \"14th, 15th and 16th centuries\")."
+   }
+  ]
+ }
+]

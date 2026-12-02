@@ -1,0 +1,376 @@
+[
+ {
+  "key": "Pound_mass_99a5e7",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "error",
+    "quote": "The name descends from the Roman libra, which is the origin of the symbol lb.",
+    "note": "Sources say the unit descends from the libra; the word 'pound' comes from 'pondo' in libra pondo, not from libra."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Equivalence of 7,000 grains and the distinction from the lighter troy pound (still used for precious metals) are given in the sources and are core reference facts."
+   }
+  ]
+ },
+ {
+  "key": "Harry_Houdini_b7e876",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "American escapologist, illusionist and stunt performer.",
+    "note": "Serial comma missing (house style); same in the list 'nailed packing cases lowered under water and a sealed milk can'."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Signature acts named in the sources (Milk Can Escape 1908, Chinese Water Torture Cell 1913) and his presidency of the Society of American Magicians are missing; the film/aviation sentence takes their place."
+   }
+  ]
+ },
+ {
+  "key": "Arctic_Ocean_c57f1d",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "The Thule, ancestors of the modern [[Inuit]], spread across the region from c. 200 BC.",
+    "note": "Source says the Thule tradition arose c. 200 BC around the Bering Strait and only later encompassed almost the entire North American Arctic."
+   },
+   {
+    "type": "prose",
+    "quote": "Pytheas of Massilia recorded a journey north in 325 BC to a land he called \"Eschate Thule.\"",
+    "note": "Isolated detail with no explanation of its significance; space better used for physical features (basins, shelves, Lomonosov Ridge) or the Northern Sea Route."
+   }
+  ]
+ },
+ {
+  "key": "History_of_science_75eaa3",
+  "accuracy": 4,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "The [[Zapotec civilization]] of Mesoamerica established the first known traditions of astronomy and mathematics for producing calendars.",
+    "note": "Source means the first known such traditions among pre-Columbian Mesoamerican peoples; as written it reads as a world first."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Early scientific traditions of ancient India and China (and Chinese influence on Vietnam, Korea, Japan) are in the lead but missing."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The 18th-century chemical revolution, one of the named later 'revolutions', is omitted."
+   },
+   {
+    "type": "prose",
+    "quote": "The [[Zapotec civilization]] of Mesoamerica",
+    "note": "Sentence is inserted between the medieval revival and the Scientific Revolution, breaking chronological order."
+   }
+  ]
+ },
+ {
+  "key": "Fresno_California_dc14f3",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Agriculture dominates the surrounding economy, and [[Yosemite National Park]] lies about 60 miles (100 km) to the north.",
+    "note": "Two unrelated facts joined by 'and'."
+   }
+  ]
+ },
+ {
+  "key": "Flood_6593d0",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "urban flooding, sometimes known as [[Flash flood|flash flooding]]",
+    "note": "Equating urban flooding with flash flooding (copied from the source) is inaccurate; flash floods are a distinct type of sudden flood and the link reinforces the conflation."
+   },
+   {
+    "type": "prose",
+    "quote": "In the extremely flat Red River Valley of Minnesota, North Dakota, and Manitoba, where the river drops only 72 m over 890 km, a hybrid of river and areal flooding known locally as \"overland flooding\" can occur.",
+    "note": "Minor regional detail; occupies space that could cover coastal storm surge or flood control and forecasting."
+   },
+   {
+    "type": "prose",
+    "quote": "caused 218,353 deaths, and caused more than 1.3 trillion USD",
+    "note": "Repetition of 'caused'."
+   }
+  ]
+ },
+ {
+  "key": "Louisiana_Purchase_81b2f9",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Spain's control 1762–1800 and Napoleon's reacquisition in 1800 are missing, so 'from France' lacks context; ratification over Federalist opposition is also omitted."
+   }
+  ]
+ },
+ {
+  "key": "Ronald_Reagan_9ce3af",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Iran–Contra affair, the 1981 assassination attempt, and his film career and Screen Actors Guild presidency are missing."
+   },
+   {
+    "type": "prose",
+    "quote": "He was diagnosed with [[Alzheimer's disease]] in 1994, and his foreign policies contributed to the end of the Cold War.",
+    "note": "Unrelated facts joined in one sentence; the Cold War assessment belongs with the presidency."
+   }
+  ]
+ },
+ {
+  "key": "Nvidia_2a21e2",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "[[Jensen Huang]], Chris Malachowsky and Curtis Priem",
+    "note": "Serial comma missing (house style)."
+   },
+   {
+    "type": "other",
+    "quote": "",
+    "note": "Grokipedia reports Huang's resignation as CEO on November 11, 2026 (Colette Kress interim CEO); not in Wikipedia, so omission is defensible, but the leadership change should be verified before printing."
+   }
+  ]
+ },
+ {
+  "key": "Istanbul_0ef8f8",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "founded Byzantium in the seventh century BC, around 657 BC",
+    "note": "Redundant; 'c. 657 BC' suffices."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Hagia Sophia and the Bosphorus as the only sea route between the Black Sea and Mediterranean are not mentioned; tourism ranking also omitted."
+   }
+  ]
+ },
+ {
+  "key": "Inland_taipan_4b16af",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Binomial *Oxyuranus microlepidotus*, family Elapidae, and the common names (fierce snake, small-scaled snake) are missing."
+   },
+   {
+    "type": "prose",
+    "quote": "The word \"fierce\" in its common names refers to venom strength rather than temperament.",
+    "note": "Refers to a common name 'fierce snake' that the entry never gives."
+   }
+  ]
+ },
+ {
+  "key": "James_Joyce_c6ad88",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "His place in modernism and influence on later writers (stream of consciousness, interior monologue) is not stated beyond the Ulysses sentence."
+   }
+  ]
+ },
+ {
+  "key": "Quantum_mechanics_e185f8",
+  "accuracy": 3,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "error",
+    "quote": "The full theory developed in the mid-1920s through these men, Max Born, Paul Dirac, and others.",
+    "note": "'These men' refers back to Planck and Einstein; the sources credit Bohr, Schrödinger, Heisenberg, Born, and Dirac, and the first three are omitted."
+   },
+   {
+    "type": "misleading",
+    "quote": "It describes systems that [[Classical mechanics|classical mechanics]] cannot",
+    "note": "Source contrasts with classical physics in general, not just classical mechanics."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Superposition and entanglement, given as central principles in the sources, are absent."
+   }
+  ]
+ },
+ {
+  "key": "Pregnancy_0b1e9b",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Early signs and symptoms (missed period, morning sickness) and confirmation by pregnancy test are omitted."
+   },
+   {
+    "type": "prose",
+    "quote": "About 10% to 15% of recognized pregnancies end in miscarriage.",
+    "note": "Miscarriage is discussed earlier; the statistic is split off into a loose final run of numbers."
+   }
+  ]
+ },
+ {
+  "key": "France_0309a6",
+  "accuracy": 4,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "[[Paris]], the largest city, is the main cultural and economic center",
+    "note": "Paris is not identified as the capital."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Land borders, form of government beyond 'semi-presidential', large economy, and founding EU/NATO membership are missing."
+   },
+   {
+    "type": "prose",
+    "quote": "Country primarily in Western Europe (pop., 2026: over 69.1 million)",
+    "note": "'over' inside the population formula is awkward; give the figure as stated."
+   }
+  ]
+ },
+ {
+  "key": "Chinese_cuisine_0c1c3a",
+  "accuracy": 4,
+  "coverage": 3,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "Cuisine varies with geography, from the tropical south to the subarctic northeast",
+    "note": "It is the climate, not the cuisine, that ranges from tropical to subarctic."
+   },
+   {
+    "type": "misleading",
+    "quote": "Northern dishes rely on wheat, millet, noodles, and bread, while rice was cultivated in the south.",
+    "note": "Mixes a present-day northern diet with an ancient fact about early rice cultivation; tense and comparison are muddled."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The Qing-era Four Great Traditions, chopsticks and the wok, and the diaspora's influence on other cuisines are missing."
+   }
+  ]
+ },
+ {
+  "key": "Osteoporosis_c9459d",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "a sedentary lifestyle and medications",
+    "note": "Serial comma missing (house style)."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention that it is typically symptomless until a fracture, or that it is more common in women."
+   }
+  ]
+ },
+ {
+  "key": "Firearm_d2dca6",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "English_language_3e1aed",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "Late Old English borrowed grammar and core vocabulary from Old Norse.",
+    "note": "Source says 'some grammar and core vocabulary'; dropping 'some' overstates the borrowing."
+   }
+  ]
+ },
+ {
+  "key": "Flag_of_Canada_462f51",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not say it replaced the Canadian Red Ensign, the de facto flag before 1965."
+   }
+  ]
+ }
+]

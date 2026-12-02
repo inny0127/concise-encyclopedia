@@ -1,0 +1,401 @@
+[
+ {
+  "key": "African_Americans_40ab66",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of emancipation after the Civil War (four million freed), Reconstruction, segregation, or the civil rights movement, the core of the group's history."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits that they are the third-largest racial and ethnic group in the U.S."
+   },
+   {
+    "type": "prose",
+    "quote": "including [[Blues|blues]], [[Jazz|jazz]] and [[Hip-hop|hip-hop]], has origins partly or entirely in the African-American community",
+    "note": "Music sentence takes a third of the entry while the history is reduced to one clause; also missing serial comma."
+   }
+  ]
+ },
+ {
+  "key": "Line_geometry_2354d2",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "the [[Determinant|determinant]] of the matrix of their coordinates is zero",
+    "note": "The matrix needs a column of ones added to the coordinates; as stated the criterion is wrong."
+   },
+   {
+    "type": "prose",
+    "quote": "A transversal intersects two other lines.",
+    "note": "Isolated closing fact with no context; weak ending."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Euclid's postulates that a line can join any two points and be extended indefinitely are not stated, though the entry mentions postulates."
+   }
+  ]
+ },
+ {
+  "key": "Barbara_Kingsolver_08ba21",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits that she was the first author to win the Women's Prize for Fiction twice (The Lacuna, 2010; Demon Copperhead, 2023)."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of her biology/ecology training or The Bean Trees (1988), her first prominent novel."
+   }
+  ]
+ },
+ {
+  "key": "Kathy_Bates_c30010",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Best-known supporting films (Fried Green Tomatoes, Dolores Claiborne, Titanic) and her Tony-nominated stage work in 'night, Mother are absent; the lymphedema sentence could yield to them."
+   }
+  ]
+ },
+ {
+  "key": "Charles_III_6d57b7",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "since 2022. The eldest son of [[Elizabeth II]], he was created Prince of Wales in 1958 and succeeded his mother in 2022",
+    "note": "Accession year stated twice in two sentences."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of his marriage to Diana (1981), their divorce, his sons, or his 2005 marriage to Camilla."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits that he was the oldest person to accede and the longest-serving heir apparent, and his 2023 coronation."
+   }
+  ]
+ },
+ {
+  "key": "Polyethylene_terephthalate_b116f1",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not say what PET is made from (terephthalic acid or dimethyl terephthalate and ethylene glycol by polycondensation)."
+   },
+   {
+    "type": "prose",
+    "quote": "More than 60% of PET is produced as polyester fibers.",
+    "note": "Tacked on after the ranking sentence; belongs with the textile/packaging sentence."
+   }
+  ]
+ },
+ {
+  "key": "Tadpole_3b06a3",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Alternative name polliwog is not given."
+   }
+  ]
+ },
+ {
+  "key": "Benicio_del_Toro_b1cd9e",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits his further Oscar nominations for 21 Grams (2003) and One Battle After Another (2025)."
+   },
+   {
+    "type": "prose",
+    "quote": "He played Dario in the [[James Bond|James Bond]] film *Licence to Kill* (1989)",
+    "note": "Minor early role takes space better used for major work; redundant link pipe."
+   }
+  ]
+ },
+ {
+  "key": "Luiz_In_cio_Lula_da_Silva_38ced1",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "president of Brazil from 2003 and again since 2023",
+    "note": "First term lacks an end year (2003–11 per Wikipedia); reads as continuous."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not say that the conviction barred his 2018 candidacy and he was imprisoned, or that the annulment (on jurisdiction grounds) restored his political rights."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits results of his first presidency (millions lifted from poverty, 80% approval on leaving office) and that he was first to defeat a sitting president seeking reelection."
+   }
+  ]
+ },
+ {
+  "key": "Sheep_572b25",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Sheep are [[Ruminant|ruminants]] and even-toed ungulates.",
+    "note": "Repeats 'ruminant' from the opening; the link belongs on the first mention."
+   },
+   {
+    "type": "prose",
+    "quote": "[[Carl Linnaeus]] named *Ovis aries* in the 1758 edition of *Systema Naturae*. Sheep's wool is the most widely used animal fiber",
+    "note": "Order is disjointed: naming, wool, meat terms, weights, and religion follow the history in no logical sequence; wool and meat facts belong near the opening."
+   }
+  ]
+ },
+ {
+  "key": "Optics_beea0f",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "[[Euclid]] linked vision to geometry in a treatise on optics.",
+    "note": "Title should be given and italicized (*Optics*)."
+   },
+   {
+    "type": "prose",
+    "quote": "Lasers were developed in 1960.",
+    "note": "Abrupt closing; the 20th-century quantum developments (Einstein) are reduced to this fragment."
+   }
+  ]
+ },
+ {
+  "key": "Gruiformes_80e423",
+  "accuracy": 3,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "error",
+    "quote": "Recent studies show that these \"odd Gruiformes\" are at most loosely related to the cranes and rails.",
+    "note": "\"These\" refers back to cranes and rails; the source's odd Gruiformes are the other birds placed in the order out of necessity, not the cranes and rails."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the kagu and sunbittern (suborder Eurypygae) and that the traditional order is made up of five to seven unrelated clades."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits that the traditional order was established by Max Fürbringer (1888)."
+   }
+  ]
+ },
+ {
+  "key": "Pulp_Fiction_ef62f8",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": []
+ },
+ {
+  "key": "Battle_of_Thermopylae_f00cc2",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The rearguard's composition (300 Spartans and 700 Thespians) and the aftermath (Greek withdrawal to Salamis, Persian capture of Athens) are missing."
+   },
+   {
+    "type": "prose",
+    "quote": "Modern scholars estimate the Persian army at 120,000 to 300,000 soldiers.",
+    "note": "The army size belongs with the description of the forces, not as the closing sentence."
+   }
+  ]
+ },
+ {
+  "key": "Orlando_Florida_ba41f5",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Metropolitan population (2.67 million, 2020) is missing."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits Universal Orlando, the only theme park inside city limits, and that Walt Disney World lies outside the city, about 34 km southwest."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of the University of Central Florida or its rank as fourth-most visited U.S. city."
+   }
+  ]
+ },
+ {
+  "key": "Polypropylene_fb1269",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "made from the [[Propylene|propylene]] monomer, also known as polypropene",
+    "note": "Placement makes \"also known as polypropene\" seem to describe propylene."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No uses are given (packaging, automotive parts, textiles, consumer goods, medical devices)."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Melting point (160–166 °C for commercial isotactic PP) is missing."
+   }
+  ]
+ },
+ {
+  "key": "Stevie_Nicks_af93f0",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "None of her signature songs (\"Rhiannon\", \"Landslide\", \"Dreams\", \"Edge of Seventeen\") are named."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the earlier duo with Buckingham (Buckingham Nicks) and her role as a lead vocalist and songwriter in the band."
+   }
+  ]
+ },
+ {
+  "key": "Ramakrishna_018462",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits that his followers regard him as an avatar and that he experienced spiritual visions at the temple."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The Gospel of Sri Ramakrishna, the record of his teachings, is not mentioned."
+   }
+  ]
+ },
+ {
+  "key": "Museum_68d282",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Some collections are kept from display for researchers.",
+    "note": "Awkward; say some museums hold non-exhibited collections used by researchers."
+   },
+   {
+    "type": "prose",
+    "quote": "The 2015 Recommendation of [[UNESCO]] stresses combating illicit trafficking.",
+    "note": "The closing sentences are a list of loosely connected facts."
+   }
+  ]
+ },
+ {
+  "key": "Martin_Scorsese_10f607",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "He directed [[Robert De Niro]] in nine more films",
+    "note": "\"More\" implies an earlier De Niro film, but the entry never says De Niro starred in Mean Streets."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits his Italian-American New York background that shaped his films, and later works such as The Irishman and Killers of the Flower Moon."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Documentaries named only generically; The Last Waltz and No Direction Home are not mentioned."
+   }
+  ]
+ }
+]
