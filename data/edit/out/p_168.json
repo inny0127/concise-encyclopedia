@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Gwanggaeto_the_Great_3ef2eb",
+  "headword": "Gwanggaeto the Great",
+  "sort_key": "gwanggaeto the great",
+  "entry": "Nineteenth monarch of Goguryeo. He took the title Taewang, equivalent to \"emperor,\" placing Goguryeo on equal standing with the imperial dynasties of China, and under him Goguryeo became one of the great powers of [[East Asia]]. In 396 he defeated Baekje, then the most powerful of the [[Three Kingdoms of Korea]], and captured its capital, Wiryeseong, in present-day [[Seoul]]. In 399 he sent 50,000 troops to aid Silla against Baekje and its Wa allies, making Silla a de facto protectorate. He came to control over two-thirds of the Korean Peninsula. In the west he defeated the Xianbei of the Later Yan empire and conquered the Liaodong peninsula, and he campaigned against Khitan tribes in western [[Manchuria]] and in [[Inner Mongolia]]. His achievements are recorded on the Gwanggaeto Stele, erected in 414 by his son and successor Jangsu near the supposed site of his tomb in Ji'an, on the China–North Korea border. It is the largest engraved stele in the world."
+ },
+ {
+  "key": "Gy_rgy_Ligeti_a2e860",
+  "headword": "Ligeti, György",
+  "sort_key": "ligeti gyorgy",
+  "entry": "Hungarian composer of [[Contemporary classical music|contemporary classical music]]. Born in [[Transylvania]], Romania, to a Hungarian Jewish family, he was sent to a forced labor brigade in 1944, during the [[The Holocaust|Holocaust]]; only he and his mother survived of his immediate family. Communist Hungary restricted his musical style until he emigrated to Austria in 1956; he became an Austrian citizen in 1968. After experimenting with [[Electronic music|electronic music]] in [[Cologne]], he broke through with orchestral works such as *Atmosphères*, which used a technique he later called micropolyphony. His \"anti-anti-opera\" *Le Grand Macabre* followed, and from 1973 to 1989 he was professor of composition at the Hochschule für Musik und Theater Hamburg. He is best known to the public through excerpts of his music in film soundtracks, though he wrote no film scores. The sound design of [[Stanley Kubrick]]'s films, particularly *2001: A Space Odyssey*, drew from his work."
+ },
+ {
+  "key": "Gymnastics_b1a743",
+  "headword": "Gymnastics",
+  "sort_key": "gymnastics",
+  "entry": "Group of sports requiring balance, strength, flexibility, agility, coordination and endurance. Gymnastics evolved from exercises of the [[Ancient Greece|ancient Greeks]], practiced in [[Sparta]] and [[Athens]]. Its name derives from a Greek verb meaning \"to train naked,\" because athletes exercised without clothing. The most common competitive form is [[Artistic gymnastics|artistic gymnastics]]: women compete on floor, vault, uneven bars and balance beam, while men also use rings, pommel horse, parallel bars and horizontal bar. World Gymnastics, formerly the International Gymnastics Federation, governs eight sports, including rhythmic gymnastics, trampolining, aerobic gymnastics and parkour. In 1811 German educator Friedrich Ludwig Jahn began the German gymnastics movement in Berlin, which led to the invention of several apparatus. Gymnastics was part of the first modern [[Olympic Games]] in 1896. Its participants range from young children to competitive athletes at all skill levels."
+ },
+ {
+  "key": "Gymnosperm_dc3677",
+  "headword": "Gymnosperm",
+  "sort_key": "gymnosperm",
+  "entry": "Clade of woody, perennial seed-producing plants with unenclosed seeds. The name comes from [[Ancient Greek]] words meaning \"naked seed.\" Unlike [[Flowering plant|flowering plants]], gymnosperms do not enclose their [[Seed|seeds]] in an ovary; the seeds develop on scales or leaves, often modified into cones. Over 1,000 living species exist. [[Conifer|Conifers]], such as pines and cypresses, are by far the largest group, followed by [[Cycad|cycads]], gnetophytes and [[Ginkgo biloba]], a single living species. Early characteristics of seed plants appear in fossil progymnosperms of the late [[Devonian]] period, around 383 million years ago. About 65% of gymnosperms are dioecious, but conifers are almost all monoecious."
+ },
+ {
+  "key": "Gypsum_6b8928",
+  "headword": "Gypsum",
+  "sort_key": "gypsum",
+  "entry": "Soft [[Sulfate|sulfate]] mineral of calcium sulfate dihydrate (CaSO₄·2H₂O). It is widely mined for use as [[Fertilizer|fertilizer]] and as the main constituent of plaster, drywall and blackboard or sidewalk chalk. It has a [[Mohs scale|Mohs hardness]] of 2 and forms as an evaporite mineral and as a hydration product of anhydrite. Its transparent crystals, called selenite, contain no significant selenium; both names derive from the ancient Greek word for the [[Moon]]. Fine-grained white or lightly tinted alabaster has been used for sculpture by many cultures, including [[Ancient Egypt]], [[Mesopotamia]] and [[Ancient Rome]]. Gypsum is moderately water-soluble and, unlike most salts, becomes less soluble at higher temperatures. Heated, it loses water and becomes plaster of Paris, which hardens back into gypsum when water is added."
+ },
+ {
+  "key": "Gyroscope_bed99e",
+  "headword": "Gyroscope",
+  "sort_key": "gyroscope",
+  "entry": "Device for measuring or maintaining orientation and angular velocity. The name derives from [[Ancient Greek]] words meaning \"round\" and \"to look.\" It consists of a spinning wheel or disc whose axis is free to assume any orientation; owing to conservation of [[Angular momentum|angular momentum]], the axis is unaffected by tilting or rotation of its mounting. Gyroscopes are used in inertial navigation systems, such as in the [[Hubble Space Telescope]] and inside the steel hull of a submerged submarine. Gyrocompasses complement or replace magnetic [[Compass|compasses]] in ships, aircraft and spacecraft, and gyrostabilization steadies bicycles, motorcycles and ships. Microelectromechanical (MEMS) gyroscopes, packaged on microchips, are popular in [[Consumer electronics]] such as [[Smartphone|smartphones]]. Solid-state ring lasers and fiber optic gyroscopes use other operating principles."
+ },
+ {
+  "key": "HTML_4c4ad5",
+  "headword": "HTML",
+  "sort_key": "html",
+  "entry": "Standard markup language for documents designed to be displayed in a [[Web browser]]. HTML elements, delineated by tags written in angle brackets, define the structure of web pages and embed images, objects and interactive forms; browsers use the tags to interpret content without displaying them. [[Tim Berners-Lee]] proposed an Internet-based hypertext system in 1989 and specified HTML and wrote browser and server software in late 1990 at [[CERN]]. The first public description, \"HTML Tags,\" appeared in late 1991 and described 18 elements. HTML can embed [[JavaScript]], which affects the behavior and content of pages, and the World Wide Web Consortium has encouraged the use of [[CSS]] for style rather than presentational HTML since 1997. HTML5 became a W3C Recommendation in 2014."
+ },
+ {
+  "key": "HTTP_293c9e",
+  "headword": "HTTP",
+  "sort_key": "http",
+  "entry": "Application layer protocol of the [[Internet protocol suite]] for distributed, collaborative hypermedia information systems. HTTP is the foundation of data communication for the [[World Wide Web]]; it was developed by [[Tim Berners-Lee]] at [[CERN]]. It is a request–response protocol in the client–server model: a [[Web browser]] or other user agent submits a request, and the server returns a response, optionally containing a resource such as an [[HTML]] document. Resources are located by a [[URL]]. Intermediaries such as [[Proxy server|proxy servers]] and web caches can relay messages or deliver content to reduce response time and network traffic. HTTP/1.0 opened a separate TCP connection for every request, whereas HTTP/1.1 allows a connection to be reused for multiple requests. HTTP/2 added a compressed binary representation of headers and multiplexed streams, and HTTP/3 uses QUIC over UDP instead of TCP."
+ },
+ {
+  "key": "H_G_Wells_b3e5a0",
+  "headword": "Wells, H. G.",
+  "sort_key": "wells h g",
+  "entry": "English writer, prolific in many genres and sometimes called the father of [[Science fiction|science fiction]]. Wells wrote more than forty novels and dozens of short stories, as well as works of social commentary, politics, history and popular science. His science fiction, including *The Time Machine* (1895), *The Island of Doctor Moreau* (1896), *The Invisible Man* (1897) and *The War of the Worlds* (1898), imagined time travel, alien invasion, invisibility and biological engineering before these subjects were common in the genre. As a futurist he foresaw aircraft, tanks, space travel, nuclear weapons, satellite television and something resembling the [[World Wide Web]]. His social novels, such as *Kipps* (1905) and *Tono-Bungay* (1909), portray English society. His earliest specialized training was in biology. He was an outspoken [[Socialism|socialist]] and, for much of his adult life, a passionate advocate of [[Eugenics|eugenics]], a view he had largely recanted by 1940. He was nominated for the Nobel Prize in Literature four times."
+ },
+ {
+  "key": "H_II_region_f0a549",
+  "headword": "H II region",
+  "sort_key": "h 2 region",
+  "entry": "Region of ionized interstellar hydrogen, typically within a [[Molecular cloud|molecular cloud]] in which stars have recently formed. Its short-lived blue stars emit copious [[Ultraviolet|ultraviolet]] light that ionizes the surrounding gas. H II regions range from one to hundreds of light-years across, with densities from a few to about a million particles per cubic centimeter, and often appear clumpy and filamentary. They may give birth to thousands of stars over several million years, until [[Supernova|supernova]] explosions and strong stellar winds disperse the remaining gas. The [[Orion Nebula]], now known to be an H II region, was observed by telescope in 1610 by Nicolas-Claude Fabri de Peiresc, the first such object discovered. Spiral and irregular galaxies contain many H II regions, elliptical galaxies almost none; in spiral galaxies such as the [[Milky Way]] they are concentrated in the spiral arms. Extragalactic ones, such as NGC 604 in the [[Triangulum Galaxy]], help determine galaxies' distances and chemical composition."
+ },
+ {
+  "key": "H_P_Lovecraft_eb3698",
+  "headword": "Lovecraft, H. P.",
+  "sort_key": "lovecraft h p",
+  "entry": "American writer of weird, horror, fantasy, and science fiction. Born in [[Providence, Rhode Island|Providence]], he spent most of his life in [[New England]], where many of his stories are set. He is best known for the [[Cthulhu|Cthulhu Mythos]], a body of works that later writers extended using his characters, setting and themes. His fiction, including \"The Call of Cthulhu,\" *At the Mountains of Madness* and *The Shadow over Innsmouth*, rests on cosmicism, the view that humanity is an insignificant part of the cosmos. After marrying Sonia Greene in 1924 he moved to [[New York City]], returning to Providence in 1926. Published almost exclusively in pulp magazines such as *Weird Tales*, he was virtually unknown in his lifetime and never able to support himself by writing. A scholarly revival began in the 1970s, and he is now regarded as one of the most significant 20th-century authors of supernatural horror fiction. His early political views were conservative, and he held racist views for much of his adult life."
+ },
+ {
+  "key": "H_ng_B_ng_dynasty_f58060",
+  "headword": "Hồng Bàng dynasty",
+  "sort_key": "hong bang dynasty",
+  "entry": "Legendary ancient period in Vietnamese historiography, traditionally dated 2879–258 BC. It began with the rule of Kinh Dương Vương over the kingdom of *Văn Lang* and ended when An Dương Vương conquered the state in 258 BC. The 15th-century chronicle *Đại Việt sử ký toàn thư* named Kinh Dương Vương the first Hùng king, a ruler who in theory held complete control of the land and its resources, and gave the capital as Phong Châu in present-day Phú Thọ Province. It bounded Văn Lang by Ba-Shu (present-day [[Sichuan]]) to the west, Dongting Lake ([[Hunan]]) to the north, the [[South China Sea]] to the east and [[Champa]] to the south. Scholars note that archaeological findings offer no direct support for this timeline or a centralized monarchy. The contemporary Đông Sơn culture was a [[Bronze Age]] society known for bronze drums, which Vietnamese tradition retroactively associates with Văn Lang."
+ },
+ {
+  "key": "H_rrem_Sultan_aa4b68",
+  "headword": "Hürrem Sultan",
+  "sort_key": "hurrem sultan",
+  "entry": "First haseki sultan of the [[Ottoman Empire]] and legal wife of [[Suleiman the Magnificent]], also known as Roxelana. Presumably born in Ruthenia to an Orthodox family, she was captured by [[Tatars|Crimean Tatars]] during a slave raid and taken to [[Constantinople]]. She rose through the imperial harem to become Suleiman's favorite concubine, and he broke Ottoman tradition by freeing and marrying her. She bore at least six children, five of them sons, including the future sultan Selim II. Her correspondence with Suleiman, in which she passed on political information and warned of potential uprisings, confirms her as his most trusted confidant and adviser. She apparently helped Poland attain a privileged diplomatic status and patronized major public works, including the Haseki Sultan Complex. She is buried in the Süleymaniye Mosque complex in [[Istanbul]] and is commonly considered the most powerful haseki sultan of the Ottoman Empire."
+ },
+ {
+  "key": "Haber_process_741aa6",
+  "headword": "Haber process",
+  "sort_key": "haber process",
+  "entry": "Main industrial method of making [[Ammonia|ammonia]] from nitrogen and hydrogen. Also called the Haber–Bosch process, it passes the gases over a solid iron catalyst at high pressure and temperature. Most of the ammonia is made into nitrogen fertilizer, directly or as [[Ammonium nitrate|ammonium nitrate]] and [[Urea|urea]]. The German chemists [[Fritz Haber]] and Carl Bosch developed it in the first decade of the 20th century; Haber showed it working in the laboratory in 1909, and Bosch scaled it up for BASF. The first industrial plant opened at Oppau in 1913. Haber won the Nobel Prize in Chemistry in 1918 and Bosch in 1931. During [[World War I|World War I]], Germany used the process to make nitric acid for explosives after the [[Blockade|Allied blockade]] cut off imports. In 2018 it produced about 230 million tonnes of ammonia, but it uses 1–2% of the world's energy and causes about 3% of global [[Carbon dioxide|carbon dioxide]] emissions."
+ },
+ {
+  "key": "Habitat_e0bcb5",
+  "headword": "Habitat",
+  "sort_key": "habitat",
+  "entry": "Set of resources and environmental conditions in an area that support a species' survival and reproduction. A species' habitat is the physical manifestation of its [[Ecological niche|ecological niche]], and the term is species-specific, unlike environment or vegetation. Physical factors include soil, moisture, temperature and light; biotic factors include food and predators. Habitat generalists thrive in many conditions, while specialists need a narrow set. A parasite's habitat may be its host's body or a single host cell. Habitat types classify whole environments by vegetation and climate, such as [[Forest|forest]], [[Steppe|steppe]], grassland and desert. Habitats change through volcanic eruptions, earthquakes and tsunamis, or gradually with climate, and humans alter them through [[Deforestation|deforestation]] and river damming. Loss and fragmentation of habitat, driven mainly by agricultural expansion, urbanization and resource extraction, are the predominant threat to species."
+ },
+ {
+  "key": "Haddock_eb22cb",
+  "headword": "Haddock",
+  "sort_key": "haddock",
+  "entry": "Saltwater ray-finned fish of the cod family, Gadidae, and the only species in the genus *Melanogrammus*. It is native to the North Atlantic and is an important fishery, especially in northern Europe, where it is sold fresh, frozen and smoked. Smoked varieties include Finnan haddie and Arbroath smokie. The largest stocks are in the [[North Sea]], off the [[Faroe Islands]], off [[Iceland]] and off Norway, and it ranges from the [[Bay of Biscay]] to Spitzbergen and the [[Barents Sea]]. Off North America the main commercially fished stock lies from [[Cape Cod]] to the Grand Banks of Newfoundland. Haddock live on the sea floor, most often at depths of 80 to 200 m. The longest recorded was 94 centimeters (37 inches) and weighed 11 kilograms. A black blotch, the \"Devil's thumbprint,\" gives the genus its name."
+ },
+ {
+  "key": "Hades_a47306",
+  "headword": "Hades",
+  "sort_key": "hades",
+  "entry": "God of the dead and of riches in ancient Greek religion and mythology, and king of the underworld. He was the eldest son of the [[Titans|Titans]] Cronus and Rhea. He and his brothers [[Zeus]] and [[Poseidon]] overthrew their father's generation and divided the cosmos by lot: Hades received the underworld, Zeus the sky and Poseidon the sea. His name is generally taken to mean \"the unseen one.\" Mortals avoided it and used euphemisms; Roman mythographers merged him with other gods into [[Pluto]], a Latinized form of the Greek title Plouton, meaning \"the rich one.\" His abduction of Persephone, daughter of [[Demeter]], explained the seasons, and the three-headed dog [[Cerberus]] guarded the gates of his realm."
+ },
+ {
+  "key": "Hadith_7ab99b",
+  "headword": "Hadith",
+  "sort_key": "hadith",
+  "entry": "Reports of the words, actions and silent approvals of the Islamic prophet [[Muhammad]] or his immediate circle. The Arabic word means \"report\" or \"account.\" Traditions circulated orally in early post-prophetic discussion, and scholars compiled them between the 7th and 10th centuries, organized first by authority and then by subject. Each hadith is linked to an isnad, a chain of transmitters. Hadith scholars grade reports as sahih (\"authentic\"), hasan (\"good\") or da'if (\"weak\"). In mainstream Islamic thought hadith ranks as the second authority after the [[Quran]], and a significant portion of [[Sharia]] is derived from it. [[Sunni Islam|Sunni]] and Shia traditions each accredit their own corpus, while the Kharijites, the Mu'tazila and some early jurists questioned hadith, and Quranists reject them. Western critical scholarship argues that the corpus reflects the legal, theological and political conflicts of the 8th to 10th centuries rather than 7th-century reality."
+ },
+ {
+  "key": "Hadley_cell_b3994d",
+  "headword": "Hadley cell",
+  "sort_key": "hadley cell",
+  "entry": "Global-scale tropical atmospheric circulation in which air rises near the equator, flows poleward near the tropopause at a height of 12–15 km, descends in the subtropics at around 30 degrees latitude, and returns equatorward near the surface. On a yearly average there is one cell on each side of the equator. It is named after George Hadley, who in 1735 postulated hemisphere-spanning cells to explain the [[Trade winds|trade winds]]; radiosonde observations confirmed such a circulation in the mid-20th century. The trade winds converge air and moisture to form the [[Intertropical Convergence Zone]], where the heaviest rains fall, and shifts in it cause [[Monsoon|monsoons]]. The sinking branches suppress rainfall, so many of Earth's deserts lie in the subtropics. Since at least the 1980s the circulation has expanded poleward as a result of climate change, and models project that it will widen and weaken through the 21st century."
+ },
+ {
+  "key": "Hadrian_25c8f8",
+  "headword": "Hadrian",
+  "sort_key": "hadrian",
+  "entry": "Roman emperor (r. 117–138). Born in Italica, Hispania Baetica, in present-day southern Spain, he married Vibia Sabina, a grandniece of [[Trajan]]. He abandoned Trajan's expansionist policies in Mesopotamia, Assyria, Armenia and parts of Dacia, preferring stable, defensible borders. He visited almost every province and favored building projects, including [[Hadrian's Wall]] across northern Britain, begun around AD 122. In [[Rome]] he rebuilt the Pantheon and built the Temple of Venus and Roma, and he promoted [[Athens]] as the cultural capital of the empire. After the death of his companion Antinous, he established a popular cult. Late in his reign he suppressed the Bar Kokhba Revolt. Soon after his accession he had four senators unlawfully put to death, which earned him the senate's lasting enmity. In 138 he adopted Antoninus Pius as his successor. Later historians counted him among Rome's \"Five Good Emperors.\""
+ }
+]
