@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Radian_50c62e",
+  "headword": "Radian",
+  "sort_key": "radian",
+  "entry": "Dimensionless [[International System of Units|SI]] unit of angle, the standard unit of angular measure in many areas of [[Mathematics|mathematics]]. One radian is the angle subtended at the center of a [[Circle|circle]] by an arc equal in length to the radius, so an angle in radians equals the arc length divided by the radius. A complete revolution is 2π radians, equal to 360 [[Degree (angle)|degrees]], and one radian is approximately 57.2958 degrees. The symbol is rad, although it is often omitted in mathematical writing, and angles without a stated unit are generally assumed to be in radians. The radian was formally recognized as an SI coherent derived unit in 1995. It is preferred in [[Calculus]] because the derivatives of [[Sine and cosine|sine and cosine]] hold without additional conversion factors only when angles are in radians."
+ },
+ {
+  "key": "Radiation_bff9b6",
+  "headword": "Radiation",
+  "sort_key": "radiation",
+  "entry": "Emission or transmission of energy in the form of waves or particles through space or a material medium. Radiation includes [[Electromagnetic radiation|electromagnetic radiation]], such as radio waves, microwaves, infrared, visible light, ultraviolet, [[X-ray|X-rays]] and [[Gamma ray|gamma rays]]; particle radiation, such as alpha, beta, proton and neutron radiation; acoustic radiation, such as sound and ultrasound; and gravitational waves. It is often categorized as [[Ionizing radiation|ionizing]] or non-ionizing according to the energy of the radiated particles. Ionizing radiation can knock electrons from atoms and break chemical bonds, damaging living cells and DNA, so exposure increases the risk of [[Cancer|cancer]]. Lower-energy radiation can cause vibrations in molecular bonds that are sensed as [[Heat|heat]]. Because radiation expands as it passes through space and its energy is conserved in vacuum, the intensity of radiation from a point source follows an [[Inverse-square law|inverse-square law]] with distance."
+ },
+ {
+  "key": "Radiation_therapy_941e41",
+  "headword": "Radiation therapy",
+  "sort_key": "radiation therapy",
+  "entry": "Treatment using [[Ionizing radiation|ionizing radiation]], generally as part of cancer therapy to kill or control the growth of malignant cells. Also called radiotherapy, it is normally delivered by a linear particle accelerator. Ionizing radiation damages the [[DNA]] of cancerous tissue, leading to cell death. To spare normal tissue, shaped beams are aimed from several angles to intersect at the tumor, giving a much larger dose there than in the surrounding tissue. Radiation therapy may be curative for localized cancers, may be used after [[Surgery|surgery]] to prevent recurrence, or may be [[Palliative care|palliative]]. It is often combined with [[Chemotherapy|chemotherapy]], hormone therapy or immunotherapy. Brachytherapy places a radioactive source inside or next to the area being treated. It is estimated that half of the 1.2 million invasive cancer cases diagnosed in the United States in 2022 received radiation therapy. It is also used for some non-malignant conditions, though this use is limited partly by concern about radiation-induced cancers."
+ },
+ {
+  "key": "Radical_chemistry_c2d4ac",
+  "headword": "Radical",
+  "sort_key": "radical",
+  "entry": "[[Atom|Atom]], [[Molecule|molecule]] or [[Ion|ion]] that has at least one unpaired valence electron. With some exceptions, these unpaired electrons make radicals highly reactive. Radicals are important in [[Combustion|combustion]], atmospheric chemistry, polymerization, plasma chemistry and [[Biochemistry|biochemistry]]. They can form by thermally induced fragmentation, by one-electron [[Redox|redox]] reactions, or by abstraction of a hydrogen atom from an organic compound; carbon–hydrogen bonds next to [[Ether|ethers]] and amines are especially susceptible. Absent steric bulk, a radical tends to form a bond by dimerization, so much of radical chemistry concerns stabilizing radicals. Electron-spin resonance uses microwave energy to flip the unpaired spin and reveals how radicals are bonded."
+ },
+ {
+  "key": "Radio_broadcasting_a2b742",
+  "headword": "Radio broadcasting",
+  "sort_key": "radio broadcasting",
+  "entry": "Transmission of signals, especially audio, to receivers using [[Radio wave|radio waves]] over a wide area. Terrestrial broadcasts from stations on land use analog AM or FM, or digital standards such as DAB (Digital Audio Broadcasting), HD Radio or DRM (Digital Radio Mondiale); audio is also broadcast by [[Satellite|satellite]]. Stations may produce their own programming or be affiliated with a network that supplies content through syndication or simulcasting. Early broadcasts transmitted [[Telegraphy|radiotelegraphy]], such as time signals and weather reports, and the U.S. Navy began broadcasting such signals in 1904. The first commercial broadcast took place on November 2, 1920, when KDKA in Pittsburgh aired the results of the Harding–Cox presidential election. In 1927 the Federal Radio Commission was established to manage interference and licensing."
+ },
+ {
+  "key": "Radio_galaxy_600b30",
+  "headword": "Radio galaxy",
+  "sort_key": "radio galaxy",
+  "entry": "Galaxy with giant regions of radio emission extending well beyond its visible structure, powered by jets from its [[Active galactic nucleus|active galactic nucleus]]. The emission is due to the synchrotron process, and the observed structure is determined by the interaction between twin jets and the external medium. Host galaxies are almost exclusively large elliptical galaxies. Radio-loud active galaxies can be detected at large distances, making them valuable tools for observational cosmology. Radio galaxies are classified by Fanaroff–Riley type: type I has edge-darkened lobes and lower power, type II edge-brightened lobes and higher power. Examples include [[Centaurus A]] and [[Messier 87]]. Those reaching about 0.7 [[Parsec|megaparsecs]] or more are called giant radio galaxies. The term is often used for the entire jet system rather than only the host galaxy, and some scientists prefer \"black hole jet system.\""
+ },
+ {
+  "key": "Radio_telescope_952e2f",
+  "headword": "Radio telescope",
+  "sort_key": "radio telescope",
+  "entry": "Specialized [[Antenna (radio)|antenna]] and receiver used to detect radio waves from astronomical radio sources. Radio telescopes are the main instrument of radio astronomy and, unlike [[Optical telescope|optical telescopes]], can be used in daylight as well as at night. Because radio waves from celestial sources are extremely weak, radio telescopes require very large antennas and extremely sensitive receivers; most are parabolic dishes, used alone or linked in arrays, and observatories are located far from centers of population to avoid electromagnetic interference. Radio waves from space were first detected in 1932 by the engineer Karl Guthe Jansky at Bell Telephone Laboratories in Holmdel, New Jersey. The first purpose-built radio telescope, a 9-meter parabolic dish, was constructed by radio amateur Grote Reber in Wheaton, Illinois, in 1937, and his sky survey is often considered the beginning of radio astronomy. Radar technology developed in [[World War II]] was applied to radio astronomy after the war."
+ },
+ {
+  "key": "Radio_wave_c1bcaf",
+  "headword": "Radio wave",
+  "sort_key": "radio wave",
+  "entry": "Type of [[Electromagnetic radiation|electromagnetic radiation]] with the lowest frequencies and longest wavelengths in the [[Electromagnetic spectrum|electromagnetic spectrum]], typically below 300 gigahertz (GHz). Radio waves travel at the [[Speed of light|speed of light]] in a vacuum and are generated by charged particles undergoing acceleration, such as time-varying electric currents. Natural sources include [[Lightning|lightning]] and astronomical objects, while artificial radio waves are produced by a transmitter connected to an [[Antenna (radio)|antenna]]. Their behavior depends on frequency: long waves diffract around mountains and follow the Earth's contour, shorter waves reflect off the ionosphere to return beyond the horizon, and much shorter waves travel along a line of sight. They are used for communication, broadcasting, radar, navigation, and wireless networks, and their use is strictly regulated by the International Telecommunication Union to prevent interference. [[James Clerk Maxwell]]'s theory of electromagnetism predicted them in 1867, [[Heinrich Hertz]] demonstrated them in 1887, and [[Guglielmo Marconi]] developed the first practical transmitters and receivers around 1894–1895."
+ },
+ {
+  "key": "Radiocarbon_dating_35aa09",
+  "headword": "Radiocarbon dating",
+  "sort_key": "radiocarbon dating",
+  "entry": "Method for determining the age of organic material by measuring its radioactive carbon-14 (¹⁴C) content. Carbon-14 is constantly created in the atmosphere when [[Cosmic ray|cosmic rays]] interact with [[Nitrogen|nitrogen]], and it enters living organisms through [[Photosynthesis|photosynthesis]] and food. After an organism dies, its carbon-14 decays with a [[Half-life|half-life]] of about 5,730 years, so the oldest dates that can be reliably measured reach approximately 50,000 years ago. The method was developed in the late 1940s at the University of Chicago by Willard Libby, who received the Nobel Prize in Chemistry in 1960. Calibration curves convert measurements into calendar ages. Burning fossil fuels and nuclear testing in the 1950s and 1960s altered atmospheric levels, requiring further corrections. [[Mass spectrometry|Accelerator mass spectrometry]], which needs very small samples, is now the method of choice. The method transformed [[Archaeology|archaeology]], allowing more accurate dating within sites and comparison of dates across great distances."
+ },
+ {
+  "key": "Radiography_e8db8f",
+  "headword": "Radiography",
+  "sort_key": "radiography",
+  "entry": "Imaging technique using [[X-ray|X-rays]], gamma rays, or similar ionizing and non-ionizing radiation to view the internal form of an object. Applications include medical (diagnostic and therapeutic) and industrial radiography, as well as airport security, where \"body scanners\" generally use backscatter X-ray. In conventional radiography, an X-ray beam is projected through the object, and the rays that pass through are captured by film or a digital detector; the flat two-dimensional images produced are called projectional radiography. In [[CT scan|computed tomography]], an X-ray source and detectors rotate around the subject, and the attenuated beams are computed into images on three planes that can be combined into a three-dimensional image. Wilhelm Conrad Röntgen discovered X-rays on November 8, 1895, and received the first Nobel Prize in Physics for the discovery. The first clinical use followed on January 11, 1896, when John Hall-Edwards radiographed a needle in an associate's hand in [[Birmingham]], England."
+ },
+ {
+  "key": "Radiolaria_abd04d",
+  "headword": "Radiolaria",
+  "sort_key": "radiolaria",
+  "entry": "Unicellular eukaryotes, 0.1–0.2 mm in diameter, that produce intricate [[Mineral|mineral]] [[Skeleton|skeletons]], usually of silica. A central capsule divides the cell into an inner endoplasm and an outer ectoplasm, and needle-like pseudopods supported by bundles of microtubules aid buoyancy. Radiolarians are found as zooplankton throughout the global ocean. They are primarily heterotrophic, but many have photosynthetic endosymbionts and are considered mixotrophs. They belong to the supergroup [[Rhizaria]] and are closely related to [[Foraminifera]]. Their skeletal remains make up a large part of the ocean floor cover as siliceous ooze, and because species change rapidly and the skeletons are intricate, they are important diagnostic [[Fossil|fossils]] from the [[Cambrian]] onward."
+ },
+ {
+  "key": "Radiology_e4fb50",
+  "headword": "Radiology",
+  "sort_key": "radiology",
+  "entry": "Medical specialty that uses [[Medical imaging|medical imaging]] to diagnose diseases and guide treatment in humans and other animals. It began with [[Radiography|radiography]] but now includes all imaging modalities, from ultrasonography and [[Magnetic resonance imaging|magnetic resonance imaging]] (MRI), which use non-ionizing acoustic or electromagnetic radiation, to computed tomography (CT), fluoroscopy and nuclear medicine, which use [[Ionizing radiation|ionizing radiation]]. Interventional radiology uses imaging guidance to perform usually minimally invasive procedures. A radiologist, a [[Medicine|medical]] doctor with specialized postgraduate training, interprets images and communicates findings to other physicians. Radiographers, called radiologic technologists in the United States and Canada, perform radiographic procedures and [[Radiation therapy|radiation therapy]] for the diagnosis and treatment of diseases such as cancer, and in some regions they also interpret images. Nurses care for patients before and after imaging and procedures."
+ },
+ {
+  "key": "Radish_f61051",
+  "headword": "Radish",
+  "sort_key": "radish",
+  "entry": "Flowering plant in the mustard family, [[Brassicaceae]], grown for its swollen taproot, though the entire plant is edible. Radishes are annual or biennial crops; root skin ranges from white through pink, red, purple, yellow, and green to black, but the flesh is usually white. Domesticated in [[Asia]], they are now grown and eaten worldwide, often raw in [[Salad|salads]], and their pungent, slightly spicy flavor comes from compounds including glucosinolate, myrosinase, and isothiocyanate. Smaller varieties are ready within a month, while [[Daikon|daikon]] varieties take several weeks. Radishes are also grown as cover and forage crops, and some are grown for their seeds or for oil. Scientists tentatively place their origin in [[Southeast Asia]], the only region where truly wild forms have been found. Radishes enter the historical record in the third century BC."
+ },
+ {
+  "key": "Radium_858d5d",
+  "headword": "Radium",
+  "sort_key": "radium",
+  "entry": "Radioactive chemical element (symbol Ra, atomic number 88), the heaviest known [[Alkaline earth metal|alkaline earth metal]]. Pure radium is silvery-white but readily reacts with nitrogen in air, forming a black surface layer. All its isotopes are radioactive; the most stable, radium-226, has a [[Half-life|half-life]] of 1,600 years. [[Marie Curie|Marie]] and [[Pierre Curie]] discovered radium in 1898 in ore mined at Jáchymov, and Marie Curie and André-Louis Debierne isolated the metal in 1910. Radium is [[Carcinogen|carcinogenic]] and accumulates in bones. Widely used in self-luminous paints after its discovery, it was replaced in nearly all applications by less dangerous radioisotopes. As of 2018, other than in nuclear medicine, it had no commercial applications, and annual production by the 2010s was less than 100 grams. One of its few remaining non-medical uses is producing [[Actinium|actinium]] in [[Nuclear reactor|nuclear reactors]]."
+ },
+ {
+  "key": "Radon_55aa8e",
+  "headword": "Radon",
+  "sort_key": "radon",
+  "entry": "Colorless, odorless, radioactive [[Noble gas|noble gas]], chemical element with atomic number 86 (Rn). Its most stable isotope, radon-222, has a [[Half-life|half-life]] of 3.825 days. Radon isotopes are the immediate decay products of [[Radium|radium]] isotopes. Because of this instability, radon is one of the rarest elements, but it is constantly regenerated as a step in the decay chains of uranium and thorium. It was discovered in 1899 by [[Ernest Rutherford]] and Robert B. Owens at McGill University in [[Montreal]]. A common source is [[Uranium|uranium]]-containing minerals in the ground, and because radon is denser than air, it accumulates in basements. According to the United States Environmental Protection Agency, radon is the second most frequent cause of [[Lung cancer|lung cancer]] after [[Smoking|cigarette smoking]], causing 21,000 lung cancer deaths per year in the United States, about 2,900 of them among people who have never smoked."
+ },
+ {
+  "key": "Rafael_Trujillo_be3f23",
+  "headword": "Trujillo, Rafael",
+  "sort_key": "trujillo rafael",
+  "entry": "Dominican military officer and dictator of the [[Dominican Republic|Dominican Republic]]. Trujillo ruled the country from August 1930 until his [[Assassination|assassination]] in May 1961, serving as president in 1930–38 and 1942–52 and as generalissimo, its de facto most powerful position, throughout. His 31-year rule, one of the longest for a non-royal leader, centered on a [[Cult of personality|personality cult]] around the ruling family. His security forces, including the SIM, were responsible for many murders; estimates of deaths under his regime range from 25,000 deaths and disappearances to over 50,000 deaths. In 1937 the Dominican Army killed Haitians on his orders in the Parsley massacre. Attacks on opponents abroad and the murder of the Mirabal sisters in 1960 brought OAS sanctions, and he was assassinated by conspirators led by general Antonio Imbert Barrera. Supporters credit him with stability and economic growth, while critics denounce the violence of his regime and the nepotism and corruption of his family."
+ },
+ {
+  "key": "Ragtime_585c38",
+  "headword": "Ragtime",
+  "sort_key": "ragtime",
+  "entry": "Musical style noted for its syncopated, or \"ragged,\" rhythm. It originated in African American communities in the late 19th century and was popular from the 1890s to the 1910s, led by composers such as James Scott, Joseph Lamb, and especially [[Scott Joplin]], the \"King of Ragtime,\" known for \"Maple Leaf Rag\" and \"The Entertainer.\" Ragtime pieces, or \"rags,\" usually contain several distinct themes arranged in patterns of repeats and reprises. The style is closely related to marches and is typically composed for and performed on the [[Piano|piano]], though it has been adapted for other instruments. The music was initially distributed mainly through sheet music and piano rolls. It influenced early [[Jazz|jazz]], Harlem stride piano, Piedmont blues, and composers such as Erik Satie, [[Claude Debussy]], and [[Igor Stravinsky]]. Overshadowed by jazz in the 1920s, it was revived in the 1970s, when several of Joplin's songs were adapted for the film *The Sting*."
+ },
+ {
+  "key": "Rail_bird_6e9740",
+  "headword": "Rail",
+  "sort_key": "rail",
+  "entry": "Cosmopolitan family (Rallidae) of small to medium-sized, ground-living birds, 12 to 63 cm long, many associated with [[Wetland|wetlands]]. The family includes crakes, coots and gallinules, and it is found on every continent except [[Antarctica|Antarctica]] and in every terrestrial habitat except dry deserts, polar regions and alpine areas. They are weak fliers and common vagrants, which helped them colonize many isolated islands. Of roughly 150 historically known species, 31 extant or recently extinct species evolved flightlessness from flying ancestors. Rails have suffered disproportionately from human changes to the environment, and several hundred island species have become [[Extinction|extinct]]. The name, from French *râle*, refers to the birds' harsh cry."
+ },
+ {
+  "key": "Rail_transport_0b63c4",
+  "headword": "Rail transport",
+  "sort_key": "rail transport",
+  "entry": "Mode of land transport using wheeled vehicles that run on tracks, usually of two parallel steel rails. It is one of the two primary means of land transport, next to [[Road transport|road transport]], and it carries about 8% of passenger and freight traffic globally, thanks to its energy efficiency and potentially high speed. Rolling stock encounters lower [[Friction|friction]] than rubber-tired road vehicles, so cars can be coupled into longer trains, usually powered by diesel or electric locomotives.Modern rail transport began with the [[Steam locomotive|steam locomotive]] in the U.K. at the beginning of the 19th century, and the first passenger railway, the Stockton and Darlington Railway, opened in 1825. Railways lowered shipping costs and were a key component of the [[Industrial Revolution|Industrial Revolution]]. Electrification began in the 1880s, diesel locomotives replaced steam from the 1940s, and the first [[High-speed rail|high-speed railway]] opened in Japan in 1964. Rail has revived in recent decades as governments invest in it to reduce CO₂ emissions."
+ },
+ {
+  "key": "Railway_track_df8b60",
+  "headword": "Railway track",
+  "sort_key": "railway track",
+  "entry": "Structure of a railway consisting of rails, fasteners, sleepers (railroad ties in American English), and ballast, plus the underlying subgrade. Also called the permanent way, the track gives trains a dependable, low-friction surface on which steel wheels can roll. Early tracks used wooden or cast-iron rails and wooden or stone sleepers; the first railway in Britain, the Wollaton Wagonway, was built in 1603 with wooden rails. Since the 1870s rails have almost universally been made of steel. When [[Steam locomotive|steam locomotives]] appeared in 1804, the existing track proved too weak, and rigid formations of iron rails on stone sleepers were soon replaced by flexible structures that allowed elastic movement. Traditionally, flat-bottomed steel rails are fastened to timber or pre-stressed concrete sleepers laid in crushed stone ballast. Most heavy-traffic lines now use continuously welded rails, and timber sleepers are often treated with [[Creosote|creosote]]. Standard gauge, 1,435 mm (4 ft 8.5 in), is typical in most networks."
+ }
+]
