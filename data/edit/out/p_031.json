@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Asthma_c3b615",
+  "headword": "Asthma",
+  "sort_key": "asthma",
+  "entry": "Common long-term inflammatory disease of the airways, characterized by variable, recurring symptoms and reduced lung function. Symptoms include wheezing, coughing, chest tightness, and shortness of breath, and are often worse at night or with exercise. Asthma is thought to be caused by a combination of genetic and environmental factors, including [[Air pollution|air pollution]] and allergens; medications such as [[Aspirin|aspirin]] and beta blockers can also trigger it. Diagnosis is usually based on the pattern of symptoms, response to therapy over time, and spirometry. There is no known cure, but it can be controlled by avoiding triggers and with inhaled corticosteroids, and rapidly worsening symptoms are treated with an inhaled short-acting beta2 agonist such as salbutamol. In 2023 asthma affected an estimated 363 million people worldwide and caused 442,000 deaths, most of them in low- and lower-middle-income countries. It often begins in childhood and was recognized as early as [[Ancient Egypt]]."
+ },
+ {
+  "key": "Astor_Piazzolla_68a81b",
+  "headword": "Piazzolla, Astor",
+  "sort_key": "piazzolla astor",
+  "entry": "Argentine tango composer, bandoneon player, and arranger. Born in Mar del Plata to parents of Italian descent, he spent much of his youth in New York City, where he took up the bandoneon. At 17 he moved to [[Buenos Aires]], where he joined the orchestra of Aníbal Troilo and later studied with Alberto Ginastera and, in Paris, with [[Nadia Boulanger]]. His works revolutionized traditional tango into a style called *nuevo tango*, incorporating elements of [[Jazz|jazz]] and [[Classical music|classical music]]. His Quinteto Nuevo Tango, formed in 1960, used unconventional instrumentation. Argentine traditionalists derided his work, but it won acclaim abroad. He wrote more than 750 works, including the multimedia opera *María de Buenos Aires* (1968) and \"Libertango\" (1974). In 1992 the American critic Stephen Holden called him \"the world's foremost composer of Tango music.\""
+ },
+ {
+  "key": "Astrid_Lindgren_390afd",
+  "headword": "Lindgren, Astrid",
+  "sort_key": "lindgren astrid",
+  "entry": "Swedish writer of children's fiction and screenplays. She is best known for children's book series featuring Pippi Longstocking, Emil of Lönneberga, Karlsson-on-the-Roof, and the Six Bullerby Children, and for the fantasy novels *Mio, My Son*, *Ronia the Robber's Daughter*, and *The Brothers Lionheart*. She worked on the [[Children's literature|children's literature]] editorial board of the Rabén & Sjögren publishing house in Stockholm and wrote more than 30 books for children. *Pippi Longstocking* won first prize in a Rabén & Sjögren competition in 1945, after Bonniers had rejected it, and has been translated into at least 100 languages. She received the Hans Christian Andersen Medal in 1958 and the Right Livelihood Award in 1994, for her \"unique authorship dedicated to the rights of children and respect for their individuality.\" By 2010 she had sold roughly 167 million books worldwide. Her campaigning for animal welfare led to a new law, Lex Lindgren, in time for her 80th birthday."
+ },
+ {
+  "key": "Astrology_417066",
+  "headword": "Astrology",
+  "sort_key": "astrology",
+  "entry": "Range of divinatory practices, recognized as [[Pseudoscience|pseudoscientific]] since the 18th century, that propose that information about human affairs and terrestrial events may be discerned by studying the apparent positions of celestial objects. Forms of astrology have existed since at least the 2nd millennium BC, originating in calendrical systems used to predict seasonal shifts and to interpret celestial cycles as signs of divine communication. The Hindus, Chinese, and Maya developed elaborate systems of their own. Western astrology traces its roots to [[Mesopotamia]] and spread to [[Ancient Greece]], Rome, the Islamic world, and Europe. Before the Enlightenment it was a scholarly tradition, closely related to [[Astronomy|astronomy]], meteorology, medicine, and [[Alchemy|alchemy]]. Since the end of the 19th century, researchers have found it to have no scientific validity or explanatory power. Contemporary Western astrology is often associated with horoscopes that purport to explain personality and predict events in a person's life, and belief in it has resurged since the 1960s."
+ },
+ {
+  "key": "Astrometry_4376ed",
+  "headword": "Astrometry",
+  "sort_key": "astrometry",
+  "entry": "Branch of [[Astronomy|astronomy]] concerned with precise measurements of the positions and movements of stars and other celestial bodies. It provides the kinematics and physical origin of the [[Solar System]] and the Milky Way. Its history is tied to star catalogs: around 190 BC [[Hipparchus]] used the catalog of his predecessors to discover Earth's precession, and his successor [[Ptolemy]] included a catalog of 1,022 stars in the *Almagest*. In the 16th century [[Tycho Brahe]] measured star positions with a precision of 15–35 arcsec. Friedrich Bessel, the father of modern astrometry, made the first measurement of stellar [[Parallax|parallax]], 0.3 arcsec for the binary star 61 Cygni. In the 1980s [[Charge-coupled device|charge-coupled devices]] replaced photographic plates and reduced optical uncertainties to one milliarcsecond. The [[European Space Agency]]'s Hipparcos satellite, operated from 1989 to 1993, took astrometry into orbit, and its successor Gaia (launched 2013) has mapped approximately 1.8 billion stars."
+ },
+ {
+  "key": "Astronaut_466362",
+  "headword": "Astronaut",
+  "sort_key": "astronaut",
+  "entry": "Person trained, equipped, and deployed by a human spaceflight program to serve as a commander or crew member of a [[Spacecraft|spacecraft]]. The word comes from the [[Ancient Greek]] words for \"star\" and \"sailor.\" It is generally reserved for professional space travelers, though it is sometimes applied to anyone who travels into space. Astronauts from Russia or the Soviet Union are typically called cosmonauts, and the informal term taikonaut is used for Chinese astronauts. In the United States the term is designated for use by [[NASA]], the Federal Aviation Administration, and the military, with slightly different criteria for each. Soviet cosmonaut [[Yuri Gagarin]] became the first person in space on April 12, 1961, aboard [[Vostok 1]]. Until 2002, astronauts were sponsored and trained exclusively by governments; the 2004 suborbital flight of the privately funded SpaceShipOne created the category of commercial astronaut."
+ },
+ {
+  "key": "Astronomical_coordinate_systems_3eec84",
+  "headword": "Astronomical coordinate systems",
+  "sort_key": "astronomical coordinate systems",
+  "entry": "Frameworks used in [[Astronomy|astronomy]] to specify the positions of celestial objects relative to a given reference frame, based on physical reference points available to an observer. They can give an object's position in [[Three-dimensional space|three-dimensional space]] or only its direction on the [[Celestial sphere|celestial sphere]]. Spherical coordinates are analogous to the [[Geographic coordinate system|geographic coordinate system]] used on Earth, and each system is named after its fundamental plane, which divides the celestial sphere into two equal hemispheres. The horizontal, or altitude-azimuth, system is based on the observer's position and horizon, so an object's coordinates change with time. The [[Equatorial coordinate system|equatorial system]] is fixed relative to the celestial poles and the March equinox; it is the normal system for most professional and many amateur astronomers, and modern star maps almost exclusively use it. The [[Ecliptic|ecliptic]] system uses the plane of Earth's orbit and was used to define the twelve [[Astrological sign|astrological signs]] of the zodiac."
+ },
+ {
+  "key": "Astronomical_object_c6cf7a",
+  "headword": "Astronomical object",
+  "sort_key": "astronomical object",
+  "entry": "Naturally occurring physical entity, association, or structure that exists within the universe. In astronomy the terms object and body are often used interchangeably, but a body is a single, tightly bound, contiguous physical object, such as an asteroid, moon, planet, or star, whereas an object may be a more complex structure, such as a [[Planetary system]], [[Star cluster]], nebula, or galaxy. A [[Comet|comet]] is both: its frozen nucleus is a body, and the whole comet, with its diffuse coma and tail, is an object. According to [[NASA]] astrophysicists, the earliest astronomical objects began to emerge plausibly 13.6 billion years ago, roughly 200 million years after the [[Big Bang]]. Early cultures regarded such bodies as deities and used their movements to tell the seasons. In 1543 [[Nicolaus Copernicus]] published a heliocentric model placing the Sun at the center of the Solar System, and in 1610 [[Galileo Galilei|Galileo]] observed the four largest moons of Jupiter, now called the Galilean moons."
+ },
+ {
+  "key": "Astronomical_unit_6d8530",
+  "headword": "Astronomical unit",
+  "sort_key": "astronomical unit",
+  "entry": "Unit of length defined as 149,597,870,700 m, symbol au, used primarily for measuring distances within the [[Solar System]] or around other stars. Historically it was conceived as the average [[Earth]]–[[Sun]] distance (the average of Earth's aphelion and perihelion), before its modern redefinition in 2012. One au is approximately equivalent to 499 light-seconds, and it is a fundamental component in the definition of the [[Parsec|parsec]]. In 1976 the International Astronomical Union (IAU) adopted a definition based on the Gaussian gravitational constant. In 2012 the IAU, noting that various symbols were in use, recommended the symbol \"au\" and fixed the unit as a conventional value aligned with the meter, independent of dynamical models."
+ },
+ {
+  "key": "Astrophysics_178c78",
+  "headword": "Astrophysics",
+  "sort_key": "astrophysics",
+  "entry": "Branch of astronomy that applies the methods and principles of physics and chemistry to the study of astronomical objects and phenomena, including the universe. James Keeler, one of its founders, said it seeks to ascertain \"what they are, rather than where they are,\" the latter being the concern of [[Celestial mechanics]]. Subjects include the Sun, other stars, galaxies, extrasolar planets, and the [[Cosmic microwave background|cosmic microwave background]]. Emissions are examined across the [[Electromagnetic spectrum|electromagnetic spectrum]], and the properties studied include luminosity, density, temperature, and chemical composition. Research also covers [[Dark matter]], dark energy, [[Black hole|black holes]], and the origin and ultimate fate of the universe. The field began to emerge in the 19th century from studies of the solar spectrum: by 1860 [[Gustav Kirchhoff]] and the chemist Robert Bunsen had shown that dark lines in the solar spectrum matched bright lines of known gases, and Kirchhoff deduced that the chemical elements in the Sun and stars were also found on Earth."
+ },
+ {
+  "key": "Asunci_n_b2d1e9",
+  "headword": "Asunción",
+  "sort_key": "asuncion",
+  "entry": "City (pop., 2022: 462,241), capital and largest city of [[Paraguay]], on the eastern bank of the Paraguay River just north of its confluence with the Pilcomayo River. Administratively it forms an autonomous capital district, not part of any department. It is one of the oldest cities in South America and is known as the \"Mother of Cities\" because Spanish colonial expeditions departed from it to found other cities, including the second foundation of [[Buenos Aires]]. Its [[Metropolitan area|metropolitan area]], Gran Asunción, exceeds 2.3 million inhabitants and concentrates 70% of national GDP. The city is the seat of the executive, legislative, and judicial powers and the headquarters of the Permanent Review Court of Mercosur; the South American Football Confederation (CONMEBOL) is headquartered in the nearby district of Luque. Asunción will host the 2031 Pan American Games."
+ },
+ {
+  "key": "Aswan_19aec9",
+  "headword": "Aswan",
+  "sort_key": "aswan",
+  "entry": "City in Upper [[Egypt]], capital of Aswan Governorate, on the east bank of the [[Nile]] at the first cataract. It is among the oldest continuously inhabited cities, with a recorded history of more than 2,600 years. As the ancient city of Swenett, later called Syene, it was the southern frontier of [[Ancient Egypt]], a garrison town, and a place where tolls and customs were levied on passing boats. Its [[Granite|granite]] quarries supplied many ancient monuments, and they still operate. The modern city is a busy market and a global winter tourist destination and includes the formerly separate community on Elephantine island. Five monuments within the UNESCO [[World Heritage Site]] of the Nubian Monuments are in the city, including the Old and Middle Kingdom tombs of Qubbet el-Hawa and the stone quarries with the Unfinished Obelisk. Its Nubian Museum holds finds from the campaign to save the monuments of [[Nubia|Lower Nubia]] before the [[Aswan High Dam|Aswan Dam]] flooded the region."
+ },
+ {
+  "key": "Aswan_High_Dam_cf1fe8",
+  "headword": "Aswan High Dam",
+  "sort_key": "aswan high dam",
+  "entry": "Embankment dam across the [[Nile]] at [[Aswan]], Egypt, one of the world's largest. Built between 1960 and 1970 with help from the [[Soviet Union]], it was designed by Nikolai Aleksandrovich Malyshev of the Moscow-based Hydroproject Institute to control floods, increase water storage for [[Irrigation|irrigation]], and generate [[Hydroelectricity|hydroelectricity]]. It was seen as pivotal to Egypt's industrialization plans and, when completed, was the tallest earthen dam in the world. It created the Lake Nasser reservoir. The Aswan Low Dam, completed in 1902, had too small a capacity to stop floods and droughts, which could destroy crops or cause famine. The High Dam allowed floods to be controlled and water to be stored for release over several years, protecting the economically important cotton crop. Planning followed the overthrow of the monarchy by the Free Officers Movement, including [[Gamal Abdel Nasser]]. Its construction required relocating Nubian populations and ancient temples such as Philae."
+ },
+ {
+  "key": "Atacama_Desert_327393",
+  "headword": "Atacama Desert",
+  "sort_key": "atacama desert",
+  "entry": "Desert plateau on the Pacific coast of South America, in northern [[Chile]], stretching over a strip of land about 1,600 km long west of the [[Andes]] and covering about 105,000 sq km. It is the driest nonpolar desert in the world, the second driest overall behind some spots in the McMurdo Dry Valleys, and the largest [[Fog|fog]] desert. Average rainfall is about 15 mm a year, and some locations receive only 1 to 3 mm. Its aridity results from a constant temperature inversion caused by the cool Humboldt Current and a strong Pacific anticyclone, and from a two-sided rain shadow between the Andes and the Chilean Coast Range. Temperatures are consistently mild. Because of its similarity to the Martian environment, it has been used to simulate expeditions to [[Mars]]. Its dry, stable air makes it a leading site for ground-based [[Observatory|astronomy]], and the region has large [[Copper|copper]] mines."
+ },
+ {
+  "key": "Atacama_Large_Millimeter_Array_02fe18",
+  "headword": "Atacama Large Millimeter Array",
+  "sort_key": "atacama large millimeter array",
+  "entry": "Astronomical interferometer of 66 [[Radio telescope|radio telescopes]] in the [[Atacama Desert]] of northern [[Chile]], which observe electromagnetic radiation at millimeter and submillimeter wavelengths. It stands on the Chajnantor plateau at 5,000 m, a site chosen for its high elevation and low humidity, which reduce noise and signal attenuation from Earth's atmosphere. The antennas can be moved over distances from 150 m to 16 km, giving the array a variable \"zoom,\" and its high sensitivity comes mainly from the large number of dishes. It provides insight into star birth during the early Stelliferous era and detailed imaging of local star and planet formation. It is an international partnership among [[Europe]], the [[United States]], [[Canada]], [[Japan]], South Korea, Taiwan, and Chile. Costing about US$1.4 billion, it is the most expensive ground-based telescope in operation. Scientific observations began in the second half of 2011, and the array has been fully operational since March 2013."
+ },
+ {
+  "key": "Atahualpa_cdf27b",
+  "headword": "Atahualpa",
+  "sort_key": "atahualpa",
+  "entry": "Last effective [[Inca Empire|Inca]] emperor, reigning from April 1532 until his capture and execution the following year during the [[Spanish conquest of the Inca Empire|Spanish conquest]]. A son of the emperor Huayna Cápac, who died around 1525 in a [[Smallpox|smallpox]] epidemic, he accepted his half-brother Huáscar as the new emperor and became governor of [[Quito]]. Relations deteriorated, and from 1529 to 1532 they contested the succession in the Inca Civil War, in which Atahualpa defeated Huáscar's forces and took him prisoner. In November 1532 [[Francisco Pizarro]] and his Spanish conquistadors captured Atahualpa in an ambush at Cajamarca. In captivity he gave a ransom in exchange for a promise of release and arranged Huáscar's execution. After receiving the ransom, the Spanish accused him of treason, conspiracy against the Spanish Crown, and the murder of Huáscar, and sentenced him to burning at the stake; after his baptism in July 1533 he was garroted instead."
+ },
+ {
+  "key": "Atal_Bihari_Vajpayee_5c8d1c",
+  "headword": "Vajpayee, Atal Bihari",
+  "sort_key": "vajpayee atal bihari",
+  "entry": "Indian statesman and poet, prime minister of India for two weeks in 1996 and from 1998 to 2004. He was the first non-Congress prime minister to serve a full term. A volunteer and full-time functionary of the [[Rashtriya Swayamsevak Sangh]], he was a co-founder of the [[Bharatiya Janata Party]] (BJP) and its first president in 1980. He served in Parliament for over five decades, elected ten times to the *Lok Sabha* and twice to the *Rajya Sabha*. As prime minister he oversaw the Pokhran-II nuclear tests in 1998, traveled to Lahore by bus to meet Nawaz Sharif, and, after the 1999 [[Kargil War]], invited Pervez Musharraf to a summit at [[Agra]]. His government encouraged the private sector and foreign investment and privatized some state-owned corporations. His tenure also saw the 2001 Parliament attack and the 2002 Gujarat riots, which drew national and international criticism. He received the Padma Vibhushan in 1992 and the Bharat Ratna, India's highest civilian honor."
+ },
+ {
+  "key": "Athanasius_of_Alexandria_ae9ed2",
+  "headword": "Athanasius of Alexandria",
+  "sort_key": "athanasius of alexandria",
+  "entry": "Egyptian Christian theologian and 20th patriarch of [[Alexandria]], whose intermittent episcopacy spanned 45 years (328–373). As a deacon and assistant to Bishop Alexander, he took a leading role against [[Arius]] and Arianism at the [[First Council of Nicaea]] in 325 and three years later succeeded Alexander as patriarch. His conflicts with the Arians and with the emperors Constantine, Constantius II, Julian, and Valens led to five exiles totaling 17 years. His writings include anti-Arian polemics, *On the Incarnation*, and a biography of Saint Anthony the Great. In his 39th Festal Letter of 367 he gave the earliest complete list of the 27 books of the [[New Testament]]. He is venerated as a saint in the [[Catholic Church]], the [[Eastern Orthodox Church|Eastern Orthodox Church]], the Oriental Orthodox Churches, and others, is traditionally honored as one of the four Great Greek Church Fathers, and is known as the \"Father of Orthodoxy.\""
+ },
+ {
+  "key": "Athena_582ca4",
+  "headword": "Athena",
+  "sort_key": "athena",
+  "entry": "Ancient Greek goddess associated with wisdom, warfare, and handicraft, later syncretized with the Roman goddess Minerva. She was regarded as the patron and protectress of various cities, particularly [[Athens]], from which she most likely received her name; her temples usually stood atop the city's acropolis, and the [[Parthenon]] is dedicated to her. Her major symbols include owls, [[Olive|olive]] trees, and snakes, and in art she is generally shown wearing a helmet and holding a spear. She was also a warrior goddess and the patron of craft and weaving. In myth she was born from the forehead of her father Zeus and won the patronage of Athens from [[Poseidon]] by creating the first olive tree. With Aphrodite and Hera, she was one of three goddesses whose feud resulted in the [[Trojan War]]. In the *Iliad* she assists the Achaeans, and in the *Odyssey* she is the tutelary deity of Odysseus. Since the [[Renaissance]] she has been an international symbol of wisdom, the arts, and classical learning."
+ },
+ {
+  "key": "Athens_e14045",
+  "headword": "Athens",
+  "sort_key": "athens",
+  "entry": "City (pop., 2021: 643,452), capital of [[Greece]] and of the Attica region, and the southernmost capital on the European mainland. It is one of the world's oldest cities, with a recorded history spanning over 3,400 years. According to Greek mythology it was named after [[Athena]], but modern scholars generally agree that the goddess took her name from the city. [[Classical Athens]] was one of the most powerful city-states of ancient Greece and a center of democracy, the arts, education, and philosophy, and it is often regarded as the cradle of Western civilization. The [[Parthenon]] on the [[Acropolis of Athens|Acropolis]], is one of two UNESCO [[World Heritage Site|World Heritage Sites]] in the city, along with the medieval Daphni Monastery. The port of Piraeus is the second-busiest passenger port in Europe. The city hosted the first modern Olympic Games in 1896 and the 2004 Summer [[Olympic Games|Olympics]]."
+ }
+]
