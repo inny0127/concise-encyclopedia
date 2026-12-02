@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Laos_601aeb",
+  "headword": "Laos",
+  "sort_key": "laos",
+  "entry": "Landlocked country in Southeast Asia, officially the Lao People's Democratic Republic (pop., 2025 census: 6,744,701). The capital and most populous city is [[Vientiane]]. Mostly mountainous and forested, Laos borders Myanmar, China, Vietnam, Cambodia, and Thailand, and the [[Mekong]] River forms part of its western boundary. The kingdom of [[Lan Xang]] existed from the 14th to 18th centuries and split in 1707 into three kingdoms, which were unified in 1893 under French rule as part of [[French Indochina]]. Laos regained full independence in 1953 as a constitutional monarchy. A civil war from 1959 to 1975 between the communist Pathet Lao and the Royal Lao Armed Forces ended with the founding of the Lao People's Democratic Republic, governed since by the Lao People's Revolutionary Party as the sole party. Laos belongs to [[ASEAN]] and has three [[World Heritage Site|UNESCO World Heritage Sites]]: Luang Prabang, Vat Phou, and the Plain of Jars. Agriculture employs over 60% of the workforce."
+ },
+ {
+  "key": "Lapita_culture_b3cc67",
+  "headword": "Lapita culture",
+  "sort_key": "lapita culture",
+  "entry": "Neolithic [[Austronesian peoples|Austronesian]] people and material culture that settled Island Melanesia by sea from about 1600 to 500 BCE. The Lapita are believed to have originated in the northern Philippines, and their dentate-stamped pottery, decorated with a toothed stamp in geometric designs, closely resembles pottery from the Nagsabaran site in northern [[Luzon]]. Other artifacts include shell objects, ground-stone adzes, and flaked tools of obsidian. They kept pigs, dogs, and chickens, grew root and tree crops such as [[Taro|taro]], yam, [[Coconut|coconuts]], bananas, and breadfruit, and traded over long distances. They intermarried with Papuan populations to various degrees and are direct ancestors of the Austronesian peoples of [[Polynesia]], eastern Micronesia, and Island Melanesia. The name comes from a word misheard during a 1952 excavation in [[New Caledonia]]. More than 200 sites range over 4,000 km from Melanesia to Fiji and Tonga, with the eastern limit in Samoa."
+ },
+ {
+  "key": "Laplace_s_equation_3dcbdb",
+  "headword": "Laplace's equation",
+  "sort_key": "laplace s equation",
+  "entry": "Second-order [[Partial differential equation|partial differential equation]], named after [[Pierre-Simon Laplace]], who first studied its properties. It is often written ∇²f = 0 or Δf = 0, where Δ is the [[Laplace operator]] and f is a twice-differentiable real-valued function. Its twice continuously differentiable solutions, called harmonic functions, are important in electrostatics, gravitation, and [[Fluid dynamics|fluid dynamics]]. The equation describes equilibrium, or situations that do not depend explicitly on time, and in heat conduction it is the steady-state [[Heat equation|heat equation]]. If the right-hand side is a given function, the equation becomes Poisson's equation, a generalization. Laplace's and Poisson's equations are the simplest examples of elliptic partial differential equations, and the general theory of solutions to Laplace's equation is known as potential theory. Any linear combination of solutions is also a solution (the principle of superposition). In the Dirichlet problem the boundary values are prescribed, and in the Neumann problem the normal derivative is."
+ },
+ {
+  "key": "Laplace_transform_1fe915",
+  "headword": "Laplace transform",
+  "sort_key": "laplace transform",
+  "entry": "Integral transform that converts a function of a real variable (usually time) into a function of a complex variable s. For suitable functions f it is defined as ℒ{f}(s) = ∫₀^∞ f(t)e⁻ˢᵗ dt, where s is a complex number. It turns differentiation and integration into the algebraic operations of multiplication and division, and [[Convolution|convolution]] into multiplication, so that linear [[Differential equation|differential equations]] and dynamical systems become algebraic equations that can be solved and then transformed back by the inverse Laplace transform. It is closely related to the [[Fourier transform]] and, unlike it, often yields an analytic function. The transform is named for [[Pierre-Simon Laplace]], who used a similar transform in his work on probability theory. Integrals of this kind attracted his attention in 1782, following [[Leonhard Euler]], and in 1785 he began applying such transforms to whole equations."
+ },
+ {
+  "key": "Lard_983570",
+  "headword": "Lard",
+  "sort_key": "lard",
+  "entry": "Semi-solid white fat obtained by rendering the fatty tissue of a pig, distinguished from tallow, which comes from cattle or sheep. It can be rendered by steaming, boiling, or dry heat, and if properly rendered is nearly odorless and tasteless. Lard has a high saturated fatty acid content and no trans fat, though by weight it has less saturated fat and cholesterol than an equal amount of [[Butter|butter]]. Leaf lard, from the fat around the kidneys and inside the loin, is the highest grade and is valued for flaky pie crusts. Many cuisines use lard as a cooking fat, shortening, or spread. In the 19th century it was used much like butter in North America and many European nations, and it substituted for butter during [[World War II]]. Vegetable shortenings and oils have since ceded it much of its place in western cooking, though many cooks still favor it. Production is led by [[China]], followed by [[Germany]], [[Brazil]], the United States, and [[Russia]]."
+ },
+ {
+  "key": "Large_Hadron_Collider_ee9476",
+  "headword": "Large Hadron Collider",
+  "sort_key": "large hadron collider",
+  "entry": "World's largest and highest-energy [[Particle accelerator|particle accelerator]], built by [[CERN]] between 1998 and 2008 in collaboration with over 10,000 scientists. It lies in a tunnel about 27 km (17 mi) in circumference, as deep as 175 m, beneath the France–Switzerland border near [[Geneva]]. It primarily collides proton beams, though it can also accelerate heavy ions, as in lead–lead and proton–lead collisions. Nine detectors, each designed to detect different phenomena, are positioned around its four crossing points. The first collisions came in 2010 at 3.5 tera-electronvolts (TeV) per beam. The discovery of the [[Higgs boson]] was announced in 2012, completing the [[Standard Model]] of particle physics. After upgrades in 2013–15, the beams reached 6.5 TeV (13.0 TeV total collision energy). Its experiments also explore other open questions, including whether known particles have [[Supersymmetry|supersymmetric]] partners, whether extra dimensions exist, and the nature of [[Dark matter|dark matter]]."
+ },
+ {
+  "key": "Large_Magellanic_Cloud_a58bb5",
+  "headword": "Large Magellanic Cloud",
+  "sort_key": "large magellanic cloud",
+  "entry": "[[Dwarf galaxy]] and satellite of the [[Milky Way]], about 163,000 light-years away. It is the second- or third-closest galaxy to the Milky Way and the fourth-largest in the [[Local Group]], with roughly one-hundredth the mass of the Milky Way and a diameter of about 32,200 light-years. Classified as a Magellanic spiral, it has a stellar bar that is geometrically off-center, suggesting that it was once a barred dwarf spiral whose arms were disrupted, likely by tidal interactions with the [[Small Magellanic Cloud]] and the Milky Way. It is predicted to merge with the Milky Way in about 2.4 billion years. Visible from the Southern Hemisphere as a faint cloud, it straddles the constellations Dorado and Mensa. The first confirmed recorded observation was by [[Amerigo Vespucci]] in 1502, and [[Ferdinand Magellan]]'s sighting in 1519 brought it into common Western knowledge; it bears his name. In 2025 the Center for Astrophysics announced strong evidence for a [[Supermassive black hole|supermassive black hole]] of about 600,000 solar masses."
+ },
+ {
+  "key": "Large_intestine_5a3af6",
+  "headword": "Large intestine",
+  "sort_key": "large intestine",
+  "entry": "Last part of the [[Gastrointestinal tract|gastrointestinal tract]] and digestive system in [[Tetrapod|tetrapods]], also called the large bowel. It is shorter than the [[Small intestine|small intestine]] but wider, and in humans it is about 1.5 m (5 ft) long, about one-fifth of the whole tract. In mammals it consists of the cecum, colon, rectum, and anal canal. The colon, the longest part, has a segmented appearance from a series of saccules called haustra and is divided into ascending, transverse, descending, and sigmoid sections. Water and salts are absorbed here, with about 1.5 liters of water reaching the colon each day, and gut microbiota ferment unabsorbed material. The remaining waste is stored in the rectum as feces before removal by [[Defecation|defecation]]. The [[Appendix (anatomy)|appendix]] develops from the cecum and is considered part of the gut-associated lymphoid tissue, though its function is uncertain."
+ },
+ {
+  "key": "Large_language_model_5c5dd8",
+  "headword": "Large language model",
+  "sort_key": "large language model",
+  "entry": "Type of [[Machine learning|machine learning]] model, typically a neural network, trained on a vast amount of text for natural language processing tasks, especially language generation. LLMs can generate, summarize, translate, and analyze text, and they are the basis for many modern [[Chatbot|chatbots]], such as [[ChatGPT]]. Most are based on the transformer architecture, introduced by Google researchers in 2017 in the paper \"Attention Is All You Need.\" Generative pre-trained transformers (GPTs) are pre-trained to predict the next word and then often fine-tuned to follow instructions and behave as assistants. The consumer chatbot ChatGPT, released in late 2022, received extensive media coverage and public attention by 2023. Biased or inaccurate training data can make output less reliable. A software harness can give a model memory and access to tools such as web search. Benchmark evaluations attempt to measure reasoning, factual accuracy, alignment, and safety."
+ },
+ {
+  "key": "Larisa_Latynina_2671da",
+  "headword": "Latynina, Larisa",
+  "sort_key": "latynina larisa",
+  "entry": "Soviet former artistic gymnast, born in Kherson. Between 1956 and 1964 she won 14 individual Olympic medals and four team medals for the [[Soviet Union]], 18 in all: nine gold, five silver, and four bronze. Her nine golds are the record for a female gymnast, and her total was a record for 48 years. She debuted internationally at the 1954 World Championships in Rome, winning team gold, and made her [[Olympic Games|Olympic]] debut in Melbourne in 1956, winning the all-around and leading the Soviet team to victory. In 1960 in Rome she led the Soviets to the first four places in the all-around, won the team title, and defended her floor title. She won the all-around at the 1962 World Championships, beating Věra Čáslavská, who beat her in the 1964 Olympic all-around; Latynina still won team and floor golds. She is credited with helping to establish the Soviet Union as a dominant force in gymnastics."
+ },
+ {
+  "key": "Lark_0e78da",
+  "headword": "Lark",
+  "sort_key": "lark",
+  "entry": "[[Passerine]] bird of the family Alaudidae, with 98 living species in 24 [[Genus|genera]]. Larks are small to medium-sized, 12 to 24 cm (4.7 to 9.4 in) long and 15 to 75 g in mass. Most have streaked brown plumage that provides [[Camouflage|camouflage]] on the ground, especially on the nest, and long hind claws thought to give stability while standing. The family has a cosmopolitan distribution, with the most species in Africa; only the horned lark occurs in North America and only Horsfield's bush lark in Australia. Habitats vary widely, though many species live in drier regions. Adults of most species eat mainly seeds, but all feed their young [[Insect|insects]] for at least the first week after hatching, and many species dig with their bills to uncover food. Larks are known for songs delivered in prolonged aerial song-flights, and most nest on the ground. The word lark without qualification often refers to the Eurasian skylark (*Alauda arvensis*)."
+ },
+ {
+  "key": "Larva_93f506",
+  "headword": "Larva",
+  "sort_key": "larva",
+  "entry": "Distinct juvenile form that many animals undergo before [[Metamorphosis|metamorphosis]] into the next life stage. Animals with indirect development, such as [[Insect|insects]], some arachnids, [[Amphibian|amphibians]], and [[Cnidaria|cnidarians]], typically have a larval phase. A larva generally looks very different from the adult, as a caterpillar does from a butterfly, and may have unique structures and a different diet. Larvae are frequently adapted to different environments: [[Tadpole|tadpoles]] live almost exclusively in water, while adult frogs can live outside it. Living apart can shelter larvae from predators and reduce competition with adults. In polychaetes, [[Barnacle|barnacles]], and sea squirts, the adults are immobile but the larvae are mobile and disperse the species. In many eusocial Hymenoptera, female workers feed the larvae. Some larvae, such as those of the [[Axolotl|axolotl]], do not develop further into the adult form, a type of neoteny. The larval form does not always reflect the group's evolutionary history: in insects the larval stage often evolved secondarily."
+ },
+ {
+  "key": "Las_Meninas_ccf0c9",
+  "headword": "Las Meninas",
+  "sort_key": "las meninas",
+  "entry": "1656 oil painting by [[Diego Velázquez]] in the [[Museo del Prado]], [[Madrid]]. Velázquez was the leading artist at the court of Philip IV of Spain and of the Spanish Golden Age. The painting is believed to depict a room in the Royal Alcázar of Madrid and shows the five-year-old Infanta Margaret Theresa surrounded by maids of honor, a chaperone, a bodyguard, two dwarfs, and a dog. Behind them Velázquez portrays himself working at a large canvas and looking out toward the viewer, while a mirror on the back wall reflects the upper bodies of the king and queen. Its enigmatic composition raises questions about reality and illusion and about the uncertain relationship between viewer and figures. The Italian painter Luca Giordano called it the \"theology of painting.\" It has become a focal point of scholarly debate about representation, spectatorship, and the social status of the artist; [[Michel Foucault]] opened *The Order of Things* (1966) with an analysis of it."
+ },
+ {
+  "key": "Las_Vegas_05c27b",
+  "headword": "Las Vegas",
+  "sort_key": "las vegas",
+  "entry": "City (pop., 2020: 641,903), most populous in [[Nevada]] and seat of Clark County; the metropolitan area has an estimated 2.4 million residents. Located in the [[Mojave Desert]], it is an internationally renowned resort city, known for gambling, shopping, fine dining, entertainment, and nightlife, and famous for its large casino-hotels. Most of these venues are downtown or on the [[Las Vegas Strip|Strip]], which lies outside city limits in the unincorporated towns of Paradise and Winchester. The name is Spanish for \"the meadows,\" applied to the fertile lowlands near local springs. Settled in 1905, when land beside the [[Union Pacific Railroad]] tracks was auctioned, and incorporated in 1911, it grew rapidly after Nevada legalized [[Gambling|casino gambling]] in 1931, the year construction began on the tunnels of nearby [[Hoover Dam]]. Its population increased 85.2% between 1990 and 2000. The city bills itself the Entertainment Capital of the World and attracts over 40.8 million visitors annually."
+ },
+ {
+  "key": "Laser_cutting_240ce9",
+  "headword": "Laser cutting",
+  "sort_key": "laser cutting",
+  "entry": "Manufacturing technology in which a high-power [[Laser|laser]] vaporizes material to leave a cut edge. Typically industrial, it is also used by schools, small businesses, architecture, and hobbyists. Optics and computer numerical control (CNC) direct the focused beam along the pattern to be cut. The material melts, burns, vaporizes, or is blown away by a jet of gas, leaving an edge whose surface finish can be classified under standards such as ISO 9013. The first production laser cutting machine drilled holes in diamond dies in 1965; the British pioneered laser-assisted oxygen jet cutting for metals in 1967, and in the early 1970s it was put into production to cut titanium for aerospace, while CO₂ lasers were adapted to cut nonmetals such as textiles. CO₂ lasers suit cutting, boring, engraving, and [[Welding|welding]]; Nd:YAG lasers are used where very high power is needed. Tolerances can be as fine as 0.1 mm, though toxic fumes from PVC and ABS limit the materials used."
+ },
+ {
+  "key": "Lata_Mangeshkar_d039d7",
+  "headword": "Mangeshkar, Lata",
+  "sort_key": "mangeshkar lata",
+  "entry": "Indian playback singer and occasional music composer. Born in [[Indore]], she acted in her father's musical plays from the age of five and began her professional singing career in 1942, after his death. Over eight decades she recorded songs in over thirty-six Indian languages and a few foreign ones, mainly Hindustani, Bengali, and Marathi, and was given honorific titles such as \"Queen of Melody\" and \"Voice of the Millennium.\" She is considered one of the greatest and most influential singers of the [[Indian subcontinent]]. In 1974 she became the first Indian playback singer to perform at the Royal Albert Hall in [[London]]. She received the Dadasaheb Phalke Award from the [[Government of India]] in 1989 and the Bharat Ratna in 2001, becoming only the second singer to receive India's highest civilian honor, and in 2009 France made her an officer of the Legion of Honour. [[Guinness World Records]] listed her as the most recorded artist in history until her sister Asha Bhosle replaced her."
+ },
+ {
+  "key": "Late_Bronze_Age_collapse_884db6",
+  "headword": "Late Bronze Age collapse",
+  "sort_key": "late bronze age collapse",
+  "entry": "Period of societal collapse in the eastern Mediterranean and Near East during the late 13th to early 12th century BC, thought to have affected especially Egypt, [[Anatolia]], the Aegean, eastern [[Libya]], and the [[Balkans]]. The palace economy of [[Mycenaean Greece]], the Aegean, and Anatolia broke apart into the small, isolated village cultures of the Greek Dark Ages (c. 1200 to c. 800 BC). The Hittite Empire collapsed, while the Middle Assyrian Empire and the [[New Kingdom of Egypt]] survived in weakened forms and the [[Phoenicia|Phoenicians]] gained autonomy. Ugarit was destroyed, trade routes were interrupted, and literacy fell in much of the area. Causes proposed since the 19th century include climate change, volcanic eruptions, droughts, disease, invasions by the [[Sea Peoples]], increased ironworking, and changes in military technology that brought the decline of chariot warfare. Later scholarship found many reported destructions misdated or never to have happened, and holds that the collapse was more limited than once thought."
+ },
+ {
+  "key": "Late_Devonian_mass_extinction_1bd9ce",
+  "headword": "Late Devonian mass extinction",
+  "sort_key": "late devonian mass extinction",
+  "entry": "Mass extinction at the boundary between the Frasnian and Famennian ages of the Late [[Devonian]], around 372.15 million years ago, also called the Kellwasser event. It is placed among the \"Big Five\" mass extinctions, with likely around 40% of marine species lost, though its severity is contested. A second extinction, the Hangenberg event, followed about 13 million years later, around 358.86 million years ago, ending the Devonian. The extinction seems to have affected only marine life. Hard-hit groups included brachiopods, [[Trilobite|trilobites]], and reef-building organisms, which almost completely disappeared; [[Placoderm|placoderms]] were hit hard by the Kellwasser event and died out in the Hangenberg event. The causes are unclear: leading hypotheses involve changes in sea level and ocean anoxia, possibly triggered by global cooling or oceanic volcanism, and a [[Comet|comet]] impact has also been suggested. Oceanic anoxia preserved organic matter, which, with porous reef rock, made Devonian rocks an important source of oil, especially in [[Canada]] and the [[United States]]."
+ },
+ {
+  "key": "Late_Ordovician_mass_extinction_13fc15",
+  "headword": "Late Ordovician mass extinction",
+  "sort_key": "late ordovician mass extinction",
+  "entry": "Mass extinction at the end of the [[Ordovician]] period, roughly 445 million years ago, the first of the \"Big Five.\" It is often considered the second-largest known extinction event by percentage of genera lost, behind only the end-Permian, eliminating 49–60% of marine genera and nearly 85% of marine species. It is traditionally seen as two pulses. The first, typically attributed to a glaciation that expanded over [[Gondwana]] and shifted Earth from a greenhouse to an icehouse climate, destroyed habitats on the continental shelves. The second came as the glaciation receded and warm conditions returned, and was associated with worldwide anoxia. One third of all brachiopod and bryozoan families disappeared, along with numerous groups of conodonts, [[Trilobite|trilobites]], echinoderms, corals, bivalves, and graptolites. Despite its taxonomic severity, it produced no major changes to ecosystem structures. Diversity recovered over the first 5 million years of the [[Silurian]] period."
+ },
+ {
+  "key": "Late_antiquity_12d50c",
+  "headword": "Late antiquity",
+  "sort_key": "late antiquity",
+  "entry": "Period between [[Classical antiquity|classical antiquity]] and the early Middle Ages, approximately c. 250–750, though its exact start and end dates are debated. It was an era of massive political and religious transformation. Diocletian reorganized the Roman Empire, and [[Constantine the Great]] made Christianity legal with the Edict of Milan in 313. The period saw the end of the [[Western Roman Empire]] and of the [[Sasanian Empire]], the Arab conquests and formation of the [[Rashidun Caliphate]], and the transformation of the [[Byzantine Empire]] into a militarized and Christianized society; [[Justinian I]] codified Roman law. It marked the origins or ascendance of Christianity, Rabbinic Judaism, and Islam, and the canonization of the Bible and the Quran. Peter Brown's *The World of Late Antiquity* (1971) revised the view of [[Edward Gibbon]] of a stale and ossified classical culture, and many historians now emphasize renewal and adaptation. The term has largely replaced \"Dark Ages\" for the period."
+ }
+]
