@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Computer_file_ad8791",
+  "headword": "Computer file",
+  "sort_key": "computer file",
+  "entry": "Named collection of data treated as a unit by the system that manages it, today called a [[File system|file system]]. A file may store a written message, document, spreadsheet, image, video, program, or other data, and some files store several data types at once. Through programs a person can open, read, change, save, and close a file, which may be reopened, modified, and copied any number of times. On most modern operating systems files are organized as one-dimensional arrays of [[Byte|bytes]], and a file's format is defined by its content. A file manager lets users move, create, delete, and rename files and directories (folders). Files can be shared between computers and mobile devices via removable media, networks, or the [[Internet]]. The word derives from the Latin *filum* (\"a thread, string\"), and its modern sense originated c. 1961 with the introduction of the file system concept by the Burroughs MCP and the MIT Compatible Time-Sharing System."
+ },
+ {
+  "key": "Computer_graphics_dd8b11",
+  "headword": "Computer graphics",
+  "sort_key": "computer graphics",
+  "entry": "Field of computer science concerned with generating images and art with the aid of computers. It is a core technology in digital photography, film, [[Video game|video games]], [[Digital art|digital art]], and cell phone and computer displays. The phrase was coined in 1960 by Verne Hudson and William Fetter of [[Boeing]]; in film the field is often called computer-generated imagery (CGI). Imagery is categorized as two-dimensional (2D), three-dimensional (3D), and animated graphics, and 3D has become more common as technology has improved. The field grew from advances in electrical engineering, electronics, and television, including the [[Cathode ray tube|cathode ray tube]], and emerged as a discipline in the 1950s and the post-World War II period. Ivan Sutherland's *Sketchpad* (1963) introduced interactive, constraint-based drawing. Applications include entertainment, engineering design through CAD systems, medical imaging, and scientific visualization, and modern work includes real-time ray tracing and GPU acceleration."
+ },
+ {
+  "key": "Computer_hardware_914c42",
+  "headword": "Computer hardware",
+  "sort_key": "computer hardware",
+  "entry": "Physical components of a computer. Hardware includes the [[Central processing unit|central processing unit]] (CPU), [[Random-access memory|random-access memory]] (RAM), motherboard, data storage, graphics card, sound card, and case, as well as external devices such as a monitor, mouse, keyboard, and speakers. [[Software]], by contrast, is a set of written instructions that hardware can store and run. Some of the earliest computing devices date to the 17th century: [[Blaise Pascal]] designed a gear-based device that could add and subtract in 1642. [[Charles Babbage]] invented the difference engine and designed a general-purpose computer that was never built. In 1936 [[Alan Turing]] developed the universal Turing machine, and advances in relays and vacuum tubes later enabled the first computers. In 1945 [[John von Neumann]], working on the [[ENIAC]] project, devised the von Neumann architecture, with a centralized memory storing both data and programs, which has served as the template for most modern computers."
+ },
+ {
+  "key": "Computer_keyboard_58306c",
+  "headword": "Computer keyboard",
+  "sort_key": "computer keyboard",
+  "entry": "Input device modeled on the [[Typewriter|typewriter]] keyboard, using an arrangement of keys that act as mechanical levers or electronic switches. Its layouts descend largely from teleprinters and keypunches. Teleprinter-style keyboards have been the main input method for computers since the 1970s, replacing punched cards and paper tape, supplemented by the [[Computer mouse|mouse]] since the 1980s and the touchscreen since the 2000s. Most keys produce a symbol, while others, such as the escape key, prompt the computer to execute system commands. Software interprets key presses, since the scan code tells the computer only which physical key was pressed or released. Most full-size keyboards use one of three mechanical layouts, ISO, ANSI, or JIS. The QWERTY layout was patented in 1878 by Christopher Latham Sholes. Keyboards connect by [[USB]], [[Bluetooth]], or wireless protocols, and smartphones and tablets use virtual keyboards."
+ },
+ {
+  "key": "Computer_monitor_fa7b3e",
+  "headword": "Computer monitor",
+  "sort_key": "computer monitor",
+  "entry": "Output device that displays information in pictorial or textual form. The name comes from the panel of lights on early electronic computers that let engineers monitor the machine's internal state. A monitor comprises a visual display, support electronics, a power supply, housing, electrical connectors, and external controls. Before the mid-2000s most monitors used a [[Cathode ray tube|cathode ray tube]] (CRT); modern monitors typically use an LCD with LED backlight, which replaced CCFL backlighting by the 2010s. Monitors connect to their host computer via [[DisplayPort]], [[HDMI]], [[USB-C]], DVI, or VGA. Monitors were originally used for data processing and television sets for video, but from the 1980s computers and their monitors have been used for both. Since 2010 the typical aspect ratio of both televisions and monitors has changed from 4:3 to 16:9. Most monitors lack integrated speakers or TV tuners. They were formerly called visual display units (VDU), a term that mostly fell out of use by the 1990s."
+ },
+ {
+  "key": "Computer_mouse_91d7af",
+  "headword": "Computer mouse",
+  "sort_key": "computer mouse",
+  "entry": "Hand-held pointing device that detects two-dimensional motion relative to a surface and translates it into movement of a cursor on a display, allowing smooth control of a graphical user interface. [[Douglas Engelbart]] of the Stanford Research Institute gave the first public demonstration of a mouse controlling a computer system in 1968, as part of The Mother of All Demos, and his design was patented in 1970. The earliest known written use of the term for a computer pointing device is in Bill English's July 1965 publication, likely from the device's resemblance to a mouse, with the cord as its tail. Early mice used two wheels and later a rolling ball, while most modern mice use optical detection with no moving parts. Xerox commercialized the mouse with the 8010 Star workstation in 1981, and Apple's Macintosh in 1984 popularized it for consumer use. Most mice have one or more buttons, many add scroll wheels or touch surfaces, and many modern mice are cordless and use short-range radio."
+ },
+ {
+  "key": "Computer_network_427c4b",
+  "headword": "Computer network",
+  "sort_key": "computer network",
+  "entry": "Group of communicating computers and peripherals, called hosts, that exchange data via communication protocols, with the help of networking hardware. Hosts are identified by network addresses and may also have hostnames. The physical medium may be copper cable, [[Optical fiber|optical fiber]], or radio, and the arrangement of hosts and hardware is called the network topology. In 1940 George Stibitz of [[Bell Labs]] connected a teletype at Dartmouth to his Complex Number Calculator, the first real-time, remote use of a computing machine. In the 1960s Paul Baran and Donald Davies independently invented packet switching, and the NPL network in the United Kingdom pioneered its implementation in 1968–69. [[ARPANET]] launched in 1969 as the first operational packet-switched network, and TCP/IP was standardized in 1983. Almost all computers are now connected to a network, such as the global [[Internet]], which supports the [[World Wide Web|World Wide Web]], email, digital video and audio, printers, and storage servers."
+ },
+ {
+  "key": "Computer_program_0da0b2",
+  "headword": "Computer program",
+  "sort_key": "computer program",
+  "entry": "Sequence or set of instructions in a [[Programming language|programming language]] for a computer to execute. A program is one component of software, which also includes documentation and other intangible components. In human-readable form it is called source code, which a [[Compiler|compiler]] translates into machine instructions as an executable file, or which an interpreter runs directly, more slowly. The operating system loads an executable into memory and starts a process, and the central processing unit fetches, decodes, and executes each machine instruction. In 1843 [[Ada Lovelace]] published notes on [[Charles Babbage]]'s Analytical Engine that included a method for calculating Bernoulli numbers, which some historians recognize as the first computer program. The [[ENIAC]], a general-purpose computer built between July 1943 and fall 1945 with 17,468 vacuum tubes, took up to two months to program. In 1936 [[Alan Turing]] introduced the universal Turing machine, a theoretical device that can model every computation."
+ },
+ {
+  "key": "Computer_programming_875030",
+  "headword": "Computer programming",
+  "sort_key": "computer programming",
+  "entry": "Process of composing sequences of instructions, called programs, that computers can follow to perform tasks. It typically involves designing and implementing [[Algorithm|algorithms]] by writing code in one or more [[Programming language|programming languages]], and programmers today generally use high-level languages that are more intelligible to humans than machine code. The broader process, including analyzing requirements, testing, and debugging, is often called software development, and sometimes [[Software engineering|software engineering]]. The first computer program is generally dated to 1843, when [[Ada Lovelace]] published an algorithm for calculating Bernoulli numbers, intended for [[Charles Babbage]]'s Analytical Engine. With the stored-program computer introduced in 1949, programs and data were stored and manipulated in the same way in computer memory. Major paradigms include imperative (as in [[C (programming language)|C]] and Java), functional (Haskell, Scala), logical (Prolog), and object-oriented (C++, [[Python (programming language)|Python]])."
+ },
+ {
+  "key": "Computer_security_e18c9b",
+  "headword": "Computer security",
+  "sort_key": "computer security",
+  "entry": "Subdiscipline of information security concerned with protecting computer software, systems, and networks from threats that can lead to unauthorized information disclosure, theft, or damage to hardware, software, or data, and from disruption or misdirection of the services they provide. Also called cybersecurity, it has grown in significance with increasing dependence on computer systems, the [[Internet]], wireless networks, and smart devices such as [[Smartphone|smartphones]] and the [[Internet of things|Internet of things]]. Systems that manage essential services, such as power grids, electoral processes, and finance, are particularly sensitive to security breaches. A vulnerability is a flaw that compromises security, and an exploitable vulnerability is one for which a working exploit exists. Threats include [[Malware|malware]], [[Phishing|phishing]], and ransomware. In an April 2023 United Kingdom government survey, 32% of businesses and 24% of charities recalled a breach or attack in the previous 12 months."
+ },
+ {
+  "key": "Computer_simulation_5aabed",
+  "headword": "Computer simulation",
+  "sort_key": "computer simulation",
+  "entry": "Running of a mathematical model on a computer to represent the behavior or outcome of a real-world or physical system. A model consists of the equations that capture a system's behavior, while the simulation is the running of a program that solves them, often approximately. Simulations are used to explore new technology and to estimate the performance of systems too complex for analytical solutions, in fields such as [[Physics|physics]], astrophysics, climatology, chemistry, biology, manufacturing, economics, psychology, social science, health care, and engineering. Large-scale computer simulation was first deployed during the [[Manhattan Project|Manhattan Project]] in World War II, when a [[Monte Carlo method|Monte Carlo algorithm]] modeled nuclear detonation. In 1997 a desert-battle simulation modeled 66,239 tanks, trucks, and other vehicles around [[Kuwait]], using multiple supercomputers. Later examples include a 2.64-million-atom model of the ribosome in 2005 and a complete simulation of the life cycle of *Mycoplasma genitalium* in 2012."
+ },
+ {
+  "key": "Computing_28c028",
+  "headword": "Computing",
+  "sort_key": "computing",
+  "entry": "Goal-oriented activity that requires, benefits from, or creates computing machinery. Computing includes the study and experimentation of algorithmic processes and the development of hardware and software. Major disciplines include [[Computer science|computer science]], computer engineering, cybersecurity, [[Data science|data science]], information systems, information technology, and [[Software engineering|software engineering]]. The term was once synonymous with counting and calculating. The earliest known computing tool is the [[Abacus|abacus]], thought to have been invented in Babylon c. 2700 to 2300 BC. [[Claude Shannon]]'s 1938 paper introduced the idea of using electronics for Boolean algebraic operations. John Bardeen and Walter Brattain, working under [[William Shockley]] at [[Bell Labs]], built the first working transistor in 1947, and in 1953 the University of Manchester built the first transistorized computer. A working MOSFET was demonstrated at Bell Labs in 1960 and made possible high-density [[Integrated circuit|integrated circuits]] and the microcomputer revolution."
+ },
+ {
+  "key": "Conakry_8be2ff",
+  "headword": "Conakry",
+  "sort_key": "conakry",
+  "entry": "Capital and largest city of [[Guinea]] (pop., 2025: 3,407,327), a port and the country's economic, financial, and cultural center, with about one-fifth of its population. Conakry was first settled on the small Tombo Island and later spread to the Kaloum Peninsula, a 36-km (22-mi) stretch of land. The city was essentially founded after Britain ceded the island to France in 1887, and it became the capital of French Guinea in 1904. It prospered as an export port, particularly after a railway (now closed) to Kankan opened the interior for large-scale export of groundnuts. After independence in 1958 the population grew from 50,000 in 1958 to 600,000 in 1980 and to more than 3.4 million later, and the city's small land area has created an infrastructural burden. Conakry has a tropical monsoon climate, with a [[Dry season|dry season]] dominated by the harmattan wind from December to April and a [[Wet season|wet season]] in which rainfall averages more than 1,100 mm (43 in) in both July and August."
+ },
+ {
+  "key": "Concept_d99a60",
+  "headword": "Concept",
+  "sort_key": "concept",
+  "entry": "Fundamental unit of cognition that classifies entities and encodes shared features. Concepts make it possible to form and combine ideas, draw [[Inference|inferences]], and refer to external objects. They act as the meanings of words and play a central role in cognitive processes including [[Perception|perception]], [[Memory|memory]], and reasoning. Researchers distinguish simple and complex, learned and innate, concrete and abstract, and natural and logical concepts. The classical theory holds that concepts are definitions with fixed rules for the entities they apply to. Prototype theory rejects this, arguing that membership depends on similarity to a prototype, and exemplar theory holds that similarity derives from memories of concrete instances. Philosophers debate whether concepts are mental representations or abstract objects. Concept learning, the acquisition of a previously unknown concept, may proceed by associative learning or hypothesis testing, while nativism and empiricism differ on whether concepts are inborn. Concepts are relevant to psychology, philosophy, and linguistics."
+ },
+ {
+  "key": "Conceptual_art_230370",
+  "headword": "Conceptual art",
+  "sort_key": "conceptual art",
+  "entry": "Art movement in which the concept or idea behind a work has equal or greater priority than traditional aesthetic, technical, and material concerns. Also called conceptualism, it may produce works that anyone can construct by following written instructions. Sol LeWitt wrote: \"In conceptual art the idea or concept is the most important aspect of the work.\" [[Marcel Duchamp]]'s readymades were precursors, notably *Fountain* (1917), a urinal signed \"R.Mutt\" that a New York exhibition rejected. With the emergence of language-based art in the 1960s, artists such as Joseph Kosuth, Lawrence Weiner, and the collective Art & Language questioned the assumption that artists create special material objects, and Kosuth's 1969 essay \"Art after Philosophy\" made art's questioning of its own nature a definition of art. In the 1990s, through its association with the Young British Artists and the Turner Prize, the term came in the United Kingdom to denote all [[Contemporary art|contemporary art]] that does not practice the traditional skills of painting and sculpture. Critics argue that the movement conflates philosophy or rhetoric with art and diminishes the value of skill."
+ },
+ {
+  "key": "Concert_6c8730",
+  "headword": "Concert",
+  "sort_key": "concert",
+  "entry": "Live performance of music in front of an audience, known informally as a gig or show. A concert may be given by a single musician, in which case it is sometimes called a recital, or by an ensemble such as an [[Orchestra|orchestra]], [[Choir|choir]], or band. Venues range from private houses and small nightclubs to concert halls, arenas, stadiums, and outdoor sites such as amphitheaters and parks. Before recorded music, concerts provided the main opportunity to hear musicians play. The first known concerts charging admission took place in 1672 at the London home of violinist John Banister. In 1678 Thomas Britton began weekly concerts in Clerkenwell, for which patrons paid a yearly subscription of 10 shillings. In France, Anne Danican Philidor organized the Concerts Spirituels, held on religious holidays when the opera was closed and a model for concert societies around the world. In the late 18th century music by Haydn and Mozart was performed at English concerts, and in the 1960s rock concerts became associated with countercultural fashion and attitudes."
+ },
+ {
+  "key": "Concerto_858e5b",
+  "headword": "Concerto",
+  "sort_key": "concerto",
+  "entry": "Musical composition for one or more soloists accompanied by an orchestra or other ensemble. The typical three-movement structure, with a slow movement preceded and followed by fast ones, became standard from the early 18th century. The Italian word *concerto*, meaning accord or gathering, derives from the Latin verb *concertare*, which indicates a competition or battle. The genre originated in vocal music in the late 16th century, and the instrumental form appeared about a century later. [[Antonio Vivaldi]] and other Venetian composers wrote hundreds of violin concertos, and the first keyboard concertos, such as [[George Frideric Handel|Handel]]'s organ concertos and [[Johann Sebastian Bach|Bach]]'s harpsichord concertos, were written around the same time. In the Classical era [[Wolfgang Amadeus Mozart|Mozart]] composed 27 piano concertos, and [[Ludwig van Beethoven|Beethoven]] treated the orchestra as an equal partner to the soloist. [[Béla Bartók|Bartók]]'s *Concerto for Orchestra* (1943) has no soloist and treats the whole ensemble as soloists. In the 20th century major composers wrote concertos for orchestral instruments neglected in the 19th, such as the clarinet, viola, and French horn."
+ },
+ {
+  "key": "Concubinage_d5148b",
+  "headword": "Concubinage",
+  "sort_key": "concubinage",
+  "entry": "Interpersonal and sexual relationship between two people who do not want to, or cannot, enter into a full marriage. Concubinage and marriage are often regarded as similar but mutually exclusive. In China until the 20th century it was a formal, institutionalized practice that upheld concubines' rights and obligations. The [[Code of Hammurabi|Code of Hammurabi]] records a barren wife giving her husband a slave as a concubine, whose children would be regarded as legitimate. In [[Ancient Rome|ancient Rome]], *concubinatus* was a monogamous alternative to marriage, and the English word derives from the Latin *concubina*. After the Christianization of the Roman Empire, emperors granted concubines and their children property and inheritance rights usually reserved for wives. Slave concubinage was widely practiced in the Muslim world until the abolition of slavery in the mid-20th century, and many rulers of the [[Abbasid Caliphate|Abbasid Caliphate]] and the [[Ottoman Empire|Ottoman Empire]] were born of such relationships. In the 21st century some Western countries use the term as a gender-neutral legal term for cohabitation. Contemporary interpretations often stress coercion and subordination, although some accounts note instances of mutual benefit, such as security for poor women."
+ },
+ {
+  "key": "Concussion_f3c678",
+  "headword": "Concussion",
+  "sort_key": "concussion",
+  "entry": "Mild traumatic brain injury that temporarily affects brain function. A concussion results from a direct blow to the head or from forces elsewhere on the body that are transmitted to the head. Symptoms may include headache, dizziness, difficulty with thinking and concentration, sleep disturbances, brief memory loss, problems with balance, blurred vision, and mood changes. They usually appear within 72 hours and may last 2 weeks in adults and 4 weeks in children. Common causes include motor vehicle collisions, falls, sports injuries, and bicycle accidents. A [[CT scan|CT scan]] may be used to rule out severe head injuries, since routine imaging is normal after a concussion. Prevention includes helmets for certain sports and seatbelt use. Treatment involves relative rest for no more than 1–2 days, followed by gradual return to activity, and aerobic exercise may improve recovery. Concussions are the most common type of traumatic brain injury, affecting more than 3.5 per 1,000 people a year worldwide, and outcomes are generally good. Repeated concussions may increase the risk of [[Chronic traumatic encephalopathy|chronic traumatic encephalopathy]], [[Parkinson's disease|Parkinson's disease]], and [[Depression (mood)|depression]]."
+ },
+ {
+  "key": "Condensation_d6b59d",
+  "headword": "Condensation",
+  "sort_key": "condensation",
+  "entry": "Change of state of matter from the gas phase into the liquid phase, the reverse of vaporization. The word most often refers to the [[Water cycle|water cycle]], where water vapor becomes liquid water on contact with a liquid or solid surface or with cloud condensation nuclei in the atmosphere. Condensation commonly occurs when a vapor is cooled or compressed to its saturation limit, and equipment that does this and collects the liquid is called a condenser. Direct transition from gas to solid is called deposition. Condensation is a crucial component of [[Distillation|distillation]], and structures such as air wells and fog fences collect water from it. In a [[Cloud chamber|cloud chamber]], ions produced by an incident particle act as nucleation centers, forming visible trails. Some living beings, such as the Australian thorny devil, the darkling beetles of the Namibian coast, and coast redwoods, use water made available by condensation. In buildings, condensation is unwanted because it can cause dampness, mold, wood rot, and corrosion, and it is usually addressed by lowering indoor humidity or improving ventilation."
+ }
+]
