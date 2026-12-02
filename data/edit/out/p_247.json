@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Magnet_6c72aa",
+  "headword": "Magnet",
+  "sort_key": "magnet",
+  "entry": "Material or object that produces a magnetic field. The field pulls on ferromagnetic materials such as [[Iron|iron]], steel, nickel, and cobalt, and attracts or repels other magnets. Permanent magnets keep their own persistent field and are made from \"hard\" ferromagnetic materials such as alnico and ferrite, which resist demagnetization; \"soft\" materials such as annealed iron can be magnetized but do not tend to stay magnetized. An [[Electromagnet|electromagnet]] is a coil of wire that acts as a magnet only while electric current passes through it. Ancient people learned about magnetism from lodestones ([[Magnetite|magnetite]]), naturally magnetized pieces of iron ore; lodestones suspended so they could turn were the first magnetic [[Compass|compasses]]. The horseshoe magnet was invented by [[Daniel Bernoulli]] in 1743, and in 1820 [[Hans Christian Ørsted]] discovered that a compass needle is deflected by a nearby electric current."
+ },
+ {
+  "key": "Magnetic_field_96f64c",
+  "headword": "Magnetic field",
+  "sort_key": "magnetic field",
+  "entry": "Physical property of space that quantifies the magnetic influence at a given location. Magnetic fields deflect moving electric charges and currents, apply torques that twist magnets, attract or repel magnets and magnetic materials such as [[Iron|iron]], and induce electric currents in conducting material. They are created by permanent magnetic materials and by moving electric charges, including electric current. Because strength and direction vary with location, the field is a vector field, described by two closely related quantities, B and H. The SI unit of B is the [[Tesla (unit)|tesla]]. In magnetostatics, the field of a steady current is given by the Biot–Savart law. Magnetic fields are important in the design of [[Electric motor|electric motors]], generators, transformers, and electromagnets, and the [[Hall effect]] gives information about charge carriers in materials. Earth's magnetic field creates a magnetosphere that shields the planet from the [[Solar wind|solar wind]]."
+ },
+ {
+  "key": "Magnetic_resonance_imaging_a9f19f",
+  "headword": "Magnetic resonance imaging",
+  "sort_key": "magnetic resonance imaging",
+  "entry": "Medical imaging technique that generates pictures of the anatomy and physiological processes inside the body. MRI scanners use strong [[Magnetic field|magnetic fields]], field gradients, and radio waves, not X-rays or ionizing radiation, which distinguishes it from [[CT scan|computed tomography]] and positron emission tomography. Because [[Hydrogen|hydrogen]] atoms are abundant in water and fat, most scans essentially map where water and fat are located in the body; pulses of radio waves excite the nuclear spin of [[Proton|protons]], and gradients localize the signal in space. In the early 1970s, Ray Damadian, Carlton Hazlewood, and Donald Chang demonstrated that nuclear magnetic resonance relaxation times can be used to detect cancer, and Paul Lauterbur proposed using a magnetic field gradient to generate images in a two-dimensional plane. Compared with CT, MRI gives better contrast for soft tissues, but scans are longer and louder, and implants and other metal in the body can pose a risk."
+ },
+ {
+  "key": "Magnetic_tape_ebcd6d",
+  "headword": "Magnetic tape",
+  "sort_key": "magnetic tape",
+  "entry": "Medium for magnetic storage made of a thin magnetizable coating on a long, narrow strip of plastic film. It was developed in Germany in 1928, based on earlier magnetic wire recording from Denmark, and Fritz Pfleumer invented it for recording sound. After World War II, Americans including Jack Mullin brought the technology out of Germany and developed it into commercial formats, and [[Bing Crosby]], an early adopter, invested heavily in the tape hardware manufacturer Ampex. Tape revolutionized [[Sound recording and reproduction|sound recording]] and broadcasting, allowing radio to be recorded for later or repeated airing, and it also records video and digital data. Since the early 1950s it has been used with computers for data storage and backup. Tape begins to degrade after 10–20 years, so it is not ideal for long-term archiving, although formats such as LTO are designed for that purpose. Other technologies replaced tape in many roles, such as CDs for [[Cassette tape|cassette]] audio and DVDs for [[VHS]] video, but [[Sony]] and [[IBM]] continue to advance tape capacity."
+ },
+ {
+  "key": "Magnetostatics_292f13",
+  "headword": "Magnetostatics",
+  "sort_key": "magnetostatics",
+  "entry": "Study of magnetic fields in systems where electric currents are steady, that is, not changing with time. It is the magnetic analog of [[Electrostatics|electrostatics]], where charges are stationary. Starting from [[Maxwell's equations]] and assuming that charges are fixed or move as a steady current, the equations separate into two for the electric field and two for the magnetic field, which are independent of time and of each other. For a known current distribution, the field follows from the Biot–Savart law, which works well where the medium is a vacuum or air, as in air-core [[Inductor|inductors]] and [[Transformer|transformers]]; very difficult geometries may need [[Numerical integration|numerical integration]]. The field can also be derived from a vector potential. Magnetostatics is a good approximation even when currents are not steady, provided they do not alternate rapidly, and it is widely used in micromagnetics, such as models of magnetic storage devices in computer memory."
+ },
+ {
+  "key": "Magnitude_astronomy_014c59",
+  "headword": "Magnitude",
+  "sort_key": "magnitude astronomy",
+  "entry": "Logarithmic measure of the brightness of an astronomical object. The scale is defined so that a magnitude 1 star is exactly 100 times brighter than a magnitude 6 star, so each step of one magnitude is about 2.512 times brighter than the magnitude 1 higher. The brighter an object appears, the lower its magnitude, and the brightest objects have negative values. [[Apparent magnitude]] depends on an object's intrinsic luminosity, its distance, and the extinction reducing its brightness; absolute magnitude is the apparent magnitude an object would have at 10 [[Parsec|parsecs]], for stars. [[Hipparchus]] introduced an imprecise but systematic determination of magnitudes in ancient times, and [[Ptolemy]] classified stars on a six-point scale and originated the term magnitude. The Sun has an apparent magnitude of −27 and [[Sirius]], the brightest visible star in the night sky, −1.46. At a dark site, people usually see stars of 6th magnitude or fainter."
+ },
+ {
+  "key": "Magnoliids_d0a5f1",
+  "headword": "Magnoliids",
+  "sort_key": "magnoliids",
+  "entry": "Clade of flowering plants with more than 10,000 species, including magnolias, [[Nutmeg|nutmeg]], bay laurel, [[Cinnamon|cinnamon]], annonas, [[Avocado|avocado]], [[Black pepper|black pepper]], and tulip trees. It is the third-largest group of angiosperms after the [[Eudicots|eudicots]] and monocots, and comprises the orders Canellales, Laurales, Magnoliales, and Piperales. Magnoliids are characterized by trimerous flowers, pollen with one pore, and usually branching-veined leaves. Some members are among the earliest angiosperms and share anatomical similarities with [[Gymnosperm|gymnosperms]], such as stamens that resemble the male cone scales of [[Conifer|conifers]]. According to molecular clock calculations, the lineage that led to magnoliids split from other plants about 135 million years ago or 160–165 million years ago."
+ },
+ {
+  "key": "Mahabharata_77fa02",
+  "headword": "Mahābhārata",
+  "sort_key": "mahabharata",
+  "entry": "One of the two major Sanskrit epics of ancient India revered in Hinduism, the other being the *Ramayana*. It narrates the dynastic struggle for the throne of Hastinapura, a war of succession between the princely cousins the Kauravas and the Pandavas that leads to the battle of Kurukshetra, and it discusses philosophical concepts such as the four goals of life. A principal element is the *Bhagavad Gita*, a dialogue on dharma between the Pandava prince Arjuna and his charioteer guide [[Krishna]]. Tradition attributes the epic to [[Vyasa]]. The bulk was probably compiled between the 3rd century BC and the 3rd century AD, with the oldest preserved parts not much older than around 400 BC, and the text probably reached its final form by the early Gupta period. Its longest version has over 100,000 shlokas (verses), about 1.8 million words in total, roughly ten times the length of the *Iliad* and the *Odyssey* combined. In the Indian tradition it is sometimes called the fifth Veda."
+ },
+ {
+  "key": "Maharashtra_84e516",
+  "headword": "Maharashtra",
+  "sort_key": "maharashtra",
+  "entry": "State in western peninsular India (area 307,713 sq km), occupying a substantial portion of the [[Deccan Plateau]] and bordered by the [[Arabian Sea]] to the west. It is India's second-most populous state, and its capital, [[Mumbai]], is the country's financial and commercial capital and its most populous urban area; Nagpur is the winter capital. Early in the 19th century the [[East India Company|British East India Company]] defeated the Marathas and brought most of the region under its control. After independence, the United Maharashtra Movement pursued a state for Marathi-speaking peoples, and on May 1, 1960, the State of Bombay was divided into Maharashtra and [[Gujarat]]. The state has India's largest economy, accounting for 14% of all-India nominal GDP, with services dominating. It has seven UNESCO World Heritage Sites, including the Ajanta Caves and Ellora Caves. Its two major rivers are the Godavari and Krishna."
+ },
+ {
+  "key": "Mahathir_Mohamad_500d41",
+  "headword": "Mahathir Mohamad",
+  "sort_key": "mahathir mohamad",
+  "entry": "Malaysian politician and physician, prime minister in 1981–2003 and again in 2018–2020. The country's longest-serving prime minister, with a cumulative total of 24 years, he entered parliament in 1964. His first tenure brought rapid industrialization, privatization, and major infrastructure projects such as the North–South Expressway, and Malaysia recovered relatively quickly from the 1997 Asian financial crisis, aided by capital controls. In 1987 he ordered the detention of numerous activists under Operation Lalang, and his administration was involved in the 1988 constitutional crisis, which raised concerns about judicial independence. He supported an amendment that stripped the royalty of criminal immunity, widely regarded as strengthening the [[Rule of law|rule of law]]. Critics accused him of [[Authoritarianism|authoritarianism]] for centralizing power and suppressing dissent, while supporters argued his actions preserved national stability. The 1998 dismissal of his deputy, Anwar Ibrahim, sparked the *Reformasi*. He resigned in 2003, but in 2018 he led the Pakatan Harapan coalition to victory, secured Anwar's pardon, and resigned again in 2020."
+ },
+ {
+  "key": "Mahavira_1b3390",
+  "headword": "Mahavira",
+  "sort_key": "mahavira",
+  "entry": "Indian religious reformer, considered by [[Jainism|Jains]] to be the 24th and final *Tirthankara* of the current time cycle. Historians believe he revived and reformed an earlier Jain or proto-Jain community, likely led by Parshvanatha, whom Jains consider his predecessor. According to tradition, he was born into a royal family in what is now [[Bihar]], India, abandoned worldly possessions at about 30, and became an [[Asceticism|ascetic]]. After twelve and a half years of meditation and severe austerities he attained *kevala jnana* (omniscience), preached for 30 years, and attained *moksha* (liberation) at death. He taught that the vows of *ahimsa* (non-violence), *satya* (truth), *asteya* (non-stealing), *brahmacharya* (chastity), and *aparigraha* (non-attachment) are necessary for liberation, and he taught *anekantavada*, the many-sided nature of reality. His chief disciple, Indrabhuti Gautama, compiled his teachings as the Jain Agamas, believed largely lost by about the 1st century AD. His existence is well established, though the dates of his life are uncertain. Jains observe his liberation as [[Diwali]]."
+ },
+ {
+  "key": "Mahi_mahi_d2709a",
+  "headword": "Mahi-mahi",
+  "sort_key": "mahi mahi",
+  "entry": "Surface-dwelling ray-finned fish (*Coryphaena hippurus*), also called common dolphinfish or dorado, found in offshore temperate, tropical, and subtropical waters worldwide. It is one of two members of the family Coryphaenidae and is most common around the [[Gulf of Mexico]], [[Costa Rica]], [[Hawaii]], and the [[Indian Ocean]]. The name comes from Hawaiian and means \"very strong\"; despite the alternate name, the fish is not related to [[Dolphin|dolphins]]. It has a compressed body, one very long dorsal fin, and dazzling colors, golden on the sides and bright blue and green on the sides and back, which fade to muted yellow-gray after death. Mature males have a distinctive protruding forehead. Mahi-mahi are among the fastest-growing fish, usually mature by 4–5 months, and live up to five years. Catches typically weigh 7 to 13 kg. Females may spawn two to three times per year, producing 80,000 to 1,000,000 eggs per event. Carnivorous, they feed on small fish such as [[Flying fish|flying fish]], [[Squid|squid]], and crustaceans, and can swim as fast as 50 knots."
+ },
+ {
+  "key": "Mahjong_932ace",
+  "headword": "Mahjong",
+  "sort_key": "mahjong",
+  "entry": "Tile-based game of Chinese origin for two to four players, typically played with a set of 144 tiles based on [[Chinese characters]] and symbols. Each player draws a hand of thirteen tiles, then draws and discards in turn, and may call another player's discard under certain conditions. The objective is to complete a legal hand of four melds (sets) and a pair, or a special hand that does not follow the typical pattern. Rules and scoring vary by region, and the game mixes skill, strategy, and luck, much like the Western [[Card game|card game]] rummy. Developed in China in the 19th century, it has spread throughout the world since the early 20th century and has been adapted into widely played online entertainment. Its origin is disputed, with [[Ningbo]] and [[Fujian]] both proposed. The name means \"sparrow\" in several southern Chinese languages, said to refer to the clacking of tiles during shuffling."
+ },
+ {
+  "key": "Mahmud_II_ef3e35",
+  "headword": "Mahmud II",
+  "sort_key": "mahmud 2",
+  "entry": "Ottoman sultan (r. 1808–39), often described as the \"Peter the Great of Turkey\", who instituted extensive administrative, military, and fiscal reforms. He came to power after an 1808 coup in which his half-brother Mustafa IV was deposed and his cousin [[Selim III]] was killed. In 1826 he orchestrated the Auspicious Incident, in which the [[Janissary|Janissary corps]] was forcibly abolished and many of its members executed; this removed a major obstacle to reform, paved the way for a modern army, and created the foundations of the Tanzimat era. He then recentralized the [[Ottoman Empire]], bringing the derebeys and ayans under central authority, reorganized the bureaucracy, and established the Supreme Council of Judicial Ordinances in 1838 and a Council of Ministers in 1839. His reign also saw territorial losses: Bessarabia to Russia, Algeria to France from 1830, and recognition of an independent Greek state in 1832 after the [[Greek War of Independence]]. He died of [[Tuberculosis|tuberculosis]] and was succeeded by his son Abdülmecid I."
+ },
+ {
+  "key": "Mahmud_of_Ghazni_05d1ca",
+  "headword": "Mahmud of Ghazni",
+  "sort_key": "mahmud of ghazni",
+  "entry": "Ghaznavid sultan (r. 998–1030) whose military empire extended from northwestern Iran to the [[Punjab]] and Khwarazm. Born in Ghazni, in present-day [[Afghanistan]], he was highly Persianized and continued the customs of his predecessors, the Samanids. He was the first ruler to hold the title sultan, while preserving a link to the suzerainty of the Abbasid caliphs. A champion of [[Sunni Islam]], he waged war on non-Muslim states in the Indian subcontinent and on Shi'a states within and beyond his empire. He made 35 major and 11 minor campaigns in a 32-year reign and is reputed to have been undefeated. He laid the foundation of Muslim rule in the Indian subcontinent and conquered [[Lahore]], the center of a future Persianate state in the Punjab. His capital, Ghazni, became a major cultural, commercial, and intellectual center, attracting figures such as [[Al-Biruni|al-Biruni]] and [[Ferdowsi]]."
+ },
+ {
+  "key": "Mahogany_b5e07a",
+  "headword": "Mahogany",
+  "sort_key": "mahogany",
+  "entry": "Straight-grained, reddish-brown timber from three tropical hardwood species of the genus *Swietenia*, native to the [[Americas]]: *S. macrophylla* (Honduran or big-leaf mahogany), *S. mahagoni* (West Indian or small-leaf mahogany), and *S. humilis* (Pacific coast mahogany). It is valued for its color, durability, and workability, and is used for furniture, [[Cabinetry|cabinetry]], boats, and musical instruments. *S. macrophylla* is the most widespread species and the only one widely grown commercially. European use began in the late 16th century, and trade expanded after the mid-17th century, especially under British colonial rule in the [[Caribbean]]; by the 18th and 19th centuries mahogany was a major global commodity. Overexploitation and habitat loss led to international regulation: all *Swietenia* species are listed under the CITES appendices, and *S. macrophylla* was listed on Appendix II in 2003, the first high-volume tropical timber species to receive that level of protection. In some regions, notably the [[Philippines]], mahogany is considered environmentally problematic."
+ },
+ {
+  "key": "Maiduguri_164110",
+  "headword": "Maiduguri",
+  "sort_key": "maiduguri",
+  "entry": "City (pop., 2022: c. 2,000,000, metropolitan area), capital and largest city of Borno State in northeastern [[Nigeria]]. It lies along the seasonal Ngadda River, which disappears into the Firki swamps near [[Lake Chad]], and was long part of the [[Kanem–Bornu Empire]]. It consists of two cities, Yerwa to the west and Old Maiduguri to the east. The British founded it in 1907 as a military outpost and chose it as their military headquarters in 1908. The railway reached the city in 1964, spurring its growth as a major commercial center. [[Boko Haram]] was founded in Maiduguri in 2002 by the cleric Mohammed Yusuf, who established a mosque and a madrasa, and the city is the group's most frequent target. Boko Haram violence in late July 2009 left over 700 people dead, a state of emergency was declared in northeast Nigeria in 2013, and in March 2015 five suicide bombings killed 54."
+ },
+ {
+  "key": "Maimonides_410348",
+  "headword": "Maimonides",
+  "sort_key": "maimonides",
+  "entry": "Sephardic Jewish [[Rabbi|rabbi]], philosopher, and physician, also called Rambam. Born in Córdoba, he was exiled from Muslim-ruled Spain after the Almohads took the city in 1148. He lived in Fez, Acre, Jerusalem, Alexandria, and Cairo before settling in Fustat, Egypt, where he rose to lead the Jewish community and became personal physician to [[Saladin]]. Jews as far away as Iraq and Yemen acclaimed his writings on halakha and Jewish ethics, though he also had loud critics, particularly in Spain. His fourteen-volume *Mishneh Torah* codifies [[Halakha|halakha]] and still carries significant authority in [[Judaism]], as do his thirteen principles of faith. His philosophical work *The Guide for the Perplexed* seeks to harmonize Aristotelian philosophy with Jewish theology. Influenced by [[Aristotle]] and [[Al-Farabi|al-Farabi]], his work as a polymath contributed to the [[Islamic Golden Age]]. He is said to be buried in [[Tiberias]], a Jewish pilgrimage site."
+ },
+ {
+  "key": "Main_sequence_603e92",
+  "headword": "Main sequence",
+  "sort_key": "main sequence",
+  "entry": "Continuous band of stars on a [[Hertzsprung–Russell diagram]] of stellar color against brightness, where stars spend the majority of their lives. During this phase core hydrogen fusion into helium dominates. The heat produced creates a pressure gradient that counters gravitational collapse, keeping the star in [[Hydrostatic equilibrium|hydrostatic equilibrium]]. Main-sequence stars, sometimes called dwarf stars, are the most numerous true stars in the universe and include the [[Sun]]. A star's position on the band is determined primarily by its mass, but also by age and chemical composition. The Sun and stars below about 1.5 solar masses fuse hydrogen mainly through the proton–proton chain, while more massive stars use the CNO cycle, in which carbon, nitrogen, and oxygen act as intermediaries. The more massive a star, the shorter its time on the main sequence. After the core hydrogen is consumed, the star evolves into a [[Red giant|red giant]], a [[Supergiant|supergiant]], or directly into a [[White dwarf|white dwarf]]."
+ },
+ {
+  "key": "Mainland_Southeast_Asia_423868",
+  "headword": "Mainland Southeast Asia",
+  "sort_key": "mainland southeast asia",
+  "entry": "Continental portion of [[Southeast Asia]], historically known as Indochina and the Indochinese Peninsula. It comprises Cambodia, Laos, Myanmar, Peninsular Malaysia, Singapore, Thailand, and Vietnam, and borders [[East Asia]] to the north and [[South Asia]] to the west. The term Indochina was coined in the early 19th century, emphasizing the historical cultural influence of Indian and Chinese civilizations, and was later adopted for the colony of [[French Indochina]], covering present-day Cambodia, Laos, and Vietnam. After the [[Vietnam War]], it gradually fell out of use in favor of Mainland Southeast Asia. The region lies entirely north of the equator. Mountain ranges extend from the Tibetan Plateau, and the lowlands are largely drained by three major river systems, including the [[Mekong]]. Much of the mainland practiced [[Theravada]] Buddhism, while the east coast was home to the Confucian kingdom of Đại Việt."
+ }
+]
