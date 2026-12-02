@@ -1,0 +1,6 @@
+ALL       n=300  accuracy 4.72->4.85  coverage 3.87->4.10  prose 3.83->4.03  ok 123->217  err/unsup/misl 99->55
+haiku_L4  n=100  accuracy 4.65->4.80  coverage 3.64->4.02  prose 3.82->4.03  ok 35->75  err/unsup/misl 43->23
+haiku_L5  n=100  accuracy 4.78->4.92  coverage 3.79->4.04  prose 3.89->4.22  ok 47->78  err/unsup/misl 23->9
+sonnet    n=100  accuracy 4.72->4.82  coverage 4.17->4.25  prose 3.79->3.84  ok 41->64  err/unsup/misl 33->23
+over hard max: []
+mean words 170 -> 182
