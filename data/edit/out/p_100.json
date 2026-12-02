@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Darts_676ff0",
+  "headword": "Darts",
+  "sort_key": "darts",
+  "entry": "Competitive sport and pub game in which players throw small, sharp-pointed darts at a round target called a dartboard. Points are scored by hitting marked areas spread across the board, unlike in [[Archery|archery]], where points rise toward the center. The standard board is typically divided into 20 numbered segments, and the most common format reduces a starting score of 501 to exactly zero, finishing on a double. The game is commonly played in the [[British Isles]] and enjoyed around the world. In 1908 darts was declared a game of skill, allowing it in pubs, after a Leeds landlord was prosecuted for permitting it on licensed premises. Before [[World War I]], pub dartboards were made of elm, which was easily damaged. From 1935 they began to be made of compressed sisal fibers bound with a metal ring, a more durable design. The Professional Darts Corporation, which split from the British Darts Organisation, was founded in 1992."
+ },
+ {
+  "key": "Das_Kapital_8e8f83",
+  "headword": "Das Kapital",
+  "sort_key": "das kapital",
+  "entry": "Three-volume work of political economy by [[Karl Marx]], foundational to Marxist theory; its full title is *Capital: A Critique of Political Economy*. Only the first volume appeared in Marx's lifetime, in Hamburg in 1867; [[Friedrich Engels]] completed and published the second and third from Marx's manuscripts in 1885 and 1894. Beginning with an analysis of the commodity, Marx argues that capitalism rests on the exploitation of labor, whose unpaid work is the source of surplus value and [[Profit (economics)|profit]]. He holds a labor theory of value and argues for a long-term tendency of the rate of profit to fall, leading to economic crises. Volume I covers production, Volume II the circulation of [[Capital (economics)|capital]], and Volume III the distribution of surplus value into profit, interest, and rent. Marx drew on [[Adam Smith]], [[David Ricardo]], and [[Georg Wilhelm Friedrich Hegel|Hegel]]. The labor theory of value, the predictions about capitalism's future, and the work's association with 20th-century communist states have been much debated."
+ },
+ {
+  "key": "Dasyuromorphia_20a8d9",
+  "headword": "Dasyuromorphia",
+  "sort_key": "dasyuromorphia",
+  "entry": "Order of mostly Australian carnivorous [[Marsupial|marsupials]]. It contains four families: Myrmecobiidae, with a single living species, the numbat (*Myrmecobius fasciatus*); Thylacinidae, with the recently extinct [[Thylacine|thylacine]] (*Thylacinus cynocephalus*) and several fossil species; Dasyuridae, with 73 extant species, including quolls, dunnarts, and the [[Tasmanian devil]]; and the extinct fossil family Malleodectidae, with six genera. Body sizes range from 4 grams in the long-tailed planigale, the smallest living marsupial, to 35 kilograms in the thylacine. Most species feed on vertebrates or [[Arthropod|arthropods]] such as insects. Members have only one set of teeth throughout life, and each erupting molar must function as a carnassial until the next pushes it forward in the jaw, which may have limited the order's diversity relative to carnivorans."
+ },
+ {
+  "key": "Data_and_information_visualization_7e5f50",
+  "headword": "Data and information visualization",
+  "sort_key": "data and information visualization",
+  "entry": "Practice of designing graphic representations of quantitative and qualitative [[Data|data]] and [[Information|information]] using static, dynamic, or interactive visual items, to help audiences explore, understand, and find patterns that are otherwise hard to see. Data visualization presents mainly quantitative data in schematic form, using charts, graphs, geospatial maps, correlation matrices, and percentage gauges. Information visualization handles large, complex datasets, including abstract information, with tools such as Sankey diagrams, [[Flowchart|flowcharts]], and timelines. Effective displays are well-sourced, uncluttered, accurate, and suited to the audience's expertise. The field draws on [[Statistics|statistics]], [[Graphic design|graphic design]], cognitive science, and human-computer interaction. William Playfair devised the line graph, bar chart, and pie chart in 1786 and 1801, and Charles Joseph Minard's 1869 flow map of Napoleon's Russian campaign combined six variables. Because misleading graphics can spread misinformation, visualization literacy has become part of information literacy in the [[Information Age|information age]]."
+ },
+ {
+  "key": "Data_communication_65d1e8",
+  "headword": "Data communication",
+  "sort_key": "data communication",
+  "entry": "Transfer of [[Data|data]] over a point-to-point or point-to-multipoint communication channel, comprising transmission and reception. It is classified as analog, which conveys voice, data, image, or video using a continuous signal that varies in amplitude, phase, or another property, or digital, which transfers a digitized analog signal or a born-digital bitstream. Channels include copper wires, [[Optical fiber|optical fibers]], wireless links using the radio spectrum, storage media, and computer buses; the data are carried as electrical voltages, [[Radio wave|radio waves]], [[Microwave|microwaves]], or infrared signals. Electrical telegraphy (1809) and teletypewriters (1906) were the first modern electromagnetic data transmission applications. Transmission traditionally belongs to [[Telecommunications|telecommunications]] and electrical engineering, while protocols such as [[Transmission Control Protocol|TCP]] are treated in computer networking. Its theoretical aspects are covered by [[Information theory|information theory]] and [[Coding theory|coding theory]]."
+ },
+ {
+  "key": "Data_compression_7f0140",
+  "headword": "Data compression",
+  "sort_key": "data compression",
+  "entry": "Process, in [[Information theory|information theory]], of encoding information using fewer [[Bit|bits]] than the original representation; also called source coding or bit-rate reduction. Lossless compression eliminates statistical redundancy so the original can be reconstructed exactly, with typical ratios of 2:1 to 4:1. Lossy compression removes unnecessary or less important information for higher ratios and is used for images, audio, and video, as in [[JPEG]] and [[MP3]]. Techniques include run-length encoding, Huffman coding (David Huffman, 1952), and the table-based Lempel–Ziv methods (Jacob Ziv and Abraham Lempel, 1977–78); after work by Terry Welch, the LZW variant became the method of choice for general-purpose systems in the mid-1980s and is used in [[GIF]] images. Algorithms trade the space needed to store information against the computation needed to encode and decode it. The theory traces to [[Claude Shannon]], who established [[Entropy (information theory)|entropy]] as the theoretical minimum for lossless encoding."
+ },
+ {
+  "key": "Data_f6068d",
+  "headword": "Data",
+  "sort_key": "data",
+  "entry": "Collection of discrete or continuous values that conveys information, describing quantity, quality, fact, or statistics. The word is the plural of the [[Latin]] *datum*, \"(something) given,\" and its first English use dates from 1645. A datum, or data point, is one individual value. Data is typically represented as numbers or characters and collected by measurement, observation, or query. Raw data is usually cleaned before analysis by removing outliers and correcting obvious errors. Examples include price indices, unemployment rates, literacy rates, and [[Census|census]] data. Thematically connected data in context can be viewed as [[Information|information]], and the stock of insights that accumulates from synthesizing data into information is described as [[Knowledge|knowledge]]. Big data, typically at the petabyte scale, is handled in the field of [[Data science|data science]] with [[Machine learning|machine learning]] methods. Data has been described as \"the new oil of the digital economy.\""
+ },
+ {
+  "key": "Data_storage_dc21b0",
+  "headword": "Data storage",
+  "sort_key": "data storage",
+  "entry": "Recording of [[Information|information]] on a storage medium; examples include handwriting, [[Magnetic tape|magnetic tape]], and [[Optical disc|optical discs]]. Recording may use virtually any form of [[Energy|energy]]. Some consider biological molecules such as [[DNA]] and [[RNA]] to be data storage. Data stored in a digital, machine-readable medium is called digital data, and electronic storage requires electrical power. Computer storage is a core function of a general-purpose [[Computer|computer]]; primary storage such as random access memory is volatile, while secondary storage, including hard disk drives, solid-state drives, and optical media, retains data without power. [[Barcode|Barcodes]] and magnetic ink character recognition record machine-readable data on paper. A 2011 article in *Science* estimated that approximately 1% of the world's capacity to store information was digital in 1986, 25% in 2000, and 94% in 2007, and that 2002 marked the start of an age in which more information is stored digitally than in analog form."
+ },
+ {
+  "key": "Data_structure_37e19e",
+  "headword": "Data structure",
+  "sort_key": "data structure",
+  "entry": "Way of organizing and storing data in a [[Computer|computer]] that is usually chosen for efficient access. In [[Computer science|computer science]], a data structure is the physical implementation of a data type, specifying data organization, storage format, and the operations performed on it. Data structures are closely related to abstract data types, which describe the logical form or [[Algebraic structure|algebraic structure]] of a type without specifying how its operations are implemented; one abstract type may have several concrete structures, such as a linked list or a resizable array for the list type. Arrays and records store elements in contiguous memory, allowing fast indexed access, while linked structures such as linked lists and trees store the addresses of related elements, allowing dynamic resizing. Relational databases commonly use B-tree indexes for retrieval, and [[Compiler|compiler]] implementations usually use [[Hash table|hash tables]] to look up identifiers. Choice of structure involves trade-offs between storage space and speed, analyzed with measures such as Big-O notation."
+ },
+ {
+  "key": "Database_e307db",
+  "headword": "Database",
+  "sort_key": "database",
+  "entry": "Organized collection of [[Data|data]] in [[Computing|computing]], usually managed by a database management system (DBMS), the software that interacts with users, applications, and the database to capture and analyze data and that provides facilities to administer it. The term is often used loosely for the DBMS, the wider database system (database, DBMS, and associated applications), or an associated application. Small databases may be kept on a [[File system|file system]], while large ones are hosted on computer clusters or cloud storage. Design spans data modeling, efficient storage, query languages, security and privacy, and support for concurrent access and fault tolerance. Relational databases, which model data as rows and columns in tables, became dominant in the 1980s, and most use [[SQL]] for writing and querying data. Non-relational databases, collectively called NoSQL because they use different query languages, became popular in the 2000s."
+ },
+ {
+  "key": "Date_palm_c1811f",
+  "headword": "Date palm",
+  "sort_key": "date palm",
+  "entry": "Flowering palm (*Phoenix dactylifera*) of the family [[Arecaceae]], cultivated for its edible sweet fruit, the date. Native to a region from the Gulf states and [[Iraq]] to Pakistan and India, it is widely cultivated in northern Africa, the [[Middle East]], Australia, South and Southeast Asia, the coastal Mediterranean basin, and [[Southern California]]. Slow-growing, date palms reach up to 30 m (98 ft) in height and can live more than 100 years. The palm is dioecious, with separate male and female plants; only about half of seedlings are female and fruit-bearing, so commercial plantations mostly use cuttings, and orchards hand-pollinate. Fruits are oval-cylindrical, 3–7 cm long, ranging from dark brown to bright red or yellow, and dried dates contain 63–64% sugar by mass. Cultivars are soft (e.g., Medjool), semi-dry (e.g., Deglet Nour), or dry. Archaeological evidence of date cultivation in Arabia dates to the 6th millennium BC, and dates are described as emblematic of [[Oasis|oasis]] agriculture and highly symbolic in Christian and Jewish religions."
+ },
+ {
+  "key": "Dating_c3fec3",
+  "headword": "Dating",
+  "sort_key": "dating",
+  "entry": "Activity of spending time with others through planned social encounters, usually to get to know each other, often with a romantic or intimate purpose. Dating can lead to friendship, an [[Intimate relationship|intimate relationship]], [[Marriage|marriage]], or no relationship at all, and psychological studies find that it can foster personal growth through shared experiences and emotional exchange. The noun \"date\" is first recorded in English in 1896, in the writings of the columnist George Ade. During the [[Victorian era]], middle- and upper-class [[Courtship|courtship]] took place under parental supervision at home, while working-class couples, met in public venues such as restaurants, dances, and theaters; this shift toward unsupervised outings gave rise to the modern \"date.\" The practice spread globally through cultural exchange, colonization, and mass media, though it has no direct linguistic equivalent in most Eastern languages. Forms include online, long-distance, double, blind, and speed dating. About 10% of partnered U.S. adults met their current partner through a dating site or app as of 2023."
+ },
+ {
+  "key": "Davao_City_2211ef",
+  "headword": "Davao City",
+  "sort_key": "davao city",
+  "entry": "Highly urbanized city (pop., 2024: 1,848,947), regional center of Davao Region, [[Philippines]]. At 2,443.61 sq km (943.48 sq mi), it is the largest city in the country by land area and the third most populous after [[Quezon City]] and [[Manila]]; it is the most populous city in [[Mindanao]] and outside [[Metro Manila]]. It is the center of Metro Davao, the second most populous metropolitan area in the country, and the main trade, commerce, and industry hub of Mindanao. The city has 182 barangays in 11 administrative districts and is governed independently of Davao del Sur, the province in which it is geographically situated. Its name derives from Bagobo names for the Davao River. Mount Apo, the highest mountain in the Philippines, is visible from much of the city. The city is nicknamed the \"Durian Capital of the Philippines.\""
+ },
+ {
+  "key": "David_464e07",
+  "headword": "David",
+  "sort_key": "david",
+  "entry": "Leader of the tribe of Judah and second king of the united Kingdom of Israel, according to the [[Hebrew Bible]]. In the biblical narrative, he is a young shepherd and harpist who becomes a hero by killing the Philistine [[Goliath]]. After falling out with King Saul, he goes into hiding, and following the deaths of Saul and Jonathan he becomes king first of Judah and then of all Israel. He conquers [[Jerusalem]] as his capital, commits adultery with Bathsheba, arranges the death of her husband, Uriah, and survives his son Absalom's rebellion. Denied permission to build God's temple because of his bloodshed, he names [[Solomon]] his successor. He is portrayed as an ideal king, ancestor of the future [[Messiah]], and author of many psalms. The [[Quran]] and hadith call him an Israelite king and a prophet. Most knowledge of David comes from biblical literature, whose historicity has been extensively challenged; his reign may have occurred around the 9th century BC."
+ },
+ {
+  "key": "David_Attenborough_b01b28",
+  "headword": "Attenborough, David",
+  "sort_key": "attenborough david",
+  "entry": "English broadcaster, naturalist, and writer. He joined the [[BBC]] in 1952 as a trainee producer, and his presenting career began with *Zoo Quest* in 1954 and has spanned seven decades. He held senior posts at the BBC, including controller of BBC Two and director of programming for BBC Television, in the 1960s and 1970s. He returned to presenting with *Life on Earth* (1979), and his later series include *Planet Earth*, *The Blue Planet*, and *Frozen Planet*. He is the only person to have won BAFTA Awards in black-and-white, color, high-definition, 3D, and 4K, and he has won three Primetime Emmy Awards for Outstanding Narrator. He was knighted in 1985. His later work has been more vocal on environmental issues; he has advocated restoring [[Biodiversity|biodiversity]], limiting population growth, adopting [[Renewable energy|renewable energy]], mitigating [[Climate change|climate change]], and reducing meat consumption. NPR praised his \"patented semi-whisper way of narrating.\""
+ },
+ {
+  "key": "David_Ben_Gurion_605988",
+  "headword": "Ben-Gurion, David",
+  "sort_key": "ben gurion david",
+  "entry": "Primary national founder and first prime minister of [[Israel]], serving 1948–63 apart from a break in 1954–55. He immigrated to Ottoman-ruled Palestine in 1906 and became a major [[Zionism|Zionist]] leader. As head of the Jewish Agency from 1935, he was the de facto leader of the Jewish community in [[Mandatory Palestine]] and largely led the movement for an independent Jewish state. On May 14, 1948, he proclaimed Israel's establishment. Under his leadership in the [[1948 Arab–Israeli War]], Jewish militias were united into the [[Israel Defense Forces]], and a majority of the Palestinian Arab population fled or was expelled. As prime minister, he helped build state institutions and improved relations with [[West Germany]] through a reparations agreement. He backed Israel's invasion of [[Egypt]] in the 1956 Suez Crisis and retired in 1970 to Sde Boker, a kibbutz in the Negev. *Time* magazine named him one of the 100 most important people of the 20th century."
+ },
+ {
+  "key": "David_Bowie_d1059f",
+  "headword": "Bowie, David",
+  "sort_key": "bowie david",
+  "entry": "English singer, songwriter, and actor, known for frequent reinvention and visual presentation and often called the \"chameleon of rock.\" He had his first success in 1969 with \"Space Oddity\" and his commercial breakthrough in 1972, during the glam rock era, with the Ziggy Stardust persona and the album *The Rise and Fall of Ziggy Stardust and the Spiders from Mars*. The Berlin Trilogy, *Low*, *\"Heroes\"*, and *Lodger* (1977–79), took him toward art rock, electronica, and ambient music, and *Let's Dance* (1983) was his greatest commercial success. He also acted, notably in *Labyrinth* (1986). His record sales were estimated at over 100 million, making him one of the best-selling musicians of all time. He received six [[Grammy Awards|Grammy Awards]] and was inducted into the [[Rock and Roll Hall of Fame]] in 1996. His final album, *Blackstar*, was released two days before his death."
+ },
+ {
+  "key": "David_Hilbert_d2798a",
+  "headword": "Hilbert, David",
+  "sort_key": "hilbert david",
+  "entry": "German mathematician and philosopher of mathematics. Hilbert discovered and developed fundamental ideas in invariant theory, the calculus of variations, commutative algebra, algebraic number theory, the foundations of geometry, spectral theory, mathematical physics, and the foundations of mathematics, and he co-founded proof theory and [[Mathematical logic|mathematical logic]]. He defended the set theory of [[Georg Cantor]]. His *Grundlagen der Geometrie* (1899) axiomatized [[Euclidean geometry]], and his work on integral equations laid groundwork for functional analysis and introduced [[Hilbert space|Hilbert spaces]]. In 1900 he presented 23 problems that set a course for mathematical research in the 20th century. From 1895 he was professor of mathematics at the [[University of Göttingen]], which under Hilbert and Felix Klein became the preeminent institution in the mathematical world; his students included Hermann Weyl and Ernst Zermelo, and [[John von Neumann]] was his assistant."
+ },
+ {
+  "key": "David_Hume_488ced",
+  "headword": "Hume, David",
+  "sort_key": "hume david",
+  "entry": "Scottish philosopher, historian, economist, and essayist. His system combined [[Empiricism|empiricism]], philosophical skepticism, and metaphysical naturalism. In *A Treatise of Human Nature* (1739–40), he sought a naturalistic science of man, rejecting innate ideas and holding that all ideas derive ultimately from impressions. He argued that inductive reasoning and belief in causality cannot be justified empirically but result from custom and mental habit, since people perceive only the \"constant conjunction\" of events. He held that passions rather than reason govern human behavior and that ethics rests on sentiment rather than abstract moral principle. Historians usually credit him with first clearly stating the [[Is–ought problem]]. His compatibilist theory takes determinism as fully compatible with free will. His *History of England* became a bestseller, while the *Treatise* initially received little notice; his philosophy of religion, including his rejection of miracles, was especially controversial, and his supposed atheism saw him passed over for university chairs. [[Immanuel Kant]] credited him with awakening him from his \"dogmatic slumbers.\""
+ },
+ {
+  "key": "David_Lean_cd165f",
+  "headword": "Lean, David",
+  "sort_key": "lean david",
+  "entry": "English filmmaker and editor, widely considered one of the most important figures of British cinema. Lean began as a film editor in the early 1930s, then made his directorial debut with *In Which We Serve* (1942), the first of four collaborations with Noël Coward. His early films include *Brief Encounter* (1945) and the [[Charles Dickens|Dickens]] adaptations *Great Expectations* (1946) and *Oliver Twist* (1948). Beginning with *Summertime* (1955), he made internationally co-produced films financed by the big Hollywood studios, including the large-scale epics *The Bridge on the River Kwai* (1957), *Lawrence of Arabia* (1962), *Doctor Zhivago* (1965), and *Ryan's Daughter* (1970). The critical failure of *Ryan's Daughter* led to a fourteen-year break from filmmaking; his final film, *A Passage to India* (1984), was a hit with critics. Nominated seven times for the [[Academy Awards|Academy Award]] for Best Director, he won twice, for *The Bridge on the River Kwai* and *Lawrence of Arabia*, and received the AFI Life Achievement Award in 1990."
+ }
+]
