@@ -1,0 +1,522 @@
+[
+ {
+  "key": "Silk_a2a3a0",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "including bees, wasps, ants and beetles",
+    "note": "Missing serial comma (house style); same in \"medical sutures and emerging biomaterials\"."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No date for the Silk Road opening (latter 1st millennium BC) or the smuggling of silkworm eggs to Byzantium c. 550, both key to the history."
+   },
+   {
+    "type": "prose",
+    "quote": "Today silk remains integral to high-end",
+    "note": "Borrowed evaluative wording from the source; plainer \"Silk is used today in...\" would be more neutral."
+   }
+  ]
+ },
+ {
+  "key": "Mumps_3c3061",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "owing to waning vaccine immunity and opposition to vaccination",
+    "note": "Source says \"multiple factors such as\" these; entry presents them as the complete cause."
+   },
+   {
+    "type": "misleading",
+    "quote": "Symptoms appear 16 to 18 days after exposure",
+    "note": "Source says symptoms typically occur then; \"typically\" dropped."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits that humans are the only natural host and that infection, without vaccination, usually occurs in childhood (ages 5–9)."
+   },
+   {
+    "type": "prose",
+    "quote": "muscle pain and loss of appetite",
+    "note": "Missing serial comma; also \"safe, effective and widely used\"."
+   }
+  ]
+ },
+ {
+  "key": "Glucose_2c35c1",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not say glucose is an aldohexose (six carbons, aldehyde group) or that it is also called dextrose; d-glucose as the natural form is missing."
+   },
+   {
+    "type": "prose",
+    "quote": "[[World Health Organization|World Health Organization]]'s",
+    "note": "Redundant pipe; style calls for [[World Health Organization]] when text matches the title."
+   }
+  ]
+ },
+ {
+  "key": "Pakistan_b9698b",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No mention of the wars/conflict with India over Kashmir, which the sources give and readers expect."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Independence is not tied to the Pakistan Movement / All-India Muslim League (1946 elections), the cause stated in the source."
+   },
+   {
+    "type": "prose",
+    "quote": "[[Indus Valley Civilisation]]",
+    "note": "Display text keeps British spelling; should be [[Indus Valley Civilisation|Indus Valley Civilization]]."
+   },
+   {
+    "type": "neutrality",
+    "quote": "Its economy is ranked among the world's emerging and growth-leading economies",
+    "note": "Promotional wording copied from the source; a concrete fact would serve better."
+   }
+  ]
+ },
+ {
+  "key": "Balkan_Front_World_War_I_cd37c7",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The Macedonian (Salonika) front, where the Allied Army of the Orient fought a protracted trench war, is missing though it was the main phase of the campaign."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not name the belligerents (Austria-Hungary, Bulgaria, Germany vs. Serbia, Montenegro, France, U.K., etc.) or Greece's National Schism."
+   },
+   {
+    "type": "other",
+    "quote": "Italy occupied the port of Vlorë, in Albania, in December 1914 and in June 1917 proclaimed central and southern Albania a protectorate.",
+    "note": "Secondary detail takes space better used for the Macedonian front."
+   },
+   {
+    "type": "prose",
+    "quote": "Austro-Hungarian, German and Bulgarian offensive",
+    "note": "Missing serial comma; also \"Serbia, Albania and Montenegro\"."
+   }
+  ]
+ },
+ {
+  "key": "Germany_d8b009",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "in 9 AD Arminius",
+    "note": "House style puts AD before the year: \"in AD 9\"."
+   },
+   {
+    "type": "prose",
+    "quote": "Federal republic (pop. over 83 million)",
+    "note": "Population not in the house form \"(pop., YEAR: ...)\"."
+   },
+   {
+    "type": "prose",
+    "quote": "it has 16 constituent states, an area of 357,022 sq km, and is the most populous",
+    "note": "Faulty parallelism in the list."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Cold War alignment (FRG founding member of the EEC, GDR in the Warsaw Pact) and Germany's EU role are missing."
+   }
+  ]
+ },
+ {
+  "key": "Softcore_pornography_e248f5",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "The boundary with [[Erotica|erotica]] is debated, although erotica is distinguished by high-art standards.",
+    "note": "Self-contradictory sentence; the source says the boundary with erotic photography/art is debated, and separately that erotica has high-art aspirations."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No history: rise via Playboy (1953), sexploitation films of the 1960s–70s, cable TV, and decline with internet pornography (Grokipedia)."
+   },
+   {
+    "type": "other",
+    "quote": "In [[Germany]], softcore usually receives an FSK-16 rating and hardcore an FSK-18 rating.",
+    "note": "Narrow national detail given space instead of history."
+   },
+   {
+    "type": "prose",
+    "quote": "Erotic photography, film or other commercial media",
+    "note": "Missing serial comma."
+   }
+  ]
+ },
+ {
+  "key": "Civilization_048ba9",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "In the [[Age of Enlightenment|Enlightenment]] it was opposed to barbarism and meant the progress of humanity as a whole, and it was used only in the singular.",
+    "note": "Source dates singular-only use to the late 1700s and early 1800s during the French Revolution, not to the Enlightenment generally."
+   },
+   {
+    "type": "prose",
+    "quote": "Social scientists such as V. Gordon Childe have listed traits",
+    "note": "Characteristics come after the history of the word and its critics; defining traits would read better before the concept history."
+   }
+  ]
+ },
+ {
+  "key": "Saint_Martin_island_4975a8",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "divided between [[France]] and the [[Kingdom of the Netherlands]]. Since the 1648 Treaty of Concordia the 87-square-kilometer island has been divided",
+    "note": "Division stated twice in consecutive sentences."
+   },
+   {
+    "type": "prose",
+    "quote": "87-square-kilometer island",
+    "note": "House style uses \"sq km\" (87 sq km, 53 sq km, 34 sq km)."
+   },
+   {
+    "type": "prose",
+    "quote": "the island had 73,777 inhabitants on January 1, 2019",
+    "note": "Population belongs in the opening as \"(pop., 2019: 73,777)\"."
+   },
+   {
+    "type": "prose",
+    "quote": "Hurricane Irma devastated the island in September 2017, and Princess Juliana International Airport is its main airport.",
+    "note": "Two unrelated facts joined by \"and\"."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No location (about 300 km east of Puerto Rico), main towns (Marigot, Philipsburg) or the tourism economy."
+   }
+  ]
+ },
+ {
+  "key": "Public_health_8b4110",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "poor maternal and child health, malnutrition and poverty are major concerns",
+    "note": "Source names maternal and child health as the major concern, exacerbated by malnutrition and poverty."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No landmark achievements the sources give (smallpox eradication 1980, John Snow's 1854 cholera work, vaccination and sanitation raising life expectancy)."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not say health covers physical, psychological and social well-being, or the developed/developing disparity in access."
+   },
+   {
+    "type": "prose",
+    "quote": "society, organizations, communities and individuals",
+    "note": "Missing serial comma; also \"social sciences and health services management\", \"smoking cessation and condom distribution\"."
+   }
+  ]
+ },
+ {
+  "key": "The_Canon_of_Medicine_d58ac3",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "became a standard textbook for teaching in European universities into the early modern period. It also set the standards for medicine in medieval Europe and the Islamic world, and it remained a standard textbook through the 18th century in Europe.",
+    "note": "\"Standard textbook\" said twice with two different end points."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Contents of the five books (principles, materia medica, local diseases, general diseases, compound remedies) are not described."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Latin translator Gerard of Cremona and the many printed editions are missing; Arabic title and meaning of \"Canon\" absent."
+   },
+   {
+    "type": "prose",
+    "quote": "Persian, Chinese and Indian medicine",
+    "note": "Missing serial comma."
+   }
+  ]
+ },
+ {
+  "key": "European_Parliament_1c33ac",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "[[European Union|European Union]]",
+    "note": "Redundant pipes (also Strasbourg, Brussels); style calls for [[Title]] when text matches."
+   },
+   {
+    "type": "prose",
+    "quote": "It has 720 members (MEPs) after the June 2024 elections",
+    "note": "Awkward tense; \"has had 720 members since the June 2024 elections\"."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not note that it lacks the formal right of legislative initiative, held by the Commission."
+   }
+  ]
+ },
+ {
+  "key": "Play_activity_f97be6",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "The National Institute for Play describes seven patterns, including attunement, body, creative, object, social, and storytelling play. Another scheme distinguishes challenge play",
+    "note": "Two taxonomy lists read as a catalog and take space from substance."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits that the way children play differs between cultures (in the lead)."
+   }
+  ]
+ },
+ {
+  "key": "Irish_War_of_Independence_51478d",
+  "accuracy": 4,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "Bloody Sunday in [[Dublin]] in November 1920 led to an escalation of violence",
+    "note": "Source says the conflict escalated in November, with Bloody Sunday part of it, not its cause."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits the Dáil's declaration of independence (January 1919), partition by the Government of Ireland Act (1921), the creation of the Irish Free State, and the ensuing Civil War."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No casualty figure or mention of the Black and Tans, both central to the topic."
+   }
+  ]
+ },
+ {
+  "key": "Interstellar_medium_0abf5b",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not convey how tenuous the ISM is (far below laboratory vacuums) or that it behaves as a plasma."
+   },
+   {
+    "type": "prose",
+    "quote": "ionic, atomic and molecular forms",
+    "note": "Missing serial comma; also \"28% helium and 1.5% heavier elements\", \"stellar winds and [[Supernova|supernovae]]\"."
+   }
+  ]
+ },
+ {
+  "key": "Montreal_0004b4",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "The 2021 census recorded 1,762,949 residents in the city",
+    "note": "Population belongs in the opening as \"(pop., 2021: 1,762,949)\"."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No location: on the Island of Montreal in the Saint Lawrence River, distance from Ottawa/Quebec City."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Omits bilingualism (58.5% speak French and English) and its major festivals (Jazz Festival)."
+   },
+   {
+    "type": "prose",
+    "quote": "[[Formula One|Formula One]]",
+    "note": "Redundant pipe."
+   }
+  ]
+ },
+ {
+  "key": "Jacqueline_Kennedy_Onassis_48c3cc",
+  "accuracy": 4,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "President Kennedy's assassination in 1963 and her withdrawal from public life are missing."
+   },
+   {
+    "type": "prose",
+    "quote": "[[Time (magazine)|Time]] magazine's",
+    "note": "Magazine title should be italic (*Time*)."
+   },
+   {
+    "type": "neutrality",
+    "quote": "her cultural literacy improved the image of the United States during the [[Cold War]]",
+    "note": "Evaluative claim stated as fact; attribute or soften."
+   },
+   {
+    "type": "prose",
+    "quote": "as wife of",
+    "note": "Should read \"as the wife of\"."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Editor posts at Viking Press and Doubleday not named."
+   }
+  ]
+ },
+ {
+  "key": "Hindenburg_disaster_aff910",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "the German [[Airship|airship]] Hindenburg (LZ 129)",
+    "note": "Ship name should be italic: *Hindenburg*."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not say it was a commercial passenger airship, the largest airship by envelope volume."
+   }
+  ]
+ },
+ {
+  "key": "Mississippian_period_archaeology_2d8827",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Platform mound building, the defining Mississippian trait, is not mentioned."
+   },
+   {
+    "type": "unsupported",
+    "quote": "founded in 1050 in [[Illinois]]",
+    "note": "Sources do not state Cahokia's location; it is only implied by the drought sentence."
+   },
+   {
+    "type": "prose",
+    "quote": "larger paramount chiefdoms emerged, with more defenses and archery",
+    "note": "Vague; source says settlements nucleated, built larger defenses, and developed archery technology."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Contrast with the Woodland period's Eastern Agricultural Complex crops is lost."
+   }
+  ]
+ },
+ {
+  "key": "Colossal_squid_c8b5fc",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "*Mesonychoteuthis hamiltoni*, the only recognized member of its genus, belongs to the family Cranchiidae.",
+    "note": "Binomial should appear in the opening, not the third sentence."
+   },
+   {
+    "type": "prose",
+    "quote": "at least 495 kilograms (1,091 lb)",
+    "note": "House style uses abbreviations (495 kg, 4.2 m), as the entry itself does for cm."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Does not say it is the largest extant invertebrate, as the source states."
+   }
+  ]
+ }
+]

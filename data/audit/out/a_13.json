@@ -1,0 +1,92 @@
+[
+{"key": "Fennec_fox_d30091", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Desert adaptations (coat, kidneys) and life span (about 10 years wild, 14 captive) are given by the sources and would be more useful than the pet-trade sentence."},
+ {"type": "prose", "quote": "insects, small mammals and birds", "note": "Missing serial comma (house style)."}
+]},
+{"key": "Judy_Garland_e01503", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Other major honors in the sources are missing: Academy Juvenile Award, Golden Globe Cecil B. DeMille Award (first woman), Special Tony Award."},
+ {"type": "prose", "quote": "American actress, singer and vaudevillian.", "note": "Missing serial comma (house style)."}
+]},
+{"key": "Jenna_Jameson_8be3cb", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Sources stress her standing (\"Queen of Porn\", XRCO and AVN Halls of Fame) and her 2004 autobiography; none is mentioned."}
+]},
+{"key": "Pituitary_gland_baeaf1", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Does not name any hormone (growth hormone, ACTH, TSH, oxytocin, ADH), which the Grokipedia source lists; a reader expects at least the main ones rather than \"energy management\" and \"pain relief\"."},
+ {"type": "prose", "quote": "Pituitary hormones help control growth, [[Blood pressure|blood pressure]], energy", "note": "Long undifferentiated list of functions copied from the source; reads as a catalog."}
+]},
+{"key": "HIV_abc5a5", "accuracy": 5, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "No mention of antiretroviral therapy, which the sources say suppresses the virus and prevents progression to AIDS; also missing origin from simian viruses and the 1983 isolation."},
+ {"type": "prose", "quote": "As CD4+ T cell numbers fall", "note": "CD4+ T cells are introduced without linking them to the helper T cells named in the previous sentence."},
+ {"type": "prose", "quote": "After integration into the host cell's [[DNA]], the virus may remain dormant for up to ten years.", "note": "Integration is mentioned without explaining reverse transcription; the latency fact is tacked on at the end out of logical order; \"ten\" should be \"10\"."}
+]},
+{"key": "Nairobi_fc9389", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "replaced [[Mombasa]] as Kenya's capital in 1907", "note": "Sources disagree (Grokipedia: capital in 1905, founding 1899); the conflict is not acknowledged, and \"Kenya\" did not yet exist as such in 1907."},
+ {"type": "prose", "quote": "During Kenya's early period", "note": "Vague phrase copied from source; unclear which period is meant."},
+ {"type": "omission", "quote": "", "note": "Elevation (1,795 m), metropolitan population, and large informal settlements such as Kibera are in the sources and omitted."}
+]},
+{"key": "Fringe_science_a1a328", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Focal infection theory was considered medical fact", "note": "The theory is named without saying what it held (infections of tonsils or teeth as a cause of systemic disease), so the example is opaque."},
+ {"type": "prose", "quote": "mumbo jumbo", "note": "Informal wording taken from the source without quotation marks."}
+]},
+{"key": "Borax_1f869f", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Household and laundry/detergent uses and EU restrictions over reproductive toxicity (Grokipedia) are omitted."},
+ {"type": "prose", "quote": "Borax is a white crystalline solid, with the formula Na₂B₄O₇·10H₂O, that dissolves", "note": "Formula wedged between noun and relative clause; awkward."}
+]},
+{"key": "Novel_075084", "accuracy": 4, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "error", "quote": "from the Latin *novella*, a diminutive of *novus*", "note": "Source says novella derives from novellus, which is the diminutive of novus; novella itself is not the diminutive."},
+ {"type": "misleading", "quote": "M. H. Abrams and [[Walter Scott]] argued that a novel depicts society realistically, as in [[To Kill a Mockingbird]]", "note": "Implies Scott and Abrams cited Harper Lee's novel; the example is the source's own (Scott died long before it was written)."},
+ {"type": "prose", "quote": "[[Herman Melville]] preferred the term romance, which should not be confused with the genre of romance novel.", "note": "Isolated, awkward sentence after the romance discussion; the source names several novelists, and the relative clause is ambiguous."},
+ {"type": "prose", "quote": "with Robinson Crusoe", "note": "Book title not italicized."},
+ {"type": "prose", "quote": "from the first century BC to the second century AD such as", "note": "House style is \"1st century BC\"/\"2nd century AD\"; missing comma before \"such as\"; \"fifty thousand words\" should be numerals."},
+ {"type": "omission", "quote": "", "note": "The 18th-century English novel (Defoe, Richardson, Fielding) and the novel's later forms are barely covered while much space goes to definitional debate."}
+]},
+{"key": "Eazy_E_cc1242", "accuracy": 4, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "Omits *Straight Outta Compton*, his Compton origins, his multi-platinum solo debut *Eazy-Duz-It*, and his death from AIDS (all in sources)."},
+ {"type": "misleading", "quote": "His solo releases included two EPs", "note": "Suggests his solo output was only EPs; the source says he released two EPs after resuming his solo career, and Grokipedia gives a multi-platinum solo album."},
+ {"type": "prose", "quote": "N.W.A was inducted into the [[Rock and Roll Hall of Fame|Rock and Roll Hall of Fame]] in 2016, with Eazy-E posthumously.", "note": "Awkward closing clause; redundant link forms such as [[N.W.A|N.W.A]] and [[Ice Cube|Ice Cube]]."}
+]},
+{"key": "Cisco_7b1d11", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Headquarters (San Jose, California) and its core business in routers and switches and growth through acquisitions are omitted; the dot-com valuation takes a third of the entry."}
+]},
+{"key": "Silesia_903707", "accuracy": 5, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "History starts at 1742; the Piast/Polish origins, Bohemian Crown rule and Habsburg period (1526) explain why it was taken \"from Austria\" and are missing."},
+ {"type": "omission", "quote": "", "note": "Its heavy industry and coal (Upper Silesian Coal Basin), and Katowice as the largest metropolitan area, are omitted."},
+ {"type": "prose", "quote": "Forced population shifts of 1945–48 mean today's inhabitants speak the national languages of their countries.", "note": "Weak closing sentence; the substantive point (expulsion of Germans and resettlement of Poles) is left implicit."},
+ {"type": "prose", "quote": "about 8,000,000 inhabitants", "note": "House style writes large numbers as \"8 million\"."}
+]},
+{"key": "Competition_economics_6b68a8", "accuracy": 4, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "Economic scenario in which firms contend to obtain limited goods.", "note": "Garbled from the source; competition is rivalry among firms to sell to buyers (price, product, promotion, place), not contention to obtain goods."},
+ {"type": "prose", "quote": "[[Country]]", "note": "Pointless cross-reference to a generic word."},
+ {"type": "omission", "quote": "", "note": "Contrast between perfect competition and imperfect forms (monopoly, oligopoly), and how competition is measured (number and size of rivals), are thinly covered."}
+]},
+{"key": "Tukaram_d65fae", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "No time period (17th century) or place (Dehu, near Pune); the influences named in the source (Namdev, Dnyaneshwar, Kabir, Eknath) are omitted."}
+]},
+{"key": "Tyrant_flycatcher_e7b687", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "which lack the vocal capabilities of [[Songbird|songbirds]]", "note": "The source says they lack the sophisticated vocal capabilities of songbirds; as written it implies they cannot vocalize as songbirds do at all."},
+ {"type": "omission", "quote": "", "note": "Migration of many North American species is omitted (Grokipedia)."}
+]},
+{"key": "Cell_biology_71764b", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "Organelles are listed without functions (mitochondria provide energy; ribosomes make protein), and cell division (binary fission, mitosis, meiosis) is not mentioned, though the sources give these."},
+ {"type": "prose", "quote": "", "note": "A Level 2 entry of 380 words in one undivided paragraph; history sits between definition and classification; bacterial envelope detail is out of proportion."},
+ {"type": "prose", "quote": "'small room'", "note": "House style requires double quotation marks."},
+ {"type": "prose", "quote": "Cells were discovered by [[Robert Hooke]] in 1665, who named them", "note": "Misplaced relative clause."}
+]},
+{"key": "Italy_national_football_team_329216", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "Italy failed to qualify for the 2018 and 2022 World Cups.", "note": "Wikipedia states Italy also failed to qualify for 2026 (three in a row, its longest absence); as written it is incomplete."},
+ {"type": "omission", "quote": "", "note": "1936 Olympic gold and World Cup runner-up finishes (1970, 1994) are omitted."},
+ {"type": "prose", "quote": "Its training center is in [[Florence]].", "note": "Minor fact placed as the closing sentence."}
+]},
+{"key": "Chemical_synthesis_9bdc1c", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Retrosynthetic analysis and catalysis, central strategies in both sources, are omitted; Kolbe's coining of the term is also absent."},
+ {"type": "prose", "quote": "Yield is expressed as a mass in grams", "note": "Yield is used without being defined as the amount of product obtained."}
+]},
+{"key": "Li_Bai_311b17", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Legend, including tales of drunkenness and [[Chivalry|chivalry]], holds that he drowned", "note": "Conflates the general legends about him with the drowning tale."},
+ {"type": "prose", "quote": "acclaimed as one of its best and, by some accounts, among the best in all of Chinese poetry", "note": "Vague superlative; the chronology also jumps from works to birthplace mid-entry."}
+]},
+{"key": "Timur_c37789", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "His origins are debated.", "note": "The sources say his Mongol ancestry is generally accepted; only a direct Genghisid link is unproven."},
+ {"type": "omission", "quote": "", "note": "Key events in the sources are missing: the sack of Delhi (1398) and the defeat and capture of Bayezid I at Ankara (1402); \"Tamerlane\" (Timur the Lame) is not explained."}
+]}
+]
