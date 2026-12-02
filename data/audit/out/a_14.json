@@ -1,0 +1,392 @@
+[
+ {
+  "key": "Star_Trek_The_Next_Generation_d59d29",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "two Hugo Awards and one Peabody Award, and a Lifetime Achievement Award for the entire cast in 2024",
+    "note": "Serial comma missing, and the cast award (a Saturn Award per the source) reads as a separate, unnamed honor."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The 1994 finale audience of over 30 million and the four feature films with the TNG cast are omitted."
+   }
+  ]
+ },
+ {
+  "key": "Confucius_286bd9",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "'Master Kong'",
+    "note": "Style guide requires double quotes; single quotes are only for quotes inside quotes."
+   },
+   {
+    "type": "prose",
+    "quote": "Confucius considered himself a transmitter of the values of earlier periods",
+    "note": "Teachings are split around the biography (teachings, life, then teachings again), which makes the order loose."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Later development into Neo-Confucianism and the lasting influence across the Sinosphere are not mentioned."
+   }
+  ]
+ },
+ {
+  "key": "John_the_Baptist_9bd04b",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "the Druze faith and Mandaeism",
+    "note": "Serial comma missing (house style)."
+   }
+  ]
+ },
+ {
+  "key": "Stendhal_16a55b",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "*Le Rouge et le Noir* (1830) and *La Chartreuse de Parme* (1839)",
+    "note": "English titles (The Red and the Black, The Charterhouse of Parma), given in the sources, are omitted; English readers know the novels by them."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "His birthplace, Grenoble, is omitted, as is the fact that The Charterhouse of Parma is set in Italy."
+   }
+  ]
+ },
+ {
+  "key": "Marshall_Islands_0d682c",
+  "accuracy": 5,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Independence/self-government (U.S. recognition of the constitution in 1979; Compact of Free Association) is missing; the entry jumps from U.S. administration to UN membership."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "No population figure, though Grokipedia gives about 59,190; style calls for population in the opening."
+   },
+   {
+    "type": "prose",
+    "quote": "U.S. aid, services, fishing and agriculture",
+    "note": "Serial comma missing."
+   }
+  ]
+ },
+ {
+  "key": "Handjob_8af19e",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Manual stimulation of a penis by a sex partner. A handjob is a sexual act in which a person stimulates the penis or scrotum by hand",
+    "note": "The second sentence restates the definitional opening and repeats the headword."
+   },
+   {
+    "type": "other",
+    "quote": "A 2011 investigation by *Time Out New York* found that many [[New York City]] massage parlors advertised handjobs.",
+    "note": "A single local magazine investigation is a minor detail for a 90-word entry."
+   }
+  ]
+ },
+ {
+  "key": "Charlie_Chaplin_5172e8",
+  "accuracy": 4,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "misleading",
+    "quote": "in 1952 he left the U.S. and settled in Switzerland",
+    "note": "Sources say he was forced to leave (denied re-entry); \"left\" makes it sound voluntary."
+   },
+   {
+    "type": "prose",
+    "quote": "At 14 his mother was committed to a mental asylum.",
+    "note": "Dangling modifier: reads as if his mother was 14."
+   },
+   {
+    "type": "prose",
+    "quote": "[[City Lights]] (1931)",
+    "note": "Film title in a link is not italicized while all other film titles are."
+   }
+  ]
+ },
+ {
+  "key": "Rent_musical_03fc44",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "music, lyrics and book",
+    "note": "Serial comma missing."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "New York Theatre Workshop (the off-Broadway venue) and the cause of Larson's death are omitted; minor."
+   }
+  ]
+ },
+ {
+  "key": "Nicol_s_Maduro_4978ed",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The disputed 2024 reelection (evidence he lost by a wide margin) and the emigration of seven million Venezuelans are omitted, though central to his record."
+   },
+   {
+    "type": "prose",
+    "quote": "he was accused of electoral fraud, censorship and human rights abuses",
+    "note": "Accuser unstated; serial comma missing."
+   }
+  ]
+ },
+ {
+  "key": "Procter_Gamble_e7f043",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Tide, Pampers and Gillette",
+    "note": "Serial comma missing."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Ivory soap, a landmark early product in the sources, is not mentioned."
+   }
+  ]
+ },
+ {
+  "key": "Treaty_of_Tordesillas_d867ce",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 5,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The 1529 Treaty of Zaragoza, which set the antimeridian and completed the division, is omitted."
+   }
+  ]
+ },
+ {
+  "key": "Cancer_746354",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Treatment combines surgery, [[Radiation therapy|radiation therapy]], [[Chemotherapy|chemotherapy]], and targeted therapy",
+    "note": "Source says treatment is often some combination of these; \"combines\" overstates it as always all four."
+   }
+  ]
+ },
+ {
+  "key": "T_E_Lawrence_0c58d5",
+  "accuracy": 4,
+  "coverage": 3,
+  "prose": 4,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The name \"Lawrence of Arabia\" and the 1962 film, the main reason readers look him up, are missing."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "His death in a 1935 motorcycle crash in Dorset is omitted."
+   },
+   {
+    "type": "misleading",
+    "quote": "After the war he worked with Faisal in the Foreign Office.",
+    "note": "Implies Faisal was in the Foreign Office; source says Lawrence joined the Foreign Office, working with Faisal."
+   }
+  ]
+ },
+ {
+  "key": "Modulo_4cde24",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "the result ranges from 0 to m−1",
+    "note": "The variable m is never introduced in the entry."
+   },
+   {
+    "type": "misleading",
+    "quote": "For [[Integer|integers]] the result ranges from 0 to m−1.",
+    "note": "Holds only for a positive modulus; the next sentence admits negative operands differ, so the claim needs the qualifier."
+   }
+  ]
+ },
+ {
+  "key": "Arthropod_130818",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "over 80 percent",
+    "note": "Elsewhere the book uses the % sign; minor inconsistency."
+   }
+  ]
+ },
+ {
+  "key": "James_Caan_1fe93e",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "Earlier roles included films by [[Howard Hawks]] and [[Francis Ford Coppola]]",
+    "note": "Vague; naming the films (El Dorado, The Rain People) would be more informative."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Thief (1981) and the Golden Globe-nominated The Gambler (1974) are not mentioned."
+   }
+  ]
+ },
+ {
+  "key": "Gerald_Ford_50952b",
+  "accuracy": 5,
+  "coverage": 5,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "(1974–1977)",
+    "note": "House style for ranges is 1974–77."
+   }
+  ]
+ },
+ {
+  "key": "Mao_Zedong_882876",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "His government carried out land redistribution and industrialization campaigns, suppressed political opponents.",
+    "note": "Broken sentence: missing \"and\" (or a dropped item such as the Korean War)."
+   },
+   {
+    "type": "neutrality",
+    "quote": "Critics describe his rule as a totalitarian regime responsible for tens of millions of deaths, mainly through famine",
+    "note": "Mass famine deaths are documented (sources give estimates) and should be stated as fact, not attributed only to critics."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "Intervention in the Korean War and the Hundred Flowers Campaign are omitted."
+   }
+  ]
+ },
+ {
+  "key": "Community_7d6198",
+  "accuracy": 4,
+  "coverage": 4,
+  "prose": 3,
+  "verdict": "fix",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "'community' or 'public spirit'",
+    "note": "Single quotes violate house style (double quotes)."
+   },
+   {
+    "type": "misleading",
+    "quote": "Early sociological studies treated communities as fringe groups at the behest of local power elites.",
+    "note": "Garbled paraphrase of an unclear source sentence; meaning is obscure to a reader."
+   },
+   {
+    "type": "prose",
+    "quote": "Communities are usually small relative to personal social ties",
+    "note": "Copied phrase that makes little sense on its own."
+   },
+   {
+    "type": "other",
+    "quote": "[[Country|country]]",
+    "note": "Trivial cross-reference for a passing example."
+   }
+  ]
+ },
+ {
+  "key": "Inca_Empire_8df2ba",
+  "accuracy": 5,
+  "coverage": 4,
+  "prose": 4,
+  "verdict": "ok",
+  "issues": [
+   {
+    "type": "prose",
+    "quote": "From 1438 to 1533 the Incas incorporated",
+    "note": "Repeats the 1438–1533 dates already given in the opening."
+   },
+   {
+    "type": "omission",
+    "quote": "",
+    "note": "The conquest is reduced to dates: Pizarro, the Atahualpa–Huáscar civil war, and Atahualpa's capture (Grokipedia) are absent; Pachacuti's expansion is also omitted."
+   }
+  ]
+ }
+]
