@@ -15,3 +15,4 @@ fonts/*.otf
 book/ko.json
 book/ko_*.json
 data/edit/in/
+data/edit/out/*_work*

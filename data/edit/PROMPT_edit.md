@@ -32,4 +32,5 @@ Read the sources fully for every entry (do not skim or only grep them). Keep hea
 Write ONE file `data/edit/out/<packet name>.json` (e.g. p_003.json for p_003.txt): a JSON array with one
 object per entry, in packet order: {"key", "headword", "sort_key", "entry"}. Write the file once, when it is
 complete. Do not edit any other file, do not run project scripts, do not create scratch files outside
-data/edit/out. Reply only with the number of entries written.
+data/edit/out. If you use a helper script, name it data/edit/out/<packet name>_work.py and never run a script you did
+not write yourself (other agents work in parallel). Reply only with the number of entries written.
