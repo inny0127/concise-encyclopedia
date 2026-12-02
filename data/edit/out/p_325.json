@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Prison_08ed00",
+  "headword": "Prison",
+  "sort_key": "prison",
+  "entry": "Facility where people are confined under the authority of the state, usually as punishment for [[Crime|crimes]]. Prisons hold people awaiting [[Trial|trial]] and those convicted and serving sentences. In the [[United States]], a jail typically holds people for shorter periods or before trial and is run by local government, while a prison holds people for longer terms and is run by a state or federal government. Prisons aim at incapacitation, retribution, deterrence, and rehabilitation. The modern prison system emerged in Europe and North America in the late 18th and early 19th centuries, replacing public executions and corporal punishments; early models were the Pennsylvania system of solitary confinement and the Auburn system of congregate work with silent isolation, both meant to instill penitence. Authoritarian regimes sometimes use prisons to detain political opponents without fair trial, which is illegal under most [[International law|international law]]. The United States incarcerates over 2 million people, about 500 per 100,000 residents, the highest rate in the world."
+ },
+ {
+  "key": "Prisoner_of_war_89ae90",
+  "headword": "Prisoner of war",
+  "sort_key": "prisoner of war",
+  "entry": "Person held captive by a belligerent power during or immediately after an armed conflict. The earliest recorded use of the phrase dates to 1610. Belligerents have held prisoners to isolate them from enemy combatants still in the field, to demonstrate victory, to punish, to prosecute [[War crime|war crimes]], to exploit their labor, to recruit them as combatants, and to gather intelligence. For much of history captives were often slaughtered or enslaved, and early Roman [[Gladiator|gladiators]] could be prisoners of war. In the [[Middle Ages]], noblemen could hope to be ransomed. At the [[Battle of Agincourt]] in 1415, Henry V's English army killed many French prisoners. The Third Geneva Convention of 1949, ratified by 196 states, requires humane treatment and repatriation without delay after active hostilities end, but POW status applies only to international conflicts between states. During [[World War II]], over 3 million Soviet prisoners died in German custody."
+ },
+ {
+  "key": "Prithvi_Narayan_Shah_af2147",
+  "headword": "Prithvi Narayan Shah",
+  "sort_key": "prithvi narayan shah",
+  "entry": "Last king of the Gorkha Kingdom and founding monarch of the unified Kingdom of [[Nepal]]. He ruled Gorkha from 1743 and Nepal from 1768 until his death in 1775. Before his campaigns there were 54 states in Nepal. Through strategic conquests, economic blockades, and political alliances, he expanded Gorkha's territory, conquered the Malla kingdoms of the Kathmandu Valley between 1768 and 1769, and moved the royal capital to [[Kathmandu]]. In his Dibya Upadesh (divine counsels), he described Nepal as a \"yam between two boulders\" (India and China) and urged his successors toward internal unity and self-reliance. He founded the Shah dynasty, which ruled until 2008. Called the \"Father of the Nation,\" he has been compared by scholars with [[George Washington]] in the [[United States]] and [[Otto von Bismarck]] in [[Germany]] as a nation-builder."
+ },
+ {
+  "key": "Prithviraj_Chauhan_455ecb",
+  "headword": "Prithviraj Chauhan",
+  "sort_key": "prithviraj chauhan",
+  "entry": "King of the Chauhan (Chahamana) dynasty, who ruled the territory of Sapadalaksha from Ajmer in present-day [[Rajasthan]]; also known as Prithviraja III or Rai Pithora. He ascended the throne as a minor in 1177, inheriting a kingdom that stretched from Thanesar in the north to Jahazpur in the south, and expanded it by military actions, most notably defeating the Chandelas. He led a coalition of Rajput kings that defeated the Ghurid army of [[Muhammad of Ghor]] near Taraori in 1191. In 1192 Muhammad returned with an army of Turkish mounted archers and defeated the Rajput army on the same battlefield. Prithviraj was captured and summarily executed, and Muhammad reinstated his minor son Govindaraja as a puppet ruler in Ajmer. The defeat at Tarain is seen as a landmark in the Islamic conquest of India. Few inscriptions survive from his reign, and much information comes from medieval chronicles. The *Prithviraja Vijaya* is the only surviving literary text from his reign; the *Prithviraj Raso*, which popularized him as a great king, contains many exaggerated accounts."
+ },
+ {
+  "key": "Probability_density_function_60281b",
+  "headword": "Probability density function",
+  "sort_key": "probability density function",
+  "entry": "Function whose value at a point can be interpreted as the relative likelihood that a continuous [[Random variable|random variable]] takes that value. Probability density is the probability per unit length. Because any single exact value of a continuous variable has probability zero, the density shows how much more likely it is that the variable is close to one point than to another. The probability of falling within a range is the [[Integral|integral]] of the density over that range, and the density is nonnegative with a total area equal to one. In one example, the probability that a bacterium dies between 5 and 5.01 hours is 0.02, giving a density of 2 hour⁻¹ at 5 hours. The PDF is used for continuous variables, whereas a probability mass function is used for discrete ones. The terms probability distribution function and density function are used inconsistently: they may refer to the [[Cumulative distribution function|cumulative distribution function]] or to a mass function, which causes confusion."
+ },
+ {
+  "key": "Probability_distribution_78a226",
+  "headword": "Probability distribution",
+  "sort_key": "probability distribution",
+  "entry": "Mathematical description of how probabilities are assigned to the possible results of a random phenomenon. Formally, it is a probability measure, a function that assigns probabilities to events (sets of possible outcomes) in a way that satisfies the axioms of probability. Distributions are closely linked to [[Random variable|random variables]], which assign a value to each outcome. For a fair coin, a variable equal to 1 for heads and 0 for tails gives each value a probability of 1/2. Discrete distributions are described by a probability mass function; the probability of an event is the sum of the probabilities of its outcomes. For continuous variables, individual outcomes have probability zero, and only events with infinitely many outcomes, such as intervals, have positive probability; many such distributions are described by a [[Probability density function|probability density function]]. Distributions that occur frequently or have special theoretical importance have names, such as the [[Normal distribution|normal]], [[Binomial distribution|binomial]], [[Poisson distribution|Poisson]], and [[Exponential distribution|exponential]] distributions."
+ },
+ {
+  "key": "Probability_theory_01ba09",
+  "headword": "Probability theory",
+  "sort_key": "probability theory",
+  "entry": "Branch of mathematics concerned with probability. It treats probability rigorously through axioms that define a probability space, in which a measure between 0 and 1 is assigned to events, which are subsets of the sample space of outcomes. Its central subjects include [[Random variable|random variables]], probability distributions, and [[Stochastic process|stochastic processes]]. Although random events cannot be predicted perfectly, the [[Law of large numbers|law of large numbers]] and the [[Central limit theorem|central limit theorem]] describe their behavior. It is the mathematical foundation of statistics and is also used for complex systems known only partially, as in statistical mechanics. Its roots lie in analyses of games of chance by Gerolamo Cardano in the 16th century and by [[Pierre de Fermat]] and [[Blaise Pascal]] in the 17th. [[Christiaan Huygens]] published a book on the subject in 1657. Andrey Kolmogorov combined the notion of sample space with measure theory and presented his axiom system in 1933, which became the basis of modern probability theory."
+ },
+ {
+  "key": "Proboscidea_b07482",
+  "headword": "Proboscidea",
+  "sort_key": "proboscidea",
+  "entry": "Taxonomic order of Afrothere paenungulate mammals comprising the elephants (family Elephantidae) and their extinct relatives, described by J. Illiger in 1811. Three living elephant species are recognized: the [[African bush elephant]], the African forest elephant, and the [[Asian elephant]]. Over 180 extinct members have been described, including deinotheres, [[Mastodon|mastodons]], gomphotheres, amebelodonts, and stegodonts; within Elephantidae are also [[Mammoth|mammoths]] and *Palaeoloxodon*. The earliest members, such as *Eritherium*, appeared in Africa around 60 million years ago and were much smaller than living elephants. The collision of Afro-Arabia with Eurasia during the Early [[Miocene]], around 18-19 million years ago, let proboscideans spread across Eurasia, and later into North America. They declined dramatically in the Late Pleistocene megafauna extinctions. Later proboscideans are distinguished by tusks and long, muscular trunks. The largest living proboscidean, the African bush elephant, has a recorded maximum of 4 meters (13.1 feet) at the shoulder and 10.4 tonnes (11.5 short tons)."
+ },
+ {
+  "key": "Procellariiformes_9ebc45",
+  "headword": "Procellariiformes",
+  "sort_key": "procellariiformes",
+  "entry": "Order of seabirds comprising four families: the [[Albatross|albatrosses]], the petrels and shearwaters, and two families of storm petrels. Also called tubenoses for the tubular nostrils that distinguish them, they are almost exclusively pelagic and have a cosmopolitan distribution, with the greatest diversity in the seas around [[New Zealand]]. They are colonial and mostly nest on remote, predator-free islands, returning to the same colony and nesting site over many years. They are monogamous and form long-term pair bonds. A single egg is laid per nesting attempt, with both parents incubating and rearing the chick. Incubation and fledging periods are long compared with other birds, and lifespans usually span multiple decades; the world's oldest known bird, Wisdom, is around 75 years old. Many species are threatened by introduced predators in breeding colonies, marine pollution, and fisheries bycatch. The Agreement on the Conservation of Albatrosses and Petrels, a legally binding international treaty, was signed in 2001."
+ },
+ {
+  "key": "Procyon_d67cfd",
+  "headword": "Procyon",
+  "sort_key": "procyon",
+  "entry": "Brightest star in the constellation Canis Minor, designated Alpha Canis Minoris, and one of Earth's nearest stellar neighbors. It is usually the eighth-brightest star in the night sky, with an apparent magnitude of 0.34. Measured by the [[European Space Agency]] Hipparcos satellite, the system lies 11.46 light-years away. It is a [[Binary star|binary]] consisting of Procyon A, a white [[Main sequence|main-sequence]] star of spectral type F5 IV–V with 1.5 times the solar mass, twice the solar radius, and seven times the Sun's luminosity, and Procyon B, a faint [[White dwarf|white dwarf]] companion of magnitude 10.7. The pair orbit each other every 40.84 years in an orbit of eccentricity 0.4, at an average separation of 15.0 AU. Procyon A is bright for its class, suggesting that it is evolving into a subgiant that has nearly fused its hydrogen core into helium; it will probably swell to 80 to 150 times its current diameter within 10 to 100 million years. Procyon forms one of the three vertices of the Winter Triangle, with [[Sirius]] and [[Betelgeuse]]."
+ },
+ {
+  "key": "Procyonidae_40bc1e",
+  "headword": "Procyonidae",
+  "sort_key": "procyonidae",
+  "entry": "New World family of the order [[Carnivora]], including raccoons, ringtails, cacomistles, coatis, kinkajous, olingos, and olinguitos. Procyonids inhabit a wide range of environments and are generally omnivorous. They are relatively small, with slender bodies and long tails, although the common [[Raccoon|raccoon]] is bulky. Because of their build they were popularly viewed as smaller cousins of the [[Bear|bear]] family, but they are now believed to be more closely related to mustelids. Most species are solitary, although coati females form bands of 4 to 24 individuals that forage together. Ringtails, olingos, and kinkajous give birth to one offspring; raccoons and coatis have litters of 2 to 6. Fossils from the [[Miocene]], around 20 million years ago, have been identified. Diversity is greatest in Central America, and procyonids entered South America in the Great American Interchange, beginning about 7.3 million years ago. Kinkajous are the sister group to all other living procyonids, having split off about 22.6 million years ago. The [[Red panda]], once included, is now classified in its own family, Ailuridae."
+ },
+ {
+  "key": "Productivity_73015e",
+  "headword": "Productivity",
+  "sort_key": "productivity",
+  "entry": "Efficiency of production of goods or services, typically measured as output per unit of input over a period of time. Measures are often ratios of aggregate output to a single input or to an aggregate of inputs, and the choice among them depends on the purpose and on data availability. The most common is labor productivity, such as [[Gross domestic product|GDP]] per worker, which relates output volume (GDP or gross value added) to hours worked or total employment. Partial productivity measures use one class of inputs, such as worker hours, materials, or energy per unit of production, while total factor productivity accounts for the combined contributions of labor, capital, and technological progress. Productivity is crucial for firms and nations: raising national productivity can raise living standards, because wage growth improves people's ability to purchase goods and services, enjoy [[Leisure|leisure]], and improve housing and education. It can also make businesses more profitable."
+ },
+ {
+  "key": "Profanity_cba95a",
+  "headword": "Profanity",
+  "sort_key": "profanity",
+  "entry": "Use of notionally offensive words, also called swearing, cursing, or cussing. Speakers use profanity to show disrespect, relieve pain, express strong emotion such as anger or surprise, intensify a statement, or signal informality. In many formal situations it is considered impolite, a violation of [[Social norm|social norms]], and some religious groups consider it a [[Sin|sin]]. Profanity includes slurs, but most profanities are not slurs, and many insults use no swear words. Swear words can be discussed without offense if obscured (\"f***\") or replaced by a minced oath such as \"flip.\" The word *profane* derives from classical [[Latin]] *profanus*, literally \"before (outside) the temple.\" In modern European languages, swearing developed from early Christianity, primarily through restrictions on taking God's name in vain in the [[Old Testament]]. Profanity was long understudied because of its taboo nature, and modern study of it as a subject began by 1901. Controlled experiments have found that swearing can increase pain tolerance."
+ },
+ {
+  "key": "Professional_wrestling_cee431",
+  "headword": "Professional wrestling",
+  "sort_key": "professional wrestling",
+  "entry": "Form of athletic theater centered on mock combat, in which performers are presented as competitive wrestlers. In the late 19th century, wrestlers began quietly fixing matches so that they could display more entertaining action, and promoters scripted victories for charismatic performers. As promotions grew more sophisticated, they wrote dramatic stories pitting heroic \"faces\" against villainous \"heels.\" Performers were required to stay in character in public, a practice known as kayfabe, which was relaxed in the 1990s after fans had become fully aware of the fakery. In the United States, regional territories operated under the National Wrestling Alliance from the 1940s; in the 1980s, [[Vince McMahon]] of the World Wrestling Federation (later [[WWE]]) nationalized the business, using [[Cable television|cable television]] and stars such as [[Hulk Hogan]]. Promotions range from local independent shows to internationally broadcast events, with the largest in the United States, Mexico, Japan, and Europe, each with distinct styles. In many American states, professional wrestling is legally defined as a non-sport. Some wrestlers have gained prominence through acting, music, and politics."
+ },
+ {
+  "key": "Profit_economics_1ee1b3",
+  "headword": "Profit",
+  "sort_key": "profit economics",
+  "entry": "Difference between the revenue an economic entity receives from its outputs and the total costs of its inputs, including both explicit and implicit costs; also called surplus value. Because accounting profit counts only the explicit costs on a firm's financial statements, economic profit is smaller. Normal profit is the level at which revenue equals total costs, so that economic profit is zero; it is the minimum a company needs to justify continued operation in a competitive industry. Economic profits arise in non-competitive markets with significant barriers to entry, such as [[Monopoly|monopolies]] and oligopolies, where firms can set prices or quantities. In a perfectly [[Competition|competitive]] market in long-run equilibrium, economic profit disappears, because new firms enter the industry, increase supply, and force prices down to the minimum of long-run average costs. Defenders of the profit motive argue that profit signals where resources should be reallocated and rewards risk-taking and innovation, while critics contend that innovation can occur without it."
+ },
+ {
+  "key": "Programmed_cell_death_ffab24",
+  "headword": "Programmed cell death",
+  "sort_key": "programmed cell death",
+  "entry": "Death of a [[Cell (biology)|cell]] as a result of events inside the cell, such as apoptosis (Type I) or autophagic cell death (Type II); sometimes called cell suicide. It is a biological process that usually confers an advantage during an organism's life cycle. For example, cells between the fingers of a developing human embryo undergo apoptosis, which separates the digits. Programmed cell death serves basic functions in both [[Plant|plant]] and [[Animal|animal]] tissue development. Apoptosis involves blebbing, cell shrinkage, nuclear fragmentation, chromatin condensation, and DNA fragmentation. Necrosis is death caused by external factors such as trauma or infection; necroptosis, a form of programmed necrosis recognized in the 2000s, may serve as a backup when apoptosis is blocked by viruses or mutations. The concept was used by Lockshin and Williams in 1964 in relation to [[Insect|insect]] tissue development. Study of the gene *BCL2*, which promotes follicular [[Lymphoma|lymphoma]] by stopping cells from killing themselves, gave the first insight into the mechanism. The 2002 Nobel Prize in Physiology or Medicine went to Sydney Brenner, H. Robert Horvitz, and John E. Sulston for work in this field."
+ },
+ {
+  "key": "Programming_language_46f5fd",
+  "headword": "Programming language",
+  "sort_key": "programming language",
+  "entry": "Formal language designed to express computations, typically supporting the specification of software for both humans and computers. A program is executed through an implementation: compilation to machine code ahead of time, interpretation, or hybrids such as just-in-time compilation. Language design has been strongly influenced by computer architecture, particularly the von Neumann architecture. The first programmable computers appeared in the 1940s and were programmed in machine language, which was difficult to debug and not portable; [[Assembly language|assembly languages]] made programs easier to read without increasing portability. High-level languages abstract hardware details so that [[Algorithm|algorithms]] are easier to express. [[Fortran]], invented in 1957, is often considered the first compiled high-level language and remained in use into the twenty-first century. [[COBOL]] followed in 1959 for business applications, and [[C (programming language)|C]] was created in 1972 at Bell Labs for system programming in Unix. Languages are commonly grouped into paradigms such as imperative, functional, logic, and object-oriented."
+ },
+ {
+  "key": "Programming_paradigm_1ab19c",
+  "headword": "Programming paradigm",
+  "sort_key": "programming paradigm",
+  "entry": "High-level way to conceptualize and structure the implementation of a computer program. A [[Programming language|programming language]] can support one or many paradigms. Paradigms differ in their implications for the execution model, such as whether side effects are allowed, in how code is organized, and in syntax. Imperative programming, exemplified by [[C (programming language)|C]] and [[Fortran]], directly controls execution flow and state change, while [[Object-oriented programming|object-oriented programming]], pioneered in Simula 67 and popularized through Smalltalk, [[Java (programming language)|Java]], and [[C++]], organizes code into objects that contain both data and behavior. Declarative paradigms state the properties of the desired result without specifying how to compute it. Functional programming, as in [[Lisp (programming language)|Lisp]] and Haskell, declares results as the values of function evaluations and avoids mutable data, while logic programming, as in Prolog, declares results as answers to questions about facts and rules. Other paradigms include concurrent, generic, metaprogramming, and visual programming. Many languages, such as [[Python (programming language)|Python]], blend several."
+ },
+ {
+  "key": "Prokaryote_736775",
+  "headword": "Prokaryote",
+  "sort_key": "prokaryote",
+  "entry": "Single-celled organism that lacks a distinct cell nucleus or other membrane-bound organelles; the name comes from Ancient Greek for \"before\" and \"kernel.\" In the current three-domain system, prokaryotes are divided into two domains, [[Bacteria]] and [[Archaea]], while the third domain, Eukaryota, consists of organisms with nuclei and organelles. Most prokaryotes are between 1 and 10 μm, ranging from 0.2 μm to 750 μm in *Thiomargarita namibiensis*. They are the most abundant and diverse organisms on Earth, with an estimated 4–6 × 10³⁰ cells. They reproduce asexually, usually by [[Fission (biology)|binary fission]], although horizontal gene transfer is also common. Some, such as [[Cyanobacteria]], form colonies, and microbial communities form mats preserved in the fossil record as stromatolites. Prokaryotes are primary producers and important biodegraders, and they play a crucial part in the carbon, nitrogen, phosphorus, and oxygen cycles. The [[Last universal common ancestor]], considered \"prokaryote-grade,\" evolved around 4.09–4.33 Ga. [[Mitochondria]] evolved from prokaryotic endosymbionts through [[Symbiogenesis|symbiogenesis]]."
+ },
+ {
+  "key": "Promethium_f950f9",
+  "headword": "Promethium",
+  "sort_key": "promethium",
+  "entry": "Generally synthetic chemical element with symbol Pm and atomic number 61, a [[Lanthanide]]. All of its isotopes are radioactive, and only about 500–600 grams occur naturally in the Earth's crust at any given time. It is one of only two radioactive elements that are both preceded and succeeded in the periodic table by elements with stable forms, the other being [[Technetium]]. It has only one stable oxidation state, +3. In 1902 Bohuslav Brauner suggested an unknown element with properties intermediate between neodymium (60) and samarium (62); in 1914 Henry Moseley confirmed that element 61 was missing. Two claimed isolations in 1926 were soon proven false. Promethium was first produced and characterized at Oak Ridge National Laboratory in 1945, from fission products of irradiated uranium fuel, and was named for the Titan [[Prometheus]] to symbolize \"both the daring and the possible misuse of mankind's intellect.\" A sample of the metal was made only in 1963. Promethium-145 is the most stable isotope, but the only one with practical applications is promethium-147, used in luminous paint, atomic batteries, and thickness-measurement devices."
+ }
+]
