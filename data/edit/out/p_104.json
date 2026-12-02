@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Desertion_3f34f3",
+  "headword": "Desertion",
+  "sort_key": "desertion",
+  "entry": "Abandonment of military duty or post without permission, with the intention of not returning. It contrasts with unauthorized absence, or absence without leave (AWOL), which is temporary. The U.S. Army, British Armed Forces and Canadian Armed Forces call absence without a valid pass, liberty or leave AWOL, but the [[United States Marine Corps]], Navy and Coast Guard generally say unauthorized absence. Personnel are dropped from unit rolls after thirty days and listed as deserters, yet under U.S. military law desertion turns on a determined intent not to return, not on time away. During [[World War I]], the Australian government refused to allow members of the First Australian Imperial Force to be executed for desertion, despite British pressure. In 2011, [[Vienna]] decided to honor Austrian [[Wehrmacht]] deserters, and a memorial to the victims of Nazi military justice opened there in 2014."
+ },
+ {
+  "key": "Design_of_experiments_5cfeec",
+  "headword": "Design of experiments",
+  "sort_key": "design of experiments",
+  "entry": "Construction of procedures for [[Experiment|experiments]] that attempt to explain how changes in one aspect of a system lead to changes in others. Designers decide which aspects to change (independent variables), which to measure (dependent variables) and which to hold constant (control variables), and plan the experiment under statistically optimal conditions within available resources. The term also covers quasi-experiments, in which natural conditions are selected for observation. Main concerns are validity, reliability, replicability and statistical power. Basic principles are randomization, which protects against unknown [[Bias|biases]]; replication, which estimates experimental error; and blocking, which groups similar units to reduce variability. Charles S. Peirce stressed randomization-based inference in publications of 1877–78, and Ronald A. Fisher's *The Design of Experiments* (1935) formalized these principles. Results are often analyzed with [[Analysis of variance]]. Sequential analysis, pioneered by Abraham Wald, treats experiments whose design depends on earlier results."
+ },
+ {
+  "key": "Desmond_Tutu_759ff2",
+  "headword": "Tutu, Desmond",
+  "sort_key": "tutu desmond",
+  "entry": "South African Anglican bishop and theologian, anti-apartheid and human rights activist. Born in Klerksdorp, he was ordained a priest in 1961. He was Bishop of [[Johannesburg]] (1985–86) and then Archbishop of [[Cape Town]] (1986–96), in each case the first black African to hold the post, and he sought to fuse black theology with African theology. As general secretary of the South African Council of Churches (1978–85) he became a leading opponent of [[Apartheid|apartheid]], stressing non-violent protest and foreign economic pressure. He won the Nobel Peace Prize in 1984. After the 1994 election, [[Nelson Mandela]] chose him to chair the Truth and Reconciliation Commission, which investigated abuses by both pro- and anti-apartheid groups. Tutu later campaigned for gay rights, criticized presidents Thabo Mbeki and Jacob Zuma, opposed the [[Iraq War]], and held that Israel's treatment of Palestinians constituted apartheid. Many white South Africans considered him too radical, some anti-apartheid activists too moderate, and Jewish groups accused him of antisemitic statements."
+ },
+ {
+  "key": "Dessert_28648c",
+  "headword": "Dessert",
+  "sort_key": "dessert",
+  "entry": "Sweet food, such as [[Cake|cake]], [[Biscuit|biscuit]] or [[Ice cream|ice cream]], commonly served as the final course of a meal, though some parts of the world have no dessert tradition. The term comes from the French *desservir*, \"to clear the table.\" Historically the course consisted of foods \"from the storeroom,\" including fruit, nuts, cheese, dry biscuits and ices, while sweet kitchen dishes such as pastries and custards were served as entremets; by the 20th century sweet entremets had come to be included among desserts. Dried fruit and honey were probably the first sweeteners, but the spread of [[Sugarcane|sugarcane]] was essential to dessert's development, and sugar remained rare in Europe until the [[Crusades]] and later colonization spread its use. The [[Industrial Revolution]] brought mass production of desserts. The word is most used in Australia, Canada, Ireland, New Zealand and the [[United States]], while the [[United Kingdom]] also uses \"pudding,\" \"sweets\" and \"afters.\""
+ },
+ {
+  "key": "Detective_fiction_4b7b76",
+  "headword": "Detective fiction",
+  "sort_key": "detective fiction",
+  "entry": "Subtype of [[Crime|crime]] and mystery fiction in which an investigator, professional, amateur or retired, solves a crime, often murder. The oldest known detective story is \"The Three Apples\" from [[One Thousand and One Nights]], in which the caliph Harun al-Rashid orders his vizier to find a murderer within three days or be executed; early Chinese *gong'an* fiction centered on judge-detectives. The modern genre began in the mid-19th century. [[Edgar Allan Poe]]'s \"The Murders in the Rue Morgue\" (1841), featuring C. Auguste Dupin, is widely recognized as the first detective story, and [[Arthur Conan Doyle]]'s [[Sherlock Holmes]] stories, beginning with *A Study in Scarlet* (1887), brought the genre wide popularity. The British Golden Age (c. 1920–39) produced fair-play \"whodunit\" puzzles, as in [[Agatha Christie]]'s Hercule Poirot and Miss Marple novels, while American hard-boiled fiction, pioneered by Dashiell Hammett and [[Raymond Chandler]], favored gritty urban settings."
+ },
+ {
+  "key": "Detergent_7192a4",
+  "headword": "Detergent",
+  "sort_key": "detergent",
+  "entry": "Cleaning product whose main functional components are surfactants, which remove hydrophobic grease and dirt by dispersing them in water. Surfactant molecules have a hydrophilic head and a hydrophobic tail, decrease [[Surface tension|surface tension]], and aggregate into micelles that carry off grease and soil. Detergents often also contain water, builders to soften water, [[Enzyme|enzymes]] that break down proteins, fats or starches, and dyes or fragrances. The word derives from the [[Latin]] *detergere*, \"to wipe or polish off.\" Conventionally, the term means synthetic cleaning compounds as opposed to [[Soap|soap]], a salt of natural fatty acids. Common surfactants are anionic alkylbenzene sulfonates, more soluble than soap in hard water because the sulfonate is less likely than soap's carboxylate to bind calcium and other ions. The first commercial synthetic detergents were developed in Germany during [[World War I]] to replace fats needed for soap. Phosphate builders contributed to eutrophication, and many regions have phased them out since the 1970s."
+ },
+ {
+  "key": "Determinant_92eb79",
+  "headword": "Determinant",
+  "sort_key": "determinant",
+  "entry": "Scalar value computed from the entries of a square [[Matrix (mathematics)|matrix]], fundamental to the study of square matrices and the linear transformations they represent. It is commonly written det(A) or |A|; for a 2 × 2 matrix with rows (a, b) and (c, d) it equals ad − bc. A square matrix is invertible if and only if its determinant is nonzero (when the entries belong to a field), and the determinant of a product of matrices is the product of their determinants. For real linear transformations, the determinant is the factor by which volume changes, and its sign shows whether orientation is preserved or reversed. Determinants can be computed efficiently by [[Gaussian elimination]]. Cramer's rule expresses the solutions of linear systems in terms of determinants, and the characteristic polynomial, whose roots are the eigenvalues, is defined as a determinant. The concept emerged in the late 17th century with [[Gottfried Wilhelm Leibniz]], who studied values associated with arrays of numbers for solving equations."
+ },
+ {
+  "key": "Determinism_700de0",
+  "headword": "Determinism",
+  "sort_key": "determinism",
+  "entry": "Metaphysical view that all events in the [[Universe|universe]] can occur only in one possible way. Causal determinism holds that every event results from preceding events and the laws of nature. Its antonym is indeterminism, the view that events are not deterministically caused. Determinism is often contrasted with [[Free will|free will]]; compatibilists hold that the two can coexist, incompatibilists that they cannot. Other varieties include necessitarianism, predeterminism, fatalism and theological determinism, which attributes outcomes to divine omniscience. The idea appears in Western thought from the Presocratics and Stoics to Newtonian mechanics, and in Eastern philosophy, including the doctrine of [[Karma|karma]]. In 1814 [[Pierre-Simon Laplace]] described a hypothetical intellect that could compute the whole course of the cosmos from a complete snapshot of its particles and forces. [[Quantum mechanics]] has been interpreted both as introducing fundamental indeterminism and in deterministic ways, while [[Chaos theory|chaos theory]] complicates prediction without denying causality."
+ },
+ {
+  "key": "Detroit_1206c1",
+  "headword": "Detroit",
+  "sort_key": "detroit",
+  "entry": "City (pop., 2020: 639,111), the most populous in the U.S. state of [[Michigan]], on the Detroit River across from Windsor, Ontario. Its name comes from the French *détroit*, \"strait.\" French explorers founded it in 1701 as Fort Pontchartrain du Détroit. It became an industrial hub in the late 19th and early 20th centuries and the center of the U.S. [[Automotive industry|automotive industry]]; General Motors, Ford and Stellantis are headquartered in Metro Detroit. Its population peaked at 1.85 million at the 1950 census and has since declined by more than 65 percent, as a result of industrial restructuring, the loss of auto jobs and suburbanization. In 2013 Detroit became the largest U.S. city to file for bankruptcy, and it exited in 2014. The city gave rise to [[Motown]] and techno and contributed to jazz, hip-hop, rock and punk. In 2015 [[UNESCO]] named it a \"City of Design,\" the first U.S. city so designated."
+ },
+ {
+  "key": "Devanagari_422ec5",
+  "headword": "Devanagari",
+  "sort_key": "devanagari",
+  "entry": "Indic script used in the [[Indian subcontinent]]. A left-to-right abugida descended from the ancient Brahmi script by way of Nagari, it was in regular use by the 8th century CE and had reached its modern form by 1000 CE. It is one of the official scripts of [[India]] and [[Nepal]]. Its 48 primary characters include 14 vowels and 34 consonants, and it is the fourth most widely adopted writing system in the world, used for over 120 languages, the most popular of which is [[Hindi]]. Others include Marathi, Nepali and [[Sanskrit]]. Its orthography reflects pronunciation. The script has no letter case and is recognized by a horizontal line, the *śirorekhā*, along the top of full letters. The name combines *deva* and *nāgarī*, an adjective meaning \"urban,\" though the significance of the prefix is unclear. The script is closely related to Nandinagari, found in ancient South Indian manuscripts."
+ },
+ {
+  "key": "Development_of_the_human_body_40bdb6",
+  "headword": "Development of the human body",
+  "sort_key": "development of the human body",
+  "entry": "Process of growth to maturity, beginning with fertilization, in which an egg released from the [[Ovary|ovary]] is penetrated by a [[Sperm|sperm]] cell. Each gamete is haploid, with 23 [[Chromosome|chromosomes]]; the resulting zygote is diploid, with 46, and carries genetic material combining both parents. The germinal stage, from fertilization to implantation, is over at about 10 days of gestation. A week after fertilization the [[Embryo|embryo]] hatches from its protein shell, the zona pellucida, and embeds in the lining of the mother's [[Uterus|uterus]]. It develops both embryonic tissue and extra-embryonic tissue, the latter forming the fetal membranes and the [[Placenta|placenta]]. The embryonic stage covers the first eight weeks; the transition to a [[Fetus|fetus]] is defined as occurring 8 weeks after fertilization. The fetus has more recognizable external features and progressively developing internal organs until birth. Growth continues after birth through childhood and [[Adolescence|adolescence]] into adulthood, shaped by genetic, hormonal, environmental and other factors."
+ },
+ {
+  "key": "Developmental_biology_651965",
+  "headword": "Developmental biology",
+  "sort_key": "developmental biology",
+  "entry": "Scientific study of the processes by which [[Animal|animals]] and [[Plant|plants]] grow and develop. The field is further defined by its study of regeneration, [[Asexual reproduction|asexual reproduction]], [[Metamorphosis|metamorphosis]], and the growth and differentiation of [[Stem cell|stem cells]] within the adult organism. The main processes in the embryonic development of animals are tissue patterning, tissue growth and tissue morphogenesis. Regional specification creates spatial patterns in initially similar cells, through cytoplasmic determinants in the fertilized egg and inductive signals from signaling centers. Cell differentiation produces functional cell types such as nerve, muscle and liver cells. Morphogenesis forms three-dimensional shape and creates the three germ layers: ectoderm, mesoderm and endoderm. Plant development involves similar processes, but plant cells are mostly immotile, so morphogenesis proceeds by differential growth without cell movement, and the inductive signals and genes involved differ. Researchers use [[Model organism|model organisms]] such as [[Drosophila melanogaster]]."
+ },
+ {
+  "key": "Developmental_psychology_b04a3c",
+  "headword": "Developmental psychology",
+  "sort_key": "developmental psychology",
+  "entry": "Scientific study of how and why the human mind grows, changes and adapts over a lifetime. Originally concerned with [[Infant|infants]] and children, the field now covers adolescence, adult development and aging. It examines physical, cognitive and social-emotional development, including topics such as motor skills, language acquisition, moral understanding and identity formation. Ongoing debates concern nature and nurture, biological essentialism versus neuroplasticity, and stages versus dynamic systems of development. [[Jean-Jacques Rousseau]] and [[John B. Watson]] are typically cited as providing its foundation, and in the late 19th century psychologists familiar with [[Charles Darwin]]'s theory, notably G. Stanley Hall, sought an evolutionary description of development. [[Sigmund Freud]] proposed psychosexual stages, and [[Erik Erikson]] described eight phases of psychosocial development, each with its own crisis. [[Jean Piaget]] described four stages of cognitive development, and [[Lev Vygotsky]] emphasized social interaction in cognitive growth."
+ },
+ {
+  "key": "Deviance_sociology_ae8fc9",
+  "headword": "Deviance",
+  "sort_key": "deviance sociology",
+  "entry": "Behavior that violates [[Social norm|social norms]], from formally enacted rules such as [[Crime|crime]] to informal violations of folkways and mores. Deviance is not always negative, and it is relative to place and time: killing another human is generally considered wrong, except when governments permit it in warfare or self-defense. A [[Taboo|taboo]] is a strong social prohibition that occurs in most societies, with examples including [[Murder|murder]], rape and incest. Sociologists describe deviance through three broad classes of theory: structural functionalism, symbolic interaction and conflict theory. [[Émile Durkheim]] argued that deviance is a normal and necessary part of social organization, because it affirms cultural values and defines moral boundaries. Robert Merton's strain theory attributes deviance to mismatches between culturally prescribed goals and the legitimate means of reaching them. Howard Becker's labeling theory holds that deviance depends on the labels others apply to behavior."
+ },
+ {
+  "key": "Devil_36e672",
+  "headword": "Devil",
+  "sort_key": "devil",
+  "entry": "Mythical personification of evil as conceived in various cultures and religious traditions, seen as the objectification of a hostile and destructive force. Jeffrey Burton Russell sums up conceptions of the Devil as a principle of evil independent from God, an aspect of God, a created being turning evil (a fallen angel), or a symbol of human evil. Most early belief systems had no unifying concept of evil; in [[Mesopotamia]] there were no inherently evil demons or devils, and in the Old Testament devilish characteristics are an expression of [[Yahweh]]'s wrath. In [[Christianity]] and [[Islam]], the Devil is often seen as a tempter who leads people into [[Sin|sin]] and commands [[Demon|demons]]. Names include [[Satan]] (Judaism), [[Lucifer]] (Christianity), Beelzebub, Mephistopheles, and Iblis or Azazil (Islam). The English word derives from Middle English *devel* and Old English *dēofol*, from Latin *diabolus*, from Greek *diábolos*, \"slanderer.\""
+ },
+ {
+  "key": "Dew_1c3c80",
+  "headword": "Dew",
+  "sort_key": "dew",
+  "entry": "Water droplets that form by [[Condensation|condensation]] on thin, exposed objects in the morning or evening. As an exposed surface cools by radiating its heat, atmospheric moisture condenses at a rate greater than that at which it can evaporate. The temperature at which droplets form is the [[Dew point|dew point]]; when temperatures are low enough, dew takes the form of ice, called [[Frost|frost]]. Dew forms most easily on poorly conducting surfaces not warmed by heat from deep ground, such as grass, leaves, railings and car roofs. Cooling is strongest on clear, calm nights, when a surface loses more energy by [[Infrared|infrared]] radiation than it receives from the [[Sun]]. Dew amounts can reach a theoretical maximum of about 0.8 mm per night, but measured values rarely exceed 0.5 mm. In most climates the annual average is too small to compare with rainfall, though plants such as lichen and pine seedlings benefit from it in regions with long dry seasons."
+ },
+ {
+  "key": "Dhaka_1855eb",
+  "headword": "Dhaka",
+  "sort_key": "dhaka",
+  "entry": "Capital and largest city of [[Bangladesh]] (pop., est.: 36.6 million), formerly spelled Dacca, on the Ganges Delta. It is the second largest city in the world by population and is widely considered the most densely populated built-up urban area. An early modern city developed from the 17th century as a provincial capital and commercial center of the [[Mughal Empire]]; Dhaka was capital of Mughal Bengal for 75 years (1608–39 and 1660–1704) and the hub of the muslin trade. Under [[British Raj|British rule]] it gained electricity, railways and a modern water supply, and in 1905 became capital of Eastern Bengal and Assam province. It became the administrative capital of East Pakistan in 1947 and, after the Liberation War, the capital of independent Bangladesh in 1971. The city accounts for 35% of Bangladesh's economy, and the Dhaka Stock Exchange has over 750 listed companies. Its Jamdani sari, rickshaw art and Bengali New Year parade have been recognized by [[UNESCO]] as intangible cultural heritage."
+ },
+ {
+  "key": "Dhammapada_611adb",
+  "headword": "Dhammapada",
+  "sort_key": "dhammapada",
+  "entry": "Collection of sayings of [[The Buddha|the Buddha]] in verse form, one of the most widely read and best known Buddhist scriptures. The original version is in the Khuddaka Nikāya of the Pāli Canon of [[Theravada|Theravāda]] Buddhism. The Pāli text has 423 verses in 26 chapters, though over half of the verses also appear elsewhere in the canon. Its title combines *dhamma*, which can mean doctrine, eternal truth or righteousness, and *pada*, \"foot,\" by extension \"path\" or \"verse.\" According to tradition, each saying was spoken on a different occasion, and a 4th or 5th century CE commentary attributed to Buddhaghosa gives 305 stories that provide context. No compiler is named, and the oldest available manuscripts date to 1500 CE. Viggo Fausbøll's 1855 Latin critical edition was the first Pāli text examined in this way by the European academic community. Other versions survive in [[Sanskrit]], Gāndhārī and Tibetan and in Chinese translations."
+ },
+ {
+  "key": "Dharma_266277",
+  "headword": "Dharma",
+  "sort_key": "dharma",
+  "entry": "Key concept in Indian-origin religions, with no single, clear translation. From the [[Sanskrit]] root *dhr-*, \"to hold\" or \"to support,\" it denotes the law that sustains things, from one's life to society and the universe. Most commonly it refers to an individual's moral responsibilities or duties, which differ by role: the dharma of a farmer differs from that of a soldier. Its antonym is adharma. In [[Hinduism]], it denotes behaviors in accord with *ṛta*, the \"order and custom\" that makes life and the universe possible, and it differs with one's identity, gender and stage of life. In [[Buddhism]] (Pali *dhamma*), it refers to the teachings of [[The Buddha|the Buddha]], the true nature of reality, and specific \"phenomena.\" In [[Jainism]], it refers to the teachings of the Tirthankara and the doctrine of purification and moral transformation. In [[Sikhism]], it indicates the path of righteousness, proper religious practices and moral duties. In the 3rd century BCE, the Mauryan emperor [[Ashoka]] translated the word into Greek and Aramaic."
+ },
+ {
+  "key": "Dhyan_Chand_151370",
+  "headword": "Chand, Dhyan",
+  "sort_key": "chand dhyan",
+  "entry": "Indian [[Field hockey|field hockey]] player, widely regarded as the greatest in the sport's history. Born in Allahabad (now [[Prayagraj]]), he enlisted in the British Indian Army in 1922 and rose to the rank of Major. He earned three [[Olympic Games|Olympic]] gold medals, in 1928, 1932 and 1936, during an era in which India won the field hockey event in seven of eight Olympics from 1928 to 1964. Known as the Wizard or Magician of hockey for his ball control, he played internationally from 1926 to 1949, scoring 570 goals in 185 matches according to his autobiography, *Goal*, and over 1,000 goals in his entire career. The BBC called him the \"hockey's equivalent of [[Muhammad Ali]].\" The Government of India awarded him the Padma Bhushan in 1956. His birthday, 29 August, is celebrated as National Sports Day, and India's highest sporting honor, the Major Dhyan Chand Khel Ratna Award, is named after him."
+ }
+]
