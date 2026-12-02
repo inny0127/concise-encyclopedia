@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Introspection_9eca6e",
+  "headword": "Introspection",
+  "sort_key": "introspection",
+  "entry": "Examination of one's own conscious thoughts and feelings. In [[Psychology|psychology]], it relies on observing one's own mental state and is generally considered to give privileged access to mental states, not mediated by other sources of knowledge. Philosophers have discussed it for thousands of years; [[Plato]] asked why people should not calmly and patiently review their own thoughts. In [[Epistemology|epistemology]], it is compared with perception, reason, memory, and testimony as a source of knowledge. [[Wilhelm Wundt]], the father of experimental psychology, used controlled introspection in his laboratory at the University of Leipzig and set strict procedures so that other scientists could replicate his experiments. His student Edward Titchener established his own laboratory at [[Cornell University]] in 1894. Its use declined with the rise of [[Behaviorism]], championed by [[John B. Watson]], who dismissed it as unverifiable. Modified forms such as think-aloud protocols persist, though researchers recognize limits such as retrospective bias."
+ },
+ {
+  "key": "Invasion_bd1a66",
+  "headword": "Invasion",
+  "sort_key": "invasion",
+  "entry": "Military offensive in which one polity sends combatants, usually in large numbers, to enter the territory of another by force. Its foremost tactical objective is normally to occupy part or all of the invaded territory. Motives have included conquest and annexation, self-defense if the invader was attacked first, liberation, and toppling or altering a government. An invasion can cause a war, form part of a larger strategy to end one, or constitute an entire war. Today an invasion without prior attack is widely considered an international crime and condemned as [[Aggression|aggression]]. Invasions have been frequent since prehistory. States with hostile neighbors use geographical barriers such as rivers and marshes and build fortifications, including the [[Great Wall of China]] and [[Hadrian's Wall]]. Large static defenses have largely become obsolete, as the failure of the Maginot Line at the start of World War II showed. [[Napoleon]]'s 1812 campaign into [[Russia]] illustrates the perils of overextension."
+ },
+ {
+  "key": "Invasive_species_cb24fd",
+  "headword": "Invasive species",
+  "sort_key": "invasive species",
+  "entry": "Introduced species that harms its new environment, causing ecological, environmental, or economic damage. Invasion of established ecosystems is a natural phenomenon, but human-facilitated introductions have greatly increased its rate, scale, and geographic range, accelerating in the [[Age of Discovery]] and again with the spread of [[International trade|international trade]]. Notable invasive plants include [[Kudzu|kudzu]], [[Pontederia crassipes|water hyacinth]], and common ragweed; notable invasive animals include European rabbits, [[Cat|domestic cats]], and red swamp crayfish. On [[Guam]], the brown tree snake has extirpated multiple avian taxa after inadvertent importation. Biological invasions cost the United States at least $1.22 trillion in documented damages from 1960 to 2020, and global annual losses exceed $400 billion. The term \"invasive\" is poorly defined and often subjective, and the field lacks standard terminology."
+ },
+ {
+  "key": "Invention_2da8d3",
+  "headword": "Invention",
+  "sort_key": "invention",
+  "entry": "Unique or novel device, method, composition, idea, or process. An invention may improve a machine, product, or process to increase efficiency or lower cost, or it may be an entirely new concept. It is distinct from innovation, the successful application, commercialization, or refinement of an invention. An idea unique enough, either as a stand-alone invention or as a significant improvement over the work of others, can be [[Patent|patented]]. A granted patent gives its owner the right to exclude others from making, using, offering for sale, or selling the invention for a limited time, and only within the jurisdiction where it was obtained. The earliest inventions pre-date anatomically modern humans; Oldowan stone tools date back around 2.9 million years. Inventions fall into three kinds: scientific-technological, such as [[Vaccination|vaccination]], the [[Internet]], and the smartphone; sociopolitical, meaning new laws, institutions, and procedures, such as the British [[Parliament]], the [[United Nations]], and the [[Olympic Games]]; and humanistic or cultural, such as many alphabets."
+ },
+ {
+  "key": "Inverse_function_6de390",
+  "headword": "Inverse function",
+  "sort_key": "inverse function",
+  "entry": "Function that undoes the operation of another [[Function (mathematics)|function]]. In [[Mathematics|mathematics]], the inverse of a function f, written f⁻¹, exists if and only if f is injective (one-to-one). For f: X→Y, the inverse sends each element y in Y to the unique element x in X such that f(x) = y. For example, f(x) = 5x − 7 multiplies its input by 5 and then subtracts 7, so its inverse adds 7 to the output and divides the result by 5. The notation f⁻¹ was introduced by John Frederick William Herschel in 1813. Using [[Function composition|composition of functions]], f⁻¹(f(x)) = x for every x in the domain and f(f⁻¹(y)) = y for every y in the range. The function f(x) = x² on all real numbers is not injective and has no inverse, but restricted to nonnegative reals it is invertible. The exponential function and the [[Logarithm|natural logarithm]] are inverses of each other. Inverse trigonometric functions are often written with the prefix \"arc,\" as in arcsin."
+ },
+ {
+  "key": "Invertebrate_d21e39",
+  "headword": "Invertebrate",
+  "sort_key": "invertebrate",
+  "entry": "Animal lacking a vertebral column, or backbone. The term is a paraphyletic grouping of all animals other than the chordate subphylum [[Vertebrate|Vertebrata]]. Almost all invertebrates belong to the clade Protostomia, including [[Arthropod|arthropods]], [[Mollusca|mollusks]], [[Annelid|annelids]], and flatworms. Echinoderms and tunicates are deuterostomes, while [[Cnidaria|cnidarians]] and [[Sponge|sponges]] lie outside the protostome–deuterostome split. Invertebrates make up the majority of animal species: about 97% by one estimate, and over 95% of described species according to IUCN figures, with insects by far the largest group. They range in size from 10 μm myxozoans to the 9–10 m [[Colossal squid|colossal squid]]. Some so-called invertebrates, such as tunicates, are more closely related to vertebrates than to other invertebrates, so the term has no significance in taxonomy. It remains in use as a term of convenience."
+ },
+ {
+  "key": "Investiture_Controversy_63a4c9",
+  "headword": "Investiture Controversy",
+  "sort_key": "investiture controversy",
+  "entry": "Medieval conflict between church and state in Europe over the power to choose and install bishops, abbots, and [[Pope|popes]] (1076–1122). It began in 1076 as a power struggle between [[Pope Gregory VII]] and Henry IV, then king and later Holy Roman Emperor, and lasted nearly 50 years. Gregory excommunicated Henry in 1076, and Henry did public penance at Canossa in 1077, but the underlying tensions went unresolved. Under the Concordat of Worms, agreed in 1122 by Pope Callixtus II and Emperor Henry V, bishops swore an oath of fealty to the secular monarch, who held authority \"by the lance\" but left selection to the church. In Germany, but not Italy or Burgundy, the emperor kept the right to preside over elections of abbots and bishops, and Holy Roman Emperors renounced the right to choose the pope. A shorter struggle between Pope Paschal II and [[Henry I of England|Henry I]] of England, from 1103 to 1107, ended with a similar Concordat of London."
+ },
+ {
+  "key": "Investiture_of_the_Gods_44dbca",
+  "headword": "Investiture of the Gods",
+  "sort_key": "investiture of the gods",
+  "entry": "16th-century Chinese novel of the gods-and-demons (*shenmo*) genre, written during the [[Ming dynasty]]. Consisting of 100 chapters, it was first published in book form between 1567 and 1619 and is traditionally attributed to Xu Zhonglin. It blends history, folklore, mythology, legend, and fantasy, drawing on [[Chinese mythology]], Chinese folk religion, Buddhism, Confucianism, and [[Taoism]]. Set during the decline of the [[Shang dynasty]] (1600–1046 BC) and the rise of the [[Zhou dynasty]] (1046–256 BC), it romanticizes the overthrow of the last Shang ruler, Di Xin, who is bewitched by his concubine Daji, a vixen spirit. Ji Fa (King Wu of Zhou), assisted by his strategist Jiang Ziya, leads the rebellion, and both sides call on deities, immortals, demons, and spirits. Jiang Ziya receives the *Fengshen bang*, a list that empowers him to invest the gods of Heaven, which gives the novel its title. The novel is generally regarded as one of the most important works of Chinese gods-and-demons fiction, comparable to [[Journey to the West]]."
+ },
+ {
+  "key": "Investment_b7380b",
+  "headword": "Investment",
+  "sort_key": "investment",
+  "entry": "Commitment of resources to something expected to gain value over time. In [[Finance|finance]], investing aims to generate a return on the invested asset. The return may be a capital gain or loss, realized when the asset is sold, or periodic income such as dividends, interest, or rental income. Investors generally expect higher returns from riskier investments, and an investor may lose some or all of the capital invested. Traditional investments include [[Stock|stocks]], [[Bond (finance)|bonds]], cash, and real estate. Alternative investments include private equity, other loans including [[Mortgage|mortgages]], commodities such as [[Gold|gold]] and [[Natural gas|natural gas]], collectables such as art and wine, and digital assets such as [[Cryptocurrency|cryptocurrency]]. Hedge funds may use derivatives, leveraged investing, and short selling. Investment differs from arbitrage, which earns profit without investing capital or bearing risk. Diversification has the statistical effect of reducing overall risk."
+ },
+ {
+  "key": "Io_moon_6260a8",
+  "headword": "Io",
+  "sort_key": "io",
+  "entry": "Innermost and second smallest of the four [[Galilean moons]] of [[Jupiter]]. Slightly larger than Earth's Moon, Io is the fourth-largest natural satellite in the Solar System. With over 400 active volcanoes, it is the most geologically active object in the Solar System. Tidal heating from friction, generated as Io is pulled between Jupiter and the moons [[Europa (moon)|Europa]] and [[Ganymede (moon)|Ganymede]], drives this activity. Volcanic plumes of sulfur and sulfur dioxide rise as high as 500 km above the surface, and lava flows and sulfur compounds paint it in shades of yellow, red, white, black, and green. More than 100 mountains, some taller than [[Mount Everest]], are uplifted by compression at the base of its silicate crust. Unlike most outer moons, which are mostly water ice, Io is mainly silicate rock around a molten iron or iron sulfide core. [[Galileo Galilei]] discovered it in 1610, and it is named after a priestess of Hera who became one of Zeus's lovers."
+ },
+ {
+  "key": "Iodine_478ee9",
+  "headword": "Iodine",
+  "sort_key": "iodine",
+  "entry": "[[Chemical element]] with symbol I and atomic number 53. The heaviest of the stable [[Halogen|halogens]], iodine is a semi-lustrous, nonmetallic solid under standard conditions. It melts to a deep violet liquid at 114 °C (237 °F) and boils to a violet gas at 184 °C (363 °F). French chemist Bernard Courtois discovered it in 1811 while investigating corrosion of copper vessels used to process seaweed ash for saltpeter. Joseph Louis Gay-Lussac named it two years later, after the [[Ancient Greek]] word for violet. As the heaviest essential mineral nutrient, iodine is required for the synthesis of [[Thyroid|thyroid]] hormones; its deficiency affects about two billion people and is the leading preventable cause of intellectual disabilities. Chile and Japan are the dominant producers today. Iodine serves as a radiocontrast material, radioactive isotopes of iodine treat thyroid cancer, and iodine is a catalyst in the industrial production of [[Acetic acid|acetic acid]] and some polymers. It is on the World Health Organization's List of Essential Medicines."
+ },
+ {
+  "key": "Ion_Antonescu_6fded2",
+  "headword": "Antonescu, Ion",
+  "sort_key": "antonescu ion",
+  "entry": "Romanian military officer and dictator, 1940–44. A World War I veteran, Antonescu became chief of the General Staff and sympathized with far-right and fascist politics. In September 1940 King Carol II appointed him prime minister with dictatorial powers. He established the National Legionary State in an uneasy partnership with the Iron Guard, suppressed the Guard after its January 1941 rebellion, and aligned Romania with [[Nazi Germany]]. Romanian forces joined the invasion of the [[Soviet Union]] in June 1941 as part of [[Operation Barbarossa]], and Antonescu, who became Marshal of Romania, recovered Bessarabia and Northern Bukovina. His regime was responsible for the deaths of as many as 400,000 people, most of them Jews, along with Romani, through pogroms, mass murders, and deportations to Transnistria, though it refused to adopt the [[Final Solution]]. On August 23, 1944, King Michael I led a [[Coup d'état|coup]] against him; Antonescu was arrested, convicted of war crimes after the war, and executed."
+ },
+ {
+  "key": "Ion_e0befa",
+  "headword": "Ion",
+  "sort_key": "ion",
+  "entry": "Atom or molecule with a net electrical charge. The net charge is nonzero because its total number of [[Electron|electrons]] differs from its number of [[Proton|protons]]. A cation is positively charged, with fewer electrons than protons, as in the [[Potassium|potassium]] ion K⁺. An anion is negatively charged, with more electrons, as in the [[Chloride|chloride]] ion Cl⁻ and the hydroxide ion OH⁻. Opposite charges attract, so cations and anions readily form ionic compounds. An ion of a single atom is monatomic; one of two or more atoms is polyatomic. The term was introduced in 1834 by [[Michael Faraday]], after a suggestion by William Whewell, from the Greek *ienai*, meaning to go, because ions move toward the electrode of opposite charge. [[Svante Arrhenius]] proposed in his 1884 dissertation that solid crystalline [[Salt (chemistry)|salts]] dissociate into charged particles when dissolved, forming free ions even without an electric current; he won the 1903 Nobel Prize in Chemistry for this explanation."
+ },
+ {
+  "key": "Ionian_Sea_1650fa",
+  "headword": "Ionian Sea",
+  "sort_key": "ionian sea",
+  "entry": "Elongated bay of the [[Mediterranean Sea]], connected to the [[Adriatic Sea]] to the north. It is bounded by southern Italy, including Calabria and Sicily, to the west; southern Albania to the north; and the west coast of [[Greece]], including the Peloponnese, to the east. The main islands, the Ionian Islands, belong to Greece and include Corfu, Kefalonia, Zakynthos, Lefkada, and Ithaca. Calypso Deep, the deepest point in the Mediterranean at 5,109 m (16,762 ft), lies in the sea, which is one of the most seismically active areas in the world. Ancient Greek writers, especially [[Aeschylus]], linked its name to the myth of Io, who was said to have swum across it. The sea is famous for the seafaring adventures of [[Odysseus]], warrior-king of Ithaca, and has been regularly crossed by Greek colonizers since at least the 8th century BC. The Battle of Actium between Octavian and [[Mark Antony]] took place there in 31 BC."
+ },
+ {
+  "key": "Ionic_bonding_ab305b",
+  "headword": "Ionic bonding",
+  "sort_key": "ionic bonding",
+  "entry": "Type of chemical bonding based on electrostatic attraction between oppositely charged ions, and the primary interaction in ionic compounds. It results from the transfer of [[Electron|electrons]] from a [[Metal|metal]] to a [[Nonmetal|nonmetal]], which gives both atoms full valence shells. The metal becomes a positively charged [[Ion|cation]] and the nonmetal a negatively charged anion. Clean transfer never occurs, since all ionic compounds have some covalent character. The term applies when ionic character exceeds covalent character, which requires a large difference in [[Electronegativity|electronegativity]] between the atoms. Ionic bonds are among the strongest chemical bonds, and most ionic compounds exist as a [[Crystal|crystal]] lattice. Ionic compounds conduct electricity when molten or dissolved but usually not when solid. They generally have high melting points, which rise with the charge of the ions, and they tend to dissolve in [[Water|water]]. The classic example is [[Sodium chloride|sodium chloride]], in which a sodium atom gives its electron to a chlorine atom."
+ },
+ {
+  "key": "Ionization_63dd02",
+  "headword": "Ionization",
+  "sort_key": "ionization",
+  "entry": "Process by which an atom or molecule acquires a negative or positive charge by gaining or losing [[Electron|electrons]], often in conjunction with other chemical changes. The resulting charged particle is an [[Ion|ion]]. An electron may be lost after collisions with subatomic particles, atoms, molecules, or ions, or through interaction with [[Electromagnetic radiation|electromagnetic radiation]]. Ionization also occurs through heterolytic bond cleavage, which forms ion pairs, and in radioactive decay, when an excited nucleus transfers its energy to an inner-shell electron that is ejected. Thermal, photo, impact, and field ionization are among its mechanisms. The energy needed, called the ionization energy, varies by element and electron shell, and successive removals require progressively more energy. Ionization occurs in fluorescent lamps and in radiation detectors such as the Geiger-Müller counter, and it is central to plasma physics and [[Aurora|auroral]] phenomena. It also underlies radiation therapy and [[Mass spectrometry|mass spectrometry]], a technique for identifying molecules."
+ },
+ {
+  "key": "Ionizing_radiation_f41fb7",
+  "headword": "Ionizing radiation",
+  "sort_key": "ionizing radiation",
+  "entry": "Subatomic particles or electromagnetic waves with enough energy per photon or particle to ionize atoms or molecules by detaching electrons. Its energy starts around 10 [[Electronvolt|electronvolts]] (eV). [[Gamma ray|Gamma rays]], [[X-ray|X-rays]], and the higher-energy part of the [[Ultraviolet|ultraviolet]] spectrum are ionizing, while lower-energy ultraviolet, visible light, infrared, microwaves, and radio waves are not. Ionizing particles include alpha particles, beta particles, and neutrons, which radioactive decay produces. [[Cosmic ray|Cosmic rays]] and radioactive decay are the primary natural sources, and artificial sources include X-ray tubes, particle accelerators, and nuclear fission. Because human senses cannot detect it, instruments such as Geiger counters measure it. It is used in medicine, nuclear power, research, and industry, but exposure damages living tissue: high acute doses cause radiation burns and [[Acute radiation syndrome|radiation sickness]], and lower doses over long periods can cause cancer. The International Commission on Radiological Protection issues guidance on protection."
+ },
+ {
+  "key": "Iran_Iraq_War_469a59",
+  "headword": "Iran–Iraq War",
+  "sort_key": "iran iraq war",
+  "entry": "Armed conflict between Iran and Iraq, 1980–88. It began with the Iraqi invasion of Iran in September 1980. The Iraqi government, led by [[Saddam Hussein]], primarily wanted to prevent [[Ruhollah Khomeini]], Iran's leader after the [[Iranian Revolution]], from exporting Iran's ideology to Iraq, and also wished to replace Iran as the main power in the [[Persian Gulf]]. The war followed long-running border disputes over the Shatt al-Arab river. It involved large-scale [[Trench warfare|trench warfare]] and deliberate attacks on civilians, including Iraqi chemical attacks. Iraq's invasion stalled by December 1980, and Iran recaptured all its territory by June 1982 before invading Iraq. Both countries accepted a ceasefire under [[United Nations Security Council]] Resolution 598, effective in August 1988. The war caused around 500,000 deaths, making it the deadliest conventional war between regular armies of developing countries. It made no permanent border changes, and neither country received reparations."
+ },
+ {
+  "key": "Iranian_Revolution_3ff78e",
+  "headword": "Iranian Revolution",
+  "sort_key": "iranian revolution",
+  "entry": "Uprising against the monarchy of [[Mohammad Reza Pahlavi|Pahlavi]] in Iran, 1978–79. It replaced the Imperial State of Iran with the Islamic Republic of Iran. The [[1953 Iranian coup d'état|1953 coup]], backed by the CIA and MI6, had restored Pahlavi as an absolute monarch, and his 1963 White Revolution, a top-down modernization and land reform program, alienated many sectors of society, especially the clergy. [[Ruhollah Khomeini]] emerged as a vocal critic and was exiled in 1964. Anti-government demonstrations began in October 1977 and became a broad-based uprising by the end of 1978. Pahlavi left Iran in January 1979. Khomeini returned on February 1, and the monarchy fell by February 11. In a March referendum, 98% approved an Islamic republic, and Khomeini became supreme leader in December 1979. Some observers note that the revolution lacked the usual causes, such as defeat in war or financial crisis. Afterward, Iran declared the destruction of [[Israel]] a core objective and backed Shia militancy across the region."
+ },
+ {
+  "key": "Iranian_architecture_879a57",
+  "headword": "Iranian architecture",
+  "sort_key": "iranian architecture",
+  "entry": "Architecture of [[Iran]] and parts of [[West Asia]], the [[Caucasus]], and [[Central Asia]]. Its history dates back to at least 5000 BC, with examples from Turkey and Iraq to Uzbekistan and Tajikistan. Buildings range from vernacular structures to monumental complexes, including gates, palaces, and mosques. American historian and archaeologist Arthur Pope held that architecture has always been Iran's supreme art, in both pre-Islamic and Islamic periods. Without sudden innovations, it developed a recognizable style distinct from other regions of the Muslim world, marked by a feeling for form and scale, structural inventiveness in vault and [[Dome|dome]] construction, and decoration. Recurring elements include the high-arched portal set within a recess, columns with bracket capitals, and the columned porch, or talar, seen in the rock-cut tombs near [[Persepolis]]. The Safavids transformed [[Isfahan]] with the Shah Mosque. Rapid growth in cities such as [[Tehran]] has brought demolition and new construction."
+ }
+]
