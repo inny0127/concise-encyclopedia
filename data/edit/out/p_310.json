@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Petrology_4e94d9",
+  "headword": "Petrology",
+  "sort_key": "petrology",
+  "entry": "Branch of [[Geology|geology]] that studies rocks, their [[Mineralogy|mineralogy]], composition, texture and structure, and the conditions under which they form. It has three subdivisions corresponding to the rock types. Igneous petrology examines rocks such as [[Granite|granite]] and [[Basalt|basalt]] that crystallized from [[Magma|magma]]; sedimentary petrology, rocks such as sandstone, shale and limestone made of particles from other rocks or of biological or chemical deposits; and metamorphic petrology, rocks such as [[Marble|marble]], slate, gneiss and schist that have changed through pressure, temperature or both. Igneous and metamorphic petrology are commonly taught together because both make heavy use of chemistry and phase diagrams, while sedimentary petrology is commonly taught with [[Stratigraphy|stratigraphy]]. Experimental petrology uses high-pressure, high-temperature apparatus to study rocks of the lower crust and upper mantle that rarely reach the surface in pristine condition. Petrography is the specialty dealing with microscopic details of rocks."
+ },
+ {
+  "key": "Phanerozoic_d706a5",
+  "headword": "Phanerozoic",
+  "sort_key": "phanerozoic",
+  "entry": "Current and latest of the four eons of the [[Geologic time scale|geologic time scale]], spanning from 538.8 ± 0.6 million years ago to the present. The name, from Greek words meaning \"visible\" and \"life,\" was coined in 1930 by the American geologist George Halcott Chadwick. The eon is marked by the proliferation and diversification of abundant animal and plant life, beginning with the [[Cambrian]] period, when animals first developed hard shells clearly preserved in the [[Fossil|fossil]] record. The time before it is collectively called the [[Precambrian]]. The Phanerozoic is divided into the [[Paleozoic]], [[Mesozoic]] and [[Cenozoic]] eras, which together contain 12 periods. The Paleozoic saw the evolution of arthropods, molluscs and chordates, including fish, amphibians and amniotes; the Mesozoic that of dinosaurs (including birds), turtles, lizards, snakes and mammals. The Cenozoic began with the extinction of all non-avian dinosaurs, and humans appeared during its most recent part. Plate tectonics assembled the continents into [[Pangaea]], the most recent supercontinent, before its fragmentation."
+ },
+ {
+  "key": "Pharaoh_62f940",
+  "headword": "Pharaoh",
+  "sort_key": "pharaoh",
+  "entry": "Title of the rulers of [[Ancient Egypt|ancient Egypt]]. The word derives from an Egyptian compound meaning \"great house,\" which originally referred to the royal palace. The earliest confirmed use of the title for a ruler is in a letter to [[Akhenaten]] (reigned c. 1353–1336 BC) of the Eighteenth Dynasty, and it was later attributed to all earlier kings. Scholars use it for all rulers from the First Dynasty (c. 3150 BC) until Egypt was annexed by the [[Roman Republic]] in 30 BC. The king acted as an intermediary between the deities and the people, owned all the land, enacted laws, collected taxes and commanded the military. He maintained *Maat*, or cosmic order, balance and justice, officiated at religious ceremonies and chose the sites of new temples. Early kings wore the Red Crown of Lower Egypt or the White Crown of Upper Egypt; after unification they wore the Pschent, a combination of both."
+ },
+ {
+  "key": "Pharmacist_7f85ff",
+  "headword": "Pharmacist",
+  "sort_key": "pharmacist",
+  "entry": "Healthcare professional knowledgeable about the preparation, mechanism of action, clinical use and legislation of [[Medication|medications]], who dispenses them safely to the public and provides consultancy services. Also called a chemist in Commonwealth English (excluding Canada). Pharmacists undergo university or graduate-level education in the biochemical mechanisms of drugs, their uses, side effects, interactions and monitoring; in developing countries a diploma from an approved college can qualify one. Depending on the country, the required degree is a Bachelor of Pharmacy, Master of Pharmacy or Doctor of Pharmacy. The most common positions are community pharmacist and hospital pharmacist. Pharmacists often serve as primary care providers in the community, offering health screenings and immunizations, and in some jurisdictions may prescribe or administer certain medications. Historically their role was to check and distribute prescribed drugs; today they advise patients and health care providers on the selection, dosages, interactions and side effects of medications."
+ },
+ {
+  "key": "Pharmacokinetics_0273c7",
+  "headword": "Pharmacokinetics",
+  "sort_key": "pharmacokinetics",
+  "entry": "Branch of [[Pharmacology|pharmacology]] that describes how the body affects a substance after administration, often abbreviated PK. The substances include pharmaceutical drugs, [[Pesticide|pesticides]], food additives and [[Cosmetics|cosmetics]]. PK traces the fate of a chemical from administration until it is completely eliminated, using mathematical modeling of the relationship between drug plasma concentration and time. It contrasts with pharmacodynamics, which studies how the drug affects the organism; together they influence dosing, benefit and adverse effects. The processes are summarized as ADME: absorption, distribution, metabolism and excretion, with liberation sometimes added as a first step. Metabolism, mainly in the [[Liver|liver]], breaks the drug down through enzymes such as cytochrome P450, and excretion removes the drug and its metabolites, mainly through the [[Kidney|kidneys]]. With regular dosing, steady state is generally reached after 3 to 5 times the drug's half-life."
+ },
+ {
+  "key": "Pharmacology_bf035a",
+  "headword": "Pharmacology",
+  "sort_key": "pharmacology",
+  "entry": "Science of drugs and medications, including a substance's origin, composition and interaction with biological systems. The name derives from the Greek *pharmakon*, \"drug\" or \"poison,\" and *-logia*, \"study of.\" Its two main areas are pharmacodynamics, which studies the effects of a drug on biological systems, and [[Pharmacokinetics|pharmacokinetics]], which studies the effects of biological systems on a drug. The field also includes [[Medicinal chemistry|medicinal chemistry]], drug design, [[Toxicology|toxicology]] and therapy. Pharmacology is not synonymous with [[Pharmacy|pharmacy]], a health services profession that applies pharmacology's principles in dispensing or clinical care. The origins of clinical pharmacology lie in the Middle Ages, with [[Avicenna]]'s *The Canon of Medicine*, and early work focused on herbalism and plant extracts compiled in pharmacopoeias. Morphine was isolated from opium in 1804, and modern pharmacology emerged in the late 19th century, with pioneers such as Oswald Schmiedeberg establishing experimental methods."
+ },
+ {
+  "key": "Pharmacy_ed7e1e",
+  "headword": "Pharmacy",
+  "sort_key": "pharmacy",
+  "entry": "Science and practice of dispensing, preparing, reviewing safety and efficacy, monitoring, discovering, producing and consulting about [[Medication|medications]], aiming for their safe, effective and affordable use. It is an interdisciplinary science linking health sciences, pharmaceutical sciences and natural sciences with the humanities. Most drugs are now manufactured by pharmaceutical industries, and the practice is clinically oriented. It is classified as community or institutional; clinical pharmacy, the direct care of patients, is mainly practiced in hospitals, long-term care facilities, hospices, ambulatory clinics and psychiatric hospitals. Traditional roles include dispensing and compounding, and modern services include medication review and drug information with patient counseling. [[Pharmacist|Pharmacists]] are considered the experts on drug therapy; in some jurisdictions, such as Colorado, Canada and Australia, they have more liberty to prescribe or adapt prescriptions. The apothecary's investigation of herbal and chemical ingredients may be regarded as a precursor of chemistry and [[Pharmacology|pharmacology]], which is a distinct biomedical science."
+ },
+ {
+  "key": "Phase_diagram_7354b8",
+  "headword": "Phase diagram",
+  "sort_key": "phase diagram",
+  "entry": "Chart used in physical chemistry, engineering, mineralogy and materials science to show the conditions (pressure, temperature and others) at which thermodynamically distinct [[Phase (matter)|phases]], such as solid, liquid or gaseous states, occur and coexist at equilibrium. Lines called phase boundaries mark conditions under which phases coexist, and phase transitions occur along them. Where lines intersect, a [[Triple point]] marks conditions at which three phases coexist; for water this is 273.16 K and a partial vapor pressure of 611.657 Pa. The liquid–gas boundary ends at the [[Critical point (thermodynamics)|critical point]], beyond which the liquid and gaseous phases become indistinguishable; water's is at Tc = 647.096 K (373.946 °C), pc = 22.064 MPa (217.75 atm). The solidus is the temperature below which a substance is stable as a solid, and the liquidus the temperature above which it is stable as a liquid. Metastable phases are not shown. Phase diagrams guide the design of alloys in metallurgy and materials science."
+ },
+ {
+  "key": "Phase_matter_c9644a",
+  "headword": "Phase",
+  "sort_key": "phase",
+  "entry": "Region of a material that is chemically uniform, physically distinct and often mechanically separable. More precisely, it is a region of space throughout which all physical properties, such as density, index of refraction, magnetization and chemical composition, are essentially uniform. In a glass jar holding ice and water, the ice, the water and the humid air above them are each a separate phase, and the glass is another. The term is sometimes used as a synonym for [[State of matter|state of matter]], but several immiscible phases can exist within one state, as with oil and water both in the liquid state. Distinct phases may be gas, liquid, solid, [[Plasma (physics)|plasma]] or [[Bose–Einstein condensate]], and useful mesophases lie between solid and liquid. As many as eight immiscible liquid phases have been observed. Phases do not always separate spontaneously: [[Emulsion|emulsions]] and [[Colloid|colloids]] are immiscible combinations that stay mixed."
+ },
+ {
+  "key": "Phase_transition_1e167e",
+  "headword": "Phase transition",
+  "sort_key": "phase transition",
+  "entry": "Physical process of transition between one state of a medium and another. The term commonly refers to changes among the basic states of matter: solid, liquid and gas, and in rare cases plasma. During a transition, certain properties of the medium change as external conditions such as temperature or pressure change, often abruptly: a liquid may become a gas on heating to its [[Boiling point|boiling point]], with an abrupt change in volume. At the transition point the two phases have identical free energies; below the boiling point the liquid is the more stable, above it the gas. A system can sometimes be brought past the point without a transition, as in superheating and supercooling, leaving a metastable state that does not appear on usual [[Phase diagram|phase diagrams]]. Transitions also occur when a solid changes structure without changing chemical makeup, called [[Allotropy|allotropy]] in elements and polymorphism in compounds. The best-known magnetic transition is between the ferromagnetic and paramagnetic phases at the Curie point."
+ },
+ {
+  "key": "Phaseolus_vulgaris_e783e3",
+  "headword": "Phaseolus vulgaris",
+  "sort_key": "phaseolus vulgaris",
+  "entry": "Common bean, a herbaceous annual plant of the [[Legume|legume]] family, Fabaceae, native to the [[Americas]]. All wild forms climb, but many cultivars are classed as bush beans, forming erect plants 20–60 centimeters tall, or climbing beans, with vines 2–3 meters long. The flowers are self-pollinating, which facilitates the selection of stable cultivars, and each pod holds 4–8 beans that range widely in color. The species was domesticated in Mexico, Central America and the southern [[Andes]] region some 8,000 years ago. It is the most consumed bean species in the world; in 2022, 28 million tonnes of dry common beans were produced worldwide, led by India with 23% of the total. Raw dry beans contain the toxic compound phytohaemagglutinin, which is deactivated by [[Boiling|boiling]] the beans for 30 minutes. The unripe green pods are also eaten, the leaf is occasionally used as a vegetable and the straw as fodder."
+ },
+ {
+  "key": "Phasmatodea_dde5d3",
+  "headword": "Phasmatodea",
+  "sort_key": "phasmatodea",
+  "entry": "Order of [[Insect|insects]] known as stick insects, stick bugs or walkingsticks; those of the family Phylliidae are called leaf insects. The name derives from the [[Ancient Greek]] for \"apparition, phantom,\" referring to their resemblance to vegetation. Members are found on all continents except Antarctica and are most abundant in the tropics and subtropics. They are herbivorous and nocturnal, and their [[Camouflage|camouflage]] makes them difficult for sight-hunting predators to detect. Many species have secondary defenses such as startle displays, spines or toxic secretions. Females are typically larger than males; the genera *Phryganistria*, *Ctenomorpha* and *Phobaeticus* include the world's longest insects, and females of an undescribed *Phryganistria* species, informally known as \"chinensis,\" can reach 64 centimeters (25 inches) in total length. Development is by incomplete metamorphosis in three stages: egg, [[Nymph (biology)|nymph]] and adult. Many phasmids are parthenogenetic and need no fertilized eggs to produce female offspring."
+ },
+ {
+  "key": "Phenol_72e6ed",
+  "headword": "Phenol",
+  "sort_key": "phenol",
+  "entry": "Aromatic organic compound with the molecular formula C₆H₅OH, also called carbolic acid. It is a white crystalline solid that is volatile and can catch fire, and its molecule consists of a phenyl group bonded to a hydroxy group. Phenol is mildly acidic, appreciably soluble in water (about 84.2 g dissolving in 1 liter), acutely toxic and capable of causing chemical burns. It was first extracted from [[Coal|coal]] tar, but is now produced on a large scale, about 7 million tonnes a year, from petroleum-derived feedstocks. It is primarily used to synthesize plastics and related materials, including [[Polycarbonate|polycarbonates]], [[Epoxy|epoxies]], [[Bakelite]] and [[Nylon|nylon]], and is also a precursor to [[Explosive|explosives]] such as picric acid, to [[Detergent|detergents]], to phenoxy herbicides and to numerous pharmaceutical drugs. In the 1860s the British surgeon [[Joseph Lister]] adopted carbolic acid as an antiseptic for wound dressings and surgical instruments."
+ },
+ {
+  "key": "Phenomenology_philosophy_2189f5",
+  "headword": "Phenomenology",
+  "sort_key": "phenomenology",
+  "entry": "Philosophical study and movement, largely associated with the early 20th century, that seeks to investigate objectively the nature of subjective, conscious experience. It aims to describe the universal features of consciousness and phenomena as they appear, while avoiding assumptions about the external world. The tradition was inaugurated by [[Edmund Husserl]], whose transcendental phenomenology sought an objective understanding of the world through universal logical structures in subjective experience. Its central concept is intentionality, the idea that experience is directed toward some object, developed from the work of Franz Brentano. Phenomenology is not individual introspection, and it is contrasted with phenomenalism and with psychologism, which treats logical truths as products of human psychology. [[Martin Heidegger]] argued that truths are contextually situated in their historical, cultural and social setting, and other branches include hermeneutic, genetic and embodied phenomenology. The approach has been applied in qualitative research in psychology, the social sciences, the humanities and cognitive science."
+ },
+ {
+  "key": "Pheromone_626c8b",
+  "headword": "Pheromone",
+  "sort_key": "pheromone",
+  "entry": "Chemical secreted or excreted by an organism that triggers a social response in members of the same species. The word was coined in 1959 by Peter Karlson and Martin Lüscher from Greek roots meaning \"to carry\" and \"stimulating,\" soon after the German biochemist Adolf Butenandt characterized the first such chemical, bombykol, released by the female silkworm to attract mates. Pheromones include alarm, food trail and sex types, and they affect behavior or physiology. Organisms from unicellular [[Prokaryote|prokaryotes]] to multicellular [[Eukaryote|eukaryotes]] use them, and their use among [[Insect|insects]] is particularly well documented. Alarm pheromones trigger flight in [[Aphid|aphids]] and aggression in [[Ant|ants]], [[Bee|bees]], [[Termite|termites]] and [[Wasp|wasps]]. Aggregation pheromones, which are non-toxic and effective at very low concentrations, are used in managing pests such as the boll weevil. Whether humans have pheromones remains controversial."
+ },
+ {
+  "key": "Phidias_b7b8e2",
+  "headword": "Phidias",
+  "sort_key": "phidias",
+  "entry": "Ancient Greek sculptor, painter and architect active in the 5th century BC, celebrated in antiquity for his bronze statues and chryselephantine (gold and ivory) works. His statue of Zeus at Olympia was one of the [[Seven Wonders of the Ancient World|Seven Wonders]]. Phidias designed the statues of [[Athena]] on the Athenian [[Acropolis of Athens|Acropolis]], including the Athena Parthenos inside the [[Parthenon]] and the Athena Promachos, a colossal bronze visible far out at sea. In 447 BC the statesman [[Pericles]] commissioned sculptures from him to celebrate the Greek victory at the [[Battle of Marathon]], and most of the Parthenon's sculptural decoration may have been the work of his workshop. [[Plutarch]] records that rivals charged him with stealing gold meant for the Athena statue and with portraying himself and Pericles on its shield, though the historical value of this account is debated. No original works are known with certainty, and his reputation rests on Roman copies and ancient descriptions. Most historians consider him one of the greatest ancient Greek sculptors."
+ },
+ {
+  "key": "Philadelphia_3064b3",
+  "headword": "Philadelphia",
+  "sort_key": "philadelphia",
+  "entry": "City (pop., 2020: 1.60 million), the most populous in [[Pennsylvania]] and the sixth-most populous in the United States; its metropolitan area, the Delaware Valley, has 6.33 million residents. Founded in 1682 by the English Quaker William Penn, it hosted the First and Second Continental Congresses, where [[George Washington]] was chosen commander of the Continental Army and the Declaration of Independence was adopted on July 4, 1776. It was the largest U.S. city until 1790 and served as the nation's first capital, on five occasions, until 1800; the British occupied it from September 1777 to June 1778 during the [[American Revolution]]. Its 17 four-year universities and colleges include the [[University of Pennsylvania]]. The metropolitan area is a biotechnology hub with 13 Fortune 500 headquarters, and the Philadelphia Stock Exchange is the nation's oldest [[Stock exchange|stock exchange]]. The city has 67 National Historic Landmarks, including Independence Hall, and more outdoor sculptures and [[Mural|murals]] than any other U.S. city."
+ },
+ {
+  "key": "Philip_Glass_e0c39b",
+  "headword": "Glass, Philip",
+  "sort_key": "glass philip",
+  "entry": "American composer and pianist associated with minimalism, a style built up from repetitive phrases and shifting layers. He studied at the [[University of Chicago]] and the [[Juilliard School]], trained with [[Nadia Boulanger]] and worked with [[Ravi Shankar]]. He founded the Philip Glass Ensemble to perform his music. His output includes 15 operas, among them *Einstein on the Beach* (1976), *Satyagraha* (1980) and *Akhnaten* (1983); 15 symphonies; 12 concertos; nine string quartets; and many film scores, including *Koyaanisqatsi* (1982), *The Truman Show* (1998) and *The Hours* (2002). He also wrote scores for Broadway productions of *The Elephant Man* (2002), *The Crucible* (2016) and *King Lear* (2019). He has received nominations for four [[Grammy Awards]] and for three [[Academy Awards]] for best original score, as well as the National Medal of Arts in 2010 and the Kennedy Center Honors in 2018."
+ },
+ {
+  "key": "Philip_II_of_France_f016b3",
+  "headword": "Philip II",
+  "sort_key": "philip 2 france",
+  "entry": "King of France from 1180 to 1223, also known as Philip Augustus, an epithet given by the chronicler Rigord for his extension of the crown lands. From 1190 he was the first French monarch to style himself \"King of France\" rather than king of the Franks. After decades of conflict with the [[House of Plantagenet]], he ended the Angevin Empire by defeating a coalition of his rivals at the Battle of Bouvines in 1214. The victory left the French king's authority unchallenged, while [[John, King of England|King John of England]] was forced by his barons to assent to [[Magna Carta]]. Philip joined the [[Third Crusade]] with [[Richard I of England]], capturing Acre in 1191. He allowed his vassals and knights to carry out the Albigensian Crusade, which helped prepare French expansion southward. He checked the power of the nobles, granted privileges to towns and to the emergent [[Bourgeoisie|bourgeoisie]], built a great wall around Paris, reorganized the government and brought financial stability."
+ },
+ {
+  "key": "Philip_II_of_Macedon_34d323",
+  "headword": "Philip II",
+  "sort_key": "philip 2 macedon",
+  "entry": "King of [[Macedonia (ancient kingdom)|Macedon]] from 359 BC until his assassination in 336 BC, father of [[Alexander the Great]]. The youngest son of Amyntas III, he received a military and diplomatic education from Epaminondas while held in Thebes, and in 359 BC, after the death of his brother Perdiccas III, took the kingdom for himself though appointed regent for Perdiccas's infant son. Under him Macedon rose in less than 25 years from the periphery of Greek affairs to dominate [[Ancient Greece]]. He reformed the army, creating the Macedonian phalanx of soldiers armed with the sarissa and using combined-arms tactics, and he also relied on diplomacy and marriage alliances. After defeating [[Athens]] and Thebes at the Battle of Chaeronea in 338 BC, he led a federation of Greek states, the Hellenic League, as elected hegemon for a planned invasion of the [[Achaemenid Empire]]. He was assassinated by a royal bodyguard, Pausanias of Orestis, and his son Alexander succeeded him and carried out the invasion."
+ }
+]
