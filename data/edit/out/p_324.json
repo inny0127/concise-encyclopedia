@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Preventive_healthcare_a40ac7",
+  "headword": "Preventive healthcare",
+  "sort_key": "preventive healthcare",
+  "entry": "Application of healthcare measures to prevent [[Disease|disease]], also called prophylaxis. Prevention is classified as primal, primary, secondary, or tertiary, and includes [[Vaccine|vaccines]], screening tests, and counseling. Hugh R. Leavell and E. Gurney Clark coined the term primary prevention in the 1940s and later expanded the levels to include secondary and tertiary prevention. A 2004 study showed that about half of all deaths in the [[United States]] in 2000 were due to preventable behaviors and exposures. According to [[World Health Organization|WHO]] estimates, about 55 million people died worldwide in 2011, and two-thirds of these deaths were from noncommunicable diseases. Common screenings include checks for [[Hypertension|hypertension]], [[Breast cancer]] by mammography, a [[Pap test]], and screening for [[Osteoporosis|osteoporosis]]. Vaccination campaigns are estimated to have prevented 154 million deaths over the past half-century. Overdiagnosis can lead to overtreatment, and the cost-effectiveness of preventive care remains debated."
+ },
+ {
+  "key": "Price_360114",
+  "headword": "Price",
+  "sort_key": "price",
+  "entry": "Amount of money that buyers pay for a good or service. In modern economies prices are generally quoted in [[Currency|currency]], although vouchers such as trading stamps and air miles are sometimes used as prices. Prices are shaped by production costs and by [[Supply and demand|supply and demand]], and a monopolist may set them or market conditions may impose them. Economic price theory holds that in a free market the price settles where the quantity supplied equals the quantity demanded. [[Milton Friedman]] identified five functions of prices, including transmitting information about changes in the relative importance of products and rationing fixed supplies among consumers. [[Adam Smith]] described the diamond-water paradox: diamonds command a higher price than water, although water is essential to life. Where a raw material is sold in several locations, the law of one price is generally believed to hold, so price differences should not exceed shipping and other distribution costs."
+ },
+ {
+  "key": "Pride_and_Prejudice_b13308",
+  "headword": "Pride and Prejudice",
+  "sort_key": "pride and prejudice",
+  "entry": "Novel of manners by English author [[Jane Austen]], published in three volumes on January 28, 1813. Austen wrote it at about age 20 or 21, and it was her third novel written and the second to appear in print. *Pride and Prejudice* follows Elizabeth Bennet, who learns the repercussions of hasty judgments and comes to appreciate the difference between superficial goodness and actual goodness. The Bennet family's estate, Longbourn in [[Hertfordshire]], is entailed in the male line, so at least one of the five daughters must marry well to support the others. Elizabeth rejects a proposal from the wealthy Mr. Darcy, influenced by the charming militia officer George Wickham's claim that Darcy had mistreated him. The novel has consistently ranked among the most-loved books of literary scholars and readers, with over 20 million copies sold. It has inspired films, television versions, and unofficial sequels."
+ },
+ {
+  "key": "Priest_e5ea56",
+  "headword": "Priest",
+  "sort_key": "priest",
+  "entry": "Religious leader authorized to perform the sacred rituals of a religion, especially as a mediator between humans and one or more [[Deity|deities]]. Priests administer religious rites, including [[Sacrifice|sacrifices]], and their duties often include hearing confessions, giving spiritual direction, teaching the faith, and visiting the sick. Priests exist in many religions, including branches of [[Judaism]], [[Christianity]], [[Buddhism]], [[Shinto]], and [[Hinduism]]. Which religions have a \"priest\" depends on how leaders' titles are translated into English: clergy in Catholicism and Eastern Orthodoxy are priests, whereas Methodists and Baptists use minister and pastor. The role is full-time in many religions but part-time in others, and in Judaism the priesthood is inherited in familial lines. In a [[Theocracy|theocracy]], society is governed by its priesthood. The word derives ultimately, via Latin and Greek, from *presbyter*, the Greek term for an elder."
+ },
+ {
+  "key": "Primary_color_3b5c7c",
+  "headword": "Primary color",
+  "sort_key": "primary color",
+  "entry": "Colorant or colored light that can be mixed in varying amounts to produce a range of colors. The most common mixing models are additive, which uses [[Red|red]], [[Green|green]], and [[Blue|blue]] light in displays, and subtractive, which uses [[Cyan|cyan]], [[Magenta|magenta]], and [[Yellow|yellow]] pigments in printing and painting. Red, yellow, and blue are commonly taught as primaries in art education, despite criticism that they lack a scientific basis. Trichromatic theory, proposed by [[Thomas Young (scientist)|Thomas Young]] in 1802 and refined by [[Hermann von Helmholtz]], holds that human color vision relies on three receptor types. No set of real colorants or lights can mix all possible colors, and no single set of primaries is canonical. Some color space primaries are imaginary, with no physical representation. Pigments and light sources are chosen for practical factors such as cost, stability, and availability."
+ },
+ {
+  "key": "Primary_education_fb8be4",
+  "headword": "Primary education",
+  "sort_key": "primary education",
+  "entry": "First stage of formal education, after preschool or kindergarten and before [[Secondary education|secondary education]]. It typically lasts three to six years, although in some countries, such as the United States, the first seven to nine years of schooling are considered primary. Programs are designed to provide fundamental [[Reading|reading]], [[Writing|writing]], and mathematics skills and a solid foundation for learning; the 1997 International Standard Classification of Education also included an elementary understanding of other subjects. The [[UNICEF|United Nations Children's Fund]] holds that primary education decreases poverty and child mortality and encourages [[Gender equality|gender equality]]. Religious communities became early providers of education, and in the mid-17th century Massachusetts became the first colony to mandate schooling. Adjusted net attendance reached approximately 87% in 2021, but out-of-school children number in the tens of millions, particularly in [[Sub-Saharan Africa]] and [[South Asia]]."
+ },
+ {
+  "key": "Prime_meridian_05c71b",
+  "headword": "Prime meridian",
+  "sort_key": "prime meridian",
+  "entry": "Line of [[Longitude|longitude]] at which longitude is defined to be 0°. Together with its anti-meridian at 180°, it divides [[Earth]] into the Eastern and Western Hemispheres. Unlike the [[Equator|equator]], the prime meridian is astronomically arbitrary, and historically different regions used different conventions. [[Ptolemy]] was the first geographer to use a consistent meridian for a world map, basing it on the \"Fortunate Isles,\" a group of islands in the Atlantic. The Greenwich meridian, defined at the Royal Observatory in Greenwich, London, was adopted as the international standard at the International Meridian Conference in [[Washington, D.C.|Washington, D.C.]], in 1884, by 22 votes to 1 with 2 abstentions, since about two-thirds of the world's shipping already used Greenwich-based charts. Earth's current standard is the IERS Reference Meridian, which is derived from Greenwich but differs slightly, lying about 102.5 meters east of it."
+ },
+ {
+  "key": "Prime_number_theorem_2114a2",
+  "headword": "Prime number theorem",
+  "sort_key": "prime number theorem",
+  "entry": "Theorem describing the asymptotic distribution of [[Prime number|prime numbers]] among the positive integers. It states that the prime-counting function π(x), the number of primes less than or equal to x, is asymptotically equivalent to x / log x, in the sense that their ratio approaches 1 as x grows without bound. Consequently the average gap between consecutive primes among the first N integers is roughly log N. [[Adrien-Marie Legendre|Legendre]] conjectured an approximating formula in 1797 or 1798, and [[Peter Gustav Lejeune Dirichlet|Dirichlet]] proposed the logarithmic integral in 1838; both imply the equivalence. [[Carl Friedrich Gauss|Gauss]] recalled having considered the question at age 15 or 16. Jacques Hadamard and Charles Jean de la Vallée Poussin proved the theorem independently in 1896, using ideas introduced by [[Bernhard Riemann]], particularly the [[Riemann zeta function]]. An elementary proof was later given by Atle Selberg and Paul Erdős in 1949."
+ },
+ {
+  "key": "Primulaceae_d43c73",
+  "headword": "Primulaceae",
+  "sort_key": "primulaceae",
+  "entry": "Family of herbaceous and woody [[Flowering plant|flowering plants]], commonly called the primrose family, with approximately 60 genera and 2,700 species found worldwide. Most are perennial, though some species, such as scarlet pimpernel, are annuals. Primulaceae was once one of three families in the order Primulales. Molecular phylogenetic studies led the Angiosperm Phylogeny Group to submerge that order in an enlarged order Ericales and to reduce each of its families to a subfamily of an enlarged Primulaceae, making four subfamilies in all. The original family became subfamily Primuloideae, which includes the genus *Primula*. [[Flower|Flowers]] are bisexual and radially symmetrical, with a stamen opposite each petal, and the ovules are attached to a central axis without partitions. [[Leaf|Leaves]] are simple and usually lack stipules, often forming a rosette at the base of the stem. Seeds develop in capsules that split apart to release them. Garden primroses and cyclamens are members."
+ },
+ {
+  "key": "Prince_Eugene_of_Savoy_9e0d41",
+  "headword": "Eugene of Savoy",
+  "sort_key": "eugene of savoy",
+  "entry": "Paris-born military commander in the service of the Austrian Habsburgs and the [[Holy Roman Empire]]. Raised at the court of Louis XIV, who denied him a commission in the French army, Eugene entered the service of Emperor Leopold I, cousin and rival of Louis XIV, and distinguished himself during the [[Ottoman Empire|Ottoman]] siege of [[Vienna]] in 1683. He was a field marshal by age 25, and his victory at Zenta in 1697 ended the Ottoman threat for nearly 20 years. In the [[War of the Spanish Succession]] he partnered with the Duke of Marlborough, winning at Blenheim (1704), Oudenaarde (1708), and Malplaquet (1709), and he succeeded at [[Turin]] in 1706. He later won at Petrovaradin in 1716 and at [[Belgrade]] in 1717. He rose to the highest offices of state at the imperial court, spending six decades in the service of three emperors. He accumulated a vast collection of art and literature, and his architectural legacy includes the Belvedere in Vienna."
+ },
+ {
+  "key": "Prince_Henry_the_Navigator_d4549d",
+  "headword": "Henry the Navigator",
+  "sort_key": "henry the navigator",
+  "entry": "Portuguese prince and patron of maritime exploration. The third child of King John I, who founded the House of Aviz, Henry is often credited as one of the main initiators of the [[Age of Discovery]]. He supported his father in the 1415 conquest of [[Ceuta]], a Muslim port across the Strait of Gibraltar from the [[Iberian Peninsula]], and was made Duke of Viseu. Using the new caravel ship, he directed the early development of Portuguese exploration of western Africa and the Atlantic islands, and the search for new routes. Under his sponsorship, Portuguese explorers passed Cape Bojador in 1434 and reached the [[Senegal River]] by 1445. His ventures secured trade in gold, pepper, and enslaved Africans captured in raids, from which he profited. His expeditions yielded no sea route to India during his lifetime, but they advanced navigation and laid foundations for the [[Portuguese Empire]]."
+ },
+ {
+  "key": "Prince_musician_34583e",
+  "headword": "Prince",
+  "sort_key": "prince",
+  "entry": "American singer, songwriter, musician, and filmmaker. Prince pioneered the [[Minneapolis]] sound and was influential in the evolution of various other genres, fusing [[Funk|funk]], rock, pop, and R&B. Born and raised in Minneapolis, he signed a record deal with Warner Bros. Records at 18 and released his first album, *For You*, two years later. In 1984 he became the first singer to have a number-one film, album, and single in the United States at the same time, with *Purple Rain*, its soundtrack, and \"When Doves Cry.\" The album, recorded with his band the Revolution, spent 24 consecutive weeks at number one on the U.S. Billboard 200. In 1993, during a contract dispute with Warner Bros., he changed his name to an unpronounceable symbol, and he reverted to Prince in 2000. He was inducted into the [[Rock and Roll Hall of Fame]] in 2004 and died at 57 of an accidental overdose of counterfeit pills laced with [[Fentanyl|fentanyl]]."
+ },
+ {
+  "key": "Princeton_University_5bf483",
+  "headword": "Princeton University",
+  "sort_key": "princeton university",
+  "entry": "Private [[Ivy League]] research university in Princeton, New Jersey. Founded in 1746 in Elizabeth as the College of New Jersey, it is the fourth-oldest institution of higher education in the United States and one of nine colonial colleges chartered before the [[American Revolution]]. It officially became a university and took its present name in 1896. It provides undergraduate and graduate instruction in the [[Humanities|humanities]], [[Social science|social sciences]], [[Natural science|natural sciences]], and [[Engineering|engineering]] to about 9,000 students on a 600-acre campus, and requires all bachelor's candidates to complete an independent senior thesis. It uses a residential college system, with eating clubs for juniors and seniors. Its endowment of $42.3 billion is the largest per student in the United States. Nassau Hall hosted the Continental Congress during the Revolution. As of October 2025, 81 Nobel laureates and 16 [[Fields Medal|Fields Medalists]] had been affiliated with the university."
+ },
+ {
+  "key": "Principle_of_relativity_664466",
+  "headword": "Principle of relativity",
+  "sort_key": "principle of relativity",
+  "entry": "Physics principle that the laws of physics take the same form in all inertial frames of reference. [[Galileo Galilei|Galileo Galilei]] articulated it for classical mechanics in the 17th century, using the example of a ship sailing smoothly on calm seas, and Poincaré formalized the term in 1904. In 1905 [[Albert Einstein]] extended the principle to all laws of physics, including electromagnetism, and combined it with the constancy of the speed of light for all observers, the basis of [[Special relativity|special relativity]]. In special relativity, [[Maxwell's equations|Maxwell's equations]] take the same form in all inertial frames. Einstein's 1915 [[General relativity|general relativity]] extended the principle to accelerated frames and gravity, which it interpreted as the curvature of spacetime. The principle implies that absolute motion does not appear in any law of physics. Because it imposes a symmetry on the laws, [[Noether's theorem]] ties each continuous symmetry to a conservation law."
+ },
+ {
+  "key": "Printed_circuit_board_75632e",
+  "headword": "Printed circuit board",
+  "sort_key": "printed circuit board",
+  "entry": "Flat board that supports and connects electronic components. A printed circuit board (PCB) is a laminated structure of conductive and insulating layers, in which [[Copper|copper]] traces are etched from sheets bonded to a non-conductive substrate, often fiberglass-reinforced [[Epoxy|epoxy]]. Components are attached to conductive pads, generally by [[Soldering|soldering]], which both connects and fastens them. Boards with more than one side use vias, metal-lined drilled holes that connect the layers. PCBs may be single-sided, double-sided, or multilayer; multilayer boards give much higher component density but make repair and modification difficult. Nearly all electronic products use PCBs, which require design effort but allow cheaper, faster manufacturing and automated assembly than point-to-point wiring. In 1903 German inventor Albert Hanson described flat foil conductors laminated to an insulating board in multiple layers. Austrian engineer Paul Eisler developed the modern etched board in England in 1936, first applied in military radios during World War II."
+ },
+ {
+  "key": "Printer_computing_eb5645",
+  "headword": "Printer",
+  "sort_key": "printer",
+  "entry": "Peripheral machine that makes a durable representation of text or graphics, usually on paper. Types include [[3D printing|3D]] printers, inkjet, laser, and thermal printers, as well as impact printers such as dot-matrix models that strike an inked ribbon against the paper. [[Charles Babbage]] designed a mechanical printer for his difference engine in the 19th century, but it was not built until 2000. The first practical computer printers appeared in the 1950s, including the [[IBM]] 1403 line printer, which could output up to 1,100 lines per minute. Laser printers were commercialized by Xerox in 1977; the low-cost HP LaserJet of 1984, followed by PostScript in the Apple LaserWriter the next year, set off a revolution known as desktop publishing. The HP DeskJet of 1988 brought inkjet systems that rapidly displaced dot-matrix and daisy-wheel printers. Modern printers often combine scanning, copying, and faxing and connect through networks or [[Wi-Fi]]."
+ },
+ {
+  "key": "Printing_press_340ae5",
+  "headword": "Printing press",
+  "sort_key": "printing press",
+  "entry": "Machine that applies pressure to transfer ink onto paper, cloth, or a similar material, replacing methods in which paper was rubbed by hand. German goldsmith [[Johannes Gutenberg]] invented the printing press around 1440, combining the screw press, movable type, the codex book format, and mechanized paper production, with an oil-based ink suited to metal type. Movable type had been invented earlier in East Asia, by Bi Sheng in the 11th century during the [[Song dynasty]]; the oldest surviving book with metal movable type is the *Jikji* of 1377, produced under [[Goryeo]]. The spread of printing across Europe lowered the cost of printed texts, raised adult literacy rates, and encouraged books in vernacular languages. It contributed to the [[Reformation]], through the spread of [[Martin Luther]]'s writings, and to the [[Scientific Revolution]]. The wooden handpress remained largely unchanged until the [[Industrial Revolution]]; in 1814 [[The Times]] adopted Friedrich Koenig's steam-powered presses."
+ },
+ {
+  "key": "Printmaking_ea2dbb",
+  "headword": "Printmaking",
+  "sort_key": "printmaking",
+  "entry": "Process of creating artworks by printing, normally on [[Paper|paper]] but also on fabric, wood, metal, and other surfaces. Prints are made by transferring ink from a matrix to a sheet of paper or other material. Techniques fall into four categories: relief (woodcut, wood engraving, linocut), intaglio ([[Engraving|engraving]], etching, mezzotint, aquatint), planographic (lithography, monotyping), and stencil (screen printing). Woodcut is the earliest technique; by the 5th century it was used in China to print text and images on paper, and woodcuts of images on paper developed around 1400 in Europe. Except in monotyping, printmaking can produce identical multiples, each called an impression rather than a copy, and multiple impressions from one matrix form an edition. Since the late 19th century artists have generally signed and numbered impressions, often as a limited edition, after which the matrix is destroyed. [[Rembrandt]]'s prints, usually called etchings, often include engraving and drypoint as well."
+ },
+ {
+  "key": "Prion_14972b",
+  "headword": "Prion",
+  "sort_key": "prion",
+  "entry": "Misfolded protein that induces misfolding in normal variants of the same [[Protein|protein]], leading to cell death. The term, coined in 1982 by Stanley Prusiner, derives from \"proteinaceous infectious particle.\" Unlike [[Virus|viruses]], [[Bacteria|bacteria]], and fungi, prions contain no nucleic acids (DNA or RNA). Prions are primarily twisted isoforms of the major prion protein (PrP), a naturally occurring protein of uncertain function. They are the hypothesized cause of prion diseases, including scrapie in [[Sheep|sheep]], chronic wasting disease in deer, [[Bovine spongiform encephalopathy]] in [[Cattle|cattle]], and [[Creutzfeldt–Jakob disease]] in humans. All known prion diseases in mammals affect the brain or other neural tissues; they are progressive, have no known effective treatment, and are invariably fatal. Prions are structurally stable and resist heat, radiation, and disinfectants, which complicates decontamination. Prusiner received the 1997 [[Nobel Prize]] in Physiology or Medicine for the prion hypothesis."
+ },
+ {
+  "key": "Prism_optics_69967e",
+  "headword": "Prism",
+  "sort_key": "prism",
+  "entry": "Transparent optical element with flat, polished surfaces designed to [[Refraction|refract]] [[Light|light]]. At least one surface must be angled, since elements with only two parallel surfaces are windows. The most familiar type is the triangular prism. Prisms can be made from any material transparent to the wavelengths for which they are designed, typically [[Glass|glass]], acrylic, and [[Fluorite|fluorite]]. A dispersive prism splits white light into its spectral colors, the colors of the [[Rainbow|rainbow]], because the refractive index depends on wavelength; blue light is bent more than red. Isaac Newton demonstrated this in the 1660s. Reflective prisms flip, invert, rotate, or displace a light beam using total internal reflection and are used to erect the image in [[Binoculars|binoculars]] and single-lens reflex cameras. Other prisms split light into components with different polarizations."
+ }
+]
