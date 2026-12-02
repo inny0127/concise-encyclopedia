@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Differential_calculus_798555",
+  "headword": "Differential calculus",
+  "sort_key": "differential calculus",
+  "entry": "Subfield of [[Calculus|calculus]] concerned with the rates at which quantities change. Its primary objects are the [[Derivative|derivative]] of a function, related notions such as the differential, and their applications. The derivative at a chosen input equals the instantaneous rate of change of the function there; geometrically, it is the slope of the tangent line to the graph, and it generally gives the best linear approximation to the function at that point. Finding a derivative is called differentiation, and rules such as the product, quotient, and chain rules simplify it. Differential and integral calculus, the two traditional divisions of calculus, are connected by the [[Fundamental theorem of calculus|fundamental theorem of calculus]]. The derivative of position is [[Velocity|velocity]], and the derivative of velocity is [[Acceleration|acceleration]]. Derivatives are used to find the maxima and minima of functions. [[Isaac Newton]] and [[Gottfried Wilhelm Leibniz|Leibniz]] developed the subject independently in the late 17th century."
+ },
+ {
+  "key": "Differential_equation_774ea8",
+  "headword": "Differential equation",
+  "sort_key": "differential equation",
+  "entry": "Equation relating one or more unknown functions and their [[Derivative|derivatives]]. In applications the functions generally represent physical quantities and the derivatives their rates of change, so such equations are common in mathematical models and scientific laws in [[Physics|physics]], engineering, economics, and biology. They are classified as ordinary, involving a function of one variable, or partial, involving partial derivatives of a function of several. Only the simplest can be solved by explicit formulas, but many properties of solutions can be found without computing them, and solutions can often be approximated numerically by computer. The theory of [[Dynamical system|dynamical systems]] analyzes their qualitative aspects. Differential equations arose with the invention of calculus: in a 1671 work [[Isaac Newton]] listed three kinds. [[Jacob Bernoulli]] proposed the Bernoulli equation in 1695, [[Jean Le Rond d'Alembert|Jean le Rond d'Alembert]] discovered the one-dimensional [[Wave equation|wave equation]] in 1746, and in 1822 Fourier published his [[Heat equation|heat equation]] in *Théorie analytique de la chaleur*."
+ },
+ {
+  "key": "Differential_geometry_33ce27",
+  "headword": "Differential geometry",
+  "sort_key": "differential geometry",
+  "entry": "Branch of [[Mathematics|mathematics]] concerned with the geometry of smooth shapes and spaces, known as [[Manifold|smooth manifolds]]. It uses vector calculus, linear algebra, and multilinear algebra. Its origins lie in the study of spherical geometry in antiquity, such as the calculation of the Earth's circumference by [[Eratosthenes]] around 200 BC, and it relates to astronomy, geodesy, and Lobachevsky's hyperbolic geometry. The simplest examples are curves and surfaces in three-dimensional Euclidean space, whose study formed the basis of the modern field in the 18th and 19th centuries. Since the late 19th century it has concerned geometric structures on differentiable manifolds: in [[Riemannian geometry]] distances and angles are specified, in symplectic geometry volumes may be computed, and in conformal geometry only angles. [[Albert Einstein]] used its language in his [[General relativity|general theory of relativity]], and physicists later used it in quantum field theory and the [[Standard Model]]. It is also applied in chemistry, economics, engineering, control theory, computer graphics, and machine learning."
+ },
+ {
+  "key": "Diffraction_d14764",
+  "headword": "Diffraction",
+  "sort_key": "diffraction",
+  "entry": "Deviation of [[Wave|waves]] from straight-line propagation due to an obstacle or aperture, without any change in their energy. It is the same physical effect as interference, but the term diffraction is used when many waves are superposed. In classical physics it is described by the Huygens–Fresnel principle, which treats each point on a wavefront as a source of spherical wavelets; the pattern results from summing wavelets that travel paths of different lengths. All waves diffract, including [[Light|light]], sound, water waves, [[Gravitational wave|gravitational waves]], [[X-ray|X-rays]], radio waves, electrons, and neutrons. Applications range from security devices on credit cards to determining the atomic structure of materials at the nanoscale. Italian scientist Francesco Maria Grimaldi coined the word and first recorded accurate observations in 1660. [[Thomas Young (scientist)|Thomas Young]] developed the first wave treatment in 1800, and [[Augustin-Jean Fresnel]] devised an alternative wave theory. In 1818 [[Siméon Denis Poisson]] challenged it by showing that it predicted light in the shadow of a circular obstruction; Arago then demonstrated that such light exists."
+ },
+ {
+  "key": "Diffraction_grating_555c4d",
+  "headword": "Diffraction grating",
+  "sort_key": "diffraction grating",
+  "entry": "Optical component with a periodic structure that diffracts light, or other electromagnetic radiation, into several beams called diffracted orders, each traveling in a different direction. The angles depend on the angle of incidence, the spacing of the diffracting elements, and the wavelength. Because a grating disperses light, it is used in [[Spectrometer|spectrometers]] and monochromators, and in optical encoders. James Gregory observed diffraction patterns from a bird feather, effectively the first grating, about a year after [[Isaac Newton]]'s prism experiments. David Rittenhouse made the first human-made grating around 1785 by stringing hairs between two finely threaded screws. Joseph von Fraunhofer made a wire grating in 1821 and first used one to obtain line spectra. In the 1860s Friedrich Adolph Nobert, then Lewis Morris Rutherfurd and William B. Rogers, made the best gratings; by the end of the 19th century Henry Augustus Rowland's concave gratings were the best available. Tracks on CDs and [[DVD|DVDs]] produce [[Rainbow|rainbow]] colors through the same effect."
+ },
+ {
+  "key": "Diffusion_c9fc47",
+  "headword": "Diffusion",
+  "sort_key": "diffusion",
+  "entry": "Net movement of anything, such as atoms, ions, molecules, or energy, generally from a region of higher concentration to one of lower concentration. It is driven by a gradient in [[Gibbs free energy]] or chemical potential, and can occur \"uphill,\" as in spinodal decomposition. Because it depends on the random walk of particles, diffusion mixes matter without directed bulk motion, which is the characteristic of advection; [[Convection|convection]] combines the two. Diffusion described by Fick's laws is called normal, or Fickian; otherwise it is anomalous. Fick's first law states that the diffusive flux is proportional to the negative gradient of concentration, and the diffusion coefficient depends on factors such as temperature, medium viscosity, and particle size. The word derives from [[Latin]] *diffundere*, \"to spread out.\" As a [[Stochastic process|stochastic process]], diffusion and its mathematical models are used in [[Statistics|statistics]], probability theory, information theory, finance, and marketing. In breathing, air enters the [[Lung|lungs]] by bulk flow, and oxygen then diffuses from the alveoli into the [[Blood|blood]]."
+ },
+ {
+  "key": "Digital_art_cb9637",
+  "headword": "Digital art",
+  "sort_key": "digital art",
+  "entry": "Artistic work that uses digital technology as part of the creative or presentational process. The term also covers computational art that engages with digital media; names used since the 1960s include computer art, electronic art, multimedia art, and new media art. Digital art may be purely computer-generated, as with [[Fractal|fractals]] and algorithmic art, or taken from other sources, such as a scanned photograph or vector graphics. In the early 1960s John Whitney developed the first computer-generated art using mathematical operations, and in 1963 Ivan Sutherland invented the interactive Sketchpad. In 1974–77 [[Salvador Dalí]] made two large canvases that appear as a portrait of [[Abraham Lincoln]] from 20 meters away. [[Andy Warhol]] created digital art on an [[Amiga]] computer, which was publicly introduced in July 1985. Artists have used artificial intelligence since at least the 1960s, and generative adversarial networks since 2014. Critics have questioned the authenticity of digital art compared with physical media, and AI-assisted generation raises questions of authorship."
+ },
+ {
+  "key": "Digital_data_1472ca",
+  "headword": "Digital data",
+  "sort_key": "digital data",
+  "entry": "Information represented as a string of discrete symbols, each taking one of a finite number of values from an alphabet, such as letters or digits. The most common form in modern information systems is binary data, a string of [[Bit|bits]] with the value 0 or 1, grouped into [[Byte|bytes]] of eight bits. It contrasts with analog data, which takes values from a continuous range, such as the air pressure variation in a [[Sound|sound]] wave. In modern computer systems all data is digital, and digital data is the main input for [[Data science|data science]], which applies [[Statistics|statistics]], computer science, and [[Machine learning|machine learning]]. The word digital derives from the same source as *digit* and Latin *digitus*, \"finger,\" and was used by George Stibitz of Bell Telephone Laboratories in 1942 for the fast electrical pulses of a device that aimed anti-aircraft guns. The term is most common where real-world information is converted to binary form, as in digital audio and [[Digital photography]]."
+ },
+ {
+  "key": "Digital_photography_aa9c7e",
+  "headword": "Digital photography",
+  "sort_key": "digital photography",
+  "entry": "Photography using cameras with arrays of electronic photodetectors and an analog-to-digital converter to produce lens-focused images stored as computer files, rather than exposures on [[Photographic film|photographic film]]. No wet chemical processing is needed. Most cameras have an electronic viewfinder that lets the photographer review or delete a picture within seconds, and onboard computers set focus and exposure automatically. Much of the technology originated in the space industry, where it is linked to embedded systems and remote [[Telemetry|telemetry]]. In 1957 Russell Kirsch produced the first digital image through a computer, of his son. The [[Charge-coupled device|charge-coupled device]] image sensor was first demonstrated in April 1970, and in 1975 Kodak engineer Steven Sasson invented the first portable digital camera, a prototype not commercially released. Consumer digital cameras were marketed from the late 1990s. Cameras were built into [[Smartphone|cell phones]] from around 2000, becoming widespread particularly through their connectivity to [[Social media|social media]] and email. Since 2010 mirrorless cameras have competed with point-and-shoot and DSLR cameras."
+ },
+ {
+  "key": "Diglossia_f7f646",
+  "headword": "Diglossia",
+  "sort_key": "diglossia",
+  "entry": "Situation in which a single language community uses two dialects or languages in fairly strict compartmentalization. Alongside the everyday vernacular, the \"low\" (L) variety, a second, highly codified \"high\" (H) variety is used in literature, formal education, and other specific settings but not in ordinary conversation. The H variety may have no native speakers. It may be an older stage of the same language, as in medieval Europe, where [[Latin]] remained in formal use while colloquial speech diverged. Examples include Modern Standard [[Arabic]] and local varieties in the [[Arab world]], Standard Chinese and local varieties in [[China]], Standard German and German dialects in German-speaking countries, and Hindustani alongside the standard registers of [[Hindi]] and [[Urdu]] in northern India and Pakistan. The sociolinguist Charles A. Ferguson introduced the English term in a 1959 article. Because speakers of the L variety must learn the H variety for literacy and professional advancement, the arrangement can create educational challenges."
+ },
+ {
+  "key": "Dignity_e002c7",
+  "headword": "Dignity",
+  "sort_key": "dignity",
+  "entry": "Right of a person to be valued and respected for their own sake and to be treated ethically. The concept is significant in [[Morality|morality]], [[Ethics|ethics]], [[Law|law]], and politics as an extension of Enlightenment-era ideas of inherent, inalienable rights. The content of contemporary dignity derives from the [[Universal Declaration of Human Rights]] of 1948, whose Article 1 states, \"All human beings are born free and equal in dignity and rights.\" References to human dignity became more common in constitutions and charters of human rights after [[World War II]]. The English word comes from [[Latin]] *dignitas*, \"worthiness\" or \"prestige,\". In ordinary use it denotes respect and status, but it is rarely defined in political, legal, and scientific discussions. Violations include humiliation, which diminishes a person's self-worth, and instrumentalization, treating a person merely as a means, which [[Immanuel Kant]]'s moral imperative forbids. Debate persists over whether dignity is an objective, universal attribute or a relational, culturally contingent one."
+ },
+ {
+  "key": "Dimension_9e0e31",
+  "headword": "Dimension",
+  "sort_key": "dimension",
+  "entry": "Minimum number of coordinates needed to specify any point in a mathematical space or object. A line has dimension one, since a single coordinate locates a point on it; the surface of a [[Sphere|sphere]] has dimension two, since latitude and longitude are required; and the inside of a cube is three-dimensional. In mathematics, dimension is also the number of degrees of freedom of a point moving on an object. Euclidean n-space has dimension n, and a [[Tesseract|tesseract]] is a four-dimensional object. For more general spaces the Minkowski, Hausdorff, and inductive dimensions agree on Euclidean space but differ in general. In classical mechanics, space and time are separate categories, whereas the four dimensions of [[Spacetime|spacetime]] consist of events known relative to the motion of an observer; the pseudo-Riemannian manifolds of [[General relativity|general relativity]] describe spacetime with matter and gravity. Superstring theory uses 10 dimensions, supergravity and [[M-theory]] 11, and the state space of quantum mechanics is an infinite-dimensional function space."
+ },
+ {
+  "key": "Dimetrodon_d5bb8a",
+  "headword": "Dimetrodon",
+  "sort_key": "dimetrodon",
+  "entry": "Extinct genus of sphenacodontid synapsids of the [[Permian]] period, about 294.1–271 million years ago, known for a large sail on its back formed by elongated spines extending from the vertebrae. Most species measured 1.7–4.6 m long and weighed 28–250 kg. It was an obligate quadruped with a tall, curved skull and large teeth of different sizes. Most fossils come from the Red Beds of [[Texas]] and [[Oklahoma]], with some from Germany, and more than a dozen species have been named since the genus was erected in 1878. Often mistaken for a [[Dinosaur|dinosaur]], it became extinct some 40 million years before dinosaurs appeared. Although reptile-like, it is much more closely related to [[Mammal|mammals]]. It was probably an [[Apex predator|apex predator]], feeding on fish and tetrapods. The sail may have stabilized the spine or aided [[Thermoregulation|thermoregulation]], but some studies argue it was ineffective for heat regulation, and it was most likely used in courtship display."
+ },
+ {
+  "key": "Dingo_ac75fe",
+  "headword": "Dingo",
+  "sort_key": "dingo",
+  "entry": "Medium-sized lineage of [[Dog|dog]] found in Australia, adapted for speed, agility, and stamina. Its coat is light ginger or tan, black and tan, or creamy white, and its wedge-shaped skull appears large in proportion to the body. Its taxonomic classification is debated: it has been treated as a form of domestic dog, as a subspecies of dog or [[Wolf|wolf]], or as a full species, *Canis dingo*. Its lineage split early from that of today's domestic dogs; it is closely related to the New Guinea singing dog. The oldest remains found in Australia are around 3,500 years old. The name comes from the Dharug language of the [[Sydney]] area. A pack usually consists of a mated pair and their offspring from the current year, and sometimes the previous year. As Australia's [[Apex predator|apex predator]], it preys on or competitively excludes [[Red fox|red foxes]] and feral cats, though researchers debate the full extent of these effects. It is listed as vulnerable in some jurisdictions, including [[Victoria (state)|Victoria]]."
+ },
+ {
+  "key": "Dinner_6aa545",
+  "headword": "Dinner",
+  "sort_key": "dinner",
+  "entry": "Largest and most formal [[Meal|meal]] of the day in many Western cultures. Historically the largest meal was eaten around midday and was called dinner; among the elite it gradually moved later in the day over the 16th to 19th centuries. [[Louis XIV]] dined at noon, [[George III|King George III]] at 4:00 pm in 1765, and by about 1850 English middle-class dinners were around 5:00 or 6:00 pm. In many modern usages dinner is the evening meal, typically the largest of the day, with earlier meals called [[Breakfast|breakfast]], [[Lunch|lunch]], and perhaps a tea. Supper is now often an alternative term; originally it was a later, secondary evening meal. The word has different meanings by culture and may mean a meal of any size at any time, and it is still sometimes used for a meal at noon on special occasions, such as Christmas dinner. It derives from Old French *disner* (c. 1300), from Gallo-Romance *desjunare*, \"to break one's fast.\""
+ },
+ {
+  "key": "Dinoflagellate_41fed6",
+  "headword": "Dinoflagellate",
+  "sort_key": "dinoflagellate",
+  "entry": "Group of single-celled [[Protist|protists]], mostly marine [[Plankton|plankton]], that are alveolates with two flagella. The name combines Greek *dinos*, \"whirling,\" and Latin *flagellum*, \"whip.\" Dinoflagellates are also common in fresh water. Many are [[Photosynthesis|photosynthetic]], but a large fraction of these are mixotrophic, combining photosynthesis with ingestion of prey; others are unpigmented predators, and a few are parasitic. Some live as endosymbionts of marine animals and are important to the biology of [[Coral reef|coral reefs]]. Some produce resting stages called cysts. In number of species they are one of the largest groups of marine eukaryotes, though substantially smaller than diatoms; the latest estimates give 2,294 living species. A rapid accumulation of certain species can discolor the water, colloquially called red tide, a harmful algal bloom that can cause shellfish poisoning if humans eat contaminated shellfish. Some species exhibit bioluminescence, primarily blue-green light."
+ },
+ {
+  "key": "Diocletian_396fd1",
+  "headword": "Diocletian",
+  "sort_key": "diocletian",
+  "entry": "[[Roman emperor]] (r. 284–305). Born Diocles to a family of low status in Dalmatia, he rose through the army and was proclaimed emperor by the troops after the deaths of Carus and his son Numerian on a campaign in Persia. He defeated Carus's surviving son Carinus, ended the [[Crisis of the Third Century]], and appointed Maximian co-emperor in 286. In 293 he created the Tetrarchy, or \"rule of four,\" adding Galerius and Constantius as junior Caesars. He reorganized the provinces, separated and enlarged the civil and military services, and standardized taxation. His Edict on Maximum Prices (301), an attempt to curb inflation, was counterproductive and quickly ignored. The Diocletianic Persecution (303–312) of Christianity failed to eliminate it. In 305 he became the first Roman emperor to abdicate voluntarily, retiring to a palace on the Dalmatian coast that became the core of [[Split, Croatia|Split]]. The Tetrarchy collapsed after his abdication amid the competing claims of Maxentius and Constantine."
+ },
+ {
+  "key": "Diode_0f31a4",
+  "headword": "Diode",
+  "sort_key": "diode",
+  "entry": "Two-terminal electronic component that conducts [[Electric current|electric current]] primarily in one direction, with low resistance in the forward direction and high resistance in reverse. The most common type is the [[Semiconductor|semiconductor]] diode, a crystalline piece of semiconductor material with a p–n junction, usually made of [[Silicon|silicon]] but also of gallium arsenide or [[Germanium|germanium]]. Semiconductor diodes were the first semiconductor electronic devices; German physicist Ferdinand Braun discovered asymmetric conduction across a crystal–metal contact in 1874. The obsolete thermionic diode is a [[Vacuum tube|vacuum tube]] with a heated cathode and a plate. Diodes are used in rectifiers to convert [[Alternating current|alternating current]] to [[Direct current|direct current]], for demodulation in radio receivers, for logic, and as temperature sensors. When reverse voltage reaches the breakdown voltage, resistance drops suddenly, an effect used to regulate voltage in Zener diodes and to protect circuits from surges in avalanche diodes. The [[Light-emitting diode|light-emitting diode]] is used for lighting and status indicators."
+ },
+ {
+  "key": "Diogenes_07c5c8",
+  "headword": "Diogenes",
+  "sort_key": "diogenes",
+  "entry": "Ancient Greek philosopher and one of the founders of Cynicism. Born to a prosperous family in Sinope on the [[Black Sea]], he went into exile after a scandal involving the debasement of coinage; ancient sources disagree on whether he or his father was responsible, and modern scholars are divided on whether the episode is historical. He embraced poverty and self-sufficiency, becoming famous for shameless behavior that challenged social norms, such as living in a large ceramic jar. He advocated a return to nature and the renunciation of wealth, and proclaimed himself a \"citizen of the world,\" an early idea of cosmopolitanism. Carrying a lit lantern in daylight, he claimed to be \"looking for a man,\" meaning a wise one. When [[Alexander the Great]] offered him aid, he is said to have asked only that the king stand out of his sunlight. Accounts of his life come largely through anecdote, and he became a lasting symbol of philosophical defiance of established authority."
+ },
+ {
+  "key": "Diophantine_equation_775bea",
+  "headword": "Diophantine equation",
+  "sort_key": "diophantine equation",
+  "entry": "Polynomial equation with [[Integer|integer]] coefficients for which only integer solutions are of interest. A linear Diophantine equation, *ax + by = c*, has a solution if and only if the greatest common divisor of *a* and *b* divides *c*, and then it has infinitely many solutions. Because such equations define algebraic curves, surfaces, or sets, their study is part of [[Algebraic geometry|algebraic geometry]] called Diophantine geometry. The name refers to the Hellenistic mathematician [[Diophantus]] of Alexandria, of the 3rd century, one of the first to introduce symbolism into algebra. General theories beyond linear and quadratic equations were an achievement of the 20th century. [[Fermat's Last Theorem]], which states that no positive integers satisfy xⁿ + yⁿ = zⁿ for n greater than 2, was proved by Andrew Wiles in 1994. In 1970 Yuri Matiyasevich showed that no general algorithm can decide whether an arbitrary Diophantine equation has an integer solution, resolving [[David Hilbert|Hilbert's]] tenth problem negatively."
+ }
+]
