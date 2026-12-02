@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Grandparent_34e4db",
+  "headword": "Grandparent",
+  "sort_key": "grandparent",
+  "entry": "Parent of a person's [[Father|father]] or [[Mother|mother]], paternal or maternal. Grandparents are second-degree relatives who share 25% genetic overlap with their grandchildren. Around 30,000 years ago the number of modern humans who lived to be grandparents increased, and it is generally believed that a key consequence of three generations being alive together was the preservation of information that might otherwise have been lost. When parents cannot provide adequate care, grandparents often become primary caregivers, and in traditional cultures they often have a direct role in raising children. Names vary by region and family: Nan, Nana and Granny are common for grandmothers in Britain and Ireland, while in [[Bangladesh]], [[Pakistan]] and many parts of [[India]] maternal grandparents are Nana and Nani and paternal grandparents Dada and Dadi. The grandmother hypothesis holds that postmenopausal women boost grandchild survival by provisioning resources."
+ },
+ {
+  "key": "Granite_756220",
+  "headword": "Granite",
+  "sort_key": "granite",
+  "entry": "Coarse-grained intrusive [[Igneous rock|igneous rock]] composed mostly of [[Quartz|quartz]], alkali [[Feldspar|feldspar]], [[Mica|mica]] and plagioclase. It forms when [[Magma|magma]] rich in silica and alkali metal oxides cools slowly and solidifies underground. Granite is common in the continental crust, where it occurs in intrusions ranging from dikes a few centimeters across to batholiths exposed over hundreds of square kilometers. The name comes from the [[Latin]] *granum*, \"grain\", for its coarse structure. Granites can be predominantly white, pink or gray. True granite contains between 20% and 60% quartz by volume, with 35% to 90% of its feldspar being alkali feldspar; rocks poorer in quartz are classified as syenites or monzonites, and those dominated by plagioclase as granodiorites or tonalites. Granite is nearly always massive and tough, properties that have made it a widespread construction stone throughout human history."
+ },
+ {
+  "key": "Grape_f9edfa",
+  "headword": "Grape",
+  "sort_key": "grape",
+  "entry": "Fruit, botanically a [[Berry (botany)|berry]], of the deciduous woody vines of the genus *Vitis*, generally growing in clusters. Cultivation began approximately 8,000 years ago, and the [[Middle East]] is generally described as the homeland of grapes. The most widely cultivated species is *Vitis vinifera*, native to the Mediterranean basin, Central Europe and southwestern Asia. Grapes are eaten fresh or dried as raisins, currants and sultanas, and are made into jam, juice, [[Vinegar|vinegar]] and oil, but they are especially significant for [[Wine|winemaking]]. The oldest known winery, Areni-1, was found in [[Armenia]] and dates to around 4000 BC. As of 2024, vineyards cover approximately 71,000 sq km worldwide, and global production is estimated at 77.7 million metric tons, with about 53% destined for wine, 45% for fresh table grapes and 2% for raisins."
+ },
+ {
+  "key": "Grapefruit_69ce69",
+  "headword": "Grapefruit",
+  "sort_key": "grapefruit",
+  "entry": "Subtropical [[Citrus]] tree (*Citrus* × *paradisi*) and its large, sour to semi-sweet, somewhat bitter fruit. The fruit is yellow-orange skinned and 10 to 15 cm in diameter, with segmented flesh that varies from pale yellow to dark red; the redder varieties are generally the sweetest. Grapefruit originated in [[Barbados]] as an accidental cross between the sweet orange (*C.* × *sinensis*) and the [[Pomelo|pomelo]] (*C. maxima*). Raw grapefruit is about 90% water and a rich source of [[Vitamin C|vitamin C]] (37% of the daily value per 100 g). Its juice contains furanocoumarins that interfere with the metabolism of many drugs, prolonging and intensifying their effects and potentially causing abnormal heart rhythms, bleeding inside the stomach, low blood pressure, difficulty breathing and dizziness. Global production exceeds 6.9 million metric tons annually as of the 2024/25 season, led by China with 5.25 million tons."
+ },
+ {
+  "key": "Graph_discrete_mathematics_7c50a1",
+  "headword": "Graph",
+  "sort_key": "graph",
+  "entry": "Structure in [[Discrete mathematics|discrete mathematics]] consisting of a [[Set (mathematics)|set]] of objects, called vertices (also nodes or points), in which some pairs are related and joined by edges (also links or lines). Formally, a graph is a pair G = (V, E), where V is a set of vertices and E a set of unordered pairs of vertices. It is typically depicted as dots or circles joined by lines or curves. Edges may be undirected, as when people shake hands, or directed, as when one person owes money to another. A multigraph allows multiple edges between the same pair of vertices, and a loop joins a vertex to itself. The degree of a vertex is the number of edges incident to it. Graphs are the basic subject of [[Graph theory]]. J. J. Sylvester first used the word \"graph\" in this sense in 1878, because of a direct relation between mathematics and chemical structure."
+ },
+ {
+  "key": "Graph_of_a_function_c58deb",
+  "headword": "Graph of a function",
+  "sort_key": "graph of a function",
+  "entry": "Set of ordered pairs (x, y), where f(x) = y, for a [[Function (mathematics)|function]] f. When x and f(x) are real numbers, the pairs are [[Cartesian coordinate system|Cartesian coordinates]] of points in a plane and often form a curve; the graphical representation is also known as a plot. For a function of two variables, the graph is the set of ordered triples (x, y, z) where f(x, y) = z, a subset of [[Three-dimensional space|three-dimensional space]] that forms a surface when the function is continuous and real-valued. Graphs are used in science, engineering, technology, finance and other areas, typically plotting one variable against another on rectangular axes. A graph is a special case of a relation. In the modern foundations of mathematics, and typically in [[Set theory|set theory]], a function is equal to its graph, but functions are often seen as mappings that also specify a domain and codomain, which the graph alone does not determine."
+ },
+ {
+  "key": "Graph_theory_a8b0d7",
+  "headword": "Graph theory",
+  "sort_key": "graph theory",
+  "entry": "Study of [[Graph (discrete mathematics)|graphs]], mathematical structures used to model pairwise relations between objects, within [[Discrete mathematics|discrete mathematics]] and [[Computer science|computer science]]. A graph is made up of vertices (also nodes or points) connected by edges (also arcs, links or lines), which may be undirected, linking two vertices symmetrically, or directed, linking them asymmetrically. The term \"graph\" was introduced by James Joseph Sylvester in a paper published in 1878. In 1736 [[Leonhard Euler]] published a paper on the [[Seven Bridges of Königsberg]], regarded as the first paper in the history of graph theory. [[Arthur Cayley]] later studied trees, with implications for theoretical chemistry. Applications include shortest-path algorithms and network optimization in computer science, route optimization in transportation, and representations of molecular bonds and genetic interactions in chemistry and biology. The Four Color Theorem states that any planar graph is 4-colorable."
+ },
+ {
+  "key": "Graphic_design_cbd16e",
+  "headword": "Graphic design",
+  "sort_key": "graphic design",
+  "entry": "Profession, academic discipline and applied art of creating visual communications intended to transmit specific messages to social groups, with specific objectives. It is an interdisciplinary branch of design and the fine arts, using creativity, innovation and lateral thinking with manual or digital tools. The designer acts as encoder or interpreter of the message, working on its interpretation, ordering and presentation. Designers use the aesthetics of [[Typography|typography]], the compositional arrangement of text, ornamentation and imagery to convey ideas, feelings and attitudes beyond what language alone expresses. It is applied in [[Advertising|advertising]], aviation and space exploration. With origins in antiquity and the Middle Ages, graphic design was initially linked to the rise of printing in Europe in the 15th century and the growth of consumer culture during the Industrial Revolution. It emerged as a distinct profession in the West, closely associated with advertising in the 19th century, and consolidated in the 20th century."
+ },
+ {
+  "key": "Graphite_9e23f5",
+  "headword": "Graphite",
+  "sort_key": "graphite",
+  "entry": "Crystalline allotrope of [[Carbon|carbon]], consisting of many stacked layers of [[Graphene|graphene]], typically in excess of hundreds of layers. It is the most stable form of carbon under standard conditions and converts to [[Diamond|diamond]] under extremely high pressure and temperature. Natural graphite forms by metamorphism of carbonaceous sedimentary rocks and is classified as amorphous or crystalline (flake or lump). Synthetic graphite, produced above 2,100 °C mainly through the Acheson process, exceeds 99.9% C purity. Its low cost, thermal and chemical inertness, and conductivity of heat and electricity suit it to high-energy and high-temperature processes. About 1.3 million metric tons were consumed in 2022, mainly for refractories (50%), lithium-ion batteries (18%), foundries (10%) and lubricants (5%). Mined graphite is exported mainly by [[China]], [[Mexico]], [[Canada]], [[Brazil]] and [[Madagascar]], in that order by tonnage."
+ },
+ {
+  "key": "Grasshopper_e68351",
+  "headword": "Grasshopper",
+  "sort_key": "grasshopper",
+  "entry": "[[Insect]] of the suborder Caelifera, typically ground-dwelling, with powerful hind legs for leaping and shorter front legs for grasping food. Grasshoppers are possibly among the most ancient living groups of chewing herbivorous insects, dating to the early Triassic, around 250 million years ago. They hatch from eggs as [[Nymph (biology)|nymphs]] that undergo five molts, becoming more like the adult at each stage, without complete metamorphosis. They hear through a tympanal organ in the first abdominal segment. They protect themselves by [[Camouflage|camouflage]], by startling predators with a flash of brightly colored wings, or, in some species, with warning coloration. At high population densities some species change color and behavior and form swarms, becoming known as [[Locust|locusts]]; swarms can destroy crops over wide areas and have caused [[Famine|famine]] since Biblical times. Grasshoppers are used as food in countries such as Mexico and Indonesia."
+ },
+ {
+  "key": "Gravel_3fac72",
+  "headword": "Gravel",
+  "sort_key": "gravel",
+  "entry": "Loose aggregation of rock fragments. Many geologists define gravel as loose rounded rock particles over 2 mm in diameter; angular particles of the same size are sometimes called rubble. Gravel occurs naturally through sedimentary and erosive geological processes, mostly from the disintegration of bedrock by [[Weathering|weathering]], and is also produced commercially as crushed stone. The Udden-Wentworth scale places granular gravel at 2–4 mm and pebble gravel at 4–64 mm, while ISO 14688 grades gravel as fine, medium or coarse. One cubic meter typically weighs about 1,800 kg. [[Quartz]] is the most common mineral in gravel because it is hard, chemically inert and lacks cleavage planes. Rivers rapidly round the fragments, often within a few tens of kilometers of their source. Almost half of gravel production is used as aggregate for [[Concrete|concrete]], and much of the rest goes to road construction. Porous gravel deposits have a high hydraulic conductivity, making them important [[Aquifer|aquifers]]."
+ },
+ {
+  "key": "Gravitational_acceleration_666dd2",
+  "headword": "Gravitational acceleration",
+  "sort_key": "gravitational acceleration",
+  "entry": "[[Acceleration]] of an object in free fall within a vacuum, and thus without drag, caused exclusively by gravitational attraction. Within the same gravitational field, all bodies accelerate in a vacuum at the same rate regardless of mass or composition; measuring and analyzing these rates is called gravimetry. Under [[Newton's law of universal gravitation]], the acceleration depends only on the mass M of the field source and the distance r from it, not on the mass of the falling body: g = GM/r², where G is the [[Gravitational constant|gravitational constant]]. At a fixed point on Earth's surface, gravity results from the combined effect of gravitation and the centrifugal force from [[Earth's rotation]]. Free-fall acceleration there ranges from 9.764 to 9.834 m/s² (32.03 to 32.26 ft/s²), depending on altitude, [[Latitude|latitude]] and [[Longitude|longitude]]. A conventional standard value is defined as exactly 9.80665 m/s². Locations of significant variation from it are known as gravity anomalies."
+ },
+ {
+  "key": "Gravitational_singularity_dbef66",
+  "headword": "Gravitational singularity",
+  "sort_key": "gravitational singularity",
+  "entry": "Theoretical condition in which gravity is predicted to be so intense that [[Spacetime|spacetime]] itself would break down. A singularity is by definition no longer part of regular spacetime and cannot be located by \"where\" or \"when\". No complete and precise definition exists in [[General relativity|general relativity]], where it can be defined by curvature becoming infinite or by a geodesic being incomplete. The theory predicts that any object collapsing beyond its [[Schwarzschild radius]] forms a [[Black hole|black hole]], inside which a singularity forms; an [[Event horizon|event horizon]] covers it. It also predicts that the universe began, at the [[Big Bang]], as a singularity of infinite density and temperature, although classical theories are not expected to be accurate under these conditions and a quantum description is likely needed. Whether singularities exist in real black holes is unknown: some physicists, and theories such as loop quantum gravity, suggest they do not, while others, including Kip Thorne and Charles Misner, believe some likely persist."
+ },
+ {
+  "key": "Gravitational_wave_ef77af",
+  "headword": "Gravitational wave",
+  "sort_key": "gravitational wave",
+  "entry": "Wave of [[Spacetime|spacetime]] curvature produced by the relative motion of gravitating masses and propagating at the speed of light. [[Albert Einstein]] first predicted such waves as a consequence of his [[General relativity|general theory of relativity]]; Newtonian gravity, which acts instantaneously everywhere, provides for none. Unlike electromagnetic radiation, they are not affected by intervening matter, so they can reveal events such as mergers of [[Black hole|black holes]], [[Supernova|supernovae]] and the early universe. The first indirect evidence came in 1974, when the orbital decay of the Hulse–Taylor binary [[Pulsar|pulsar]] matched the loss of energy to gravitational radiation predicted by general relativity; Russell Hulse and Joseph Taylor received the 1993 Nobel Prize in Physics. The first direct observation was made in September 2015, when the LIGO detectors in Louisiana and Washington received a signal from the merger of two black holes. Hundreds have since been observed, and Rainer Weiss, Kip Thorne and Barry Barish received the 2017 Nobel Prize in Physics."
+ },
+ {
+  "key": "Gravity_assist_c82f29",
+  "headword": "Gravity assist",
+  "sort_key": "gravity assist",
+  "entry": "Spaceflight flyby that uses the relative movement and gravity of a planet or other [[Astronomical object|astronomical object]] to alter a spacecraft's path and speed, typically to save propellant and reduce expense. It can increase or decrease the spacecraft's speed or redirect its path. The \"assist\" is provided by the motion of the gravitating body as it pulls on the spacecraft. Any kinetic energy and linear momentum gained by the spacecraft is lost by the body, in accordance with Newton's Third Law, but a planet's mass is so large that the change in its speed is negligibly small. The maneuver was first used in 1959, when the Soviet probe Luna 3 photographed the far side of the Moon. Interplanetary probes have used it from Mariner 10 onward, which flew past [[Venus]] on its way to [[Mercury (planet)|Mercury]], and the two Voyager probes made notable flybys of [[Jupiter]] and [[Saturn]]."
+ },
+ {
+  "key": "Gray_unit_3326df",
+  "headword": "Gray",
+  "sort_key": "gray",
+  "entry": "SI unit (symbol Gy) of [[Ionizing radiation|ionizing radiation]] dose, defined as the absorption of one [[Joule|joule]] of radiation energy per [[Kilogram|kilogram]] of matter. It is used to measure delivered doses in radiotherapy, food irradiation and radiation sterilization, and is important in predicting likely acute health effects such as [[Acute radiation syndrome]]. It is used to calculate equivalent dose in sieverts, which measure the probable health effect on the human body: for X-rays and gamma rays one gray equals one sievert, but for alpha particles one gray is equivalent to 20 sieverts. In radiation therapy, curative doses for a solid epithelial tumor typically range from 60 to 80 Gy. The unit is named after British physicist Louis Harold Gray, a pioneer in measuring X-ray and radium radiation and their effects on living tissue, and was adopted into the [[International System of Units]] in 1975. The older cgs unit, the rad, equals 0.01 Gy and remains common largely in the United States."
+ },
+ {
+  "key": "Grazing_44a229",
+  "headword": "Grazing",
+  "sort_key": "grazing",
+  "entry": "Method of [[Animal husbandry|animal husbandry]] in which domestic [[Livestock|livestock]] roam outdoors and consume wild vegetation, converting the cellulose in grass and other forage, which humans cannot digest, into meat, milk, wool and other animal products. It is often practiced on land unsuitable for arable farming. Strategies include continuous, seasonal and rotational grazing; conservation grazing uses animals to improve a site's biodiversity. Pastoralism has existed since the beginning of agriculture; sheep and goats were domesticated by nomads before the first permanent settlements, around 7000 BC, enabling cattle and pigs to be kept. In the [[Eurasian Steppe]], migrating herds of sheep and horses were the primary means of food production for Inner Asian horseback nomads. Ranching is now the more common method. According to the Food and Agriculture Organization, grazing systems cover about 60% of the world's grassland and supply about 9% of its beef and 30% of its sheep and goat meat. Livestock grazing also contributes to deforestation, extinction of native wildlife, soil degradation and desertification."
+ },
+ {
+  "key": "Great_Artesian_Basin_4a9b20",
+  "headword": "Great Artesian Basin",
+  "sort_key": "great artesian basin",
+  "entry": "Largest and deepest artesian basin in the world, extending over 1,700,000 sq km and underlying 22% of the [[Australia|Australian]] continent, including most of [[Queensland]], the southeast corner of the [[Northern Territory]], northeastern [[South Australia]] and northern [[New South Wales]]. It is up to 3,000 m deep in places and is estimated to contain 64,900 cubic kilometers of [[Groundwater|groundwater]], held in sandstone laid down during the Triassic, Jurassic and early Cretaceous periods and trapped beneath a confining layer of marine sedimentary rock. Most recharge enters near the eastern edge and flows very gradually toward the south and west. Before European settlement, the water discharged through mound springs that supported Aboriginal communities. European discovery of the basin dates from 1878, when a shallow bore near Bourke produced flowing water. The basin provides the only source of fresh water through much of inland Australia, and boreholes often tap it without pumps. Recharge is much less than extraction, so water use is in effect a mining operation."
+ },
+ {
+  "key": "Great_Attractor_0d1446",
+  "headword": "Great Attractor",
+  "sort_key": "great attractor",
+  "entry": "Region of enhanced gravitational attraction in the local universe, lying in the general direction of the Norma Cluster and the Hydra–Centaurus Supercluster, approximately 150–250 million [[Light-year|light-years]] from the [[Milky Way]]. Its presence was inferred from the peculiar motions of galaxies, which deviate from the motion expected from the expansion of the universe alone. The term does not refer to a single galaxy, cluster or compact object but to a broad concentration of matter and an associated minimum in the local gravitational-potential and velocity fields. Early models attributed to it a mass of approximately 10¹⁶ [[Solar mass|solar masses]]. Later observations indicated that more distant structures, particularly the Shapley Supercluster, also contribute substantially to the motion of nearby galaxies. Because it lies behind the galactic plane of the Milky Way, in the Zone of Avoidance, dust, gas and foreground stars obscure it at visible wavelengths, so astronomers use X-ray, radio, infrared and neutral-hydrogen observations. It was incorporated into the definition of the [[Laniakea Supercluster]] in 2014."
+ },
+ {
+  "key": "Great_Australian_Bight_0755a0",
+  "headword": "Great Australian Bight",
+  "sort_key": "great australian bight",
+  "entry": "Large oceanic bight (open gulf) off the central and western portions of the southern coast of mainland [[Australia]]. Two definitions of its extent are in use, one by the International Hydrographic Organization and a smaller one by the Australian Hydrographic Service, which classifies the bight as part of the [[Southern Ocean]]; it is generally considered part of the [[Indian Ocean]]. Its coastline of cliff faces and rocky capes makes it an ideal location for whale-watching. European explorers encountered it in 1627, and English navigator Matthew Flinders charted it accurately in 1802. It came into existence about 50 million years ago, when the supercontinent [[Gondwana]] broke apart and separated [[Antarctica]] from Australia. Its waters are highly biodiverse, especially in zooplankton, and southern bluefin tuna are a popular fishing target. Attempts to explore for oil and gas since the 1960s, including proposals by [[BP]] and Equinor that were ultimately abandoned, have faced significant opposition because of potential environmental impacts."
+ }
+]
