@@ -1,0 +1,85 @@
+[
+{"key": "Java_d52387", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "No population figure (about 159.2 million) or area (about 132,644 sq km), the two core numbers for the world's most populous island."},
+ {"type": "prose", "quote": "It is the world's 13th largest island.", "note": "Choppy standalone sentence wedged between population and Jakarta; belongs with an area figure."},
+ {"type": "prose", "quote": "the population includes diverse religious beliefs", "note": "A population does not include beliefs; say it includes people of diverse religions."}
+]},
+{"key": "Andrea_Bocelli_ca85d6", "accuracy": 4, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "He has been visually impaired since birth because of congenital glaucoma.", "note": "Understates his condition: Grokipedia says a football accident at 12 left him completely blind."},
+ {"type": "omission", "quote": "", "note": "Omits his signature success as a classical-pop crossover singer and \"Con te partirò\" with Sarah Brightman, one of the best-selling singles of all time."}
+]},
+{"key": "History_of_Europe_381dfa", "accuracy": 5, "coverage": 4, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Record of the continent's peoples and states from the first modern humans to the present.", "note": "\"Record\" is an odd genus for a history; the opening reads awkwardly."},
+ {"type": "prose", "quote": "The High Middle Ages (c. 1000–1300) brought the split", "note": "\"brought\" repeated in consecutive sentences; the entry reads as a list of dates with little connective logic."},
+ {"type": "omission", "quote": "", "note": "Omits the Byzantine Empire's 1,000-year continuation and the 14th-century Black Death population collapse."}
+]},
+{"key": "Mechanical_engineering_8c7ebd", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "[[Su Song]] (1020–1101 AD)", "note": "Life dates for a cross-referenced person are clutter, and \"AD\" is unnecessary for an unambiguous date."},
+ {"type": "prose", "quote": "Al-Jazari wrote his book on ingenious mechanical devices in 1206.", "note": "Paraphrases the title instead of giving it in italics (*Book of Knowledge of Ingenious Mechanical Devices*)."},
+ {"type": "other", "quote": "", "note": "Over half the entry is a pre-modern history list; little on the modern discipline beyond one closing clause."}
+]},
+{"key": "Water_27634f", "accuracy": 4, "coverage": 5, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "Water, ice and snow are also used for cooling, heating, industry, cooking and washing, and in sports", "note": "Source says water, ice and steam are used for cooling and heating; snow belongs only to the sports list."},
+ {"type": "prose", "quote": "The word comes from Old English *wæter*", "note": "Etymology dropped into the middle of the chemistry discussion breaks the logical order."},
+ {"type": "prose", "quote": "Water is diamagnetic.", "note": "Isolated trivia sentence; the Old Faithful figure is similarly marginal for a Level 2 entry."}
+]},
+{"key": "Aung_San_8384ff", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "error", "quote": "His daughter was [[Aung San Suu Kyi]].", "note": "Past tense implies she is dead; use \"is\"."},
+ {"type": "prose", "quote": "He is considered the founder of the Tatmadaw", "note": "Repeats \"considered the founder\" from the opening; merge the two."},
+ {"type": "omission", "quote": "", "note": "Does not name his party, the Anti-Fascist People's Freedom League, or his founding of the Communist Party of Burma (1939)."}
+]},
+{"key": "Ethanol_927377", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Common names (ethyl alcohol, grain alcohol) and its main industrial roles as a solvent and in organic synthesis are missing, while lamp fuel is kept."}
+]},
+{"key": "The_Troubles_6087b0", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "Republican and loyalist paramilitaries and British security forces fought a campaign of bombings, sectarian killings and riots.", "note": "Lumps state forces into a single campaign of bombings and sectarian killings; sources distinguish paramilitary campaigns from counterinsurgency."},
+ {"type": "omission", "quote": "", "note": "Omits the civil rights campaign against discrimination of Catholics that triggered the conflict."}
+]},
+{"key": "Camera_967d35", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Digital camera sales surpassed film cameras in the United States by 2003, using sensors such as the [[Charge-coupled device|charge-coupled device]].", "note": "Dangling modifier: sales do not use sensors."},
+ {"type": "prose", "quote": "the Ricohflex III arrived in 1952", "note": "Meaningless without the source's point that it was an affordable twin-lens reflex."}
+]},
+{"key": "Asafoetida_58f556", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Opening omits that Ferula are perennial herbs of the carrot family; also omits that Afghanistan and Iran are the main producers, exporting to India."}
+]},
+{"key": "Personal_name_c8c233", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Omits name order (family name first in parts of East Asia and Hungary), a basic fact readers expect."},
+ {"type": "prose", "quote": "the last name of [[Björk]] Guðmundsdóttir", "note": "Without the father's name Guðmundur the example does not show why it is a patronymic."},
+ {"type": "prose", "quote": "In Russia the middle name is a patronymic.", "note": "Repeats the Tchaikovsky example given earlier."}
+]},
+{"key": "Death_6097f8", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "and [[Natural selection]] drives living things to avoid death", "note": "Capitalized display text mid-sentence; use [[Natural selection|natural selection]]."},
+ {"type": "prose", "quote": "while monist forms of thought such as materialism and physicalism take other views", "note": "Vague; the source says they hold death is the irreversible end of personal identity."},
+ {"type": "prose", "quote": "Death can occur at any stage of development, and entropy, the tendency toward disorder, can contribute", "note": "Two unrelated facts joined by \"and\"."}
+]},
+{"key": "Grand_Rapids_Michigan_f77c4b", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "It had a population of 198,917 at the 2020 census and an estimated 201,183 in 2025", "note": "House style puts one population figure in the opening as (pop., 2020: 198,917)."},
+ {"type": "prose", "quote": "about 25 miles (40 km)", "note": "House style is metric first."}
+]},
+{"key": "Foot_129e74", "accuracy": 4, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "An anthropometric study of 1,197 North American adult men found a foot length of 26.3 cm with a standard deviation of 1.2 cm.", "note": "Drops that the sample was Caucasian males of mean age 35.5; a single-study statistic presented as general and a poor use of space."},
+ {"type": "omission", "quote": "", "note": "Omits the arches (two longitudinal and one transverse), the metatarsals and 14 phalanges, and the calcaneus as the largest bone."},
+ {"type": "prose", "quote": "The word foot comes from [[Old English]] fot.", "note": "Low-value closing sentence; the foreign word should be italic."}
+]},
+{"key": "Salt_chemistry_2ae930", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Salts form when metals react with halogen gases", "note": "Source says many metals, such as the alkali metals; slight overgeneralization."}
+]},
+{"key": "Fraxinus_3a67fd", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Omits the major current threats, the emerald ash borer in North America and ash dieback in Europe (Grokipedia)."}
+]},
+{"key": "Ptolemy_d12eb0", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "discussed maps and the geographic knowledge of the Greco-Roman world, using latitude and longitude to map the known world", "note": "Repetitive (\"maps\" ... \"map the known world\")."},
+ {"type": "omission", "quote": "", "note": "Does not mention that his model synthesized Greek and Babylonian astronomy, or that it held until the heliocentric model replaced it."}
+]},
+{"key": "Rodney_King_c1dd48", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "unsupported", "quote": "became a symbol of police brutality", "note": "Sources say he was a victim of police brutality and the video drew a worldwide spotlight; \"symbol\" is an added judgment."},
+ {"type": "omission", "quote": "", "note": "Omits the 1993 federal civil rights trial in which two officers were convicted and imprisoned."}
+]},
+{"key": "Bruce_Springsteen_fcbb41", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "[[Rolling Stone]] ranked him 23rd", "note": "Magazine title should be italic."}
+]},
+{"key": "T_34_4f31ae", "accuracy": 2, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "error", "quote": "Its development led to the [[T-54/T-55]] series, the second most-produced tank of all time.", "note": "Reversed: the T-34 is the second most-produced tank of all time; the T-54/T-55 series is the most-produced."},
+ {"type": "omission", "quote": "", "note": "Omits the improved T-34-85 variant of 1944."}
+]}
+]

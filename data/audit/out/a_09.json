@@ -1,0 +1,74 @@
+[
+{"key":"Hezbollah_b0d1c2","accuracy":5,"coverage":3,"prose":4,"verdict":"fix","issues":[
+{"type":"omission","quote":"","note":"Omits the war with Israel since October 2023, the 2024 killing of Nasrallah after 32 years as leader, and the March 2026 Lebanese ban on its military activities, all central to its current status."},
+{"type":"omission","quote":"","note":"Omits the Iranian backing (IRGC instructors, 'Axis of Resistance'), the 1983 Beirut barracks and embassy bombings and the 2006 Lebanon War, which the sources treat as defining."},
+{"type":"prose","quote":"Lebanese Shia Islamist political party ... Lebanese Shiite clerics","note":"Uses 'Shia' and 'Shiite' inconsistently within three lines."}]},
+{"key":"Inuit_d91736","accuracy":4,"coverage":4,"prose":3,"verdict":"fix","issues":[
+{"type":"misleading","quote":"Inuit is now a common self-designation for a large subgroup of these peoples","note":"'These peoples' refers back to the Inuit themselves, which makes the sentence circular; the sources mean a subgroup of the peoples once called Eskimo, and they add that Yupik and Aleut do not self-identify as Inuit."},
+{"type":"prose","quote":"Indigenous peoples of the [[Arctic]] and Subarctic regions of North America and Russia, whose singular form is Inuk","note":"'Whose singular form' attaches grammatically to the regions or peoples; give the singular as '(singular Inuk)' after the headword."},
+{"type":"misleading","quote":"Yukon","note":"The source qualifies Yukon as 'traditionally'; listing it with no qualifier implies present-day inhabitation equal to the others."},
+{"type":"omission","quote":"","note":"Omits the creation of Nunavut in 1999 and about 50,000 Inuit in Greenland, where they are the majority."}]},
+{"key":"U2_468482","accuracy":4,"coverage":4,"prose":3,"verdict":"fix","issues":[
+{"type":"misleading","quote":"Its anthemic music and politically conscious lyrics made it renowned globally for live performances by the mid-1980s","note":"The sources make no such causal link: the political songs established its reputation as a conscious group, and it became renowned separately for its live act."},
+{"type":"omission","quote":"with lead vocalist [[Bono]] and guitarist the Edge","note":"Names only two of the four members; Adam Clayton and Larry Mullen Jr. are omitted, which suggests the band is a duo plus others."}]},
+{"key":"Resplendent_quetzal_1f0164","accuracy":4,"coverage":4,"prose":4,"verdict":"fix","issues":[
+{"type":"misleading","quote":"Small [[Trogon|trogon]]","note":"The source excerpt says it is the largest trogon (36–40 cm, with males' tail streamers up to 100.5 cm); 'small trogon' is wrong in context."},
+{"type":"omission","quote":"","note":"Omits its size and the long tail plumes, its defining feature, and its association with Quetzalcoatl in Mesoamerican mythology."},
+{"type":"unsupported","quote":"often ones made by [[Woodpecker|woodpeckers]]","note":"The source says the birds dig holes or use woodpecker holes; nothing in the sources says 'often'."}]},
+{"key":"Indian_Ocean_fe6fc8","accuracy":4,"coverage":5,"prose":3,"verdict":"fix","issues":[
+{"type":"misleading","quote":"excluding the [[Southern Ocean]], or Antarctica, which bounds it to the south depending on the definition in use","note":"This garbles two points together, so it reads as if the area excludes Antarctica; give the southern boundary in a separate clause."},
+{"type":"prose","quote":"The [[Atlantic Ocean]] boundary is the 20° east meridian, running south from Cape Agulhas, South Africa, and the [[Pacific Ocean]] boundary is the meridian of 146°49′E","note":"Meridian-level boundary detail spends space in an entry that already runs to 311 words, above the Level 3 target of 200–280."},
+{"type":"prose","quote":"It has long linked diverse regions through trade, innovation, and religion.","note":"The historical and trade significance is left to a vague closing line; it belongs earlier and should be concrete (e.g. chokepoints and shipping)."}]},
+{"key":"Army_b06662","accuracy":5,"coverage":3,"prose":4,"verdict":"fix","issues":[
+{"type":"omission","quote":"","note":"Omits the second sense of 'field army' within a national force and the possible army aviation component, both given in the lead."},
+{"type":"omission","quote":"","note":"History stops at Egypt and India with no hint of later development (China, Rome, modern mechanized forces), so the entry ends abruptly on a single troop figure."},
+{"type":"prose","quote":"peaking at over 600,000 infantry","note":"A lone statistic is a weak ending; the history section reads as random examples rather than an overview."}]},
+{"key":"Jerusalem_0a5ed4","accuracy":5,"coverage":4,"prose":4,"verdict":"fix","issues":[
+{"type":"omission","quote":"Israel occupied East Jerusalem from Jordan in 1967","note":"Never explains how Jordan came to hold East Jerusalem: the 1947 UN corpus separatum plan and the 1949 division into West and East Jerusalem are omitted."},
+{"type":"omission","quote":"","note":"Omits the population composition (about 60% Jewish, almost 40% Palestinian), which the sources give and readers expect for this city."},
+{"type":"prose","quote":"Jerusalem has been destroyed at least twice, besieged 23 times, captured and recaptured 44 times, and attacked 52 times.","note":"Placed between Solomon and 1538, this interrupts the chronology; the religious-significance material is also split across separate sentences."}]},
+{"key":"Minnesota_45009b","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"prose","quote":"\"Land of 10,000 Lakes\", it","note":"American style puts the comma inside the closing quotation mark."}]},
+{"key":"Statistics_c33e40","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"prose","quote":"In the Mathematics Subject Classification, statistics is class 62-XX.","note":"Library-classification trivia that a reader of a general encyclopedia does not need."},
+{"type":"prose","quote":"Two main methods are used.","note":"A thin stand-alone sentence; join it to the next one."}]},
+{"key":"Speed_of_light_0f6c66","accuracy":4,"coverage":4,"prose":4,"verdict":"fix","issues":[
+{"type":"misleading","quote":"Apparent faster-than-light recession of distant galaxies arises from the expansion of the universe, since only local velocity is uniquely defined.","note":"The source says simplistic calculations make it appear superluminal but only local velocity is defined uniquely; the 'arises ... since' causal chain misstates this."},
+{"type":"omission","quote":"","note":"Omits the practical consequences the sources give (starlight from the distant past, hours-long signal delays to space probes), Rømer's date (1676), and the imperial figure of about 186,282 miles per second."},
+{"type":"prose","quote":"The origin of the symbol *c* is unclear","note":"Ends on notation trivia instead of substance."}]},
+{"key":"Goods_9b2cfa","accuracy":5,"coverage":4,"prose":3,"verdict":"fix","issues":[
+{"type":"prose","quote":"A bad is the opposite of a good: its owner will pay to be rid of it","note":"Bads are already defined in the first sentence; the second treatment repeats it."},
+{"type":"omission","quote":"Goods are further classified by excludability and rivalry into public goods, private goods, common resources, and club goods.","note":"Names the four categories without defining any of them (e.g. public goods are non-rival and non-excludable), so the sentence gives little information."},
+{"type":"omission","quote":"","note":"Omits complements and substitutes, and normal versus inferior goods, which are standard classifications given in the sources."}]},
+{"key":"John_Locke_8f60c7","accuracy":4,"coverage":4,"prose":4,"verdict":"fix","issues":[
+{"type":"misleading","quote":"He lived in exile in the [[Netherlands]] in 1683–85, returned in 1689","note":"Read together, these dates leave an unexplained four-year gap (the source's own '1683–85' conflicts with 'five years'); say 'from 1683' and give the return in 1689."},
+{"type":"misleading","quote":"His ties to [[Slavery|slavery]] remain debated","note":"The sources present the ties as fact; what scholars debate is their contradiction with his theory of liberty."},
+{"type":"omission","quote":"","note":"Omits his influence on Voltaire, Rousseau, Hume, Kant and the Scottish Enlightenment, and his role as the origin of modern ideas of personal identity; the slavery passage gets more space than his legacy."}]},
+{"key":"Association_football_812712","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"omission","quote":"","note":"Omits FIFA's founding in 1904 and the sport's spread through British influence, both given in the sources."},
+{"type":"prose","quote":"The Chinese game *cuju* ... The modern rules rest on mid-19th-century efforts","note":"History is scattered: the 1863 FA founding comes before the cuju precursor, and the public-school origins come after it."}]},
+{"key":"Entertainment_336fdc","accuracy":4,"coverage":3,"prose":3,"verdict":"fix","issues":[
+{"type":"unsupported","quote":"Storytelling is the oldest form","note":"The source says storytelling has been part of most entertainment since the earliest times, not that it is the oldest form."},
+{"type":"prose","quote":"which began as a radio comedy and became a novel, film, television series, stage show, comic, audiobook, LP record, adventure game, and online game","note":"A long list of formats for one example wastes space."},
+{"type":"prose","quote":"One account holds that pole vaulting began in the Netherlands as a way of crossing wide canals.","note":"An anecdote with no place in a Level 2 overview."},
+{"type":"prose","quote":"The English verb derives from Latin and French roots","note":"Etymology sits in the middle of the conceptual discussion and the historical origins come near the end; the order is illogical."},
+{"type":"omission","quote":"","note":"Omits the historical development through theaters, film and broadcasting to streaming that the Grokipedia lead outlines."}]},
+{"key":"Management_fe4dbc","accuracy":5,"coverage":4,"prose":3,"verdict":"fix","issues":[
+{"type":"prose","quote":"It is the process of managing the resources of businesses, governments, and other organizations.","note":"Circular, defining management as managing, and redundant after the opening."},
+{"type":"omission","quote":"","note":"Omits Mary Parker Follett's 'art of getting things done through people' and the planning, organizing, leading and controlling functions that the sources give as the core definition."}]},
+{"key":"Heart_f4a6ce","accuracy":5,"coverage":5,"prose":4,"verdict":"ok","issues":[
+{"type":"prose","quote":"ECG","note":"Abbreviation not spelled out on first use (electrocardiogram), against the style guide."}]},
+{"key":"Austin_Texas_087c8f","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"omission","quote":"","note":"Omits its location in Central Texas on the Colorado River and its metro population (2.55 million)."}]},
+{"key":"Greater_Manchester_2f07f1","accuracy":5,"coverage":4,"prose":4,"verdict":"ok","issues":[
+{"type":"misleading","quote":"and the West Riding of Yorkshire","note":"The source says only 'a small part of' the West Riding."},
+{"type":"omission","quote":"","note":"Omits the ten metropolitan boroughs and the Combined Authority, which is how the county is governed."}]},
+{"key":"Charles_de_Gaulle_43eee7","accuracy":4,"coverage":3,"prose":4,"verdict":"fix","issues":[
+{"type":"omission","quote":"","note":"Omits his Appeal of 18 June 1940 from Britain, his best-known act, and the May 1968 protests; at 115 words there is room."},
+{"type":"misleading","quote":"He restored relations with [[Konrad Adenauer]]","note":"He restored France–Germany relations together with Adenauer; as written, the relations are with Adenauer personally."},
+{"type":"omission","quote":"","note":"Omits his vetoes of British EEC entry and his opposition to a supranational Europe, central to his foreign policy."}]},
+{"key":"Stereotype_8e15ee","accuracy":5,"coverage":4,"prose":3,"verdict":"fix","issues":[
+{"type":"prose","quote":"Stereotypes, prejudice, [[Racism|racism]], and discrimination are related but distinct concepts.","note":"The previous sentence has already drawn this distinction; the closing sentence repeats it."},
+{"type":"omission","quote":"","note":"Omits that stereotypes may be positive or neutral as well as negative, a point in the source lead."},
+{"type":"neutrality","quote":"Research on their accuracy has yielded mixed results","note":"Gives only one source's view; Grokipedia reports meta-analyses finding substantial accuracy, which could be added as an attributed position."}]}
+]

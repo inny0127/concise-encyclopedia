@@ -1,0 +1,90 @@
+[
+{"key": "The_Handmaid_s_Tale_ae22d0", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "The novel's central themes (subjugation of women, suppression of reproductive rights, resistance) are not mentioned, though the sources stress them."},
+ {"type": "prose", "quote": "Its title echoes the component parts of [[Geoffrey Chaucer]]'s *The Canterbury Tales*.", "note": "Low-value detail in a short entry, and \"component parts\" is unclear without the source's explanation."}
+]},
+{"key": "Pencil_b1e217", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "misleading", "quote": "which must be peeled to expose the point", "note": "The source says the casing is carved or peeled; wooden pencils are normally sharpened, so \"peeled\" alone misdescribes ordinary use."},
+ {"type": "omission", "quote": "", "note": "The H/B hardness grading (HB for general use) given by the sources is missing."}
+]},
+{"key": "Bengali_language_cf49f5", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "The Bengali script (an abugida derived from Brahmi), a basic fact for a language entry, is not mentioned."},
+ {"type": "omission", "quote": "", "note": "The entry does not explain why February 21 matters (the 1952 deaths of student protesters), so the UNESCO day is left unexplained."}
+]},
+{"key": "Concrete_c02221", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "Modern history is missing: Portland cement (invented in the early 1800s; Aspdin's 1824 patent) is not dated, and the entry jumps from Rome to nothing."},
+ {"type": "omission", "quote": "", "note": "The sources give production scale and the 7-8% share of human CO2 emissions; environmental impact is absent while Roman details take a third of the entry."},
+ {"type": "prose", "quote": "Non-cementitious types include asphalt concrete, with a [[Bitumen|bitumen]] binder", "note": "Repeats the earlier sentence about asphaltic concrete with a bituminous binder."},
+ {"type": "prose", "quote": "'compact' or 'condensed'", "note": "The style guide requires double quotes; single quotes are only for quotes inside quotes."}
+]},
+{"key": "Education_de7a22", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "prose", "quote": "Education is classified in several ways.", "note": "Filler sentence; the classifications that follow speak for themselves."},
+ {"type": "prose", "quote": "", "note": "A 500-word Level 2 entry in one unbroken paragraph; paragraph breaks (definition, types, functions, history) would help."}
+]},
+{"key": "Costa_Rica_5882b5", "accuracy": 4, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Humans have been present since 7,000–10,000 BC.", "note": "The range runs backward for BC dates; it should read \"since between 10,000 and 7,000 BC\"."},
+ {"type": "misleading", "quote": "A peripheral colony of the [[Spanish Empire]] until 1821", "note": "Omits that it became independent in 1821 as part of the First Mexican Empire, which explains the 1823 federation."},
+ {"type": "omission", "quote": "", "note": "Economy (shift from agriculture to services, pharmaceuticals, ecotourism; coffee and bananas), biodiversity (nearly 5% of world species), and the stable presidential democracy are all missing."}
+]},
+{"key": "Religious_architecture_eca9fc", "accuracy": 5, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "is widely regarded as the greatest example of classical architecture", "note": "An unattributed \"widely regarded\" superlative, which the style guide forbids."},
+ {"type": "other", "quote": "[[Temple|Temple]] of Karnak", "note": "This links the generic word \"Temple\" inside a proper name, which is a misleading cross-reference."},
+ {"type": "omission", "quote": "", "note": "Covers only Egypt and Greece; omits the source's points that Christianity and Islam made buildings centers of worship and that Western architectural history follows religious architecture until the Baroque."},
+ {"type": "prose", "quote": "stupas, synagogues and temples", "note": "Missing serial comma (house style), also in \"iconography and religious symbols\"."}
+]},
+{"key": "Fantasy_f8e19b", "accuracy": 4, "coverage": 2, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "No modern history at all: Grimm, Andersen, Carroll, Baum, Tolkien's *The Hobbit* and *The Lord of the Rings*, and high fantasy are in the sources but absent."},
+ {"type": "misleading", "quote": "in the works of [[Ovid]] and [[Plato]], whose allegories influenced the genre", "note": "The source says Platonic teaching influenced the genre, not that Plato's works contain fantasy elements as Ovid's do."},
+ {"type": "prose", "quote": "from the twentieth century", "note": "House style is \"20th century\"."}
+]},
+{"key": "Electricity_656e43", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Practical basics are missing: Ohm's law relating voltage, current and resistance, and power generation and transmission. More than half of the entry is history."},
+ {"type": "prose", "quote": "Electricity serves in electric power and in electronics", "note": "Awkward and vague phrasing."}
+]},
+{"key": "Acid_ed84f0", "accuracy": 5, "coverage": 5, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "Common examples are [[Hydrochloric acid]], found in gastric acid", "note": "Links without display text print capitalized mid-sentence (Hydrochloric, Acetic, Sulfuric, Citric acid); use [[Hydrochloric acid|hydrochloric acid]] and similar."}
+]},
+{"key": "Buster_Keaton_bb8274", "accuracy": 4, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "misleading", "quote": "In the 1940s he worked as a comic performer, with cameos in Billy Wilder's *Sunset Boulevard* (1950)", "note": "The 1950s cameos are presented as 1940s work; the source says he recovered in the 1940s and worked until his death."},
+ {"type": "prose", "quote": "known for [[Silent film|silent films]]. Keaton, a child [[Vaudeville|vaudeville]] performer, became known for", "note": "Repeats \"known for\" in consecutive sentences."},
+ {"type": "omission", "quote": "", "note": "His 1920s two-reel shorts and *Steamboat Bill, Jr.* are missing, as are the post-MGM decline (divorce, alcoholism) and the late recognition."}
+]},
+{"key": "History_of_Earth_5f53f3", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "Mass extinctions are missing: the Permian–Triassic extinction (96% of marine species) and the end-Cretaceous asteroid impact are in the sources."},
+ {"type": "prose", "quote": "starting 4,540 Ma (million years ago)", "note": "Restates the 4.54 billion figure in a second unit; redundant and inconsistent."}
+]},
+{"key": "Crocodile_08593f", "accuracy": 5, "coverage": 3, "prose": 3, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "[[Brackish water]] or saltwater", "note": "The link prints capitalized mid-sentence; the same happens with \"The [[Saltwater crocodile]] is\"."},
+ {"type": "other", "quote": "[[River|rivers]], [[Lake|lakes]] and [[Wetland|wetlands]]", "note": "Trivial cross-references to common words; the style guide asks for meaningful links only."},
+ {"type": "omission", "quote": "", "note": "At 89 words the entry is under the Level 4 target. It omits the looser use of \"crocodile\" for all Crocodilia, 16 species in 3 genera, armored osteoderm skin, and ambush hunting."},
+ {"type": "prose", "quote": "Africa, Asia, the Americas and Australia", "note": "Missing serial comma (house style)."}
+]},
+{"key": "Protest_song_7c1cc4", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "The best-known examples in the sources (\"We Shall Overcome\", Woody Guthrie, \"Strange Fruit\") are missing, and so is the point that songs supporting the status quo do not count."}
+]},
+{"key": "Joseph_Goebbels_9c588e", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "ok", "issues": [
+ {"type": "omission", "quote": "", "note": "The entry does not mention that he was one of Hitler's closest followers and a noted orator, or that he succeeded Hitler as chancellor under Hitler's will."},
+ {"type": "other", "quote": "[[Suicide|suicide]]", "note": "A generic cross-reference with little value."},
+ {"type": "prose", "quote": "\"total war\", and", "note": "American style puts the comma inside the closing quotation mark."}
+]},
+{"key": "Vostok_programme_ade3e3", "accuracy": 5, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "omission", "quote": "", "note": "The entry never says Gagarin's flight was the first human spaceflight, which is the program's main significance."},
+ {"type": "omission", "quote": "", "note": "Valentina Tereshkova, the first woman in space (Vostok 6, 1963), is missing."}
+]},
+{"key": "State_of_matter_d6c219", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "[[Ice]] has fifteen known solid phases.", "note": "House style uses numerals for 10 and above (15)."},
+ {"type": "prose", "quote": "Iron has a body-centered cubic structure below 912 °C (1,674 °F) and a face-centered cubic structure between 912 and 1,394 °C (2,541 °F).", "note": "A minor technical detail with dual units takes space better used for, for example, plasma being the most abundant state in the universe."}
+]},
+{"key": "Morgan_Freeman_0cd525", "accuracy": 5, "coverage": 4, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "prose", "quote": "[[The Shawshank Redemption]]", "note": "The film title is not italicized inside the link, unlike the other titles in the entry."},
+ {"type": "misleading", "quote": "was nominated for *Driving Miss Daisy* and [[The Shawshank Redemption]]", "note": "This lists two of his four Oscar nominations as if complete; it omits Street Smart and Invictus."}
+]},
+{"key": "Martin_Luther_135ef7", "accuracy": 4, "coverage": 5, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "error", "quote": "[[German language|Germany]]", "note": "The cross-reference target is wrong: \"Germany\" links to the German language entry."},
+ {"type": "prose", "quote": "In 1525 he urged princes to suppress the peasants' uprising.", "note": "Tacked on out of chronological order after the antisemitism passage."}
+]},
+{"key": "Roman_Republic_faf063", "accuracy": 3, "coverage": 3, "prose": 4, "verdict": "fix", "issues": [
+ {"type": "error", "quote": "It defeated [[Carthage]] in the [[Punic Wars]], culminating at Zama in 202 BC", "note": "Zama ended the Second Punic War; the Punic Wars ran to 146 BC, per the sources (264–146 BC)."},
+ {"type": "omission", "quote": "", "note": "It omits the Conflict of the Orders, the conquest of Italy, the Social War, and the consuls, tribunes, and assemblies of the mixed constitution."}
+]}
+]
