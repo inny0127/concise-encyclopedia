@@ -11,3 +11,4 @@ p_414 Turkish War of Independence 166 words; p_453 Baldwin 102 words; p_430 WMD 
 p_528 Gauteng 34% GDP Grokipedia only
 p_540 Ford: italics inside link display text [[X|*Y*]] - check build handles it (grep '\|\*' in merged).
 p_561 John Holmes 'acquitted' from Grokipedia only
+p_591 Michael Mann: Grokipedia source is the climatologist (wrong page) - check data/sources for mismatched grokipedia pages
