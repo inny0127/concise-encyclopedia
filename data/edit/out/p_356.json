@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Schizophrenia_79ce9b",
+  "headword": "Schizophrenia",
+  "sort_key": "schizophrenia",
+  "entry": "Mental disorder characterized variously by [[Hallucination|hallucinations]] (typically hearing voices), [[Delusion|delusions]], disorganized thinking or behavior, and flat or inappropriate affect. Symptoms develop gradually and typically begin in young adulthood. There is no objective diagnostic test; diagnosis rests on observed behavior, psychiatric history, and reports of others, with symptoms present for at least six months (DSM-5) or one month (ICD-11). Lifetime prevalence is about 0.3% to 0.7%, and males are more often affected and have an earlier average onset. Causes may include genetic and environmental factors, such as childhood adversity and [[Cannabis (drug)|cannabis use]] during adolescence. About half of those diagnosed improve over the long term without further relapses, while the other half have lifelong impairment. Average life expectancy is reduced by 20 to 28 years, and the suicide rate is about 5% overall. Treatment centers on antipsychotic medication, with counseling, job training, and social rehabilitation; clozapine is offered when initial antipsychotics fail."
+ },
+ {
+  "key": "Schr_dinger_equation_a4388a",
+  "headword": "Schrödinger equation",
+  "sort_key": "schrodinger equation",
+  "entry": "Partial differential equation governing the [[Wave function|wave function]] of a non-relativistic quantum-mechanical system. Austrian physicist [[Erwin Schrödinger]] postulated it in 1925 and published it in 1926, forming the basis for the work that resulted in his 1933 Nobel Prize in Physics. It is the quantum counterpart of Newton's second law in classical mechanics, giving the evolution over time of the wave function of an isolated system. Schrödinger built on [[Louis de Broglie]]'s postulate that all matter has an associated matter wave, and the equation predicted the bound states of the atom in agreement with experiment. [[Max Born]] introduced the probabilistic interpretation of the wave function in July 1926. Because it contains a first derivative in time and a second in space, the equation is non-relativistic. [[Paul Dirac]] later combined [[Special relativity|special relativity]] and quantum mechanics in the [[Dirac equation]]. Other formulations include matrix mechanics, introduced by [[Werner Heisenberg]], and the path integral formulation, developed chiefly by [[Richard Feynman]]."
+ },
+ {
+  "key": "Science_fiction_0e1852",
+  "headword": "Science fiction",
+  "sort_key": "science fiction",
+  "entry": "Genre of speculative fiction that imagines advanced and futuristic changes in [[Technology|technology]], scientific knowledge, or biological systems, often exploring human responses to them. Its common elements have grown from [[Space exploration|space exploration]], extraterrestrial life, time travel, and robotics to parallel universes, dystopian societies, information technology, transhumanism, and environmental challenges. Its precise definition has long been disputed. Subgenres include hard science fiction, which emphasizes scientific accuracy; space opera, which emphasizes adventure in a universe where space travel is common; [[Cyberpunk|cyberpunk]], which explores the interface between technology and society; and climate fiction. Precedents are claimed from antiquity, but the modern genre arose in the 19th and early 20th centuries. [[Mary Shelley]]'s *Frankenstein*, written in 1818, is often credited as the first true science fiction novel, and [[Jules Verne]] and [[H. G. Wells]] were pivotal figures. The Golden Age of Science Fiction in the 20th century brought space operas, dystopian literature, and pulp magazines. The genre has also influenced film and television."
+ },
+ {
+  "key": "Science_journal_f3071c",
+  "headword": "Science",
+  "sort_key": "science journal",
+  "entry": "Weekly peer-reviewed [[Academic journal|academic journal]] of the American Association for the Advancement of Science (AAAS), based in the District of Columbia with a second office in [[Cambridge]], England. Unlike most scientific journals, *Science* and its rival *Nature* cover the full range of scientific disciplines. It has about 130,000 subscribers and an estimated readership of over 400,000; its 2024 impact factor was 45.8, and fewer than 7% of submitted articles are accepted. English-born journalist John Michels founded it in 1880 with financial support from [[Thomas Edison]] and later [[Alexander Graham Bell]], but it ended publication in March 1882. Bell and Gardiner Greene Hubbard bought the magazine rights and revived it a year later, and in 1900 it became the journal of the AAAS. Early papers included work on gravitational lensing by [[Albert Einstein]] and on spiral nebulae by [[Edwin Hubble]]."
+ },
+ {
+  "key": "Scientific_American_cb1da7",
+  "headword": "Scientific American",
+  "sort_key": "scientific american",
+  "entry": "American popular science magazine, the oldest continuously published magazine in the United States. Inventor and publisher Rufus Porter founded it in 1845 as a four-page weekly newspaper that reported on patents and inventions; it became a monthly in 1921. Scientists including [[Albert Einstein]] and [[Nikola Tesla]] contributed articles, and more than 150 [[Nobel Prize]] winners have been featured since its inception. After a decline in the years following World War II, it was effectively remade in 1948 when three partners bought its assets, and in 1986 it was sold to the Holtzbrinck Publishing Group of Germany. Under editor in chief Laura Helmuth, hired in 2020, it shifted its focus toward politics, including an endorsement of [[Joe Biden]] for president. Owned by Springer Nature until June 2026, it was sold that month to LabX Media Group."
+ },
+ {
+  "key": "Scientific_law_727bad",
+  "headword": "Scientific law",
+  "sort_key": "scientific law",
+  "entry": "Statement, based on repeated experiments or observations, that describes or predicts a range of natural phenomena. Laws are developed from data, can be further developed through mathematics, and are directly or indirectly based on empirical evidence. Many take the form of equations, such as the law of conservation of energy, written ΔE = 0. Unlike a [[Theory|scientific theory]], a law does not posit a mechanism or explanation; it summarizes results within a certain range of application. [[Ohm's law]] applies only to linear networks, [[Newton's law of universal gravitation|Newton's law of gravitation]] only in weak gravitational fields, and [[Hooke's law]] only to strain below the elastic limit. Laws do not express absolute certainty and may be contradicted, restricted, or extended by future observations. They differ from hypotheses, which have not been verified to the same degree, and are narrower in scope than theories, which may entail one or several laws."
+ },
+ {
+  "key": "Scientific_modelling_20a8c7",
+  "headword": "Scientific modeling",
+  "sort_key": "scientific modeling",
+  "entry": "Activity of producing models of empirical objects, phenomena, and physical processes, to make part of the world easier to understand, quantify, visualize, or simulate. It requires selecting the relevant features of a real situation and building a model that replicates them. Conceptual, operational, mathematical, computational, and graphical models serve different purposes. Models are typically used when direct experimental measurement is impossible or impractical, although direct measurement under controlled conditions is more reliable. [[John von Neumann]] wrote that the sciences mainly make models, justified if they are expected to describe phenomena from a reasonably wide area. A model is task-driven, leaving out details unimportant to the task and [[Abstraction|abstracting]] others. Scientific debate often concerns which model is better for a given task, such as seasonal climate forecasting."
+ },
+ {
+  "key": "Scientific_notation_81aa2e",
+  "headword": "Scientific notation",
+  "sort_key": "scientific notation",
+  "entry": "Way of expressing numbers too large or too small to write conveniently in decimal form, as a coefficient multiplied by a power of ten. In normalized form, the coefficient is usually between 1 and 10 in absolute value and the exponent is an integer, so 350 is written as 3.5 × 10². It is also called scientific form, or standard form in the United Kingdom. Scientists, mathematicians, and engineers use it widely, partly because it simplifies arithmetic and comparison of magnitudes; its use increased as engineers and educators adopted the slide rule, which requires standard form. Engineering notation restricts the exponent to multiples of three to match SI prefixes, so 12.5 × 10⁻⁹ m can be written as 12.5 nm. [[Calculator|Calculators]] and computer programs typically display it in E notation, and decimal floating point is closely related."
+ },
+ {
+  "key": "Scientific_theory_a7e813",
+  "headword": "Scientific theory",
+  "sort_key": "scientific theory",
+  "entry": "Explanation of an aspect of the natural world that has been repeatedly tested and corroborated in accordance with the [[Scientific method|scientific method]]. A theory connects and explains multiple observations, and it is expected to make predictions that further observations could confirm or refute. A [[Fact|fact]] is an observation, while a theory differs from a [[Scientific law|law]], which describes a relationship without explaining it. In everyday speech a theory can mean an unsubstantiated guess, but in science it usually refers to a well-tested explanation. A theory's strength depends on the diversity of phenomena it explains and its simplicity, and it may be modified or rejected if it cannot fit new findings. Some, such as evolution, heliocentric theory, and [[Plate tectonics|plate tectonics]], are so well established that they are unlikely to change fundamentally. A theory that fails to fit all data can still serve as an approximation, as [[Newton's laws of motion]] do at velocities small relative to the speed of light. Hypotheses are said to be supported rather than proven."
+ },
+ {
+  "key": "Scipio_Africanus_c998c4",
+  "headword": "Scipio Africanus",
+  "sort_key": "scipio africanus",
+  "entry": "Roman general and statesman, one of the main architects of Rome's victory over Carthage in the Second Punic War. Born into a patrician family, he followed his father to war and survived the disastrous Roman defeat at [[Battle of Cannae|Cannae]] in 216 BC. In 210 BC, although he had never held consular office, he was elected to command Rome's forces in [[Iberian Peninsula|Hispania]]; his victory at Ilipa in 206 BC led to the Roman conquest of Carthaginian Iberia. Elected consul in 205 BC, he invaded Carthage's African homeland, compelling Carthage to recall [[Hannibal]]. His rout of Hannibal's army at Zama in 202 BC forced Carthage to sue for peace, ended the war, and earned him the honorific Africanus, \"the African.\" Despite his triumphs and heroic status among the Roman public, he had many political opponents, notably [[Cato the Elder]]. In 187 BC he and his brother Lucius faced trials for bribes allegedly received from the Seleucid king Antiochus III, after which he left Rome for his villa at Liternum."
+ },
+ {
+  "key": "Scissors_282041",
+  "headword": "Scissors",
+  "sort_key": "scissors",
+  "entry": "Hand-operated cutting [[Tool|tool]] made of two pivoting blades whose sharpened edges slide past each other when the handles are squeezed, dividing the material by both cutting and shearing. Scissors usually cut thin materials such as [[Paper|paper]], cardboard, cloth, rope, and wire. Heavy-duty scissors for tough materials tend to be called shears, and larger two-handed implements trimmers. Specialized types include hair-cutting shears, with blade angles suited to heaped bundles of [[Hair|hair]]; kitchen shears for tough foods such as [[Meat|meat]], [[Tendon|tendon]], and [[Bone|bone]]; and surgical scissors, which divide [[Tissue (biology)|tissue]] and trim implants. Most scissors have ringed handles, and some have a [[Spring (device)|spring]] between the blades to assist opening. Shears with a bow appeared in Europe around 1000 BC, and pivoted scissors became common in northwest Europe in the 13th and 14th centuries. The Hangzhou Zhang Xiaoquan Company in China has made pivoted scissors since 1663."
+ },
+ {
+  "key": "Scorpaeniformes_da669c",
+  "headword": "Scorpaeniformes",
+  "sort_key": "scorpaeniformes",
+  "entry": "Diverse order of [[Actinopterygii|ray-finned fishes]] that includes the stonefish, [[Lionfish|lionfish]], and sculpins. With over 1,320 species, it is one of the five largest orders of bony fishes. Its members are called mail-cheeked fishes because of the suborbital stay, a backward extension of the third circumorbital bone across the cheek to the preoperculum. They typically have spiny heads and rounded pectoral and caudal fins. Most are carnivorous, feeding mainly on crustaceans and smaller fish, and most live on the sea bottom in relatively shallow water, although some live in deep water, midwater, or fresh water. Most species are under 30 cm (12 in) long, but the range extends from velvetfishes of the family Aploactinidae, which can be just 2 cm (0.79 in) as adults, to the skilfish, which can reach 183 cm (6.00 ft). The division of the order into families is unsettled, with accounts ranging from 26 to 35 families."
+ },
+ {
+  "key": "Scorpion_5d0f52",
+  "headword": "Scorpion",
+  "sort_key": "scorpion",
+  "entry": "Predatory [[Arachnid|arachnid]] order with eight legs, a pair of grasping pincers, and a narrow, segmented tail that always ends in a venomous stinger. Scorpions date to the [[Silurian|Silurian]] Period, about 430 million years ago, and live on every continent except [[Antarctica|Antarctica]], mainly in deserts. Over 2,500 species are described, in 22 living families. They prey mainly on [[Insect|insects]] and other [[Invertebrate|invertebrates]], though some species hunt vertebrates, using their pincers to restrain and kill prey. In courtship, the male and female grasp each other's pincers and dance. All known species give live birth, and the mother carries her young on her back while their exoskeletons harden. The exoskeleton contains fluorescent chemicals that glow under [[Ultraviolet|ultraviolet]] light. The vast majority of species do not seriously threaten humans, but about 25 have venom capable of killing one. In a classical myth, the giant scorpion and its enemy Orion became constellations on opposite sides of the sky, and the scorpion's constellation is [[Scorpius]]."
+ },
+ {
+  "key": "Scotland_da5dd6",
+  "headword": "Scotland",
+  "sort_key": "scotland",
+  "entry": "Northern constituent country of the [[United Kingdom]] (pop., 2022: 5,436,600), occupying the northern part of the island of Great Britain and adjacent islands. Its capital is [[Edinburgh]], and [[Glasgow]] is the largest city. The mainland is divided into the Highlands, which contain [[Ben Nevis]], at 4,413 feet (1,345 m) the highest peak in the British Isles; the flatter Lowlands; and the hilly Southern Uplands. The Kingdom of Scotland emerged as a sovereign state in the 9th century and maintained independence from England partly through an alliance with France. In 1603 James VI succeeded to the thrones of England and Ireland, and in 1707 Scotland and England combined to form the [[Kingdom of Great Britain]]. A Scottish Parliament was re-established in 1999 with devolved authority over many areas of domestic policy. Scotland keeps its own legal and education systems. Scottish English and Scots are the most widely spoken languages, while [[Scottish Gaelic]] speakers make up less than 2% of the population."
+ },
+ {
+  "key": "Scott_Joplin_3b88ee",
+  "headword": "Joplin, Scott",
+  "sort_key": "joplin scott",
+  "entry": "American composer and pianist, dubbed the \"King of Ragtime.\" He composed more than 40 ragtime pieces, one ragtime ballet, and two operas. His \"Maple Leaf Rag\" (1899) became the genre's first and most influential hit, bringing him fame and a steady income. Joplin grew up in a musical family of railway laborers in Texarkana. He considered [[Ragtime|ragtime]] a form of [[Classical music|classical music]] meant for concert halls, and disdained its performance as honky tonk music in saloons. He moved to Sedalia, [[Missouri]], in 1894 and later to St. Louis and New York City; his first opera, *A Guest of Honor*, was confiscated for nonpayment of bills and is considered lost. In 1916 he descended into dementia from [[Syphilis|neurosyphilis]]. His music was rediscovered in the early 1970s through the million-selling album *Scott Joplin: Piano Rags* and the Academy Award–winning film *The Sting* (1973). His second opera, *Treemonisha*, was produced in 1972, and in 1976 he was posthumously awarded a [[Pulitzer Prize]]."
+ },
+ {
+  "key": "Scouting_e272fa",
+  "headword": "Scouting",
+  "sort_key": "scouting",
+  "entry": "Youth movement popularly established in the first decade of the 20th century, following the Scout method of informal education through practical outdoor activities such as [[Camping|camping]], woodcraft, aquatics, [[Hiking|hiking]], and sports. A widely recognized characteristic is the Scout [[Uniform|uniform]], which by intent hides differences of social standing and encourages equality. Distinctive insignia include the [[Fleur-de-lis]] and merit badges; girls-only organizations, whose members are often called Guides, use a trefoil instead. The original program was for youths aged 11 to 17. Robert Baden-Powell, famous as a hero of the [[Second Boer War]], tested his ideas at a week-long camp on Brownsea Island in 1907 and published *Scouting for Boys* in 1908. Scouting is a pluralist movement rather than a single organization; the largest international bodies are the World Organization of the Scout Movement and the World Association of Girl Guides and Girl Scouts. In 2019, over 55 million Scouts and Guides were in at least 155 countries."
+ },
+ {
+  "key": "Scrabble_779338",
+  "headword": "Scrabble",
+  "sort_key": "scrabble",
+  "entry": "Crossword-style [[Board game|board game]] for two to four players, who score points by placing letter tiles on a 15×15 grid to form words found in a standard [[Dictionary|dictionary]]. American architect Alfred Mosher Butts invented it in 1931 as Criss-Crosswords, a variation on his earlier game Lexiko, and worked out the tile distributions and point values by frequency analysis of letters. In 1948 James Brunot bought the manufacturing rights, simplified the rules, and renamed the game Scrabble; in 1952 he licensed it to Selchow and Righter. An English-language set contains 100 tiles, 98 of them lettered with point values from 1 to 10 based on frequency in English, and two blanks. Hasbro produces the game in the United States and Canada, and Mattel manufactures it elsewhere. As of 2008, it was sold in 121 countries and more than 30 languages, about 150 million sets had been sold, and there were approximately 4,000 Scrabble clubs."
+ },
+ {
+  "key": "Screw_5fd1a1",
+  "headword": "Screw",
+  "sort_key": "screw",
+  "entry": "Externally threaded [[Fastener|fastener]] tightened or released by a twisting force ([[Torque|torque]]) applied to its head. Most screws hold objects together, and the head usually has a slot or other feature that takes a tool such as a screwdriver. The distance between threads is called the pitch. Most screws have a right-hand thread; left-hand threads are used where counterclockwise torque would loosen a right-hand screw, as on a bicycle's left pedal. The screw first appeared in Mesopotamia during the Neo-Assyrian period (911–609 BC), and Archytas of Tarentum (428–350 BC) described it in Greece. By the 1st century BC, wooden screws were commonly used around the Mediterranean in presses for olive oil and wine. Metal screws were rare in Europe before the 15th century and became common only after machine tools for mass production developed toward the end of the 18th century, including the first satisfactory screw-cutting lathe, invented by Jesse Ramsden in 1777. The [[Screw mechanism|screw mechanism]] is one of the six classical simple machines defined by Renaissance scientists."
+ },
+ {
+  "key": "Screw_mechanism_2d52a1",
+  "headword": "Screw mechanism",
+  "sort_key": "screw mechanism",
+  "entry": "Mechanism that converts rotational motion and [[Torque|torque]] into linear motion and force, one of the six classical [[Simple machine|simple machines]]. In its most common form, a threaded shaft meshes with threads inside a hole, or a nut rotates around a stationary shaft. Geometrically, a screw is a narrow [[Inclined plane|inclined plane]] wrapped around a cylinder; a small torque can exert a large axial force, and the smaller the pitch, the greater the mechanical advantage. Screws are used in threaded [[Fastener|fasteners]], screw tops, vises, screw jacks, and screw presses. The [[Archimedes' screw|Archimedes' screw]] is a water pump with a rotating helical chamber, and the common principle of all screws is that a rotating helix can cause linear motion. Records indicate that the water screw was first used in [[Ancient Egypt]], before [[Archimedes]] described his pump around 234 BC. Screw fasteners began to be used in clocks in the 15th century, after screw-cutting lathes were developed. [[Galileo Galilei]] worked out the complete dynamic theory of simple machines in 1600 in *Le Meccaniche* (\"On Mechanics\")."
+ },
+ {
+  "key": "Scroll_105078",
+  "headword": "Scroll",
+  "sort_key": "scroll",
+  "entry": "Roll of [[Papyrus|papyrus]], [[Parchment|parchment]], or [[Paper|paper]] containing writing, also called a roll. Scrolls were the first form of editable record keeping, used in civilizations of the Eastern Mediterranean such as [[Ancient Egypt]]. A scroll is usually partitioned into pages, sometimes separate sheets glued at the edges, and is unrolled one page at a time, with text written in lines from top to bottom. Special inks were developed to adhere to a surface that was rolled and unrolled, though ink slowly flaked off. The [[Israelites]], among others, used parchment scrolls before the [[Codex|codex]], a folded bound book, became popular around the 1st century AD, and scrolls were more highly regarded until well into Roman times. Christians were among the earliest to use the codex widely, partly because scrolls were awkward for consulting both ends of a document and were written on one side only. Shorter rolls, or rotuli, were used in medieval Europe for administrative documents. A Chinese \"whirlwind book\" consisted of several sheets of paper bound at the top with [[Bamboo|bamboo]] and rolled up. A legend credits [[Julius Caesar]] with folding scrolls, but the surviving passage is unclear."
+ }
+]
