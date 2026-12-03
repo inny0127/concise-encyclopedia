@@ -5,3 +5,6 @@ p_368 Slavery in Africa: Grokipedia-only estimates 12.5M / 10-18M kept as debate
 p_370 Snow Country: Grokipedia-only dates (1935-37, 1948, Seidensticker 1956).
 p_360 Grokipedia-only: Serengeti 1981 UNESCO, Sequoyah 86 symbols.
 p_444 de Valera: agent proposed headword 'De Valera, Éamon' (merge keeps original; consider).
+p_477: Grokipedia-only additions: Boise (1863 Fort Boise, 1864 capital), Bonanza (Dortort, first all-color weekly), Bondage (health risks). Bonnie Tyler sales figure dropped (sources conflict).
+p_478: agent regenerated sort_keys (merge ignores them).
+p_414 Turkish War of Independence 166 words; p_453 Baldwin 102 words; p_430 WMD edited via sed; p_445 "Division of Labour in Society" keeps Labour; p_400 School of Athens / Scream disputes; p_420 Uttar Pradesh Taj Mahal from Grokipedia only.
