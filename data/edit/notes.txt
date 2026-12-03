@@ -14,3 +14,4 @@ p_561 John Holmes 'acquitted' from Grokipedia only
 p_591 Michael Mann: Grokipedia source is the climatologist (wrong page) - check data/sources for mismatched grokipedia pages
 p_610: agent inverted headwords (Pistorius, Dirlewanger) - merge keeps original; Dirlewanger Warsaw 1944 from Grokipedia only
 p_633 Robert Shaw: Grokipedia page is the conductor (wrong page)
+p_644: Sevastopol reframed (occupied since 2014). Agent found line-wrap artifacts like 'non- suicidal' - Phase B: grep '[a-z]- [a-z]' across merged entries
