@@ -33,7 +33,7 @@
   "key": "A_Song_of_Ice_and_Fire_a8c388",
   "headword": "A Song of Ice and Fire",
   "sort_key": "song of ice and fire",
-  "entry": "Series of high fantasy novels by American author [[George R. R. Martin]], begun with *A Game of Thrones* (1996). Set on the fictional continents of Westeros and Essos, it depicts a violent world dominated by political realism. Its three plots are a dynastic war for the Iron Throne, the exiled Targaryens' attempt to return, and the threat of supernatural Others. Five of the planned seven volumes have been published, the latest being *A Dance with Dragons* (2011). The sixth, *The Winds of Winter*, is unpublished. The novels have sold more than 100 million copies in 47 languages and inspired the [[HBO]] series *Game of Thrones*."
+  "entry": "Series of high fantasy novels by American author [[George R. R. Martin]], begun with *A Game of Thrones* (1996). Set on the fictional continents of Westeros and Essos, it depicts a violent world of political realism. Its three plots are a dynastic war for the Iron Throne, the exiled Targaryens' attempt to return, and the threat of supernatural Others. Five of the planned seven volumes have been published, the latest being *A Dance with Dragons* (2011). The sixth is unpublished. The novels have sold more than 100 million copies in 47 languages and inspired the [[HBO]] series *Game of Thrones*."
  },
  {
   "key": "A_Streetcar_Named_Desire_b5c20e",
@@ -45,7 +45,7 @@
   "key": "A_Tale_of_Two_Cities_be78cd",
   "headword": "A Tale of Two Cities",
   "sort_key": "tale of two cities",
-  "entry": "Historical novel by [[Charles Dickens]], published in 1859. Set in [[London]] and [[Paris]] before and during the [[French Revolution]], it follows Dr. Alexandre Manette, released after 18 years' imprisonment in the Bastille, and his daughter Lucie. Its plot centers on Charles Darnay, a French émigré tried for treason in London, and the lawyer Sydney Carton, who resembles him. It covers the conditions that led to the Revolution and the [[Reign of Terror]]. Serialized weekly in Dickens's journal *All the Year Round*, it is said to be one of the best-selling novels of all time. It ranked 63rd in the [[BBC]]'s *The Big Read* poll in 2003."
+  "entry": "Historical novel by [[Charles Dickens]], published in 1859, set in [[London]] and [[Paris]] before and during the [[French Revolution]], it follows Dr. Alexandre Manette, released after 18 years in the Bastille, and his daughter Lucie. Its plot centers on Charles Darnay, a French émigré tried for treason in London, and the lawyer Sydney Carton, who resembles him. It covers the lead-up to the Revolution and the [[Reign of Terror]]. Serialized in Dickens's journal *All the Year Round*, it is said to be among the best-selling novels ever. It ranked 63rd in the [[BBC]]'s *The Big Read* poll in 2003."
  },
  {
   "key": "A_a_palm_af2222",
@@ -63,7 +63,7 @@
   "key": "A_search_algorithm_e077db",
   "headword": "A* search algorithm",
   "sort_key": "search algorithm",
-  "entry": "Graph traversal and pathfinding algorithm used in many fields of [[Computer science|computer science]]. Given a weighted graph, a source node and a goal node, it finds the shortest path between them, guided by a [[Heuristic|heuristic]] estimate of the remaining cost. It can be seen as an extension of [[Dijkstra's algorithm]] and stops once it finds the shortest path to the goal. Peter Hart, Nils Nilsson, and Bertram Raphael first published it in 1968; it was created for the Shakey project, which aimed to build a mobile robot that could plan its own actions. Its main practical drawback is its O(bᵈ) space complexity."
+  "entry": "Graph traversal and pathfinding algorithm used in many fields of [[Computer science|computer science]]. Given a weighted graph, a source node and a goal node, it finds the shortest path between them, guided by a [[Heuristic|heuristic]]. It can be seen as an extension of [[Dijkstra's algorithm]] and stops once it finds the shortest path to the goal. Peter Hart, Nils Nilsson, and Bertram Raphael first published it in 1968; it was created for the Shakey project, which aimed to build a mobile robot that could plan its own actions. Its main practical drawback is its O(bᵈ) space complexity."
  },
  {
   "key": "Aachen_f1ef0e",
@@ -75,7 +75,7 @@
   "key": "Aaliyah_acbe69",
   "headword": "Aaliyah",
   "sort_key": "aaliyah",
-  "entry": "American singer, actress, dancer, and model, known as the \"Princess of R&B\" and credited with helping to redefine contemporary R&B, pop, and [[Hip-hop|hip-hop]]. Raised in [[Detroit]], she signed with a label at 12. Her debut album, *Age Ain't Nothing but a Number* (1994), was largely written and produced by her mentor [[R. Kelly]]. *One in a Million* (1996), made with Timbaland and Missy Elliott, sold more than eight million copies worldwide. Her acting debut was *Romeo Must Die* (2000), whose single \"Try Again\" was the first song to top the Billboard Hot 100 solely through airplay. She died in a 2001 plane crash."
+  "entry": "American singer, actress, dancer, and model, known as the \"Princess of R&B\" and credited with helping to redefine R&B, pop, and [[Hip-hop|hip-hop]]. Raised in [[Detroit]], she signed with a label at 12. Her debut album, *Age Ain't Nothing but a Number* (1994), was largely produced by her mentor [[R. Kelly]]. *One in a Million* (1996), made with Timbaland and Missy Elliott, sold more than eight million copies worldwide. Her acting debut was *Romeo Must Die* (2000), whose single \"Try Again\" was the first song to top the Billboard Hot 100 through airplay alone. She died in a 2001 plane crash."
  },
  {
   "key": "Aamir_Khan_a0bc3c",
@@ -111,7 +111,7 @@
   "key": "Abbott_and_Costello_9137f5",
   "headword": "Abbott and Costello",
   "sort_key": "abbott and costello",
-  "entry": "American comedy duo of Bud Abbott and Lou Costello, the most popular comedy team of the 1940s and 1950s. They first worked together in 1935 at a [[Burlesque|burlesque]] theater in New York City, with Abbott as the straight man and Costello as the dimwitted comic. Their patter routine \"Who's on First?\", first performed for a national radio audience in 1938, is considered one of the most famous comedy routines of all time. Their films included *One Night in the Tropics* (1940), *Buck Privates* (1941), and *Abbott and Costello Meet Frankenstein* (1948). They were the highest-paid entertainers in the world during the [[World War II|Second World War]]."
+  "entry": "American comedy duo of Bud Abbott and Lou Costello, the most popular comedy team of the 1940s and 1950s. They first worked together in 1935 at a [[Burlesque|burlesque]] theater in New York City, Abbott as the straight man and Costello as the dimwitted comic. Their patter routine \"Who's on First?\", first performed on national radio in 1938, is considered one of the most famous comedy routines of all time. Their films included *Buck Privates* (1941) and *Abbott and Costello Meet Frankenstein* (1948). They were the highest-paid entertainers in the world during the [[World War II|Second World War]]."
  },
  {
   "key": "Abdel_Fattah_el_Sisi_49a50b",
