@@ -21,7 +21,7 @@
   "key": "Purchasing_power_parity_16a360",
   "headword": "Purchasing power parity",
   "sort_key": "purchasing power parity",
-  "entry": "Measure of the prices of specific goods in different countries, used to compare the purchasing power of currencies. PPP is the ratio of the price of a market basket in one location to its price in another. It rests on the law of one price, which holds that identical goods should cost the same everywhere absent transaction costs or trade barriers. A computer costing 500 US dollars in New York and 2000 HK dollars in Hong Kong implies a PPP rate of 4 HK dollars per US dollar. Unlike the consumer price index, which tracks prices over time within a country, PPP compares price levels across countries and is used to compare [[Gross domestic product|gross domestic product]] and cost of living."
+  "entry": "Measure of prices of specific goods in different countries, used to compare currencies' purchasing power. PPP is the ratio of the price of a market basket in one location to its price in another. It rests on the law of one price: absent transaction costs or trade barriers, identical goods should cost the same everywhere. A computer costing 500 US dollars in New York and 2000 HK dollars in Hong Kong implies a PPP rate of 4 HK dollars per US dollar. Unlike the consumer price index, which tracks prices over time within a country, PPP compares price levels across countries and is used to compare [[Gross domestic product|gross domestic product]]."
  },
  {
   "key": "PwC_61835b",
@@ -57,7 +57,7 @@
   "key": "QWERTY_c3981f",
   "headword": "QWERTY",
   "sort_key": "qwerty",
-  "entry": "Keyboard layout for Latin-script alphabets, named for the first six keys of its top letter row. It evolved for quick typing of English on [[Typewriter|typewriters]] and is based on a layout included on the Sholes and Glidden typewriter, sold by E. Remington and Sons from 1874. Christopher Latham Sholes, a [[Newspaper|newspaper]] editor and printer from [[Wisconsin]], filed a [[Patent|patent]] application for his early machine in 1867. The arrangement's origin is debated, with explanations ranging from letter-pair frequency to telegraph operators' feedback. The layout became popular with the Remington No. 2 of 1878 and remains a de facto standard on computers; Dvorak and Colemak are prominent alternatives."
+  "entry": "Keyboard layout for Latin-script alphabets, named for the first six keys of its top letter row. It evolved for quick typing of English on [[Typewriter|typewriters]], based on a layout included on the Sholes and Glidden typewriter, sold by E. Remington and Sons from 1874. Christopher Latham Sholes, a [[Newspaper|newspaper]] editor and printer from [[Wisconsin]], filed a [[Patent|patent]] application for his early machine in 1867. The arrangement's origin is debated, with explanations ranging from letter-pair frequency to telegraph operators' feedback. The layout became popular with the Remington No. 2 of 1878 and remains a de facto standard on computers; Dvorak and Colemak are alternatives."
  },
  {
   "key": "Qantas_be71d8",
