@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Sigismund_III_Vasa_750e83",
+  "headword": "Sigismund III Vasa",
+  "sort_key": "sigismund 3 vasa",
+  "entry": "King of Poland and Grand Duke of Lithuania (1587–1632) and, as Sigismund, King of Sweden (1592–1599), the first Polish sovereign of the House of Vasa. Zealously Catholic, he imposed Catholicism across his realm and granted privileges to the [[Jesuits]], whom he employed as advisers and spies during the [[Counter-Reformation]]. He sought absolute power and often undermined parliament. In 1596 he moved the capital from [[Kraków]] to [[Warsaw]]. His invasion of Russia during the Time of Troubles brought the seizure of Smolensk and the occupation of Moscow, giving Poland its greatest territorial extent. His uncle Charles IX deposed him as King of Sweden in 1599 after a war, and later [[Gustavus Adolphus]] annexed parts of Polish Livonia. He remains a controversial figure in Poland: his patronage of the arts and architecture and his military victories are weighed against intrigues, religious conflicts, and the cession of Ducal Prussia to Brandenburg. Sigismund's Column in Warsaw, the first secular column monument of modern history, was commissioned by his son and successor, Władysław IV Vasa."
+ },
+ {
+  "key": "Sign_language_84cb5d",
+  "headword": "Sign language",
+  "sort_key": "sign language",
+  "entry": "Natural [[Language|language]] that conveys meaning through the visual-manual modality rather than spoken words, combining manual articulation with non-manual markers such as facial expression. Sign languages have their own [[Grammar|grammar]] and lexicon and are distinct from [[Body language|body language]]. They are not universal and are usually not mutually intelligible, although similarities exist. Each country generally has its own native sign language, but the number worldwide is not precisely known: the 2021 edition of Ethnologue lists 150, and the SIGN-HUB Atlas of Sign Language Structures lists over 200. As of 2021, Indo-Pakistani Sign Language is the most widely used. Sign languages form the core of local Deaf cultures wherever deaf communities exist, and hearing people, such as children of deaf adults, also use them. One of the earliest written records is in [[Plato]]'s *Cratylus*, from the fifth century BC. In 1880 the International Congress on Education of the Deaf in [[Milan]] prioritized spoken-language instruction and marginalized signing."
+ },
+ {
+  "key": "Signal_modulation_958224",
+  "headword": "Signal modulation",
+  "sort_key": "signal modulation",
+  "entry": "Process of varying one or more properties of a periodic waveform in order to transmit information. In electronics and telecommunication, a message signal, such as sound from a [[Microphone]], video from a camera, or a bitstream from a computer, is encoded onto a carrier signal. Carriers are needed when the message frequency is too low to transmit practically, since receiving a [[Radio wave|radio wave]] generally requires an antenna one-fourth of its wavelength. Modulation also lets many channels share one medium through frequency-division multiplexing, as in [[Cable television]]. At the destination, a demodulator extracts the message; a modem performs both operations. Analog modulation, the earliest type, varies the carrier's [[Amplitude|amplitude]] (AM) or [[Frequency|frequency]] (FM) and is used in [[Radio broadcasting|radio broadcasting]]. Digital modulation maps bits onto the carrier by methods such as amplitude, frequency, and phase shift keying (the last used in [[Wi-Fi]], Bluetooth, and cellular networks) and quadrature amplitude modulation. Orthogonal frequency-division multiplexing, which spreads data across closely spaced sub-carriers, is widely used in WLAN and LTE."
+ },
+ {
+  "key": "Signal_processing_fc9e76",
+  "headword": "Signal processing",
+  "sort_key": "signal processing",
+  "entry": "[[Electrical engineering]] subfield concerned with analyzing, modifying, and synthesizing signals such as sound, images, and scientific measurements. Its techniques optimize transmission and digital storage, correct distorted signals, improve subjective video quality, and detect components of interest in a measured signal. According to Alan V. Oppenheim and Ronald W. Schafer, its principles lie in the classical [[Numerical analysis|numerical analysis]] of the 17th century, with digital refinements in the control systems of the 1940s and 1950s. In 1948, [[Claude Shannon]] published \"A Mathematical Theory of Communication\", which laid the groundwork for information communication systems. The field matured in the 1960s and 1970s, and digital signal processing became widespread with specialized processor chips in the 1980s. Analog processing, for signals that have not been digitized, as in most 20th-century [[Radio|radio]], telephone, and television systems, uses circuits such as filters. Digital processing handles sampled signals on [[Computer|general-purpose computers]], application-specific chips, or [[Field-programmable gate array|field-programmable gate arrays]]."
+ },
+ {
+  "key": "Signal_to_noise_ratio_4e6907",
+  "headword": "Signal-to-noise ratio",
+  "sort_key": "signal to noise ratio",
+  "entry": "Measure of the level of a desired signal relative to background [[Noise|noise]], usually expressed in [[Decibel|decibels]]. It is defined as the ratio of signal power to noise power, and a ratio above 1:1 (greater than 0 dB) indicates more signal than noise. SNR is a key parameter for communication systems, audio equipment, [[Radar|radar]], imaging, and data acquisition systems. A high SNR means a signal is clear and easy to detect, while a low SNR means the signal is obscured or corrupted. It can be improved by increasing signal strength, reducing noise, filtering, or using error-correction techniques. The Shannon–Hartley theorem, a fundamental law of information theory, shows that the maximum data rate of a channel depends on its bandwidth and SNR. In decibels, SNR (dB) = 10 log₁₀(signal power ÷ noise power); for amplitudes such as voltages, which must first be squared to give a quantity proportional to power, this becomes 20 log₁₀(signal amplitude ÷ noise amplitude)."
+ },
+ {
+  "key": "Sikh_Empire_2f4a1e",
+  "headword": "Sikh Empire",
+  "sort_key": "sikh empire",
+  "entry": "Regional power based in the [[Punjab]] region of [[South Asia]], existing from 1799 to 1849. In 1799 Maharaja Ranjit Singh of the Sukerchakia misl captured [[Lahore]] from the Sikh triumvirate that had ruled it since 1765; he was crowned in 1801, and by 1813 he had annexed the remaining Sikh misls. Afghan influence east of the Indus ended with the fall of [[Multan]] in 1818, and the Durrani Afghans later lost [[Kashmir]] and [[Peshawar]]. At its peak in the mid-19th century, the empire extended from Gilgit and Tibet to the deserts of Sindh and from the Khyber Pass to the Sutlej, divided into eight provinces. Ranjit Singh modernized the army with European-trained officers and artillery. The religiously diverse empire was the last major region of the subcontinent conquered by the [[British Empire]]. After Ranjit Singh's death in 1839, the [[East India Company]] stoked internal divisions, and the state was annexed after the Second Anglo-Sikh War in 1849."
+ },
+ {
+  "key": "Silent_Spring_17e609",
+  "headword": "Silent Spring",
+  "sort_key": "silent spring",
+  "entry": "Environmental science book by [[Rachel Carson]], published on September 27, 1962, after serialization in *The New Yorker*. It documented the environmental harm caused by the indiscriminate use of [[DDT]], a pesticide used by soldiers during [[World War II]]. Carson's project was prompted by a 1957 [[Fire ant|fire ant]] eradication program that involved aerial spraying of DDT on private land, and by a 1958 letter describing bird deaths after spraying. She accused the [[Chemical industry|chemical industry]] of spreading disinformation and officials of accepting its marketing claims unquestioningly. The book drew fierce opposition from chemical companies, but it brought environmental concerns to the American public, swayed public opinion, contributed to a reversal in US pesticide policy and a nationwide ban on DDT for agricultural uses, and fueled the environmental movement that led to the creation of the Environmental Protection Agency. In 2006 the editors of *Discover* named it one of the 25 greatest science books of all time. Critics argue that its emphasis on pesticide risks understated DDT's value in controlling malaria."
+ },
+ {
+  "key": "Silent_film_84914c",
+  "headword": "Silent film",
+  "sort_key": "silent film",
+  "entry": "Motion picture without synchronized recorded sound, conveying narrative and emotion visually, with intertitles supplying key lines of dialogue or plot. The term is a retronym and something of a misnomer, since films were almost always accompanied by live music from a pianist, a theater organist, or, in larger cities, an [[Orchestra|orchestra]], and sometimes a narrator. The silent era ran from the 1890s to the 1920s in most countries. Synchronized dialogue became practical in the 1920s with the Audion amplifier tube and the Vitaphone system; early sound films, beginning with [[The Jazz Singer]] in 1927, were called \"talkies\", and within a decade widespread silent production for popular entertainment had ceased. Sound-era films such as [[Charlie Chaplin]]'s *City Lights* (1931) kept a music-only soundtrack. Most early motion pictures are lost because the nitrate film stock decayed and was flammable; it is often claimed that around 75 percent of US silent films are lost, though the figure cannot be verified."
+ },
+ {
+  "key": "Silicate_18729e",
+  "headword": "Silicate",
+  "sort_key": "silicate",
+  "entry": "Any member of a family of polyatomic anions of [[Silicon|silicon]] and [[Oxygen|oxygen]], such as orthosilicate (SiO₄⁴⁻), or any salt or ester of such anions. In most silicates a silicon atom sits at the center of a [[Tetrahedron|tetrahedron]] of four oxygen atoms, linked to other cations; this strong, rigid linkage gives the rock-like silicates their properties. Tetrahedra form isolated units, as in [[Olivine]]; single chains, as in [[Pyroxene]]; double chains, as in amphiboles; sheets, as in [[Mica]]; or three-dimensional frameworks, as in [[Quartz]] and feldspars. Silicate minerals are the largest group of rock-forming minerals, estimated to make up 90 to 95 percent of Earth's crust by volume. Natural silicates include granite and garnet; artificial ones include Portland [[Cement|cement]], [[Ceramic|ceramics]], and [[Glass|glass]]. Silicates with alkali cations, such as sodium metasilicate, are fairly soluble in water."
+ },
+ {
+  "key": "Silicon_Valley_2839cb",
+  "headword": "Silicon Valley",
+  "sort_key": "silicon valley",
+  "entry": "Region in [[California|Northern California]], within the San Francisco Bay Area, that is the first global center for high technology and innovation; it lies in Santa Clara County and southern San Mateo County. The silicon-based [[Integrated circuit|integrated circuit]], the microprocessor, and the microcomputer were developed there. Before the tech industry, it was the largest fruit-producing and packing region in the world through the 1960s. Its growth drew on university research, venture capital, and defense spending, with [[Stanford University]] especially important; [[William Shockley]] established Shockley Semiconductor Laboratory in Mountain View in 1956. Journalist Don Hoefler popularized the name, which refers to silicon chips, in a 1971 article. Today the region is home to the headquarters of more than 30 Fortune 1000 businesses, including [[Google|Alphabet (Google)]] and [[Intel]], and thousands of startups. The Bay Area accounts for one-third of US venture capital investment, and as of 2015 San Jose's metropolitan area had the third-highest GDP per capita in the world, after [[Zurich]] and Oslo."
+ },
+ {
+  "key": "Silicone_ec4416",
+  "headword": "Silicone",
+  "sort_key": "silicone",
+  "entry": "[[Polymer]] of repeating siloxane units, with an inorganic backbone of silicon and oxygen atoms and organic groups attached to the silicon. Silicones are typically colorless oils or rubber-like substances; common forms include oil, grease, rubber, resin, and caulk. They are used in sealants, adhesives, lubricants, medicine, cooking utensils, thermal insulation, and electrical insulation. Silicone is often confused with [[Silicon|silicon]], a hard gray solid used in [[Integrated circuit|integrated circuits]] and solar cells; silicones tend to be electrical insulators. F. S. Kipping coined the word in 1901 by analogy with the [[Ketone|ketone]] benzophenone, but because silicones are polymeric, the term is no longer strictly correct, and siloxane is preferred in modern chemistry. The most common silicones are composed mostly of polydimethylsiloxane, and many are crosslinked, which confers a rubbery or hard texture. James Franklin Hyde, called the \"Father of Silicones\", is credited with launching the silicone industry in the 1930s; his work led to the formation of Dow Corning."
+ },
+ {
+  "key": "Silo_2a9b47",
+  "headword": "Silo",
+  "sort_key": "silo",
+  "entry": "Structure for storing bulk materials, commonly grain, coal, [[Cement|cement]], carbon black, woodchips, food products, and sawdust. The word derives from Ancient Greek *sirós*, \"pit for holding grain.\" Three types are in widespread use today: tower silos, bunker silos, and bag silos. Tower silos are cylindrical, typically 10 to 90 ft (3 to 27 m) in diameter and 30 to 275 ft (10 to 90 m) in height, and have been built of wood staves, concrete staves, cast concrete, and [[Steel|steel]] panels. Concrete stave silos are made of precast blocks locked together and held by steel hoops, spaced more closely toward the bottom, where pressure is greatest. Low-oxygen silos keep their contents in a low-oxygen atmosphere to preserve quality. In [[Agriculture|agriculture]], silos store silage, a [[Fermentation|fermented]] feed. In [[Canada]], [[Australia]], and the [[United States]], groups of tower silos known as grain elevators collect and store grain for transport. The tower silo was invented by Franklin Hiram King."
+ },
+ {
+  "key": "Sim_on_Denis_Poisson_1bc495",
+  "headword": "Poisson, Siméon Denis",
+  "sort_key": "poisson simeon denis",
+  "entry": "French mathematician and physicist. He worked on statistics, complex analysis, [[Partial differential equation|partial differential equations]], the calculus of variations, analytical mechanics, electricity, magnetism, thermodynamics, elasticity, and fluid mechanics. He entered the École Polytechnique in 1798 and graduated in 1800 without taking the final examination. He became full professor there in 1806, succeeding [[Joseph Fourier|Jean Baptiste Joseph Fourier]], and in 1827 succeeded [[Pierre-Simon Laplace]] as geometer to the Bureau des Longitudes. He published over 300 works and was said to be an extraordinarily successful teacher. In probability he introduced the [[Poisson distribution]] in an 1837 work. He predicted the Arago spot in an attempt to disprove the wave theory of [[Augustin-Jean Fresnel]]. Although his interpretations of physical phenomena were often proven wrong by later researchers, his contributions to mathematics have endured, and he showed that physical problems could suggest new mathematical ideas."
+ },
+ {
+  "key": "Sima_Qian_a42f80",
+  "headword": "Sima Qian",
+  "sort_key": "sima qian",
+  "entry": "Chinese historian of the [[Han dynasty|early Han dynasty]], regarded as the father of Chinese historiography. He wrote the *Shiji* (*Records of the Grand Historian*), a general history of China covering more than two thousand years, from the legendary [[Yellow Emperor]] to the reign of [[Emperor Wu of Han]]. His father, Sima Tan, first conceived the project but completed only preparatory sketches; Sima Qian inherited his position as court historian and set out to fulfill his father's dying wish. The *Shiji* became a model for official histories of later dynasties until the 20th century. In 99 BC Sima spoke in defense of the general Li Ling, whom Emperor Wu blamed for surrendering after a campaign against the [[Xiongnu]]. Given the choice of execution or [[Castration|castration]], he chose castration in order to finish the work. He also helped create the Taichu calendar, promulgated in 104 BC, and was a gifted poet and prose writer."
+ },
+ {
+  "key": "Simone_Biles_fab824",
+  "headword": "Biles, Simone",
+  "sort_key": "biles simone",
+  "entry": "American [[Gymnastics|artistic gymnast]] and the most decorated gymnast in history, with 11 Olympic medals (7 gold, 2 silver, 2 bronze) and 30 World Championship medals (23 gold, 4 silver, 3 bronze). Born in [[Columbus, Ohio]], she was adopted by her maternal grandparents and raised in the [[Houston]] area. Her 11 Olympic medals tie her with Věra Čáslavská as the second-most decorated female Olympic gymnast, behind [[Larisa Latynina]], and are the most won by a U.S. gymnast. At the [[Olympic Games]] she won the individual all-around in 2016 and 2024 and led the gold-medal-winning U.S. teams of those years. At the 2020 Summer Olympics she withdrew from most events because of \"the twisties\", a temporary loss of proprioception while performing twisting elements. She is a six-time World all-around champion and has a record nine U.S. national all-around titles. She originated the most difficult skill on vault, balance beam, and floor exercise. In 2022, President [[Joe Biden]] awarded her the Presidential Medal of Freedom."
+ },
+ {
+  "key": "Simone_de_Beauvoir_aa4ade",
+  "headword": "Beauvoir, Simone de",
+  "sort_key": "beauvoir simone de",
+  "entry": "French [[Existentialism|existentialist]] philosopher, writer, social theorist, and [[Feminism|feminist]] activist. Although she did not consider herself a philosopher, she had a significant influence on feminist existentialism and feminist theory. Her best-known work, *The Second Sex* (1949), a detailed analysis of women's oppression, became a foundational text of contemporary feminism. She also wrote novels, the most famous being *She Came to Stay* (1943) and *The Mandarins* (1954), and essays, biographies, and monographs on philosophy, politics, and social issues. Her memoirs, notably the first volume, *Mémoires d'une jeune fille rangée* (1958), are her most enduring contribution to literature. She met [[Jean-Paul Sartre]] while studying for the agrégation in philosophy, and the two formed a non-monogamous partnership from 1929. She won the 1954 Prix Goncourt and the 1975 Jerusalem Prize, and was nominated for the Nobel Prize in Literature in 1961, 1969, and 1973."
+ },
+ {
+  "key": "Simple_harmonic_motion_7acaf2",
+  "headword": "Simple harmonic motion",
+  "sort_key": "simple harmonic motion",
+  "entry": "Periodic motion in which a restoring force directly proportional to displacement from an equilibrium position acts toward that position, as in F = −kx, where k is the force constant and x the displacement. The result is a sinusoidal [[Oscillation|oscillation]] with a single resonant frequency that continues indefinitely if no energy is lost to [[Friction|friction]]; otherwise it becomes damped. It is typified by a mass on a [[Spring (device)|spring]] obeying [[Hooke's law]], whose period, 2π√(m/k), is independent of amplitude. The equation of motion, obtained from Newton's second law and Hooke's law, is a [[Ordinary differential equation|second-order linear ordinary differential equation]] with constant coefficients. Simple harmonic motion also approximates a [[Pendulum|simple pendulum]] for small swings and models molecular vibration, and it underlies the analysis of more complicated periodic motion through [[Fourier analysis]]."
+ },
+ {
+  "key": "Sin_0986d1",
+  "headword": "Sin",
+  "sort_key": "sin",
+  "entry": "Transgression against divine law or, in some traditions, a universal moral code. The English word comes from Old English *synn*, rooted in a sense of being truly guilty. Each culture interprets sin differently, and any thought, word, or act considered immoral, shameful, or harmful may be termed sinful. In the [[Abrahamic religions|Abrahamic faiths]], sin carries a strong theological dimension as an offense against God. [[Christianity]] treats it as disobedience, with doctrines of original sin and redemption through Christ's sacrifice; [[Islam]] distinguishes minor and grave sins; and [[Judaism]] frames sin as \"missing the mark\" of God's law, with atonement requiring repentance and restitution. In [[Hinduism]], *pāpa* is a transgression that produces negative [[Karma|karma]] and ties a person to the cycle of rebirth. [[Buddhism]] has no concept of sin as defiance of a deity; actions bring consequences through karma, and five acts are so heinous that they bring immediate karmic repercussions. In [[Shinto]], sin is impurity caused by external factors, and purification rituals restore harmony."
+ },
+ {
+  "key": "Sinai_Peninsula_986014",
+  "headword": "Sinai Peninsula",
+  "sort_key": "sinai peninsula",
+  "entry": "Peninsula in Egypt, the only part of the country located in West Asia. It lies between the [[Mediterranean Sea]] to the north and the [[Red Sea]] to the south and is a land bridge between Africa and [[Asia]]. Its land area is about 60,000 sq km (23,000 sq mi), 6 percent of Egypt's total, and its population is approximately 600,000. It acquired the name Sinai in modern times from the assumption that a mountain near Saint Catherine's Monastery is the biblical Mount Sinai. Part of Egypt since the First Dynasty (c. 3100 BC), it was also occupied by the Ottoman Empire and the United Kingdom. Israel invaded during the [[Suez Crisis]] in 1956 and again at the start of the [[Six-Day War]] in 1967, and Egypt launched the [[Yom Kippur War]] in 1973. Israel withdrew in 1982 under the 1979 Egypt–Israel peace treaty, except for Taba, which was returned after arbitration in 1989. Today Sinai is a tourist destination for its natural setting, rich [[Coral reef|coral reefs]], and biblical history."
+ },
+ {
+  "key": "Sindh_53c438",
+  "headword": "Sindh",
+  "sort_key": "sindh",
+  "entry": "Province (pop., 2023: 55,696,147), southeastern Pakistan, third-largest by land area and second-largest by population. Its capital, [[Karachi]], is the country's largest city and main financial hub. Sindh is bounded by the [[Arabian Sea]] to the south and borders Gujarat and Rajasthan in India to the east. Its landscape consists mostly of alluvial plains flanking the [[Indus River]], with the Thar Desert in the east and the Kirthar Mountains in the west. The first settled life in South Asia emerged around Sindh and Punjab 9,000 years ago and developed into the [[Indus Valley Civilisation]]; [[Mohenjo-daro]] and the Makli Necropolis are UNESCO World Heritage Sites. The Arabs conquered Sindh in 712 CE under the [[Umayyad Caliphate]], laying the foundations of the Muslim period in South Asia. The Mughal Empire captured it in the late 16th century, and the East India Company in 1846. Sindh became a separate province in 1936 and joined the Dominion of Pakistan in 1947. Its economy is Pakistan's second largest, and its culture is strongly influenced by [[Sufism]]."
+ }
+]
