@@ -1,0 +1,122 @@
+[
+ {
+  "key": "CERN_350ae9",
+  "headword": "CERN",
+  "sort_key": "cern",
+  "entry": "Intergovernmental organization that operates the world's largest particle physics laboratory. Established in 1954, it is based in Meyrin, a western suburb of [[Geneva]] on the France–Switzerland border, and has 25 member states. Its [[Large Hadron Collider]] (LHC) is the world's largest and highest-energy particle collider, and experiments at the LHC observed the [[Higgs boson]] in 2012. CERN is also the birthplace of the [[World Wide Web]]."
+ },
+ {
+  "key": "CIE_1931_color_space_ff4c84",
+  "headword": "CIE 1931 color space",
+  "sort_key": "cie 1931 color space",
+  "entry": "Mathematical models published in 1931 by the International Commission on Illumination (CIE) that define the relationship between the [[Visible spectrum|visible spectrum]] and human [[Color vision|color vision]] through a \"standard observer.\" They derive from experiments in the mid-1920s by William David Wright and John Guild, in which subjects adjusted red, green, and blue [[Primary color|primaries]] to match a pure color; CIE XYZ was derived from CIE RGB to simplify the math. A mixture of two colors lies on the straight line between them, but the space is not perceptually uniform, a limitation addressed by CIELAB and CIELUV, which still build on it."
+ },
+ {
+  "key": "CNN_2435a4",
+  "headword": "CNN",
+  "sort_key": "cnn",
+  "entry": "American [[News media|news media]] company and cable news channel, headquartered in [[Atlanta]], Georgia. Founded on June 1, 1980, by [[Ted Turner]] and Reese Schonfeld, it was the first television channel to provide 24-hour news coverage and the first all-news channel in the United States. CNN International is seen in over 212 countries and territories. As of December 2023, CNN had 68,974,000 U.S. television households as subscribers, according to Nielsen. Conservative media have criticized it for a perceived left-wing bias, while others have criticized it for false balance in support of conservative positions."
+ },
+ {
+  "key": "COBOL_14eb4c",
+  "headword": "COBOL",
+  "sort_key": "cobol",
+  "entry": "Compiled, English-like [[Programming language|programming language]] designed for business use. Its design began in 1959 under CODASYL as part of a U.S. Department of Defense effort to create a portable language for data processing, and was partly based on [[Grace Hopper]]'s FLOW-MATIC. It was standardized in 1968; the current standard is ISO/IEC 1989:2023. Statements use prose syntax, such as MOVE x TO y, but the language uses over 300 reserved words and has been criticized as verbose. COBOL is still widely used on mainframe computers for batch and transaction processing, though most programming in it today maintains existing applications."
+ },
+ {
+  "key": "COINTELPRO_b1376f",
+  "headword": "COINTELPRO",
+  "sort_key": "cointelpro",
+  "entry": "Series of covert and illegal projects conducted from 1956 to 1971 by the [[Federal Bureau of Investigation|FBI]] to surveil, infiltrate, discredit, and disrupt American political organizations it perceived as subversive. Targets included civil rights and Black power activists such as [[Martin Luther King Jr.]] and [[Malcolm X]], the [[Black Panther Party]], New Left and anti-war groups, and white supremacist groups such as the [[Ku Klux Klan]]. Methods included forged documents, false media reports, and harassment. FBI director [[J. Edgar Hoover]] ordered agents to \"expose, disrupt, misdirect, discredit, or otherwise neutralize\" these movements. The program became public in 1971, when activists burglarized an FBI office in Media, Pennsylvania."
+ },
+ {
+  "key": "CRISPR_f0c1b8",
+  "headword": "CRISPR",
+  "sort_key": "crispr",
+  "entry": "Family of [[DNA|DNA]] sequences found in the genomes of [[Prokaryote|prokaryotes]] such as [[Bacteria|bacteria]] and [[Archaea|archaea]]. Each sequence derives from a fragment of a bacteriophage that infected the organism or its ancestors, and it helps detect and destroy DNA from similar viruses, providing heritable, acquired immunity. CRISPR is found in approximately 50% of sequenced bacterial genomes and nearly 90% of sequenced archaea. The [[Enzyme|enzyme]] Cas9 uses CRISPR sequences as a guide to recognize and open specific DNA strands, forming the basis of CRISPR-Cas9 gene editing. Emmanuelle Charpentier and Jennifer Doudna received the 2020 Nobel Prize in Chemistry for developing it."
+ },
+ {
+  "key": "CSI_Crime_Scene_Investigation_4a6069",
+  "headword": "CSI: Crime Scene Investigation",
+  "sort_key": "csi crime scene investigation",
+  "entry": "American police procedural drama television series that aired on [[CBS]] from October 6, 2000, to September 27, 2015, spanning 15 seasons. It is the first series in the *CSI* franchise and follows crime scene investigators of the [[Las Vegas]] Metropolitan Police Department who use physical evidence to solve murders. The team was originally led by Gil Grissom (William Petersen); later cast members included [[Ted Danson]]. The series won six Primetime Emmy Awards and was CBS's most successful series at the time, though public officials and law enforcement criticized its depiction of crimes and graphic content. The follow-up *CSI: Vegas* ran from 2021 to 2024."
+ },
+ {
+  "key": "CT_scan_76f44c",
+  "headword": "CT scan",
+  "sort_key": "ct scan",
+  "entry": "Medical imaging technique that uses [[X-ray|X-rays]] to produce detailed cross-sectional images of the body. A rotating X-ray tube and a row of detectors in a gantry measure how different tissues attenuate X-rays, and a computer reconstructs the measurements from many angles into slice images. It is used mainly in [[Medical diagnosis|medical diagnosis]] and can scan patients with metallic implants or pacemakers, for whom [[Magnetic resonance imaging|MRI]] is contraindicated. It involves [[Ionizing radiation|ionizing radiation]]. Godfrey Hounsfield and Allan Cormack, who developed it independently in the early 1970s, shared the 1979 Nobel Prize in Physiology or Medicine."
+ },
+ {
+  "key": "C_Joseph_Vijay_9dea70",
+  "headword": "Vijay, C. Joseph",
+  "sort_key": "vijay c joseph",
+  "entry": "Indian politician and former film actor, chief minister of [[Tamil Nadu]] since May 10, 2026. Before entering politics he was a leading actor in Tamil cinema and among the highest-paid actors in India, with commercial successes such as *Thuppakki* (2012), *Mersal* (2017), and *Leo* (2023). In February 2024 he announced his retirement from films and launched the Tamilaga Vettri Kazhagam (TVK) party. The TVK emerged as the single-largest party in the 2026 Tamil Nadu Legislative Assembly election, winning 108 seats and breaking the nearly half-century-long duopoly of the DMK and the AIADMK. Vijay was sworn in with the support of several smaller allied parties."
+ },
+ {
+  "key": "C_Sharp_programming_language_0493b1",
+  "headword": "C Sharp",
+  "sort_key": "c sharp",
+  "entry": "General-purpose, multi-paradigm [[Programming language|programming language]] from [[Microsoft]]. Its principal designers were Anders Hejlsberg, Scott Wiltamuth, and Peter Golde, and it was first widely distributed in July 2000. Ecma approved it as an international standard (ECMA-334) in 2002, and ISO/IEC followed in 2003. Introduced with the .NET Framework and Visual Studio, both closed-source, it later gained free, open-source, cross-platform tools: the Mono project began in 2004, and Microsoft later released Visual Studio Code, Roslyn, and the unified .NET platform. The latest stable version, C# 15.0, was released in 2026 with .NET 11.0."
+ },
+ {
+  "key": "C_f6f87c",
+  "headword": "C++",
+  "sort_key": "c plus plus",
+  "entry": "High-level, general-purpose programming language created by Danish computer scientist Bjarne Stroustrup, who began developing it at [[Bell Labs]] in 1979 as an extension of [[C (programming language)|C]]; it was first released in 1985. It added object-oriented features, later functional programming features, and generic programming through templates. It is usually compiled and has been used to create and maintain [[Microsoft Windows]]. C++ was first standardized by ISO in 1998. The latest standard, ISO/IEC 14882:2024 (C++23), was published in October 2024, and C++29 is the next planned version."
+ },
+ {
+  "key": "Cabaret_musical_fcebf3",
+  "headword": "Cabaret",
+  "sort_key": "cabaret",
+  "entry": "American stage musical with music by John Kander, lyrics by Fred Ebb, and a book by Joe Masteroff, based on the play *I Am a Camera* (1951), which was in turn based on Christopher Isherwood's 1939 novel *Goodbye to Berlin*. Set in [[Berlin]] in 1929–1930 as the [[Nazi Party|Nazis]] rise to power, it centers on the Kit Kat Klub and American writer Clifford Bradshaw's relations with the English cabaret performer Sally Bowles. The original Broadway production opened on November 20, 1966, and won eight Tony Awards. A 1972 film adaptation followed, and a 1998 Broadway revival directed by [[Sam Mendes]] won four Tonys."
+ },
+ {
+  "key": "Cache_replacement_policies_dbf470",
+  "headword": "Cache replacement policies",
+  "sort_key": "cache replacement policies",
+  "entry": "[[Algorithm|Algorithms]] that decide which data a computer cache discards when it is full and new data must be stored. Caching keeps recent or often-used data in memory that is faster to access than main memory. Replacement strategies trade hit rate against latency: more efficient ones track more usage information, while faster ones track less. Bélády's algorithm, the optimal policy, discards the item needed furthest in the future, but this cannot be predicted in practice. Common policies include first-in, first-out (FIFO), least recently used (LRU), and least frequently used (LFU)."
+ },
+ {
+  "key": "Cadbury_5d3156",
+  "headword": "Cadbury",
+  "sort_key": "cadbury",
+  "entry": "British multinational confectionery company, internationally headquartered in [[Buckinghamshire]]. Founded in [[Birmingham]], England, in 1824 by the Quaker John Cadbury, who sold tea, coffee, and drinking [[Chocolate|chocolate]], it later developed the Bournville model village for its workers. Its Dairy Milk chocolate, introduced in 1905, was the best-selling product by 1914. It merged with J. S. Fry & Sons in 1919 and with Schweppes in 1969. Owned by [[Mondelez International]] since 2010, it operates in more than 50 countries and is the second-largest confectionery brand in the world, after Mars."
+ },
+ {
+  "key": "Caesar_cipher_cbf372",
+  "headword": "Caesar cipher",
+  "sort_key": "caesar cipher",
+  "entry": "One of the simplest and most widely known [[Encryption|encryption]] techniques in [[Cryptography|cryptography]], in which each letter is replaced by a letter a fixed number of positions along the alphabet, the shift serving as the key. With a shift of three, A becomes D. It is named after [[Julius Caesar]], who used it in his private correspondence and, according to Suetonius, with a shift of three for military messages. As a single-alphabet substitution, it is easily broken and offers essentially no communications security. Its ROT13 variant, a shift of 13, remains in use for mild obfuscation."
+ },
+ {
+  "key": "Caesar_salad_2a4683",
+  "headword": "Caesar salad",
+  "sort_key": "caesar salad",
+  "entry": "Green [[Salad|salad]] of romaine lettuce and croutons, commonly dressed with [[Lemon|lemon]] juice, olive oil, eggs, Worcestershire sauce, anchovies, garlic, Parmesan, and black pepper. The Italian immigrant restaurateur Caesar Cardini created it on July 4, 1924, at his restaurant Caesar's in [[Tijuana]], Mexico, when a holiday rush left the kitchen short of ingredients. It was prepared tableside and is still prepared that way at the original restaurant. A popular idea credits [[Julius Caesar]], but the salad is generally attributed to Cardini. [[Julia Child]] said she ate one at Cardini's in the 1920s, made with whole romaine leaves."
+ },
+ {
+  "key": "Caesarean_section_5eabfe",
+  "headword": "Caesarean section",
+  "sort_key": "caesarean section",
+  "entry": "Surgical delivery of one or more babies through an incision in the mother's abdomen, also called C-section. It is often performed when vaginal delivery would risk injury or death, for reasons including obstructed labor, twin pregnancy, breech birth, and placental problems. The [[Surgery|operation]] typically takes 45 minutes to an hour, under a spinal block or [[Anesthesia|general anesthesia]], and results in a small overall increase in poor outcomes in low-risk pregnancies. The [[World Health Organization|WHO]] recommends it only when medically necessary. About 23 million were performed globally in 2012. The claim that [[Julius Caesar]] was born this way is probably a misconception, since his mother survived his birth."
+ },
+ {
+  "key": "Caesium_137_3bc173",
+  "headword": "Caesium-137",
+  "sort_key": "caesium 137",
+  "entry": "Radioactive isotope of caesium that forms as one of the more common [[Nuclear fission|fission]] products of [[Uranium-235|uranium-235]] in nuclear reactors and weapons. Its [[Half-life|half-life]] is about 30.04 years, and it decays by beta emission to stable barium-137. Its gamma rays, at 0.6617 MeV, come from the metastable barium-137m. Because its common compounds are water-soluble salts and caesium becomes volatile at high temperature, it spreads widely after release, as in the Chernobyl accident. It is used to calibrate radiation-detection equipment, in [[Radiation therapy|radiation therapy]], and in industrial gauges and flow meters."
+ },
+ {
+  "key": "Caitlyn_Jenner_cd5b03",
+  "headword": "Jenner, Caitlyn",
+  "sort_key": "jenner caitlyn",
+  "entry": "American media personality and retired Olympic gold medal-winning [[Decathlon|decathlete]]. She won the men's decathlon at the 1976 Summer [[Olympic Games|Olympics]] in [[Montreal]], setting a world record, and later built a career in television, including the [[Reality television|reality]] series *Keeping Up with the Kardashians* and *I Am Cait*. Jenner publicly came out as [[Transgender|transgender]] in April 2015 and is a transgender rights activist, although many other LGBTQ+ activists have criticized her views on transgender issues. A [[Republican Party (United States)|Republican]], she ran in the 2021 California gubernatorial recall election, finishing 13th with one percent of the vote."
+ },
+ {
+  "key": "Calabash_0bafc2",
+  "headword": "Calabash",
+  "sort_key": "calabash",
+  "entry": "Gourd vine (*Lagenaria siceraria*) of the family [[Cucurbitaceae]], native to tropical Africa and grown for its fruit. Also called bottle gourd, it is cultivated across the tropics. Young fruits are eaten as a [[Vegetable|vegetable]], while mature fruits are dried and used as ladles, bowls, beverage containers, or musical instruments. It was one of the world's first cultivated plants grown not primarily for food but for use as containers, and it was globally domesticated, reaching the [[New World]], in the [[Pre-Columbian era]]. The name is sometimes confused with that of the unrelated calabash tree."
+ }
+]
