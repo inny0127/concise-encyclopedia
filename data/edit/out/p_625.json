@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Quaternion_3743af",
+  "headword": "Quaternion",
+  "sort_key": "quaternion",
+  "entry": "Four-dimensional number system extending the [[Complex number|complex numbers]], with four real-number components, written a + bi + cj + dk. Multiplication of quaternions is not commutative. Irish mathematician and physicist [[William Rowan Hamilton]] first described them in 1843. They form a four-dimensional associative normed division algebra over the real numbers and can represent vectors and rotations in [[Three-dimensional space|three-dimensional space]]. Applications include [[Computer graphics|computer graphics]], [[Robotics|robotics]] and [[Magnetic resonance imaging]]. Unit quaternions form a group isomorphic to SU(2), the universal cover group of the rotation group SO(3)."
+ },
+ {
+  "key": "Qubit_5f83fc",
+  "headword": "Qubit",
+  "sort_key": "qubit",
+  "entry": "Basic unit of quantum information, the quantum version of the classical [[Bit|bit]]. A qubit can be realized by any two-level quantum-mechanical system, such as the [[Spin (physics)|spin]] of an [[Electron|electron]] or the polarization of a [[Photon|photon]]. A bit is always in one of its two states, but a qubit can be in a coherent [[Superposition principle|superposition]] of both. Measuring a qubit destroys its coherence and disturbs the superposition. The coining of the term is attributed to Benjamin Schumacher, who states in his 1995 paper that it was created in jest during a conversation with William Wootters."
+ },
+ {
+  "key": "Quebec_City_65f700",
+  "headword": "Quebec City",
+  "sort_key": "quebec city",
+  "entry": "Capital of the Canadian province of [[Quebec]] (pop., 2026: 595,190), on the north shore of the Saint Lawrence River. Explorer Samuel de Champlain founded a French settlement there in 1608, and it is one of the oldest European settlements in North America. The ramparts around Old Quebec are the only fortified city walls remaining in the Americas north of [[Mexico]], and the district was declared a [[World Heritage Site]] by [[UNESCO]] in 1985. It is the twelfth-largest city in Canada and the second-largest in the province, after [[Montreal]]. Its census metropolitan area had 839,311 residents in 2021."
+ },
+ {
+  "key": "Queen_Latifah_ed9970",
+  "headword": "Queen Latifah",
+  "sort_key": "queen latifah",
+  "entry": "American rapper, actress, and singer. Her album *Black Reign* (1993) was the first by a solo female rapper certified gold by the Recording Industry Association of America, and its single \"U.N.I.T.Y.\" won a Grammy Award. She was nominated for the Academy Award for Best Supporting Actress for *Chicago* (2002). Her portrayal of Bessie Smith in the [[HBO]] film *Bessie* (2015) won a Primetime Emmy Award. In 2006 she became the first [[Hip-hop|hip-hop]] artist to receive a star on the [[Hollywood Walk of Fame]], and in 2026 she was inducted into the [[Rock and Roll Hall of Fame]]."
+ },
+ {
+  "key": "Queen_of_Sheba_ca5305",
+  "headword": "Queen of Sheba",
+  "sort_key": "queen of sheba",
+  "entry": "Figure first mentioned in the [[Hebrew Bible]], where she brings a caravan of valuable gifts to [[Solomon]], the fourth king of Israel and Judah. She is named Bilqis in Arabic and Makeda in Geʽez. The account was extensively elaborated in [[Judaism]], Ethiopian Christianity, and [[Islam]], producing one of the most widespread cycles of legends in West Asia and Northeast Africa. Historians identify [[Sheba]] as one of the South Arabian kingdoms, in modern-day [[Yemen]], but no trace of her has been found, and her existence is disputed."
+ },
+ {
+  "key": "Queens_8201fb",
+  "headword": "Queens",
+  "sort_key": "queens",
+  "entry": "Borough of [[New York City]] (pop., 2020: 2,405,464), coextensive with Queens County on [[Long Island]]. It is the largest of the five boroughs by area and the second most populous. Queens County was established in 1683 and named for Catherine of Braganza; the borough was created in 1898. Queens is the most linguistically diverse place in the world, with about 47% of its residents foreign-born. It contains both of the city's airports, [[John F. Kennedy International Airport|John F. Kennedy]] and LaGuardia, and the USTA Billie Jean King National Tennis Center, site of the U.S. Open."
+ },
+ {
+  "key": "Queensland_a5242c",
+  "headword": "Queensland",
+  "sort_key": "queensland",
+  "entry": "State in northeastern [[Australia]], the second-largest and third-most-populous state, with an area of 1,723,030 sq km. Its capital and largest city is [[Brisbane]]. The area was first inhabited by [[Aboriginal Australians]]. In 1770 [[James Cook]] claimed the east coast of Australia for Great Britain, and Queensland remained part of [[New South Wales]] until June 6, 1859, when Queen Victoria signed letters patent creating a separate colony named for her. It became one of the six founding states of Australia on January 1, 1901. Its economy has strengths in mining, agriculture, and tourism, and it is nicknamed the Sunshine State."
+ },
+ {
+  "key": "Quetzalcoatlus_6a30b8",
+  "headword": "Quetzalcoatlus",
+  "sort_key": "quetzalcoatlus",
+  "entry": "Genus of azhdarchid [[Pterosaur|pterosaurs]] from the Late Cretaceous of North America. The type specimen, several wing fragments, was recovered in 1971 from the Javelina Formation of [[Texas]] and described in 1975 by Douglas Lawson as *Quetzalcoatlus northropi*. The genus name refers to the Aztec serpent god [[Quetzalcōātl]], and the species name honors Jack Northrop, designer of a tailless aircraft. *Q. northropi* is a candidate for the largest flying animal ever discovered, with recent wingspan estimates of 10–11 m (33–36 ft). Recent research suggests it hunted small prey on the ground. A second species, *Q. lawsoni*, was named in 2021."
+ },
+ {
+  "key": "Quicksort_19474a",
+  "headword": "Quicksort",
+  "sort_key": "quicksort",
+  "entry": "Efficient, general-purpose [[Sorting algorithm|sorting algorithm]] developed by British computer scientist Tony Hoare in 1959 and published in 1961. A divide-and-conquer method, it selects a pivot element, partitions the other elements into two sub-arrays of lesser and greater values, and sorts these recursively, in place. On average it takes O(n log n) comparisons to sort n items, but O(n²) in the worst case. Most implementations are not stable. On randomized data it is slightly faster than merge sort and heapsort. It was widely adopted, appearing as the default library sort in [[Unix]]."
+ },
+ {
+  "key": "Quince_5f4591",
+  "headword": "Quince",
+  "sort_key": "quince",
+  "entry": "Deciduous tree (*Cydonia oblonga*), the sole member of its genus in the [[Rosaceae|rose family]]. It bears hard, golden-yellow pome fruit similar in appearance to a pear; ripe fruits are tart and astringent and are eaten raw or made into jam, quince cheese, or alcoholic drinks. Native to the Hyrcanian forests south of the [[Caspian Sea]] in Iran, quince was spread by Neolithic farmers c. 5000 to 3000 BC. The seeds contain nitriles that yield toxic [[Hydrogen cyanide|hydrogen cyanide]] in the stomach, but only if eaten in large quantities."
+ },
+ {
+  "key": "Quincea_era_401d5c",
+  "headword": "Quinceañera",
+  "sort_key": "quinceanera",
+  "entry": "Coming-of-age celebration of a girl's 15th birthday in [[Latin America|Latin American]] cultures. Practices vary and can take on religious overtones, but typically involve food, dancing, music, and the girl of honor wearing a tiara. Contemporary festivities combine Catholic traditions with the traditions of indigenous heritages of pre-Columbian Mexico, and rely heavily on European influence from the period of the Second Mexican Empire. The [[Aztecs]] held ceremonies marking stages of life. In the 20th century, the quinceañera received privileges associated with womanhood, such as permission to attend adult parties wear makeup, jewelry, and high heels."
+ },
+ {
+  "key": "Quincy_Jones_e8ecc3",
+  "headword": "Jones, Quincy",
+  "sort_key": "jones quincy",
+  "entry": "American record producer, musician, and composer. Born in Chicago, he came to prominence in the 1950s as a [[Jazz|jazz]] arranger and conductor. He produced three of [[Michael Jackson]]'s most successful albums, *Off the Wall* (1979), *Thriller* (1982), and *Bad* (1987), and in 1985 produced and conducted the charity song \"We Are the World.\" His film scores include *In the Heat of the Night* (1967). Over a seven-decade career he won 28 [[Grammy Awards]], a Primetime Emmy Award for the miniseries *Roots* (1977), and a Tony Award as a producer of the 2016 revival of *The Color Purple*."
+ },
+ {
+  "key": "Quokka_2b9d6a",
+  "headword": "Quokka",
+  "sort_key": "quokka",
+  "entry": "Small macropod [[Marsupial|marsupial]] (*Setonix brachyurus*), the only member of its genus, native to southwestern [[Australia]]. It is about the size of a domestic [[Cat|cat]], herbivorous, and mainly nocturnal. Its range is a small area of [[Western Australia]], including Rottnest Island just off [[Perth]] and Bald Island near Albany, with isolated populations in forest and coastal heath on the mainland between Perth and Albany. The name derives from a Noongar word. In 1696 Dutch explorer Willem de Vlamingh mistook quokkas for giant rats and renamed the island 't Eylandt 't Rottenest, \"the rat nest island\" in Dutch."
+ },
+ {
+  "key": "Quotation_mark_b633a7",
+  "headword": "Quotation mark",
+  "sort_key": "quotation mark",
+  "entry": "Punctuation mark used in pairs in various writing systems to identify direct speech, a quotation, or a [[Phrase|phrase]]. The opening and closing marks may or may not be the same glyph. The single quotation mark is traced to ancient Greek practice, adopted by monastic copyists. The double quotation mark derives from a marginal notation in 15th-century manuscripts that marked passages of particular importance. After Francesco Filelfo's 1483 or 1484 edition of [[Aristotle]], which marked literal quotations in the margin, quotation marks for literal quotations prevailed. By the 19th century, design and usage were regional."
+ },
+ {
+  "key": "RSA_cryptosystem_68a25b",
+  "headword": "RSA cryptosystem",
+  "sort_key": "rsa cryptosystem",
+  "entry": "Family of public-key cryptosystems, one of the oldest, widely used for secure data transmission and digital signatures. The name comes from Ron Rivest, Adi Shamir, and Leonard Adleman, who publicly described the algorithm in 1977 while at the [[Massachusetts Institute of Technology]]. An equivalent system was developed secretly in 1973 at the British signals intelligence agency GCHQ by Clifford Cocks and was declassified in 1997. The private key is a pair of large [[Prime number|prime numbers]] kept secret, and the public key is their product. The security of RSA is related to the difficulty of factoring that product."
+ },
+ {
+  "key": "R_E_M_34caf6",
+  "headword": "R.E.M.",
+  "sort_key": "rem",
+  "entry": "American rock band formed in Athens, Georgia, in 1980 by students Bill Berry, Peter Buck, Mike Mills, and Michael Stipe. Noted for Buck's arpeggiated \"jangle\" guitar, it released its debut album *Murmur* in 1983 and was later named a pioneer of [[Alternative rock|alternative rock]] by acts such as Nirvana. *Out of Time* (1991) and *Automatic for the People* (1992) were its most commercially successful albums, and \"Losing My Religion\" was its highest-charting single. The band broke up amicably in 2011, having sold more than 90 million albums, and was inducted into the [[Rock and Roll Hall of Fame]] in 2007."
+ },
+ {
+  "key": "R_Kelly_471ec7",
+  "headword": "Kelly, R.",
+  "sort_key": "kelly r",
+  "entry": "American former singer, songwriter, and record producer, credited with commercial success in contemporary R&B, [[Hip-hop|hip-hop]], and [[Pop music|pop]]. He sold over 75 million albums and singles worldwide and won three [[Grammy Awards]] for \"I Believe I Can Fly.\" Prosecuted on child pornography charges in 2002, he was acquitted on all charges in 2008. After the 2019 documentary *Surviving R. Kelly* and further investigations, he was convicted in 2021 and 2022 on multiple charges involving child sexual abuse and sex trafficking, and received a combined 31-year prison sentence."
+ },
+ {
+  "key": "R_L_Stine_f3a79f",
+  "headword": "Stine, R. L.",
+  "sort_key": "stine r l",
+  "entry": "American novelist, writer of the *Goosebumps* horror series for children, launched in 1992. The series has sold over 400 million copies in 35 languages, making it the second-best-selling book series in history, and it spawned a media franchise including television series and films. Stine also wrote the teen horror series *Fear Street*, which has sold over 80 million copies. He has been called the \"[[Stephen King]] of [[Children's literature|children's literature]].\" Earlier, he created the humor magazine *Bananas* and wrote humor books under the alias Jovial Bob Stine."
+ },
+ {
+  "key": "R_programming_language_c4c61a",
+  "headword": "R",
+  "sort_key": "r programming language",
+  "entry": "Programming language for statistical computing and data visualization, widely used in data mining, bioinformatics, data analysis, and [[Data science|data science]]. Ross Ihaka and Robert Gentleman started it at the University of Auckland to teach introductory statistics, inspired by the S programming language; the name reflects both S and the authors' shared first letter. R became a GNU project in 1997. Its core is extended by many software packages, including the tidyverse collection. It is free, open-source software, implemented primarily in [[C (programming language)|C]], [[Fortran]], and R itself, with precompiled executables for [[Linux]], macOS, and [[Microsoft Windows]]."
+ },
+ {
+  "key": "Ra_l_Castro_0a4134",
+  "headword": "Castro, Raúl",
+  "sort_key": "castro raul",
+  "entry": "Cuban politician, general, and revolutionary, leader of [[Cuba]] from 2008 to 2021. One of the military leaders of the [[Cuban Revolution]], he served as minister of the Armed Forces from 1959 to 2008. He became acting president in 2006 during the illness of his brother [[Fidel Castro]] and was made president by the National Assembly in February 2008. Re-elected in 2013, he stepped down as president in April 2018, succeeded by Miguel Díaz-Canel. He was first secretary of the Communist Party of Cuba from 2011 and announced his retirement at its Eighth Congress in April 2021."
+ }
+]
