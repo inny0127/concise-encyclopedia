@@ -45,7 +45,7 @@
   "key": "Reversi_b47dcf",
   "headword": "Reversi",
   "sort_key": "reversi",
-  "entry": "Abstract strategy [[Board game|board game]] for two players, played on an 8×8 uncheckered board. The Englishmen Lewis Waterman and John W. Mollett both claimed to have invented it in 1883. Each player uses 64 identical disks, light on one side and dark on the other, and chooses one color for the game. Players take turns placing disks on empty squares. Opposing disks lying in a straight line between the new disk and another disk of the mover's color are turned over. When all playable squares are filled, the player with more disks showing their color wins. [[Othello]], a variant with a fixed initial setup, was patented in Japan in 1971 by Goro Hasegawa."
+  "entry": "Abstract strategy [[Board game|board game]] for two players, played on an 8×8 uncheckered board. The Englishmen Lewis Waterman and John W. Mollett both claimed to have invented it in 1883. Each player uses one color of 64 identical disks, light on one side and dark on the other. Players alternate placing disks on empty squares, and opposing disks lying in a straight line between the new disk and another disk of the mover's color are turned over. When no playable squares remain, the player with more disks showing wins. [[Othello]], a variant with a fixed initial setup, was patented in Japan in 1971 by Goro Hasegawa."
  },
  {
   "key": "Revolver_Beatles_album_c9fa8c",
@@ -57,7 +57,7 @@
   "key": "Revolver_e450f7",
   "headword": "Revolver",
   "sort_key": "revolver",
-  "entry": "Repeating [[Handgun|handgun]] with a revolving cylinder of chambers, each holding one cartridge. Most models hold six cartridges before reloading, so revolvers are often called six shooters or sixguns. Cocking the hammer, by hand or through the trigger pull, rotates the cylinder to align a chamber with the barrel. Revolver actions also appear on some [[Rifle|rifles]] and [[Shotgun|shotguns]]. Revolvers have been largely surpassed in convenience and ammunition capacity by semi-automatic pistols, but they remain popular as backup and off-duty handguns among American law enforcement officers. Famous models include the Colt Single Action Army and the Smith & Wesson Model 29 of *Dirty Harry* fame."
+  "entry": "Repeating [[Handgun|handgun]] with a revolving cylinder of chambers, each holding one cartridge. Most models hold six cartridges before reloading, so revolvers are often called six shooters or sixguns. Cocking the hammer, by hand or through the trigger pull, rotates the cylinder to align a chamber with the barrel. Revolvers have been largely surpassed in convenience and ammunition capacity by semi-automatic pistols, but they remain popular as backup and off-duty handguns among American law enforcement officers. Famous models include the Colt Single Action Army and the Smith & Wesson Model 29 of *Dirty Harry* fame."
  },
  {
   "key": "Reykjav_k_9a7923",
@@ -87,7 +87,7 @@
   "key": "Rhodes_3dd9ab",
   "headword": "Rhodes",
   "sort_key": "rhodes",
-  "entry": "Largest of Greece's Dodecanese islands and their historical capital. It is the ninth largest island in the Mediterranean Sea, located northeast of [[Crete|Crete]] and southeast of [[Athens|Athens]]. The island had 125,113 inhabitants by 2022. In antiquity it was famous for the [[Colossus of Rhodes|Colossus of Rhodes]], one of the Seven Wonders of the Ancient World. The Knights of Saint John of Jerusalem ruled it from 1310 to 1522, and it is nicknamed the Island of the Knights. The medieval Old Town of the city is a [[World Heritage Site|World Heritage Site]]. In the early 21st century it was one of the most popular tourist destinations in Europe."
+  "entry": "Largest of Greece's Dodecanese islands and their historical capital. It is the ninth largest island in the Mediterranean Sea, located northeast of [[Crete|Crete]] and southeast of [[Athens|Athens]]. In antiquity it was famous for the [[Colossus of Rhodes|Colossus of Rhodes]], one of the Seven Wonders of the Ancient World. The Knights of Saint John of Jerusalem ruled it from 1310 to 1522, and it is nicknamed the Island of the Knights. The medieval Old Town of the city is a [[World Heritage Site|World Heritage Site]]. In the early 21st century it was one of the most popular tourist destinations in Europe."
  },
  {
   "key": "Rhodesia_f47a36",
@@ -117,6 +117,6 @@
   "key": "Ric_Flair_fe7afe",
   "headword": "Flair, Ric",
   "sort_key": "flair ric",
-  "entry": "American retired [[Professional wrestling|professional wrestler]], known as the Nature Boy. Regarded by multiple peers and journalists as the greatest professional wrestler of all time, he had a career spanning fifty years and headlined Starrcade, the premier annual NWA/WCW event, on 10 occasions. Flair spent much of his career with Jim Crockett Promotions and World Championship Wrestling (WCW), where he was the first holder of the WCW World Heavyweight Championship. He was the first two-time [[WWE]] Hall of Fame inductee. WWE recognizes him as a 16-time world champion, though counts vary from 16 to 25; the most widely accepted figure is 21, which Flair himself has claimed."
+  "entry": "American retired [[Professional wrestling|professional wrestler]], known as the Nature Boy. Regarded by multiple peers and journalists as the greatest professional wrestler of all time, he had a career spanning fifty years and headlined Starrcade on 10 occasions. Flair spent much of his career with Jim Crockett Promotions and World Championship Wrestling (WCW), where he was the first holder of the WCW World Heavyweight Championship. He was the first two-time [[WWE]] Hall of Fame inductee. WWE recognizes him as a 16-time world champion, though counts vary from 16 to 25; the most widely accepted figure is 21, which Flair himself has claimed."
  }
 ]

@@ -21,13 +21,13 @@
   "key": "Purchasing_power_parity_16a360",
   "headword": "Purchasing power parity",
   "sort_key": "purchasing power parity",
-  "entry": "Measure of the prices of specific goods in different countries, used to compare the purchasing power of currencies. PPP is the ratio of the price of a market basket in one location to its price in another. It rests on the law of one price, which holds that identical goods should cost the same everywhere absent transaction costs or trade barriers. If a computer costs 500 US dollars in New York and 2000 HK dollars in Hong Kong, the PPP exchange rate would be 4 HK dollars per US dollar. Unlike the consumer price index, which tracks prices over time within a country, PPP compares price levels across countries and is used to compare [[Gross domestic product|gross domestic product]] and cost of living."
+  "entry": "Measure of the prices of specific goods in different countries, used to compare the purchasing power of currencies. PPP is the ratio of the price of a market basket in one location to its price in another. It rests on the law of one price, which holds that identical goods should cost the same everywhere absent transaction costs or trade barriers. A computer costing 500 US dollars in New York and 2000 HK dollars in Hong Kong implies a PPP rate of 4 HK dollars per US dollar. Unlike the consumer price index, which tracks prices over time within a country, PPP compares price levels across countries and is used to compare [[Gross domestic product|gross domestic product]] and cost of living."
  },
  {
   "key": "PwC_61835b",
   "headword": "PwC",
   "sort_key": "pwc",
-  "entry": "British multinational professional services network based in [[London]], the second-largest in the world and one of the Big Four accounting firms with [[Deloitte]], EY, and [[KPMG]]. PricewaterhouseCoopers operates in 149 countries with more than 370,000 people (FY 2024) and had revenues of US$55.4 billion that year. It was formed in 1998 by the merger of Coopers & Lybrand and Price Waterhouse, both with 19th-century origins, and shortened its trading name to PwC in 2010. It has been implicated in tax fraud and avoidance and fined by regulators for audits that failed to meet standards. During the [[Russo-Ukrainian war (2022–present)|Russo-Ukrainian war]], it assisted Russian oligarchs in hiding wealth and bypassing sanctions."
+  "entry": "British multinational professional services network based in [[London]], the second-largest in the world and one of the Big Four accounting firms with [[Deloitte]], EY, and [[KPMG]]. PricewaterhouseCoopers operates in 149 countries with more than 370,000 people (FY 2024). It was formed in 1998 by the merger of Coopers & Lybrand and Price Waterhouse and shortened its trading name to PwC in 2010. It has been implicated in tax fraud and avoidance and fined for substandard audits. During the [[Russo-Ukrainian war (2022–present)|Russo-Ukrainian war]], it assisted Russian oligarchs in hiding wealth and bypassing sanctions."
  },
  {
   "key": "Pyrite_63a769",
@@ -57,7 +57,7 @@
   "key": "QWERTY_c3981f",
   "headword": "QWERTY",
   "sort_key": "qwerty",
-  "entry": "Keyboard layout for Latin-script alphabets, named for the first six keys of its top letter row. It evolved for quick typing of English on [[Typewriter|typewriters]] and is based on a layout included on the Sholes and Glidden typewriter, sold by E. Remington and Sons from 1874. Christopher Latham Sholes, a [[Newspaper|newspaper]] editor and printer from [[Wisconsin]], filed a [[Patent|patent]] application for his early machine in 1867. The origin of the arrangement is debated: explanations include letter-pair frequency studies, feedback from telegraph operators, and avoiding typebar jams. The layout became popular with the Remington No. 2 of 1878 and remains a de facto standard on computers; Dvorak and Colemak are prominent alternatives."
+  "entry": "Keyboard layout for Latin-script alphabets, named for the first six keys of its top letter row. It evolved for quick typing of English on [[Typewriter|typewriters]] and is based on a layout included on the Sholes and Glidden typewriter, sold by E. Remington and Sons from 1874. Christopher Latham Sholes, a [[Newspaper|newspaper]] editor and printer from [[Wisconsin]], filed a [[Patent|patent]] application for his early machine in 1867. The arrangement's origin is debated, with explanations ranging from letter-pair frequency to telegraph operators' feedback. The layout became popular with the Remington No. 2 of 1878 and remains a de facto standard on computers; Dvorak and Colemak are prominent alternatives."
  },
  {
   "key": "Qantas_be71d8",
@@ -75,25 +75,25 @@
   "key": "Quadratic_formula_02c261",
   "headword": "Quadratic formula",
   "sort_key": "quadratic formula",
-  "entry": "Closed-form expression for the solutions of a [[Quadratic equation|quadratic equation]] in elementary algebra. For ax² + bx + c = 0, with a ≠ 0, the roots are x = (−b ± √(b² − 4ac))/2a, where the ± sign gives two roots. The quantity Δ = b² − 4ac is the discriminant: if it is positive, the roots are two distinct real numbers; if zero, one repeated real root; and if negative, two complex conjugate roots. Geometrically, the roots are the points where the [[Parabola|parabola]] y = ax² + bx + c crosses the x-axis. The formula is derived by completing the square."
+  "entry": "Closed-form expression for the solutions of a [[Quadratic equation|quadratic equation]]. For ax² + bx + c = 0, with a ≠ 0, the roots are x = (−b ± √(b² − 4ac))/2a, where the ± sign gives two roots. The quantity Δ = b² − 4ac is the discriminant: if it is positive, the roots are two distinct real numbers; if zero, one repeated real root; and if negative, two complex conjugate roots. Geometrically, the roots are the points where the [[Parabola|parabola]] y = ax² + bx + c crosses the x-axis. The formula is derived by completing the square."
  },
  {
   "key": "Quakers_7866a0",
   "headword": "Quakers",
   "sort_key": "quakers",
-  "entry": "Members of the Religious Society of Friends, a historically Protestant Christian movement that arose in mid-17th-century England in a break with the [[Church of England]]. Friends believe each person can be guided by an \"inward light,\" and they avoid [[Creed|creeds]] and hierarchical structures. Some worship in silence; others hold services with singing and a pastor. Quakers refused to swear oaths or take part in war, and opposed slavery. Some founded banks, including Barclays and Lloyds, and confectionery firms such as [[Cadbury]]. Quaker organizations in Britain and the United States received the 1947 Nobel Peace Prize. In 2017 there were an estimated 377,557 adult Quakers, 49% of them in Africa."
+  "entry": "Members of the Religious Society of Friends, a historically Protestant Christian movement that arose in mid-17th-century England in a break with the [[Church of England]]. Friends believe each person can be guided by an \"inward light,\" and they avoid [[Creed|creeds]] and hierarchy. Some worship in silence. Quakers refused to swear oaths or take part in war, and opposed slavery. Some founded banks, including Barclays and Lloyds, and confectionery firms such as [[Cadbury]]. Quaker organizations in Britain and the United States received the 1947 Nobel Peace Prize. In 2017 there were an estimated 377,557 adult Quakers, 49% of them in Africa."
  },
  {
   "key": "Qualcomm_c9b0cb",
   "headword": "Qualcomm",
   "sort_key": "qualcomm",
-  "entry": "American technology company headquartered in [[San Diego]], California. Founded on July 1, 1985, by Irwin Jacobs and six other former Linkabit employees, it financed early research into code-division multiple access (CDMA) wireless technology with revenue from its Omnitracs satellite system; CDMA was later adopted as a 2G standard in North America. The company holds essential patents for 5G, 4G, and other mobile standards and designs Snapdragon processors used in many smartphones, operating largely without its own factories. It is expanding into [[Internet of things|Internet of Things]] devices, [[Artificial intelligence|artificial intelligence]] chips, and automotive systems, and has faced antitrust cases in the [[European Union]], the United States, and Asia."
+  "entry": "American technology company headquartered in [[San Diego]], California. Founded on July 1, 1985, by Irwin Jacobs and six other former Linkabit employees, it financed early research into code-division multiple access (CDMA) wireless technology with revenue from its Omnitracs satellite system; CDMA was later adopted as a 2G standard in North America. The company holds essential patents for 5G, 4G, and other mobile standards and designs Snapdragon processors used in many smartphones. It is expanding into [[Internet of things|Internet of Things]] devices, [[Artificial intelligence|artificial intelligence]] chips, and automotive systems, and has faced antitrust cases in the [[European Union]], the United States, and Asia."
  },
  {
   "key": "Quantum_033b1e",
   "headword": "Quantum",
   "sort_key": "quantum",
-  "entry": "Minimum amount of any physical property involved in an interaction. A quantized property can take only discrete values, which are integer multiples of one quantum (plural quanta). A [[Photon|photon]] is a single quantum of light, and the energy of an [[Electron|electron]] bound within an [[Atom|atom]] is quantized, which keeps matter stable. The modern concept originates with [[Max Planck]]'s report of December 14, 1900, on blackbody radiation; he later introduced the constant h, now the [[Planck constant]]. In 1905 [[Albert Einstein]] proposed that light travels in localized packets, which he called quanta of light. Quantization is one of the foundations of [[Quantum mechanics|quantum mechanics]]."
+  "entry": "Minimum amount of any physical property involved in an interaction. A quantized property can take only discrete values, which are integer multiples of one quantum (plural quanta). A [[Photon|photon]] is a single quantum of light, and the energy of an [[Electron|electron]] bound within an [[Atom|atom]] is quantized, which keeps matter stable. The modern concept originates with [[Max Planck]]'s report of December 14, 1900, on blackbody radiation. In 1905 [[Albert Einstein]] proposed that light travels in localized packets, which he called quanta of light. Quantization is one of the foundations of [[Quantum mechanics|quantum mechanics]]."
  },
  {
   "key": "Quantum_computing_c89ffe",
