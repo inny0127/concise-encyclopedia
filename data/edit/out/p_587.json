@@ -15,7 +15,7 @@
   "key": "Matrix_multiplication_af11dc",
   "headword": "Matrix multiplication",
   "sort_key": "matrix multiplication",
-  "entry": "Binary operation in [[Linear algebra]] that produces a [[Matrix (mathematics)|matrix]] from two matrices. The product of an m × n matrix and an n × p matrix is an m × p matrix; it is defined only when the number of columns of the first matrix equals the number of rows of the second. Each entry is the [[Dot product]] of a row of the first matrix and a column of the second. The operation is associative but generally not commutative, and represents the composition of linear maps, first described by Jacques Philippe Marie Binet in 1812. It is applied in [[Statistics]], [[Physics]], and [[Economics]]."
+  "entry": "Binary operation in [[Linear algebra]] that produces a [[Matrix (mathematics)|matrix]] from two matrices. The product of an m × n matrix and an n × p matrix is an m × p matrix; it is defined only when the first matrix has as many columns as the second has rows. Each entry is the [[Dot product]] of a row of the first matrix and a column of the second. The operation is associative but generally not commutative, and represents the composition of linear maps, first described by Jacques Philippe Marie Binet in 1812. It is applied in [[Physics]] and [[Economics]]."
  },
  {
   "key": "Matt_Damon_8248e5",
@@ -51,7 +51,7 @@
   "key": "Matthew_Perry_fb8658",
   "headword": "Perry, Matthew",
   "sort_key": "perry matthew",
-  "entry": "Canadian and American actor, known for playing Chandler Bing on the [[NBC]] sitcom *Friends* (1994–2004), for which he received his first Primetime Emmy nomination in 2002. He also co-created and starred in *Mr. Sunshine* (2011), starred in *Go On* (2012) and a revival of *The Odd Couple* (2015–17), and led films such as *The Whole Nine Yards* (2000). Long addicted to drugs and alcohol, he became an advocate for rehabilitation and received the Champion of Recovery Award from the [[White House]] Office of National Drug Control Policy in 2013. He died from the acute effects of [[Ketamine]], exacerbated by accidental drowning."
+  "entry": "Canadian and American actor, known for playing Chandler Bing on the [[NBC]] sitcom *Friends* (1994–2004), for which he received his first Primetime Emmy nomination in 2002. He also co-created and starred in *Mr. Sunshine* (2011), starred in *Go On* (2012) and a revival of *The Odd Couple* (2015–17). Long addicted to drugs and alcohol, he became an advocate for rehabilitation and received the Champion of Recovery Award from the [[White House]] Office of National Drug Control Policy in 2013. He died from the acute effects of [[Ketamine]], exacerbated by accidental drowning."
  },
  {
   "key": "Matthew_Shepard_af24b2",
@@ -69,7 +69,7 @@
   "key": "Mauna_Kea_602773",
   "headword": "Mauna Kea",
   "sort_key": "mauna kea",
-  "entry": "Dormant [[Shield volcano|shield volcano]] on the island of Hawaiʻi. Its summit, 13,803 ft (4,207.3 m) above sea level, is the highest point in Hawaii. Its prominence from under the ocean, 30,610 ft (9,330 m), is rivaled only by [[Mount Everest]], and some authorities have called it the tallest mountain in the world. It last erupted 6,000 to 4,000 years ago. Its high, dry summit is among the best sites in the world for astronomy: since an access road was built in 1964, thirteen telescopes funded by eleven countries have been built there, forming the [[Maunakea Observatories]]. Construction on land sacred to Native Hawaiians remains debated."
+  "entry": "Dormant [[Shield volcano|shield volcano]] on the island of Hawaiʻi. Its summit, 13,803 ft (4,207.3 m) above sea level, is Hawaii's highest point. Its prominence from under the ocean, 30,610 ft (9,330 m), is rivaled only by [[Mount Everest]], and some authorities call it the tallest mountain in the world. It last erupted 6,000 to 4,000 years ago. Its summit is among the best sites in the world for astronomy: since an access road was built in 1964, thirteen telescopes funded by eleven countries there form the [[Maunakea Observatories]]. Construction on land sacred to Native Hawaiians remains debated."
  },
  {
   "key": "Max_Stirner_878e92",
@@ -81,7 +81,7 @@
   "key": "Max_Verstappen_796457",
   "headword": "Verstappen, Max",
   "sort_key": "verstappen max",
-  "entry": "Dutch and Belgian racing driver who competes in [[Formula One]] for Red Bull Racing under the Dutch flag. Aged 17, he became the youngest driver in Formula One history (2015); aged 18, he became the youngest Grand Prix winner (Spain, 2016). He won four consecutive World Drivers' Championships, 2021 to 2024, the first from the Netherlands, winning the first by overtaking [[Lewis Hamilton]] on the last lap of the final race. By the 2026 São Paulo Grand Prix he had 74 race wins, 50 pole positions, and 139 podiums."
+  "entry": "Dutch and Belgian racing driver who competes in [[Formula One]] for Red Bull Racing under the Dutch flag. Aged 17, he became the youngest driver in Formula One history (2015); aged 18, he became the youngest Grand Prix winner (Spain, 2016). He won four consecutive World Drivers' Championships, 2021 to 2024, the first from the Netherlands, winning the first by overtaking [[Lewis Hamilton]] on the last lap of the final race. By the 2026 São Paulo Grand Prix he had 74 race wins, 50 pole positions, and 139 podiums. His records include the most wins in a season (19)."
  },
  {
   "key": "Max_von_Sydow_fdc9c5",
@@ -105,7 +105,7 @@
   "key": "Maxwell_s_demon_c5abc2",
   "headword": "Maxwell's demon",
   "sort_key": "maxwells demon",
-  "entry": "Thought experiment proposed by [[James Clerk Maxwell]] in 1867 that appears to disprove the [[Second law of thermodynamics|second law of thermodynamics]]. A demon controls a door between two gas-filled chambers, letting only fast-moving molecules pass one way and slow-moving ones the other, so one chamber warms and the other cools, seemingly without work. Maxwell called the agent a \"finite being\"; [[Lord Kelvin]] later named it a \"demon.\" The idea stimulated work on the relationship between thermodynamics and [[Information theory]]. Most scientists argue that no device can violate the second law in this way; experimental versions, which differ from the original, have not been shown to do so."
+  "entry": "Thought experiment proposed by [[James Clerk Maxwell]] in 1867 that appears to disprove the [[Second law of thermodynamics|second law of thermodynamics]]. A demon controls a door between two gas-filled chambers, letting only fast-moving molecules pass one way and slow-moving ones the other, so one chamber warms and the other cools. Maxwell called the agent a \"finite being\"; [[Lord Kelvin]] later named it a \"demon.\" The idea stimulated work linking thermodynamics and [[Information theory]]. Most scientists argue that no device can violate the second law; experimental versions, which differ from the original, have not been shown to do so."
  },
  {
   "key": "May_195fbb",
