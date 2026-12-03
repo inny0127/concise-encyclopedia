@@ -10,3 +10,4 @@ p_478: agent regenerated sort_keys (merge ignores them).
 p_414 Turkish War of Independence 166 words; p_453 Baldwin 102 words; p_430 WMD edited via sed; p_445 "Division of Labour in Society" keeps Labour; p_400 School of Athens / Scream disputes; p_420 Uttar Pradesh Taj Mahal from Grokipedia only.
 p_528 Gauteng 34% GDP Grokipedia only
 p_540 Ford: italics inside link display text [[X|*Y*]] - check build handles it (grep '\|\*' in merged).
+p_561 John Holmes 'acquitted' from Grokipedia only
