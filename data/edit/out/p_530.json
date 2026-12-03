@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Geometric_distribution_645dd4",
+  "headword": "Geometric distribution",
+  "sort_key": "geometric distribution",
+  "entry": "Discrete probability distribution for the number of independent trials needed to get a first success. It takes two forms: the number X of Bernoulli trials until one success, supported on 1, 2, 3, …, and the number Y = X − 1 of failures before the first success, supported on 0, 1, 2, …. If each trial succeeds with probability p, then P(X = k) = (1 − p)ᵏ⁻¹p. It is the only memoryless discrete distribution, the discrete counterpart of the [[Exponential distribution|exponential distribution]]. Rolling a six-sided die until a 1 appears gives a geometric distribution with p = 1/6."
+ },
+ {
+  "key": "Geometric_series_a984d8",
+  "headword": "Geometric series",
+  "sort_key": "geometric series",
+  "entry": "Sum of the terms of a geometric progression, in which each term is the previous term multiplied by a constant common ratio *r*. The finite sum *a* + *ar* + … + *arⁿ* equals *a*(1 − *r*ⁿ⁺¹)/(1 − *r*) for *r* ≠ 1. For |*r*| < 1, the infinite series converges to *a*/(1 − *r*); for example, ½ + ¼ + ⅛ + … sums to 1. [[Zeno's paradoxes]] of the 5th century BCE have been interpreted as involving geometric series, which Greek mathematicians later studied formally. [[Archimedes]] used one to calculate the area inside a [[Parabola|parabola]] in the 3rd century BCE."
+ },
+ {
+  "key": "George_Armstrong_Custer_fa075b",
+  "headword": "Custer, George Armstrong",
+  "sort_key": "custer george armstrong",
+  "entry": "United States Army cavalry officer. Custer graduated last in his class at the [[United States Military Academy|West Point]] in 1861 and became a brevet brigadier general of volunteers at age 23 during the [[American Civil War]]. Commanding the Michigan Brigade at the [[Battle of Gettysburg]], he defeated J. E. B. Stuart's Confederate cavalry. After the war he led the 7th Cavalry Regiment against Lakota and other Plains peoples, and he was killed at the [[Battle of the Little Bighorn]] along with every soldier of the five companies he led. Assessments of him remain divided."
+ },
+ {
+  "key": "George_Best_487799",
+  "headword": "Best, George",
+  "sort_key": "best george",
+  "entry": "Northern Irish footballer, a right winger who spent most of his club career at Manchester United. Born in [[Belfast]], he scored 179 goals in 470 appearances for the club and won two League titles and the European Cup. Named European Footballer of the Year in 1968, he became one of the first media [[Celebrity|celebrity]] footballers. He was capped 37 times for Northern Ireland but never played in the finals of a major tournament. [[Alcoholism]] affected him on and off the field for the rest of his life, and he died of complications from immunosuppressive drugs taken after a 2002 liver transplant."
+ },
+ {
+  "key": "George_Burns_b8fd86",
+  "headword": "Burns, George",
+  "sort_key": "burns george",
+  "entry": "American comedian, actor, writer, and singer, born Nathan Birnbaum in [[New York City]]. His career spanned [[Vaudeville|vaudeville]], radio, film, and television, and with his wife, Gracie Allen, he formed the comedy duo Burns and Allen. His arched eyebrow and cigar smoke became trademarks. At age 79 he revived his career in *The Sunshine Boys* (1975), winning the Academy Award for Best Supporting Actor. He later played [[God]] in the *Oh, God!* films."
+ },
+ {
+  "key": "George_C_Scott_bba793",
+  "headword": "Scott, George C.",
+  "sort_key": "scott george c",
+  "entry": "American stage, film, and television actor, known for stern but complex authority figures. He won the Academy Award for Best Actor for playing General [[George S. Patton]] in *Patton* (1970) but became the first actor to decline it, believing that performances cannot be compared. His other Oscar-nominated roles were in *Anatomy of a Murder* (1959), *The Hustler* (1961), and *The Hospital* (1971). He also appeared in *Dr. Strangelove* (1964). He won two Primetime Emmy Awards, for *Hallmark Hall of Fame* (1971) and *12 Angry Men* (1997), and received five Tony nominations."
+ },
+ {
+  "key": "George_Clooney_0443b1",
+  "headword": "Clooney, George",
+  "sort_key": "clooney george",
+  "entry": "American actor and filmmaker. He broke through as Dr. Doug Ross in the NBC medical drama [[ER (TV series)|ER]] (1994–1999) and won the Academy Award for Best Supporting Actor for *Syriana* (2005). He received the Academy Award for Best Picture as a producer of *Argo* (2012). He has directed nine feature films, including *Good Night, and Good Luck* (2005). He has been a United Nations Messenger of Peace since 2008 and is noted for political and economic [[Activism|activism]]."
+ },
+ {
+  "key": "George_Foreman_80160b",
+  "headword": "Foreman, George",
+  "sort_key": "foreman george",
+  "entry": "American boxer, minister, businessman, and author. Olympic heavyweight gold medalist in 1968, he won the undisputed world heavyweight title in 1973 by knocking out [[Joe Frazier]] in the second round. He lost the title to [[Muhammad Ali]] in 1974 and retired after losing to Jimmy Young in 1977. Ordained as a Christian minister, he returned to boxing and at age 45 regained the unified WBA, IBF, and lineal heavyweight titles in 1994. The George Foreman Grill, which bears his name, sold more than 100 million units worldwide by 2011."
+ },
+ {
+  "key": "George_Gurdjieff_ea37e3",
+  "headword": "Gurdjieff, George",
+  "sort_key": "gurdjieff george",
+  "entry": "Philosopher, mystic, composer, and spiritual teacher. Born in Alexandropol in the [[Russian Empire]], he taught that people live in a hypnotic \"waking sleep\" and can awaken to a higher consciousness in order to \"remember ourselves.\" His pupil P. D. Ouspensky called his teachings the \"Fourth Way.\" Gurdjieff also composed music and taught movements, or sacred dances. After his death, the Gurdjieff Foundation in Paris was established under his pupil Jeanne de Salzmann, and groups formed in many countries."
+ },
+ {
+  "key": "George_H_W_Bush_da9086",
+  "headword": "Bush, George H. W.",
+  "sort_key": "bush george h w",
+  "entry": "[[President of the United States|41st president of the United States]], 1989–1993. He had served as the 43rd vice president under [[Ronald Reagan]] from 1981 to 1989, and earlier as Director of Central Intelligence and U.S. ambassador to the United Nations. Foreign policy drove his presidency: he played a key role in German reunification and in the [[Gulf War]] that ended Iraq's occupation of Kuwait. He signed the Americans with Disabilities Act and the Clean Air Act Amendments of 1990, but raised taxes to reduce the budget deficit despite a 1988 campaign pledge. He lost the 1992 election to [[Bill Clinton]]. He was the father of [[George W. Bush]]."
+ },
+ {
+  "key": "George_Harrison_7811ee",
+  "headword": "Harrison, George",
+  "sort_key": "harrison george",
+  "entry": "English musician and member of [[The Beatles]], known as the \"quiet Beatle.\" He played lead guitar and later rhythm and bass guitar, organ, and sitar, and wrote songs including \"Something\" and \"Here Comes the Sun.\" After the band broke up, his triple album *All Things Must Pass* produced his biggest hit, \"My Sweet Lord.\" He organized the 1971 Concert for Bangladesh with [[Ravi Shankar]], a precursor to benefit concerts such as [[Live Aid]]. In 1988 he co-founded the Traveling Wilburys with [[Roy Orbison]], [[Bob Dylan]], and [[Tom Petty]]."
+ },
+ {
+  "key": "George_II_of_Great_Britain_b20d3c",
+  "headword": "George II",
+  "sort_key": "george ii",
+  "entry": "King of Great Britain and Ireland, 1727–1760, and Elector of [[Hanover]]. Born in Hanover, he was the most recent British monarch born outside Britain. Parliament largely controlled domestic policy, but later scholarship concludes that he influenced foreign policy and military appointments more than earlier historians believed. He took part in the Battle of Dettingen during the [[War of the Austrian Succession]], becoming the most recent British monarch to lead an army in battle. The Jacobite rising of 1745 failed to depose him. He was succeeded by his grandson, [[George III]]."
+ },
+ {
+  "key": "George_IV_66e5cf",
+  "headword": "George IV",
+  "sort_key": "george iv",
+  "entry": "King of the United Kingdom of Great Britain and Ireland, 1820–1830. He had been prince regent for his father, [[George III]], from 1811 during the king's mental illness. He commissioned John Nash to build the Royal Pavilion in [[Brighton]] and Jeffry Wyatville to rebuild [[Windsor Castle]]. His extravagance and poor relationship with his wife, Caroline of Brunswick, earned him public contempt; he excluded her from his coronation. Under Lord Liverpool's government, Britain achieved its ultimate victory over [[Napoleon]], but George was forced to accept Catholic emancipation, which he had opposed."
+ },
+ {
+  "key": "George_I_of_Great_Britain_97b842",
+  "headword": "George I",
+  "sort_key": "george i",
+  "entry": "King of Great Britain and Ireland, 1714–1727, and Elector of [[Hanover]]. He was the first British monarch of the House of Hanover, inheriting the throne as the senior Protestant descendant of [[James VI and I]]. During his reign the powers of the monarchy diminished, and Britain moved toward cabinet government led by a prime minister. [[Robert Walpole]], now recognized as Britain's first de facto prime minister, held much of the real political power toward the end of the reign. Jacobites attempted, but failed, to depose him. He died on a journey to Hanover, where he was buried, and was succeeded by his son George II."
+ },
+ {
+  "key": "George_Mallory_ccb70e",
+  "headword": "Mallory, George",
+  "sort_key": "mallory george",
+  "entry": "English [[Mountaineering|mountaineer]] who took part in the first three British expeditions to [[Mount Everest|Everest]] in the early 1920s. On the 1922 expedition his team set a world altitude record of 27,300 ft (8,321 m) using supplemental oxygen. On the 1924 expedition he and Andrew \"Sandy\" Irvine were last seen ascending near the summit, and whether they reached it remains unknown. Mallory's body was found on the mountain in 1999, but it provided no evidence that he had reached the summit. He purportedly answered, \"Because it's there,\" when asked why he wanted to climb Everest."
+ },
+ {
+  "key": "George_Michael_f6e22a",
+  "headword": "Michael, George",
+  "sort_key": "michael george",
+  "entry": "English singer-songwriter and record producer. He rose to fame as the lead vocalist of the pop duo Wham!, formed with Andrew Ridgeley in 1981. His solo debut, *Faith* (1987), won the [[Grammy Awards|Grammy Award]] for Album of the Year and sold more than 25 million copies. He performed at [[Live Aid]] in 1985. He came out as gay in 1998 and was an active LGBTQ rights campaigner and [[HIV/AIDS|HIV/AIDS]] charity fundraiser. He was inducted into the [[Rock and Roll Hall of Fame]] in 2023. He had 13 number-one songs in the UK and 10 on the US Billboard Hot 100."
+ },
+ {
+  "key": "George_R_R_Martin_e39d67",
+  "headword": "Martin, George R. R.",
+  "sort_key": "martin george r r",
+  "entry": "American writer and television producer. Martin is best known as the author of the epic fantasy series *A Song of Ice and Fire*, which [[HBO]] adapted as the television series *Game of Thrones* and its prequel *House of the Dragon*. He also contributed to the shared-world anthology series *Wild Cards* and to the video game *Elden Ring*. In 2005 Lev Grossman of *Time* called him \"the American Tolkien.\" He is a longtime resident of [[Santa Fe, New Mexico]]."
+ },
+ {
+  "key": "George_S_Patton_5ea631",
+  "headword": "Patton, George S.",
+  "sort_key": "patton george s",
+  "entry": "United States Army general, a central figure in developing the army's armored warfare doctrine between the wars. In World War II he led the Seventh Army in the invasion of [[Sicily]], where he slapped two shell-shocked soldiers and was temporarily removed from battlefield command. After the invasion of [[Normandy]] in June 1944, he commanded the Third Army, which drove rapidly across France and relieved American troops at Bastogne during the [[Battle of the Bulge]]. As military governor of [[Bavaria]] he was relieved for aggressive statements toward the [[Soviet Union]] and for questioning denazification. He also held antisemitic views. He died in December 1945 after an auto accident."
+ },
+ {
+  "key": "George_Stephanopoulos_00a414",
+  "headword": "Stephanopoulos, George",
+  "sort_key": "stephanopoulos george",
+  "entry": "American television host and former Democratic political adviser. Stephanopoulos was communications director for [[Bill Clinton]]'s 1992 presidential campaign and then White House communications director. He was later senior adviser for policy and strategy, leaving the [[White House]] in December 1996. He then moved into journalism at ABC News, where he co-anchors *Good Morning America* and hosts *This Week*. He graduated from [[Columbia University]] and, as a Rhodes Scholar, earned a master's degree in theology at the [[University of Oxford]]."
+ },
+ {
+  "key": "George_Takei_b66634",
+  "headword": "Takei, George",
+  "sort_key": "takei george",
+  "entry": "American actor, author and activist. Takei is known for playing Hikaru Sulu, helmsman of the USS *Enterprise*, in the original [[Star Trek]] series, a role he returned to periodically into the 1990s. He was born to Japanese American parents and was held with his family at the Tule Lake Segregation Center during World War II. After coming out as gay in 2005, he became a prominent advocate of LGBTQ rights. He has also campaigned for immigrants' rights, including through the Broadway musical *Allegiance*, which depicts the internment experience."
+ }
+]
