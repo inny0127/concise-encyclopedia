@@ -57,7 +57,7 @@
   "key": "HTTPS_0e8433",
   "headword": "HTTPS",
   "sort_key": "https",
-  "entry": "Extension of the [[HTTP|Hypertext Transfer Protocol]] that encrypts communication over a computer network using [[Transport Layer Security]] (TLS) or, formerly, Secure Sockets Layer (SSL). It authenticates the accessed website through server certificates signed by a trusted third party, and protects the privacy and integrity of data in transit against man-in-the-middle attacks, eavesdropping, and tampering. Fully authenticated connections were once expensive and mostly confined to payment and corporate systems; a 2016 campaign by the Electronic Frontier Foundation helped spread the protocol, and since 2018 web users have used it more often than unencrypted HTTP. Eavesdroppers can still infer a server's IP address and port number."
+  "entry": "Extension of the [[HTTP|Hypertext Transfer Protocol]] that encrypts communication over a computer network using [[Transport Layer Security]] (TLS) or, formerly, Secure Sockets Layer (SSL). It authenticates the accessed website through server certificates signed by a trusted third party, and protects the privacy and integrity of data in transit against man-in-the-middle attacks, eavesdropping, and tampering. Fully authenticated connections were once expensive and rare; a 2016 campaign by the Electronic Frontier Foundation helped spread the protocol, and since 2018 web users have used it more often than unencrypted HTTP. Eavesdroppers can still infer a server's IP address and port number."
  },
  {
   "key": "H_H_Holmes_17a8f3",
@@ -87,7 +87,7 @@
   "key": "Habsburg_monarchy_2cd440",
   "headword": "Habsburg monarchy",
   "sort_key": "habsburg monarchy",
-  "entry": "Composite of empires, kingdoms, duchies, and other polities ruled by the [[House of Habsburg]] and united only by a common monarch. It began with the acquisition of the Duchy of Austria in 1282; Charles V, who also inherited Spain, ruled it at its greatest extent. His abdication in 1556 split the dynasty into Spanish and Austrian branches. The Austrian branch's rulers almost continuously held the throne of the [[Holy Roman Empire]] from 1438 to 1806, though that empire's realms are not considered part of the monarchy. It was known as the Austrian Empire from 1804 and as [[Austria-Hungary]] from 1867, and disbanded in late 1918 as [[World War I]] ended."
+  "entry": "Collection of empires, kingdoms, duchies, and other polities ruled by the [[House of Habsburg]] and united only by a common monarch. It began with the acquisition of the Duchy of Austria in 1282; Charles V ruled it at its greatest extent; after his abdication in 1556 the dynasty split into Spanish and Austrian branches. The Austrian branch's rulers almost continuously held the throne of the [[Holy Roman Empire]] from 1438 to 1806, though that empire's realms are not considered part of the monarchy. It was known as the Austrian Empire from 1804 and as [[Austria-Hungary]] from 1867, and disbanded in late 1918 as [[World War I]] ended."
  },
  {
   "key": "Hachik_ee6241",
