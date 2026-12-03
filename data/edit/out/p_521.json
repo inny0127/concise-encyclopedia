@@ -3,7 +3,7 @@
   "key": "Fast_Fourier_transform_e14165",
   "headword": "Fast Fourier transform",
   "sort_key": "fast fourier transform",
-  "entry": "Algorithm for computing the [[Fourier transform|discrete Fourier transform]] (DFT), or its inverse, of a sequence. It reduces the complexity of computing the DFT from O(n²) to O(n log n), where n is the sequence length. Mathematically equivalent to the DFT, many FFT algorithms are also much more accurate in the presence of round-off error. The basic ideas were popularized in 1965 by James Cooley and John Tukey, who are generally credited with the modern generic algorithm. Some similar methods date to an unpublished 1805 work by [[Carl Friedrich Gauss|Gauss]] on asteroid orbits. In 1994 Gilbert Strang called the FFT \"the most important numerical algorithm of our lifetime.\""
+  "entry": "Algorithm for computing the [[Fourier transform|discrete Fourier transform]] (DFT), or its inverse, of a sequence. It reduces the complexity of computing the DFT from O(n²) to O(n log n), where n is the sequence length. The basic ideas were popularized in 1965 by James Cooley and John Tukey, who are generally credited with the modern generic algorithm. Some similar methods date to an unpublished 1805 work by [[Carl Friedrich Gauss|Gauss]] on asteroid orbits. In 1994 Gilbert Strang called the FFT \"the most important numerical algorithm of our lifetime.\""
  },
  {
   "key": "Faster_than_light_850bea",
@@ -15,7 +15,7 @@
   "key": "Fawlty_Towers_bca2a1",
   "headword": "Fawlty Towers",
   "sort_key": "fawlty towers",
-  "entry": "British television [[Sitcom|sitcom]] written by [[John Cleese]] and Connie Booth, broadcast on [[BBC]] Two in 1975 and 1979 (two series of six episodes). Set in a dysfunctional hotel in Torquay, [[Devon]], it was inspired by the owner of a hotel where the [[Monty Python]] group stayed in 1970. Its farcical plots center on the tense, rude owner Basil Fawlty (Cleese), his bossy wife Sybil, the chambermaid Polly, and the Spanish waiter Manuel. The British Film Institute ranked it first among the 100 Greatest British Television Programmes in 2000, and a 2019 Radio Times panel of comedy experts named it the greatest British TV sitcom."
+  "entry": "British television [[Sitcom|sitcom]] written by [[John Cleese]] and Connie Booth, broadcast on [[BBC]] Two in 1975 and 1979. Set in a dysfunctional hotel in Torquay, [[Devon]], it was inspired by the owner of a hotel where the [[Monty Python]] group stayed in 1970. Its farcical plots center on the tense, rude owner Basil Fawlty (Cleese), his bossy wife Sybil, the chambermaid Polly, and the Spanish waiter Manuel. It topped the British Film Institute's 2000 list of the 100 Greatest British Television Programmes, and a 2019 Radio Times expert panel named it the greatest British sitcom."
  },
  {
   "key": "Fax_9810aa",
@@ -51,7 +51,7 @@
   "key": "Federal_Reserve_b23d8b",
   "headword": "Federal Reserve",
   "sort_key": "federal reserve",
-  "entry": "Central banking system of the United States, created by the Federal Reserve Act on December 23, 1913, after a series of financial panics. Congress set three monetary objectives: maximum employment, stable prices and moderate long-term interest rates. A presidentially appointed board of governors oversees the system; the Federal Open Market Committee sets policy by adjusting the federal funds rate target, and twelve regional Federal Reserve Banks oversee privately owned commercial banks. Supporters credit its lender-of-last-resort actions with stabilizing the financial system in 2008, while critics point to more than 9,000 bank failures from 1930 to 1933 and to its approach to [[Inflation|inflation]]."
+  "entry": "Central banking system of the United States, created by the Federal Reserve Act on December 23, 1913, after a series of financial panics. Congress set three monetary objectives: maximum employment, stable prices and moderate long-term interest rates. The Federal Open Market Committee sets policy by adjusting the federal funds rate target, and twelve regional Federal Reserve Banks oversee privately owned commercial banks. Supporters credit its lender-of-last-resort actions with stabilizing the financial system in 2008, while critics point to more than 9,000 bank failures from 1930 to 1933 and to its approach to [[Inflation|inflation]]."
  },
  {
   "key": "Federal_government_of_the_United_States_3b36e5",
