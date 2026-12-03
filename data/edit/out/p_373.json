@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Solar_wind_0ab122",
+  "headword": "Solar wind",
+  "sort_key": "solar wind",
+  "entry": "Stream of charged particles flowing outward from the Sun's outermost atmospheric layer, the corona. The plasma consists mostly of [[Electron|electrons]], [[Proton|protons]], and [[Alpha particle|alpha particles]], with trace amounts of heavy ions and nuclei of elements such as carbon, nitrogen, oxygen, neon, magnesium, silicon, sulfur, and iron. It varies in density, temperature, and speed over time and across solar latitude and longitude. Its particles escape the Sun's gravity because of the corona's high temperature. The boundary separating the corona from the solar wind is the Alfvén surface; beyond a few solar radii the wind reaches speeds of 250–750 km/s and is supersonic, and the flow stops being supersonic at the termination shock. Related phenomena include the [[Aurora|aurora]], [[Comet|comet]] tails that always point away from the Sun, and geomagnetic storms. Ludwig Biermann proposed a persistent outflow in 1951, Eugene Parker developed the modern theory in 1958, and [[NASA]]'s Mariner 2 confirmed it in 1962."
+ },
+ {
+  "key": "Soldering_2de1cb",
+  "headword": "Soldering",
+  "sort_key": "soldering",
+  "entry": "Process of joining two metal surfaces with a filler metal called solder, which is melted, flows into the joint, and solidifies into a strong, durable bond. Unlike welding, it does not melt the base metals, and it typically takes place below 450 °C. It is used in electronics to connect components to [[Printed circuit board|printed circuit boards]], in [[Plumbing|plumbing]], in sheet metalwork, in musical instruments, and in jewelry. Heat comes from soldering irons, torches, or hot air guns, and automated methods such as wave soldering make many joints at once. Common solders are [[Alloy|alloys]] such as tin-lead, tin-silver, and tin-copper; lead-free solder has become more common because of the health and environmental dangers of lead. Copper, zinc, [[Brass|brass]], silver, and gold are easy to solder, while [[Stainless steel|stainless steel]] and some aluminum alloys are harder because of their thin, strong oxide films. Soldering was apparently used 5,000 years ago in Mesopotamia."
+ },
+ {
+  "key": "Soldier_de75f2",
+  "headword": "Soldier",
+  "sort_key": "soldier",
+  "entry": "Member of an [[Army|army]]: a conscripted or volunteer enlisted person, a non-commissioned officer, a warrant officer, or an [[Officer (armed forces)|officer]]. The word comes from [[Middle English]] *soudeour*, from Old French, meaning mercenary, and ultimately from the Late Latin *solidus*, a Roman coin used in the Byzantine Empire. In most armies \"soldier\" is a general term for all members, distinct from specialized occupations such as trooper, tanker, commando, [[Infantry|infantryman]], artilleryman, paratrooper, medic, and sniper. Nicknames vary by country and era: U.S. soldiers were called Doughboys in [[World War I]] and are often called G.I.s, a term that came into common use during and after [[World War II]]. Service, especially in the infantry, was generally restricted to men throughout world history. By World War II women were deployed in Allied forces, and some Soviet women were honored as Heroes of the Soviet Union. Sex-segregated women's branches were disbanded in the last decades of the 20th century."
+ },
+ {
+  "key": "Solid_angle_28287a",
+  "headword": "Solid angle",
+  "sort_key": "solid angle",
+  "entry": "Measure, in geometry, of the amount of the field of view from a point that a given object covers. The point is the apex, and the object is said to subtend its solid angle there. In the [[International System of Units]], it is expressed in a dimensionless unit called the steradian (symbol: sr), equal to one square [[Radian|radian]]. Its magnitude is the ratio of the area an object covers on a sphere centered at the apex to the square of the sphere's radius, so one steradian corresponds to one unit of area on the unit [[Sphere|sphere]] and an object blocking all rays from the apex covers 4π steradians. A small nearby object can subtend the same solid angle as a larger distant one: the [[Moon]] and the [[Sun]] appear about the same size from [[Earth]], as seen during a [[Solar eclipse|solar eclipse]]. Solid angle does not measure shape, so a spherical cap and a spherical lune may subtend the same solid angle."
+ },
+ {
+  "key": "Solid_mechanics_cbd7e8",
+  "headword": "Solid mechanics",
+  "sort_key": "solid mechanics",
+  "entry": "Branch of [[Continuum mechanics|continuum mechanics]] that studies the behavior of solid materials, especially their motion and deformation under the action of [[Force|forces]], temperature changes, phase changes, and other agents. A solid can support a substantial shearing force over a given time scale, which distinguishes it from a fluid, so the field examines shear stress, deformation, and the failure of solid materials and structures. It uses [[Tensor|tensors]] to describe stresses, strains, and the relationships between them. Under low stress, almost all solids deform elastically, with strain directly proportional to stress. Subfields include the stability of structures, vibrations, fracture and damage mechanics, thermomechanics, biomechanics, geomechanics, and the study of [[Composite material|composite materials]], and computational methods such as the finite element method are widely used. The field is fundamental to civil, aerospace, nuclear, biomedical, and mechanical engineering, to geology, and to [[Materials science|materials science]]. One of its most common practical applications is the Euler–Bernoulli beam equation."
+ },
+ {
+  "key": "Solid_state_drive_ca2038",
+  "headword": "Solid-state drive",
+  "sort_key": "solid state drive",
+  "entry": "Computer storage device that uses [[Integrated circuit|integrated circuits]], typically NAND flash memory, to store data persistently. Unlike [[Hard disk drive|hard disk drives]] (HDDs), SSDs have no moving parts, which gives faster data access, lower latency, greater resistance to physical shock, lower power consumption, and silent operation. Performance and endurance vary with the number of bits stored per cell: single-level cells (SLC) store one [[Bit|bit]] and perform best, while multi-level, triple-level, and quad-level cells (QLC) store more but have lower performance and endurance. Technologies such as 3D XPoint change electrical resistance instead of storing charge, offering faster speeds and higher endurance. SSDs are generally more expensive per gigabyte and have a finite number of write cycles. They are used in [[Personal computer|personal computers]], servers, and [[Mobile device|mobile devices]], often connected like HDDs through interfaces such as SATA, PCIe, and NVMe, and are increasingly replacing HDDs. The first commercial flash-based SSD, a 20 MB drive, was introduced by SanDisk in 1991."
+ },
+ {
+  "key": "Solid_state_physics_5584ea",
+  "headword": "Solid-state physics",
+  "sort_key": "solid state physics",
+  "entry": "Study of rigid matter, or solids, through methods such as solid-state chemistry, [[Quantum mechanics|quantum mechanics]], [[Crystallography|crystallography]], electromagnetism, and metallurgy. It examines how the large-scale properties of solids result from their atomic-scale properties, forming a theoretical basis of [[Materials science|materials science]], and with solid-state chemistry it has direct applications in [[Transistor|transistor]] and [[Semiconductor|semiconductor]] technology. Atoms may be arranged regularly in [[Crystal|crystals]], as in metals and ordinary water ice, or irregularly, as in window glass. The bulk of the field focuses on crystals, whose periodicity facilitates mathematical modeling. Crystals are held together by ionic bonds, [[Covalent bond|covalent bonds]], or metallic bonding, or, in the noble gases, by van der Waals forces. Solids had long been studied, but a separate field of this name emerged in the 1940s with the American Physical Society's Division of Solid State Physics, and it grew through research on semiconductors and superconductivity. It is now regarded as the subfield of [[Condensed matter physics|condensed matter physics]], often called hard condensed matter, that deals with solids with regular crystal lattices."
+ },
+ {
+  "key": "Solidago_7977fd",
+  "headword": "Solidago",
+  "sort_key": "solidago",
+  "entry": "Genus of about 100 to 120 species of [[Flowering plant|flowering plants]] in the family [[Asteraceae]], commonly called goldenrod. Most are herbaceous perennials growing from woody caudices or rhizomes in open areas such as meadows, prairies, and savannas. They are mostly native to [[North America]], including Mexico; a few are native to South America and Eurasia, and some American species have been introduced into [[Europe]] and elsewhere. Stems range from crawling to erect and from hairless to variously hairy. The flower heads, usually of the radiate type with ray and disc florets, have mostly yellow corollas and are grouped in compound inflorescences. Goldenrods bloom in late summer and early fall, and the similar golden-yellow heads make the many species difficult to tell apart. They spread by wind-disseminated [[Seed|seeds]] or by underground rhizomes, which can form colonies of clones. Some species produce abundant nectar when moisture is plentiful or the weather is warm and sunny."
+ },
+ {
+  "key": "Solidarity_2022ac",
+  "headword": "Solidarity",
+  "sort_key": "solidarity",
+  "entry": "Mutual moral and material support among the members of a group in times of need. The French terms *solidaire* and *solidairement* appeared in legal language by the 16th century, and in the [[Napoleonic Code]] solidarity meant the joint liability of debtors toward a common creditor. After the [[French Revolution]], [[Conservatism|conservatism]] detached the concept from the law as a reaction against rapid social change. The utopian socialist Pierre Leroux also used it in a non-legal sense, and [[Auguste Comte]], the so-called founder of sociology, adopted it for social interdependence and linked it to [[Altruism|altruism]], the opposite of egoism. The Paris Communards replaced the revolutionary slogan \"fraternity\" with \"solidarity,\" and by the turn of the 20th century the term had become generic for almost everything considered good and progressive. [[Émile Durkheim]] distinguished mechanical solidarity, rooted in the homogeneity of traditional small-scale societies, from organic solidarity, rooted in the interdependence of specialized work in modern industrial societies, in *The Division of Labour in Society* (1893)."
+ },
+ {
+  "key": "Solomon_161a5f",
+  "headword": "Solomon",
+  "sort_key": "solomon",
+  "entry": "Biblical king of ancient Israel (r. c. 970–931 BC), the son and successor of [[David]]. According to the [[Hebrew Bible]], his reign brought commercial prosperity through alliances and trade, but his accumulation of wealth, horses, and foreign wives, many of whom introduced [[Idolatry|idolatry]], led to divine punishment. After his death his son Rehoboam's harsh policies led the northern Israelites to follow Jeroboam, splitting the kingdom into Israel in the north and Judah in the south. Solomon is portrayed as wealthy, wise, and a dedicated follower of [[Yahweh]], and is traditionally regarded as the author of Proverbs, Ecclesiastes, and Song of Songs. In the [[New Testament]] he is a teacher of wisdom, and the [[Quran]] regards him as a major prophet. His historicity is debated: scholarship generally allows for a historical Solomon, but details of his reign are contested, and the opulence of his empire is considered highly likely to be an anachronistic exaggeration."
+ },
+ {
+  "key": "Solomon_Islands_a573f4",
+  "headword": "Solomon Islands",
+  "sort_key": "solomon islands",
+  "entry": "Archipelagic country in [[Melanesia]], Oceania, northeast of [[Australia]] (pop., 2025: 828,857), with six major islands, more than 1,000 smaller ones, and a total area of 28,896 sq km. The capital and largest city, Honiara, is on Guadalcanal, the largest island. The islands have been settled since at least between 30,000 and 28,800 BC. The Spanish navigator Álvaro de Mendaña was the first European to visit, in 1568; others later called them the Solomons after reports of his voyage that were conflated with stories of the wealthy biblical [[Solomon|King Solomon]]. Britain declared the southern islands a protectorate in June 1893. During [[World War II|World War II]], the Solomon Islands campaign (1942–1945) brought fierce fighting among the United States, British Imperial forces, and Japan, including the [[Guadalcanal campaign|Battle of Guadalcanal]]. Self-government came in 1976 and independence in 1978. The country is a [[Constitutional monarchy|constitutional monarchy]] whose king, [[Charles III]], is represented by a governor-general appointed on the advice of the prime minister."
+ },
+ {
+  "key": "Solon_4244e7",
+  "headword": "Solon",
+  "sort_key": "solon",
+  "entry": "Archaic Athenian statesman, lawmaker, political philosopher, and poet, one of the Seven Sages of Greece. He is credited with laying the foundations of democracy in [[Athens]]. According to Diogenes Laërtius, he was chosen archon, or chief magistrate, in 594 BC. He repealed all of [[Draco (legislator)|Draco's laws]] except those on homicide and enacted debt relief later celebrated as *seisachtheia* (\"shaking off of burdens\"). Reforms attributed to him also include organizing citizens into four property-based classes eligible for office and creating a Council of Four Hundred. Around 595 BC Athenian forces under Solon defeated the Megarians in the dispute over Salamis, and [[Sparta|Spartan]] arbitrators later awarded the island to Athens. [[Aristotle]] called him \"the first people's champion,\" and [[Demosthenes]] credited his reforms with starting a golden age. Solon's works survive only in fragments, and the main sources, including [[Herodotus]] and [[Plutarch]], wrote long after his death."
+ },
+ {
+  "key": "Solstice_490e0f",
+  "headword": "Solstice",
+  "sort_key": "solstice",
+  "entry": "Time when the [[Sun]] reaches its most northerly or southerly path relative to the celestial equator on the [[Celestial sphere|celestial sphere]]. Two solstices occur each year, around 20–22 June and 20–22 December, and the term also refers to the day on which this occurs. They result from [[Axial tilt|Earth's axial tilt]] of about 23.5° from its orbital plane. At the June solstice the Sun is directly overhead at the [[Tropic of Cancer]] (23.5° N), and at the December solstice at the [[Tropic of Capricorn]] (23.5° S). Away from the equator and the poles, the summer and winter solstices are the days with the longest and shortest periods of daylight; when it is summer solstice in one hemisphere, it is winter solstice in the other. In many countries the seasons are defined by reference to the solstices and [[Equinox|equinoxes]]. The word derives from Latin *sol* (\"sun\") and *sistere* (\"to stand still\"), because the Sun's seasonal movement reaches a northern or southern limit before reversing direction."
+ },
+ {
+  "key": "Solution_chemistry_35eecc",
+  "headword": "Solution",
+  "sort_key": "solution",
+  "entry": "Homogeneous [[Mixture|mixture]] in which one or more solutes are dissolved in a solvent, usually the substance present in the greatest amount. A solution has the same physical state as its solvent, and solvents can be gases, liquids, or solids. Air is a gaseous solution, and oxygen dissolved in [[Water|water]] allows fish to breathe underwater. [[Ethanol]] dissolved in water makes alcoholic beverages. Solid solutions include [[Steel|steel]], essentially carbon atoms in a crystalline matrix of iron atoms, and [[Alloy|alloys]] such as [[Bronze|bronze]]; hydrogen dissolves well in palladium. The ability of one compound to dissolve in another is called solubility. Liquids that can dissolve completely in each other are miscible. When interactions are unfavorable, a point is reached beyond which no more solute can dissolve, and the solution is said to be saturated."
+ },
+ {
+  "key": "Somali_language_f167d3",
+  "headword": "Somali language",
+  "sort_key": "somali language",
+  "entry": "Cushitic language of the Afroasiatic family, related to Afar and Saho, spoken primarily in Greater Somalia and by the Somali diaspora. It is an official language in [[Somalia]], [[Somaliland]], and [[Ethiopia]], a national language in [[Djibouti]], and a recognized minority language in [[Kenya]]. As of 2021 there were approximately 24 million speakers, about 17 million of them in Somalia. It is the most widely spoken Cushitic language in the region, followed by Oromo and Afar, and the best documented, with academic studies dating to the late 19th century. Its varieties fall into three main groups: Northern Somali, Benadir, and Maay. The official script is the [[Latin script|Latin alphabet]], adopted in 1972, although an [[Arabic]] alphabet and the indigenous Osmanya, Kaddare, and Borama scripts are used informally. In January 1973 Somalia's Supreme Revolutionary Council made Somali the primary language of administration and education. The Regional Somali Language Academy, established in Djibouti City in June 2013, is mandated to preserve it."
+ },
+ {
+  "key": "Somalia_921855",
+  "headword": "Somalia",
+  "sort_key": "somalia",
+  "entry": "Country in the [[Horn of Africa]], the easternmost in continental Africa, officially the Federal Republic of Somalia. It borders [[Ethiopia]] to the west, [[Djibouti]] to the northwest, and [[Kenya]] to the southwest, with the [[Gulf of Aden]] to the north and the Indian Ocean to the east. Its population is estimated at over 19 million, 2.7 million of them in the capital and largest city, [[Mogadishu]]. About 85% of residents are ethnic Somalis, and the overwhelming majority are Sunni Muslims. Italian and British colonies created from the Somali sultanates in the late 19th century united as the independent Somali Republic in 1960. Siad Barre seized power in 1969, and his regime collapsed in 1991 with the onset of the [[Somali Civil War]]. A provisional constitution in 2012 reformed Somalia as a federation, but insurgents still control much of central and southern Somalia. It is among the least developed countries, with an informal economy based mainly on [[Livestock|livestock]], remittances, and telecommunications."
+ },
+ {
+  "key": "Somaliland_bd9f92",
+  "headword": "Somaliland",
+  "sort_key": "somaliland",
+  "entry": "Partially recognized state in the [[Horn of Africa]], on the southern coast of the [[Gulf of Aden]]. Its claimed territory covers 176,120 sq km (68,000 sq mi), with approximately 6.2 million people as of 2024; the capital and largest city is Hargeisa. In the late 19th century the [[United Kingdom]] signed agreements with local clans, establishing the Somaliland Protectorate. The State of Somaliland gained independence on June 26, 1960, and five days later united with the former Italian Somalia to form the Somali Republic. The union proved problematic, and in response to the Barre regime's harsh policies against the Isaaq, the main clan family in Somaliland, a 10-year war of independence ended with a declaration of independence in 1991. Governments elected democratically since then have sought international recognition. [[Israel]] became the first and only UN member state to formally recognize it, on December 26, 2025. Somalia does not recognize its independence and regards the area as one of its federal member states."
+ },
+ {
+  "key": "Somatosensory_system_b2de89",
+  "headword": "Somatosensory system",
+  "sort_key": "somatosensory system",
+  "entry": "Subset of the [[Sensory nervous system|sensory nervous system]] that detects touch, temperature, pain, and body position. Its main functions are the perception of external stimuli, the perception of internal stimuli, and the regulation of body position and balance (proprioception). It has been thought of as having two subdivisions: one for mechanosensory information, such as light touch, vibration, pressure, and tension in the [[Skin|skin]], and one for nociception, the detection of pain and temperature deemed harmful. Cutaneous receptors in the skin include mechanoreceptors such as tactile corpuscles, nociceptors, and thermoreceptors. Stimulated receptors activate peripheral sensory neurons that carry signals to the [[Spinal cord|spinal cord]], where they may drive a [[Reflex|reflex]], and to the brain for conscious perception; information from the face and head enters through cranial nerves such as the trigeminal nerve. Neighboring neurons in the somatosensory cortex represent nearby locations on the body, forming a sensory homunculus. As of 2024, debate continued over the underlying mechanisms and validity of the model."
+ },
+ {
+  "key": "Sonar_0ca3d6",
+  "headword": "Sonar",
+  "sort_key": "sonar",
+  "entry": "Technique that uses sound propagation, usually underwater, to navigate, measure distances, communicate with, or detect objects such as other vessels; the name stands for sound navigation and ranging. Passive sonar listens for sounds made by vessels, while active sonar emits pulses of sound and listens for echoes. The first recorded use by humans in water, in 1490, was by [[Leonardo da Vinci]], who reportedly inserted a tube into the water to detect vessels by ear. The 1912 Titanic disaster seems to have prompted echo-location underwater, and Lewis Fry Richardson filed the first patent for an underwater echo-ranging device that year. In 1914 Reginald Fessenden's experimental system detected an iceberg at a range of 2 miles (3.2 km). Sonar was developed during [[World War I]] to counter the threat of [[Submarine|submarine]] warfare, with Paul Langevin working on active devices from 1915, and an operational passive system was in use by 1918."
+ },
+ {
+  "key": "Sonata_5265e2",
+  "headword": "Sonata",
+  "sort_key": "sonata",
+  "entry": "Multi-movement instrumental composition, usually of three or four movements, which may be written for various instruments. The word derives from Italian *sonare* (\"to sound\"). The term designated a variety of forms until the Classical era. In the Baroque period a sonata was for one or more instruments, almost always with continuo, and was standardized as either a chamber sonata (*sonata da camera*) or a church sonata (*sonata da chiesa*). Arcangelo Corelli's twelve chamber trio sonatas of Op. 2 (1685) were foundational to the form. After the Baroque period most sonatas were written for a solo instrument, most often a keyboard, or for a solo instrument with keyboard accompaniment. By the early 19th century the sonata represented a principle of composing large-scale works, regarded with the [[Fugue|fugue]] as one of two fundamental methods of organizing concert music. A short or technically easy sonata is called a sonatina. Examples include [[Wolfgang Amadeus Mozart|Mozart]]'s Piano Sonata No. 11 in A major, K. 331, and [[Ludwig van Beethoven|Beethoven]]'s Piano Sonata No. 14, \"Moonlight.\""
+ }
+]
