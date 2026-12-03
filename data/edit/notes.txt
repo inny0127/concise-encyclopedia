@@ -15,3 +15,4 @@ p_591 Michael Mann: Grokipedia source is the climatologist (wrong page) - check 
 p_610: agent inverted headwords (Pistorius, Dirlewanger) - merge keeps original; Dirlewanger Warsaw 1944 from Grokipedia only
 p_633 Robert Shaw: Grokipedia page is the conductor (wrong page)
 p_644: Sevastopol reframed (occupied since 2014). Agent found line-wrap artifacts like 'non- suicidal' - Phase B: grep '[a-z]- [a-z]' across merged entries
+p_661: agent inverted Tao/Bradshaw/Gilliam headwords - merge keeps original
