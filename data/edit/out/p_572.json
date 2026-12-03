@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Lady_Gaga_09488a",
+  "headword": "Lady Gaga",
+  "sort_key": "lady gaga",
+  "entry": "American singer, songwriter, and actress. After signing with Interscope Records in 2007, she gained recognition with her debut album *The Fame* (2008), whose singles included \"Just Dance\" and \"Poker Face.\" Later albums include *Born This Way* (2011) and, with Tony Bennett, the jazz album *Cheek to Cheek* (2014). She starred in *A Star Is Born* (2018) and *House of Gucci* (2021); her contributions to the *A Star Is Born* soundtrack made her the first person to win an Academy, BAFTA, Golden Globe, and [[Grammy Awards|Grammy]] Award in one year. She has sold an estimated 124 million records."
+ },
+ {
+  "key": "Lagrange_multiplier_755d4b",
+  "headword": "Lagrange multiplier",
+  "sort_key": "lagrange multiplier",
+  "entry": "Method in [[Mathematical optimization|mathematical optimization]] for finding the local maxima and minima of a function subject to equation constraints. Named after [[Joseph-Louis Lagrange]], it converts a constrained problem into an unconstrained one through a Lagrangian function, which combines the objective with each constraint weighted by a multiplier λ. The solutions are stationary points of this function, where all partial derivatives, including those with respect to λ, are zero. The solution is always a saddle point of the Lagrangian. The method avoids explicit parameterization of the constraints, and the Karush–Kuhn–Tucker conditions generalize it to inequality constraints."
+ },
+ {
+  "key": "Laika_b72ccc",
+  "headword": "Laika",
+  "sort_key": "laika",
+  "entry": "Soviet space dog, the first animal to orbit Earth. A stray mongrel from the streets of Moscow, she was launched aboard Sputnik 2 on November 3, 1957. [[Nikita Khrushchev]] wanted a launch to mark the 40th anniversary of the [[October Revolution]], and [[Sergei Korolev]] proposed a dog. Technology for re-entry did not yet exist, so her survival was never expected. She died of overheating hours into the flight, on the fourth orbit, possibly because the R-7 sustainer failed to separate. The true cause and time of her death were not made public until 2002."
+ },
+ {
+  "key": "Laila_Ali_61c7a2",
+  "headword": "Ali, Laila",
+  "sort_key": "ali laila",
+  "entry": "American retired boxer and television personality, the daughter of [[Muhammad Ali]]. She began boxing at age 18 and fought professionally from 1999 to 2007, retiring undefeated with 24 wins, 21 by knockout. Her first bout, against April Fowler in October 1999, ended in a first-round knockout. She held the WBC, WIBA, IWBF, and IBA female super middleweight titles and the IWBF light heavyweight title, and was inducted into the International Boxing Hall of Fame in 2022. She later hosted *Home Made Simple* on OWN and co-hosted *American Gladiators*."
+ },
+ {
+  "key": "Laissez_faire_daf1cd",
+  "headword": "Laissez-faire",
+  "sort_key": "laissez faire",
+  "entry": "Economic system in which transactions between private individuals are free from any form of interventionism, such as subsidies or regulations. The French phrase, literally \"let do,\" probably originated around 1681, when a merchant, M. Le Gendre, answered the minister Jean-Baptiste Colbert's offer of help with \"Laissez-nous faire\" (\"Leave it to us\"). Never practiced with full consistency, laissez-faire capitalism emerged in the mid-18th century and was further popularized by [[Adam Smith]]'s *The Wealth of Nations*. Proponents argue for a near complete separation of government from the economic sector; critics contend it permits unchecked concentrations of power and negative externalities."
+ },
+ {
+  "key": "Lake_Tahoe_ca0463",
+  "headword": "Lake Tahoe",
+  "sort_key": "lake tahoe",
+  "entry": "Freshwater lake in the [[Sierra Nevada]], straddling the border between [[California]] and [[Nevada]]. At 1,897 m above sea level, it is the largest alpine lake in North America; by volume (150.7 km³) it trails only the five [[Great Lakes]] among U.S. lakes. At 501 m deep, it is the second deepest in the United States after Crater Lake in [[Oregon]]. Formed about two million years ago, it is known for the clarity of its water. Its name derives from the Washo word *dáʔaw*, \"the lake.\" A major tourist attraction, it offers winter sports, summer recreation, and Nevada lakeside casino resorts."
+ },
+ {
+  "key": "Lakshmana_4d182f",
+  "headword": "Lakshmana",
+  "sort_key": "lakshmana",
+  "entry": "Younger half-brother of [[Rama]] in the Hindu epic [[Ramayana]], considered an incarnation of Shesha, the lord of serpents. Born to King Dasharatha of [[Ayodhya]] and Queen Sumitra, he was the twin of Shatrughna and married Urmila. Known for his loyalty to Rama, he accompanied him and [[Sita]] during their fourteen-year exile and played a pivotal role in the war, killing Meghanada. He is worshipped in Hinduism at various places in India, alongside Rama and Sita. His name is [[Sanskrit]] for \"the one endowed with auspicious signs.\""
+ },
+ {
+  "key": "Lambda_calculus_0cd33f",
+  "headword": "Lambda calculus",
+  "sort_key": "lambda calculus",
+  "entry": "Formal system in [[Mathematical logic|mathematical logic]] for expressing computation through function abstraction and application, using variable binding and substitution. Introduced by Alonzo Church in the 1930s as part of his research into the foundations of mathematics, the untyped lambda calculus is a universal model of computation: it can simulate any [[Turing machine]], and vice versa. Its terms are variables, abstractions, and applications, manipulated by transformation rules such as beta-reduction. Church found a logically consistent formulation in 1936 and documented it in 1940. It has influenced [[Functional programming|functional programming]] languages and remains central to programming language semantics."
+ },
+ {
+  "key": "Lambert_W_function_d2e5a3",
+  "headword": "Lambert W function",
+  "sort_key": "lambert w function",
+  "entry": "Multivalued function in mathematics, the converse relation of f(w) = w eʷ for complex w, also called the omega function or product logarithm. Named after Johann Lambert, who considered a related problem in 1758, it was described by [[Leonhard Euler]] in 1783. For each integer k there is one branch, Wₖ(z), with W₀ the principal branch; for real numbers only W₀ and W₋₁ are needed. Its branches cannot be expressed in elementary functions. The function is used in [[Combinatorics|combinatorics]], for instance in enumerating trees, and in solving equations involving exponentials and delay differential equations."
+ },
+ {
+  "key": "Lana_Del_Rey_cc1e3a",
+  "headword": "Lana Del Rey",
+  "sort_key": "lana del rey",
+  "entry": "American singer-songwriter whose songs explore melancholic themes of romance and glamour and 1950s–1970s Americana. She grew up in upstate New York and moved to [[Manhattan]] in 2005 to pursue a music career. Her major-label debut, *Born to Die* (2012), has a cinematic, [[Hip-hop|hip-hop]]-inflected sound and became the longest charting album by a woman in the history of the U.S. Billboard 200. Later albums added psychedelic, orchestral, and folk elements, and *Norman Fucking Rockwell!* (2019) was named one of the 500 greatest albums by [[Rolling Stone]]. She has received 11 Grammy Award nominations."
+ },
+ {
+  "key": "Lancashire_d2e883",
+  "headword": "Lancashire",
+  "sort_key": "lancashire",
+  "entry": "Ceremonial county in North West England (est. pop., 2024: 1,601,645), bordered on the west by the [[Irish Sea]]. Its largest settlement is the city of Preston; others include Blackburn, Burnley, Lancaster, and the seaside resort of Blackpool. The county covers 3,079 sq km, with coastal plains in the west and uplands, including the Forest of Bowland, in the east. Founded in the 12th century, it became a palatine in 1351. During the [[Industrial Revolution]] it industrialized rapidly; until 1974 it included [[Liverpool]] and [[Manchester]], which dominated textile manufacture."
+ },
+ {
+  "key": "Lance_Armstrong_947695",
+  "headword": "Lance Armstrong",
+  "sort_key": "armstrong lance",
+  "entry": "American former professional road racing cyclist. After recovering from metastatic testicular cancer diagnosed in 1996, he founded the Lance Armstrong Foundation, now Livestrong, and won the [[Tour de France]] a record seven consecutive times, from 1999 to 2005. In 2012 a U.S. Anti-Doping Agency investigation concluded that he had used performance-enhancing drugs over his career. He did not contest the charges, was stripped of his titles and banned for life from sanctioned cycling, and in January 2013 admitted his involvement in doping. In 2018 he settled a civil lawsuit with the [[United States Department of Justice|U.S. Department of Justice]], agreeing to pay US$5 million."
+ },
+ {
+  "key": "Laniakea_Supercluster_f08593",
+  "headword": "Laniakea Supercluster",
+  "sort_key": "laniakea supercluster",
+  "entry": "Large-scale structure and basin of attraction centered on the [[Great Attractor]], home to the [[Milky Way]] and about 100,000 other nearby [[Galaxy|galaxies]]. Its name is Hawaiian for \"immense heaven.\" It was defined in September 2014 by astronomers including R. Brent Tully, who defined superclusters by the relative velocities of galaxies; the definition subsumes the earlier [[Virgo Supercluster]]. It stretches roughly 120 Mpc (400 million light-years) and has a mass of about 10¹⁷ [[Solar mass|solar masses]]. Follow-up studies suggest it is not gravitationally bound and will disperse."
+ },
+ {
+  "key": "Lapis_lazuli_3fd33b",
+  "headword": "Lapis lazuli",
+  "sort_key": "lapis lazuli",
+  "entry": "Deep-blue [[Metamorphic rock|metamorphic rock]] prized since antiquity as a semiprecious stone for its intense color. It is composed primarily of lazurite, pyrite, diopside, and calcite. Its name derives from the Persian word for the gem, *lāžward*. It was mined by the 7th millennium BC in Badakhshan province in northeast [[Afghanistan]], still a major source, and was used in the funeral mask of Tutankhamun. By the end of the Middle Ages, Europe imported it to grind into [[Ultramarine|ultramarine]] pigment, used by Renaissance and Baroque painters such as [[Titian]] and Vermeer, often for the clothing of the Virgin Mary."
+ },
+ {
+  "key": "Laplace_operator_613243",
+  "headword": "Laplace operator",
+  "sort_key": "laplace operator",
+  "entry": "Differential operator given by the divergence of the gradient of a scalar function on Euclidean space, written ∇² or Δ. In Cartesian coordinates it equals the sum of the second partial derivatives with respect to each variable. At a point, it measures how much the average value of the function over small surrounding spheres deviates from its value there. Named after [[Pierre-Simon Laplace]], who first applied it to celestial mechanics, it appears in the [[Heat equation|heat equation]], the [[Wave equation|wave equation]], and the [[Schrödinger equation]]; solutions of Laplace's equation Δf = 0 are called harmonic functions."
+ },
+ {
+  "key": "Larry_Bird_e41d7e",
+  "headword": "Bird, Larry",
+  "sort_key": "bird larry",
+  "entry": "American basketball player, coach, and executive in the [[National Basketball Association]] (NBA). He played his entire 13-season career for the [[Boston Celtics]], leading them to five NBA Finals and three championships. A 12-time All-Star, he won the Most Valuable Player Award three consecutive times (1984–86) and was a member of the gold medal-winning 1992 U.S. Olympic \"Dream Team.\" He later coached the Indiana Pacers (1997–2000). He is the only person in NBA history named Rookie of the Year, Most Valuable Player, Finals MVP, All-Star MVP, Coach of the Year, and Executive of the Year."
+ },
+ {
+  "key": "Larry_David_665e22",
+  "headword": "David, Larry",
+  "sort_key": "david larry",
+  "entry": "American comedian, writer, actor, and television producer, known for his dry wit and portrayals of awkward social situations. After beginning as a stand-up comedian, he wrote briefly for [[Saturday Night Live]] and, with [[Jerry Seinfeld]], created the NBC sitcom *Seinfeld* (1989–1998), winning Primetime Emmy Awards for Outstanding Comedy Series and Outstanding Writing for a Comedy Series. He created, wrote, and starred in the [[HBO]] series *Curb Your Enthusiasm* (2000–2024). Since 2015 he has made guest appearances on the sketch show impersonating [[Bernie Sanders]]. He has acted in three films directed by [[Woody Allen]]."
+ },
+ {
+  "key": "Larry_Ellison_248035",
+  "headword": "Ellison, Larry",
+  "sort_key": "ellison larry",
+  "entry": "American businessman and co-founder of [[Oracle Corporation]]. He was its chief executive from 1977 to 2014 and has been its chief technology officer and executive chairman since 2014. He remains the largest shareholder of Oracle and of the mass media and entertainment conglomerate Skydance, which is managed by his son David Ellison. On September 10, 2025, an increase in Oracle's stock price briefly made him the world's wealthiest person. He owns 98% of the land on [[Lānaʻi]], the sixth-largest of the Hawaiian Islands, and holds a stake in [[Tesla, Inc.|Tesla]] worth over $19 billion."
+ },
+ {
+  "key": "Larry_Hagman_555fd2",
+  "headword": "Hagman, Larry",
+  "sort_key": "hagman larry",
+  "entry": "American actor, the son of actress Mary Martin. Born in [[Fort Worth, Texas|Fort Worth]], he was best known for playing the ruthless oil baron J. R. Ewing in the primetime [[Soap opera|soap opera]] [[Dallas (TV series)|*Dallas*]] (1978–1991), a role he reprised in its 2012 revival, and the astronaut Major Anthony Nelson in the sitcom *I Dream of Jeannie* (1965–1970). He had supporting roles in films including *Fail-Safe*, *Harry and Tonto*, *S.O.B.*, *Nixon*, and *Primary Colors*, and also worked as a television producer and director. After a life-saving liver transplant in 1995, he became an advocate for organ donation and for environmental causes, including solar energy."
+ },
+ {
+  "key": "Larry_King_701620",
+  "headword": "King, Larry",
+  "sort_key": "king larry",
+  "entry": "American television and radio host. Born Lawrence Harvey Zeiger in [[Brooklyn]], New York, he began in radio in Miami in 1957. From 1978 he hosted *The Larry King Show*, an all-night call-in radio program. He hosted the nightly interview program *Larry King Live* on [[CNN]] from 1985 to 2010, and from 2012 to 2020 *Larry King Now*, which ran on Hulu, Ora TV, and RT America. King conducted over 50,000 interviews on radio and television. His awards include two Peabody Awards, an Emmy, ten Cable ACE Awards, and a Lifetime Achievement Award at the News and Documentary Emmys."
+ }
+]
