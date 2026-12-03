@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Fast_Fourier_transform_e14165",
+  "headword": "Fast Fourier transform",
+  "sort_key": "fast fourier transform",
+  "entry": "Algorithm for computing the [[Fourier transform|discrete Fourier transform]] (DFT), or its inverse, of a sequence. It reduces the complexity of computing the DFT from O(n²) to O(n log n), where n is the sequence length. Mathematically equivalent to the DFT, many FFT algorithms are also much more accurate in the presence of round-off error. The basic ideas were popularized in 1965 by James Cooley and John Tukey, who are generally credited with the modern generic algorithm. Some similar methods date to an unpublished 1805 work by [[Carl Friedrich Gauss|Gauss]] on asteroid orbits. In 1994 Gilbert Strang called the FFT \"the most important numerical algorithm of our lifetime.\""
+ },
+ {
+  "key": "Faster_than_light_850bea",
+  "headword": "Faster-than-light",
+  "sort_key": "faster than light",
+  "entry": "Propagation of matter or information faster than the speed of light in vacuum. [[Special relativity|Special relativity]] holds that only particles with zero rest mass, such as photons, can travel at the [[Speed of light|speed of light]], and that nothing can travel faster. Hypothetical particles called [[Tachyon|tachyons]] would violate [[Causality (physics)|causality]] and imply time travel, and the scientific consensus is that they do not exist. Speculative proposals include the Alcubierre drive, Krasnikov tubes, traversable [[Wormhole|wormholes]] and quantum tunneling. Such proposals are widely believed to be impossible, as they still violate current understandings of causality and require exotic matter."
+ },
+ {
+  "key": "Fawlty_Towers_bca2a1",
+  "headword": "Fawlty Towers",
+  "sort_key": "fawlty towers",
+  "entry": "British television [[Sitcom|sitcom]] written by [[John Cleese]] and Connie Booth, broadcast on [[BBC]] Two in 1975 and 1979 (two series of six episodes). Set in a dysfunctional hotel in Torquay, [[Devon]], it was inspired by the owner of a hotel where the [[Monty Python]] group stayed in 1970. Its farcical plots center on the tense, rude owner Basil Fawlty (Cleese), his bossy wife Sybil, the chambermaid Polly, and the Spanish waiter Manuel. The British Film Institute ranked it first among the 100 Greatest British Television Programmes in 2000, and a 2019 Radio Times panel of comedy experts named it the greatest British TV sitcom."
+ },
+ {
+  "key": "Fax_9810aa",
+  "headword": "Fax",
+  "sort_key": "fax",
+  "entry": "Method of transmitting scanned printed material, such as text or images, over telephone lines (short for facsimile). The document is scanned into a bitmap, sent as audio tones, and printed by the receiving machine. Precursors date to Alexander Bain's work in the 1840s, and Giovanni Caselli introduced the first commercial telefax service, between Paris and Lyon, in 1865. Fax machines became ubiquitous in offices in the 1980s and 1990s but have largely been replaced by [[Email|email]] and the [[World Wide Web|web]], though they remain in some medical administration and law enforcement settings."
+ },
+ {
+  "key": "Faye_Dunaway_b49374",
+  "headword": "Dunaway, Faye",
+  "sort_key": "dunaway faye",
+  "entry": "American actress, winner of an Academy Award for *Network* (1976). Her breakthrough came as the outlaw Bonnie Parker beside [[Warren Beatty]] in *Bonnie and Clyde* (1967), which earned her first Academy Award nomination. Other films include *Chinatown* (1974), for which she received a second nomination, and *Mommie Dearest* (1981), in which she portrayed [[Joan Crawford]]. She has also won a Primetime Emmy Award, three Golden Globe Awards and a BAFTA Award."
+ },
+ {
+  "key": "Faye_Wong_c9af5a",
+  "headword": "Wong, Faye",
+  "sort_key": "wong faye",
+  "entry": "Hong Kong singer-songwriter and actress. Born in [[Beijing]], she moved to [[Hong Kong]] at 18. Her debut album, *Shirley Wong* (1989), was in Cantonese, and her breakthrough came with the Cantopop song \"Fragile Woman\" in 1992. Since the late 1990s she has recorded mainly in Mandarin. In 2000 [[Guinness World Records]] recognized her as the best-selling Cantopop female artist. She is best known in the West for her roles in [[Wong Kar-wai]]'s *Chungking Express* (1994) and *2046* (2004). After her second marriage in 2005 she withdrew from the limelight, making only occasional stage appearances."
+ },
+ {
+  "key": "Feces_f7b25c",
+  "headword": "Feces",
+  "sort_key": "feces",
+  "entry": "Solid or semisolid remains of food that was not digested in the small intestine and was broken down by bacteria in the [[Large intestine|large intestine]]. Feces are discharged through the anus or cloaca during defecation. Their odor comes from skatole and sulfur-containing thiols, among other compounds. Although lower in energy than the original food, feces may retain about 50% of that energy, and many organisms feed on them, from bacteria to [[Dung beetle|dung beetles]]. Feces can be used as fertilizer, burned as fuel or dried for construction, and fecal transplants are used in medicine."
+ },
+ {
+  "key": "Federal_Bureau_of_Investigation_ea7528",
+  "headword": "Federal Bureau of Investigation",
+  "sort_key": "federal bureau of investigation",
+  "entry": "U.S. federal law enforcement agency and domestic intelligence and security service, part of the [[United States Department of Justice|Department of Justice]]. A leading counterterrorism, counterintelligence, and criminal investigative organization, it has jurisdiction over more than 200 categories of federal crimes. Founded in 1908 as the Bureau of Investigation and renamed in 1935, it is headquartered in [[Washington, D.C.]], and maintains 56 field offices. [[J. Edgar Hoover]] directed it from 1924 to 1972. Its history includes the [[COINTELPRO]] program (1956–71), which used covert actions against perceived domestic subversives and drew criticism."
+ },
+ {
+  "key": "Federal_Reserve_b23d8b",
+  "headword": "Federal Reserve",
+  "sort_key": "federal reserve",
+  "entry": "Central banking system of the United States, created by the Federal Reserve Act on December 23, 1913, after a series of financial panics. Congress set three monetary objectives: maximum employment, stable prices and moderate long-term interest rates. A presidentially appointed board of governors oversees the system; the Federal Open Market Committee sets policy by adjusting the federal funds rate target, and twelve regional Federal Reserve Banks oversee privately owned commercial banks. Supporters credit its lender-of-last-resort actions with stabilizing the financial system in 2008, while critics point to more than 9,000 bank failures from 1930 to 1933 and to its approach to [[Inflation|inflation]]."
+ },
+ {
+  "key": "Federal_government_of_the_United_States_3b36e5",
+  "headword": "Federal government of the United States",
+  "sort_key": "federal government of the united states",
+  "entry": "National government of the United States, with legislative, executive and judicial branches defined by the [[Constitution of the United States|Constitution]], in effect since 1789. It shares sovereignty with each of the 50 states in a federal division of power. Its branches are Congress, the presidency and federal agencies, and the [[Supreme Court of the United States|Supreme Court]] and subordinate federal courts. Indigenous tribes are recognized as having sovereign powers while remaining subject to federal jurisdiction. \"Washington\" and \"White House\" are sometimes used as metonyms for the government."
+ },
+ {
+  "key": "Federalist_Party_9bfbc6",
+  "headword": "Federalist Party",
+  "sort_key": "federalist party",
+  "entry": "Conservative and nationalist American political party, the first known political party in the United States. It dominated the national government from 1789 to 1801, with [[Alexander Hamilton]] as its leading ideological figure and chief architect of its economic policies. It favored a national bank, tariffs, and good relations with [[Great Britain]], as in the Jay Treaty of 1794. Its only president was [[John Adams]]. Defeated in 1800 by the [[Democratic-Republican Party]], it kept a stronghold in New England, briefly revived through opposition to the [[War of 1812]], and collapsed after its last presidential candidate in 1816."
+ },
+ {
+  "key": "Felix_Baumgartner_61a306",
+  "headword": "Baumgartner, Felix",
+  "sort_key": "baumgartner felix",
+  "entry": "Austrian skydiver and BASE jumper. He was known for jumping from a helium balloon in the [[Stratosphere|stratosphere]] and landing in New Mexico on October 14, 2012, as part of the [[Red Bull]] Stratos project. The jump set world records, including one for an estimated 39 km (24 mi) skydive, and he became the first person to break the sound barrier relative to the surface without vehicular power on his descent. On July 20, 2003, he became the first person to skydive across the [[English Channel]] with a carbon fiber wing. He died in a paragliding accident in Italy."
+ },
+ {
+  "key": "Fellatio_42f8ad",
+  "headword": "Fellatio",
+  "sort_key": "fellatio",
+  "entry": "Oral sex act involving stimulation of the penis with the mouth. It may be performed as [[Foreplay|foreplay]] before intercourse or as an intimate sexual act in its own right. Fellatio creates a risk of [[Sexually transmitted infection|sexually transmitted infections]], although the risk is significantly lower than that of vaginal or anal sex, especially for [[HIV]] transmission. Most countries do not ban the practice, though some cultures may consider it [[Taboo|taboo]]. Commonly, people do not view oral sex as affecting the [[Virginity|virginity]] of either partner, though opinions vary."
+ },
+ {
+  "key": "Female_ejaculation_b95d6e",
+  "headword": "Female ejaculation",
+  "sort_key": "female ejaculation",
+  "entry": "Expulsion of fluid from the Skene's gland during or before [[Orgasm|orgasm]]. It is colloquially called squirting, although research indicates the two are distinct: squirting is a sudden expulsion of liquid that partly comes from the [[Bladder|bladder]] and contains urine. Research has been limited by highly selected participants, small samples and the lack of common definitions. In questionnaire surveys, 35–50% of women report having experienced the gushing of fluid during orgasm. There is substantial evidence that the Skene's gland is the source, although the exact nature of the fluid remains controversial. Its function is unclear."
+ },
+ {
+  "key": "Fentanyl_493c20",
+  "headword": "Fentanyl",
+  "sort_key": "fentanyl",
+  "entry": "Highly potent synthetic [[Opioid|opioid]] used primarily as a pain medication. It is 50 to 100 times more potent than [[Morphine|morphine]]. First synthesized by Paul Janssen, it was approved for medical use in the United States in 1968. Its main clinical use is pain management for cancer patients and people recovering from [[Surgery|surgery]]. It is often mixed with [[Heroin|heroin]] or [[Cocaine|cocaine]], or disguised as pharmaceutical pills, which complicates the treatment of overdoses. Synthetic opioid overdose deaths, primarily involving fentanyl, increased from 2,600 in 2011 to 70,601 in 2021 in the United States."
+ },
+ {
+  "key": "Fenugreek_d0b046",
+  "headword": "Fenugreek",
+  "sort_key": "fenugreek",
+  "entry": "Annual plant in the family [[Fabaceae]] (*Trigonella foenum-graecum*). It most likely originated in the Near East and is cultivated worldwide as a semiarid crop. Its leaves and seeds have been used in cooking since ancient times and are common in dishes from the [[Indian subcontinent|Indian subcontinent]]. India is the largest producer, with over 80% of its output from [[Rajasthan]]. Seeds have been recovered from the tomb of [[Tutankhamun]]. Although it is a common [[Dietary supplement|dietary supplement]], no significant clinical evidence suggests therapeutic properties, and it can cause serious adverse effects, including allergic reactions."
+ },
+ {
+  "key": "Fermi_paradox_65b6d7",
+  "headword": "Fermi paradox",
+  "sort_key": "fermi paradox",
+  "entry": "Apparent contradiction between the high likelihood of extraterrestrial civilizations and the lack of evidence for them. Given the vast number of stars and potentially habitable planets in the observable universe, the question is why no clear evidence of such civilizations has been found. The paradox is named after physicist [[Enrico Fermi]], who raised the question during lunch at Los Alamos in 1950. It first appeared in print in a 1963 paper by [[Carl Sagan]]. Proposed resolutions include that intelligent life is extremely rare, that civilizations are short-lived, or that they exist but humans see no evidence of them."
+ },
+ {
+  "key": "Fernando_Alonso_2f2a7f",
+  "headword": "Alonso, Fernando",
+  "sort_key": "alonso fernando",
+  "entry": "Spanish racing driver in [[Formula One]]. Alonso won the World Drivers' Championship in 2005 and 2006 with Renault, becoming the first champion from Spain. He has won 32 Grands Prix across 23 seasons and in 2024 became the first driver to contest 400. In endurance racing he won the 2018–19 FIA World Endurance Championship and, with [[Toyota]], the [[24 Hours of Le Mans]] twice; he is the only driver to have won both the Formula One and the World Sportscar/World Endurance title. He drives for Aston Martin."
+ },
+ {
+  "key": "Ferrari_6c5b90",
+  "headword": "Ferrari",
+  "sort_key": "ferrari",
+  "entry": "Italian luxury sports car manufacturer based in Maranello. Founded in 1939 by [[Enzo Ferrari]], it adopted its current name in 1945 and began producing its current line of road cars in 1947. Its racing team, [[Scuderia Ferrari]], has raced since 1929 and is the oldest and most successful team in [[Formula One]]. Ferrari cars have also won races such as the [[24 Hours of Le Mans]], and many early models are among the most expensive cars sold at auction. The company is publicly traded, with significant ownership by Piero Ferrari and Exor N.V."
+ },
+ {
+  "key": "Ferret_92b76c",
+  "headword": "Ferret",
+  "sort_key": "ferret",
+  "entry": "Small domesticated mammal of the family Mustelidae. The ferret is most likely a domesticated form of the wild European polecat, with which it can interbreed. It averages about 50 cm (20 in) in length and weighs 0.7 to 2.0 kg (1.5 to 4.4 lb). Ferrets were bred for hunting rabbits, and over five million are kept as [[Pet|pets]] in the United States alone. In [[New Zealand]] restrictions apply because feral polecat–ferret hybrids damage native fauna. Ferrets are also used in research on [[Neuroscience|neuroscience]] and [[Influenza|influenza]]."
+ }
+]
