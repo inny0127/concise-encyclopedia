@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Strawberry_72db68",
+  "headword": "Strawberry",
+  "sort_key": "strawberry",
+  "entry": "Edible fruit of the garden strawberry (*Fragaria* × *ananassa*), a widely grown [[Hybrid (biology)|hybrid]] plant in the [[Rosaceae|rose family]]. Botanically it is an aggregate accessory fruit rather than a [[Berry (botany)|berry]]; the apparent seeds on its surface are achenes. It is eaten fresh or in foods such as jam and [[Ice cream|ice cream]]. The plant was first bred in Brittany, France, in the 1750s from the North American *F. virginiana* and the Chilean *F. chiloensis*, which Amédée-François Frézier brought from Chile in 1714. In 1766 Antoine Nicolas Duchesne found in the gardens of the [[Palace of Versailles]] that it was a hybrid. Strawberries appear in art and literature from Roman times, when [[Virgil]] wrote of a snake beneath one, and in [[Hieronymus Bosch]]'s *The Garden of Earthly Delights*. World production exceeded ten million tons in 2024, led by China with 38% of the total."
+ },
+ {
+  "key": "Strength_of_materials_dbc6fc",
+  "headword": "Strength of materials",
+  "sort_key": "strength of materials",
+  "entry": "Branch of engineering mechanics that calculates the [[Stress (mechanics)|stresses]] and strains in structural members such as beams, columns, and shafts, in order to predict how structures respond to loading and fail. Calculations draw on material properties such as yield strength, ultimate strength, [[Young's modulus]], and Poisson's ratio, and on the member's geometry, constraints, and loads. Transverse loads bend a member, while axial loads stretch or shorten it. Yield stress marks the point beyond which [[Deformation (engineering)|deformation]] is not fully reversed, and ultimate strength is the maximum stress reached. Once the states of stress and strain are known, a member's load capacity, deformations (stiffness), and stability can be calculated and compared with design criteria. The theory began with one- and two-dimensional members and was later generalized to three dimensions; Stephen Timoshenko was an important founding pioneer."
+ },
+ {
+  "key": "Strepsirrhini_fbcf1a",
+  "headword": "Strepsirrhini",
+  "sort_key": "strepsirrhini",
+  "entry": "Suborder of [[Primate|primates]] that includes the lemuriform primates (the [[Lemur|lemurs]] of Madagascar, the [[Galago|galagos]] and pottos of Africa, and the lorises of India and [[Southeast Asia]]) and the extinct adapiforms, which thrived in Europe, North America, and Asia during the [[Eocene]]. Strepsirrhines are defined by a moist rhinarium (the tip of the snout) and also have large olfactory lobes, a vomeronasal organ that detects [[Pheromone|pheromones]], and a reflective layer in the eyes that improves night vision. Unlike haplorhine primates, they produce their own [[Vitamin C|vitamin C]]. Lemuriforms have a toothcomb used for grooming, and most living ones are nocturnal. Strepsirrhines diverged from haplorhines between 55 and 90 million years ago. Lemurs rafted from Africa to Madagascar between 47 and 54 million years ago, and lorises split from African galagos around 40 million years ago. Many living strepsirrhines are endangered by habitat destruction, hunting for bushmeat, and the exotic pet trade."
+ },
+ {
+  "key": "Stress_biology_74926e",
+  "headword": "Stress",
+  "sort_key": "stress",
+  "entry": "Organism's response to a stressor, such as an environmental condition or change in life circumstances. In humans and most mammals, the autonomic [[Nervous system|nervous system]] and the hypothalamic-pituitary-adrenal (HPA) axis are the two major responding systems. The sympathetic nervous system may activate the fight-or-flight response, and the parasympathetic system returns the body to homeostasis. The HPA axis regulates the release of [[Cortisol]], which influences metabolic, psychological, and immunological functions; [[Adrenaline]] is also produced under stress. Stress can alter memory, reward, immune function, [[Metabolism|metabolism]], and susceptibility to [[Disease|disease]]. Chronic stress persists over long periods and tends to harm health more than acute stress; it is a common risk factor for mental illness and coronary heart disease. Some people remain healthy despite chronic stress, and vulnerability depends on genetic and psychological factors and on the age at which stress occurs. Severe acute stress can cause derealization, depersonalization, and [[Anxiety|anxiety]]."
+ },
+ {
+  "key": "Stress_mechanics_1c5503",
+  "headword": "Stress",
+  "sort_key": "stress",
+  "entry": "Physical quantity in [[Continuum mechanics|continuum mechanics]] that expresses the internal forces neighboring particles of a continuous material exert on each other, measured as force per unit area in [[Pascal (unit)|pascals]] (newtons per square meter). Strain is the measure of the material's relative deformation. A stretched elastic band is under tensile stress and a crumpled sponge under compressive stress; the greater the force and the smaller the cross-sectional area, the greater the stress. Any deformation of a solid generates an internal elastic stress that tends to restore its original shape, and fluids can develop viscous stress. Stress can also exist without external forces, as in prestressed concrete and tempered glass. Stress beyond a material's strength limits causes permanent deformation such as plastic flow or fracture. Scientific understanding of stress became possible only after tools such as [[Galileo Galilei]]'s experimental method and [[René Descartes]]'s analytic geometry were developed in the 17th and 18th centuries."
+ },
+ {
+  "key": "String_instrument_f8f04e",
+  "headword": "String instrument",
+  "sort_key": "string instrument",
+  "entry": "Class of [[Musical instrument|musical instruments]], also called chordophones, that produce sound from vibrating strings, which the player plucks, strums, strikes, or rubs with a bow. Examples include the [[Guitar]], [[Harp]], [[Piano]], sitar, and the [[Violin]] and its relatives, the viola, cello, and double bass. In most, the vibrations pass to a hollow body that makes the sound more audible, although an electric guitar may have a solid body and rely on electronic amplification. Chordophones are one of the five main divisions of the Hornbostel–Sachs classification; Curt Sachs reduced them to four basic types: zithers, lutes, [[Lyre|lyres]], and harps. Harps and lyres from [[Mesopotamia]] are among the earliest known examples, dating to the third millennium BCE. The violin family has formed the core of the symphony [[Orchestra]] since the Baroque era."
+ },
+ {
+  "key": "String_theory_057eda",
+  "headword": "String theory",
+  "sort_key": "string theory",
+  "entry": "Theoretical framework in [[Physics|physics]] in which the point-like [[Elementary particle|particles]] of particle physics are replaced by one-dimensional objects called strings. A string's vibrational state determines its mass, charge, and other properties, and one state corresponds to the [[Graviton]], so the theory is a theory of [[Quantum gravity]]. It is a candidate for a [[Theory of everything|theory of everything]]. First studied in the late 1960s as a theory of the strong nuclear force, it was later seen as promising for gravity. The earliest version incorporated only bosons; superstring theory added [[Supersymmetry|supersymmetry]] between bosons and fermions. In the mid-1990s the five consistent superstring theories were conjectured to be limiting cases of a single eleven-dimensional theory, [[M-theory]]. The theory has advanced pure mathematics and been applied to [[Black hole|black hole]] physics and early-universe cosmology. It is not known to what extent it describes the real world; critics point to its lack of a satisfactory definition in all circumstances and to an enormous landscape of possible universes."
+ },
+ {
+  "key": "Strontium_5dcdf2",
+  "headword": "Strontium",
+  "sort_key": "strontium",
+  "entry": "Chemical element with symbol Sr and atomic number 38, a soft, silver-white, highly reactive [[Alkaline earth metal|alkaline earth metal]] that forms a dark oxide layer in air. Its properties resemble those of [[Calcium|calcium]] and [[Barium|barium]]. It occurs mainly in the [[Mineral|minerals]] celestine and strontianite, from which it is mostly mined. The element and strontianite are named for Strontian, Scotland, near which the mineral was discovered in 1790 by Adair Crawford and William Cruickshank; its crimson-red flame test color identified a new element the next year. [[Humphry Davy]] first isolated the metal in 1808 by [[Electrolysis|electrolysis]]. In the 19th century it was mostly used to produce sugar from [[Sugar beet|sugar beets]]; at the peak of cathode-ray tube production, as much as 75% of U.S. consumption went into television faceplate glass. Natural strontium is stable, but synthetic strontium-90 is radioactive and one of the most dangerous components of nuclear fallout, because the body absorbs strontium like calcium."
+ },
+ {
+  "key": "Student_f5c0a1",
+  "headword": "Student",
+  "sort_key": "student",
+  "entry": "Person enrolled in a [[School|school]] or other educational institution, or, more generally, one who takes a special interest in a subject. The word came through Old French *estudiant* from Latin *studere*, \"to be diligent about.\" In the [[United Kingdom]] and most Commonwealth countries, a student attends secondary school or higher, while those in primary school are pupils. Systems vary by country. [[Nigeria]] uses a 6-3-3-4 system: six years of primary school, three of junior secondary, three of senior secondary, and usually four of university. [[South Africa]] divides schooling into four phases covering grades 0–12. Primary education is compulsory for six years in [[Singapore]] and, for children aged six to ten, in [[Bangladesh]]. Education is free in Brunei and in [[Cambodia]], where a bachelor's degree normally takes four years."
+ },
+ {
+  "key": "Student_s_t_test_5421fd",
+  "headword": "Student's t-test",
+  "sort_key": "students t test",
+  "entry": "Statistical hypothesis test of whether the difference between two groups is statistically significant, in which the test statistic follows a [[Student's t-distribution|t-distribution]] under the null hypothesis. It applies when a scaling term in the statistic is unknown and estimated from the data. Its most common use is to test whether two population means differ; the one-sample version tests whether a population mean has a specified value, using n − 1 degrees of freedom. For large datasets it gives results very similar to a Z-test. William Sealy Gosset, who worked at the Guinness Brewery in [[Dublin]], Ireland, devised the test as an economical way to monitor the quality of stout. He published it in 1908 in *Biometrika* under the pseudonym \"Student\" because his employer preferred staff to use pen names. [[Ronald Fisher]]'s work made it widely known."
+ },
+ {
+  "key": "Studio_system_f6e836",
+  "headword": "Studio system",
+  "sort_key": "studio system",
+  "entry": "Method of filmmaking in which a small number of large studios dominate film production and distribution. The term most often refers to Hollywood from 1927, when sound films were introduced, to 1948, when the system began to end. Studios made films on their own lots with creative personnel under long-term contract and controlled exhibition through vertical integration, owning or controlling distributors and theaters and guaranteeing sales through practices such as block booking. The original Big Five were [[Metro-Goldwyn-Mayer]], [[Paramount Pictures]], Warner Bros., 20th Century-Fox, and RKO Radio Pictures; [[Columbia Pictures]] and [[Universal Pictures]] were similarly organized but owned only small theater circuits. A 1948 Supreme Court antitrust ruling sought to separate production from distribution and exhibition. By 1954, with [[Television|television]] competing for audiences and the last links between a major studio and a theater chain broken, the historic era of the studio system was over."
+ },
+ {
+  "key": "Stuffed_toy_ffc3b7",
+  "headword": "Stuffed toy",
+  "sort_key": "stuffed toy",
+  "entry": "[[Toy]] with an outer fabric sewn from a textile and stuffed with flexible material, most often shaped like an animal. Also called plush toys, plushies, or teddies, stuffed toys are most commonly made of pile textiles like plush stuffed with synthetic fiber; the earliest used felt, velvet, or mohair stuffed with straw, horsehair, or sawdust. In the late 19th century, Margarete Steiff and the Steiff company of Germany created the first stuffed animals. A political cartoon of [[Theodore Roosevelt]] in 1902 inspired the idea for \"Teddy's bear,\" and in 1903 Peter Rabbit became the first fictional character made into a patented stuffed toy. A. A. Milne's gift of a stuffed bear to his son in 1921 inspired [[Winnie-the-Pooh]]. Ty Warner's Beanie Babies, stuffed with plastic pellets, became collector's items in the 1990s. Since 2005, beginning with Webkinz, toys-to-life stuffed toys have been used to access digital content in video games and online worlds."
+ },
+ {
+  "key": "Sturgeon_f20172",
+  "headword": "Sturgeon",
+  "sort_key": "sturgeon",
+  "entry": "Ray-finned fish of the family Acipenseridae, comprising 27 species, native to subtropical, temperate, and sub-Arctic rivers, lakes, and coastlines of [[Eurasia]] and [[North America]]. Sturgeons are long-lived, late-maturing fish with an elongated, scaleless body armored with five rows of bony plates called scutes and a heterocercal tail like that of [[Shark|sharks]]. Several species typically reach 2–3.5 m (7–12 ft); the largest on record, a beluga female captured in the [[Volga]] Delta in 1827, measured 7.2 m (23 ft 7 in) and weighed 1,571 kg (3,463 lb). Most are anadromous bottom-feeders, migrating upstream to spawn but feeding mostly in river deltas and estuaries. The earliest sturgeon fossils date to the Late [[Cretaceous]], and the group has changed so little since that it is informally called living fossils. The roe of some species is processed into caviar, and overexploitation and other threats have brought most species to critically endangered status."
+ },
+ {
+  "key": "Stuttgart_a330ac",
+  "headword": "Stuttgart",
+  "sort_key": "stuttgart",
+  "entry": "Capital and largest city of the German state of [[Baden-Württemberg]] (pop., 2023: 613,111), the sixth largest city in [[Germany]]. It lies on the Neckar River in a fertile valley known as the Stuttgarter Kessel (Stuttgart Cauldron), an hour from the [[Black Forest]]. Founded in the tenth century by Liudolf, Duke of Swabia, as a stud farm for his warhorses, it was granted a charter in 1320 and was the capital of the House of Württemberg's county, duchy, and kingdom from the 15th century to 1918. Air raids in [[World War II]] devastated the city and its automobile production, but by 1952 it had become a major cultural, economic, and industrial center. Known as the \"cradle of the automobile,\" it has the [[Mercedes-Benz]] and Porsche museums and is home to the headquarters of Porsche, Bosch, and Mercedes-Benz Group. Its stock exchange is the second largest in Germany, after [[Frankfurt]]. It was a host city of the 1974 and 2006 FIFA World Cups."
+ },
+ {
+  "key": "Su_Shi_72c07b",
+  "headword": "Su Shi",
+  "sort_key": "su shi",
+  "entry": "Chinese literatus, scholar-official, poet, prose writer, calligrapher, and painter of the [[Song dynasty]]. Born into a prominent literary family in Meishan, [[Sichuan]], he was the son of Su Xun and brother of Su Zhe. In 1057 he and Su Zhe passed the highest-level civil service examinations, and [[Ouyang Xiu]] became his patron. His prose, ranging from philosophical to technical to culinary, earned him a place among the Eight Masters of the Tang and Song; his poetry is marked by vitality and boldness; and he is counted among the Four Masters of Song Calligraphy. As a painter he was known for bamboo and weathered rocks. He held posts across China, most notably in [[Hangzhou]], where he built a causeway across the [[West Lake]] that still bears his name. A repeated target in factional struggles between reformers and conservatives at court, he spent much of his career in exile, periods during which his literary output flourished."
+ },
+ {
+  "key": "Su_Song_b9e40f",
+  "headword": "Su Song",
+  "sort_key": "su song",
+  "entry": "Chinese [[Polymath|polymathic]] scientist and statesman of the [[Song dynasty]], skilled in [[Mathematics|mathematics]], astronomy, cartography, geography, [[Metallurgy|metallurgy]], and [[Mechanical engineering|mechanical engineering]]. He was the engineer of a hydro-mechanical astronomical clock tower in Kaifeng that used an early escapement mechanism, had 133 clock jacks to indicate and sound the hours, and featured the oldest known endless power-transmitting chain drive. Its armillary sphere was the first to use a mechanical clock drive. His treatise on the tower, *Xinyi Xiangfayao*, was written in 1092 and printed in 1094. The clock was dismantled and moved north to Beijing in 1127, and the tower was never successfully reinstated. He also completed a celestial atlas and a treatise on pharmacology covering mineralogy, zoology, botany, and metallurgy. In 1077 he was sent on a diplomatic mission to the [[Liao dynasty]] and acknowledged to the emperor that the Khitan calendar was a bit more accurate than the Song calendar."
+ },
+ {
+  "key": "Subculture_43e93d",
+  "headword": "Subculture",
+  "sort_key": "subculture",
+  "entry": "Group within a larger society that differentiates itself from the values of the mainstream, or dominant, culture to which it belongs. Subcultures develop their own norms and values regarding cultural, political, and sexual matters while coexisting with mainstream society. The concept and study of subcultures developed in [[Sociology|sociology]], communication studies, and cultural studies from the 1940s–1950s, primarily in [[North America]] and the [[United Kingdom]]. The earliest sociological studies, by the Chicago School, interpreted them as forms of deviance and delinquency. Examples include punks, [[Skinhead|skinheads]], Teddy Boys, mods, rockers, bikers, and hip-hoppers. In his 1979 book *Subculture: The Meaning of Style*, Dick Hebdige argued that a subculture is a subversion of normalcy that gives like-minded individuals who feel neglected a sense of identity. In 1995, Sarah Thornton, drawing on [[Pierre Bourdieu]], described \"subcultural capital\" as the cultural knowledge and commodities that raise a member's status. Subcultures differ from countercultures."
+ },
+ {
+  "key": "Subhas_Chandra_Bose_4b75c6",
+  "headword": "Bose, Subhas Chandra",
+  "sort_key": "bose subhas chandra",
+  "entry": "Indian anti-colonial nationalist, honored as Netaji (\"Respected Leader\"). Born into a wealthy Bengali family, he joined the movement led by [[Mahatma Gandhi]] and the [[Indian National Congress]] after returning to India in 1921 and became Congress president in 1938. After his reelection in 1939, disputes with Gandhi and other leaders over federation, non-violence, and his plans for greater powers for himself led him to resign, and he was eventually ousted. In 1941 he went to [[Nazi Germany]], where a 3,000-strong Free India Legion was recruited from Indian prisoners of war to serve under him, and in 1942 he met [[Adolf Hitler]]. In 1943 he reached Japanese-held Southeast Asia and revamped the Indian National Army; a Provisional Government of Free India was declared under his nominal presidency. He died of third-degree burns after a plane crash in [[Taiwan]]. Many Indians see him as a hero, but his wartime alliances with Nazi Germany and Japan left a legacy vexed by authoritarianism, antisemitism, and military failure."
+ },
+ {
+  "key": "Submarine_0d234e",
+  "headword": "Submarine",
+  "sort_key": "submarine",
+  "entry": "Watercraft capable of independent operation underwater, called a boat rather than a ship regardless of size. A submersible, by contrast, has more limited underwater capability. Experimental submarines were built earlier, but design took off in the 19th century, and submarines were first used widely in [[World War I]]; many [[Navy|navies]] operate them today. Most large ones have a cylindrical body with a vertical structure, the sail (American usage) or fin (European usage), that houses periscopes and sensing devices. They dive and resurface using diving planes and by changing the amount of water and air in ballast tanks, which alters their [[Buoyancy|buoyancy]]. Military uses include attacking enemy ships, protecting [[Aircraft carrier|aircraft carriers]], blockade running, nuclear deterrence, and reconnaissance; civilian uses include marine science, salvage, exploration, and facility inspection. Sizes range from one- or two-person craft that operate for a few hours to the Russian Typhoon class, the largest ever built, which can remain submerged for six months."
+ },
+ {
+  "key": "Subset_5c5d90",
+  "headword": "Subset",
+  "sort_key": "subset",
+  "entry": "Set whose elements are all members of another set. If A is a subset of B, written A ⊆ B, then B is a superset of A, and the relation is called inclusion or containment. If the sets are unequal, A is a proper subset of B, written A ⊊ B. Some authors use the symbol ⊂ for subset and others for proper subset. Inclusion is reflexive, transitive, and antisymmetric. The [[Empty set]] is a subset of every set, and every set is a subset of itself. The set {1, 2} is a proper subset of {1, 2, 3}. The [[Natural number|natural numbers]] are a proper subset of the [[Rational number|rational numbers]], which are a proper subset of the [[Real number|real numbers]]; the real numbers have a larger [[Cardinality|cardinality]]. The set of all subsets of a set is its power set, which inclusion partially orders."
+ }
+]
