@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Theory_of_forms_f8a7b6",
+  "headword": "Theory of forms",
+  "sort_key": "theory of forms",
+  "entry": "Philosophical theory, credited to [[Plato]], that timeless, unchanging Forms are the basis of reality. Forms are absolute, non-physical essences, such as goodness, justice, and equality, which physical objects merely participate in, imitate, or resemble. The theory is a type of realism, asserting that certain ideas are literally real, and of [[Idealism|idealism]], asserting that reality is fundamentally composed of ideas. Plato describes the Forms only through characters in his dialogues, primarily [[Socrates]], who sometimes suggest that Forms alone provide knowledge, as opposed to mere opinion, and at other times contest their very existence. The earlier [[Pythagoras]] may have developed a narrower theory in which numbers were the essences of things. Plato's student [[Aristotle]] rejected the separation of Forms from particulars and argued for forms within substances. The theory remains controversial but is considered a classical solution to the problem of universals."
+ },
+ {
+  "key": "Therapy_8b7674",
+  "headword": "Therapy",
+  "sort_key": "therapy",
+  "entry": "Attempted remediation of a [[Health|health]] problem, usually following a [[Medical diagnosis|medical diagnosis]]. Also called medical treatment, therapy has indications and contraindications; not all therapies are effective, and many can produce unwanted adverse effects. It draws on conventional [[Medicine|medicine]], traditional medicine, or alternative medicine. Physical therapy aims to restore mobility and function after injury or illness. In [[Mental health|mental health]] contexts the term may refer specifically to [[Psychotherapy|psychotherapy]], which seeks to alleviate mental disorders through dialogue and skill-building. A therapist is a trained professional who offers any modality of therapy. Levels of [[Health care|health care]] include urgent care, for problems needing attention that day, and emergency care, for medical emergencies. The English word comes via Latin *therapīa* from Ancient Greek θεραπεία, meaning \"curing\" or \"healing.\""
+ },
+ {
+  "key": "Thermodynamic_cycle_44bb7f",
+  "headword": "Thermodynamic cycle",
+  "sort_key": "thermodynamic cycle",
+  "entry": "Linked sequence of thermodynamic processes that eventually returns a system to its initial state. The working fluid may convert [[Heat|heat]] from a warm source into useful work and reject the remainder to a cold sink, acting as a heat engine. Run in reverse, the cycle uses work to move heat from a cold source to a warm sink, acting as a [[Heat pump|heat pump]]. Because the system returns to its initial state, its internal energy does not change, in accord with the [[First law of thermodynamics|first law of thermodynamics]], and the net work equals the net heat transferred. The net [[Entropy|entropy]] change is zero, because entropy is a state function. On a pressure–volume diagram the cycle forms a closed loop whose enclosed area is the net work; a clockwise loop indicates a power cycle and a counterclockwise loop a heat pump cycle. Power cycles include the Rankine cycle of [[Steam turbine|steam turbines]] and the Otto and Diesel cycles of [[Internal combustion engine|internal combustion engines]]."
+ },
+ {
+  "key": "Thermodynamic_free_energy_325058",
+  "headword": "Thermodynamic free energy",
+  "sort_key": "thermodynamic free energy",
+  "entry": "State function whose change is the maximum work a system can perform in a process at constant temperature; its sign indicates whether the process is thermodynamically favorable or forbidden. Because free energy usually contains [[Potential energy|potential energy]], it depends on the choice of a zero point, and only changes in it are physically meaningful. Free energy functions are Legendre transforms of the [[Internal energy|internal energy]] U. The [[Gibbs free energy]], G = H − TS, where H is [[Enthalpy|enthalpy]], T is absolute temperature, and S is [[Entropy|entropy]], is most useful for processes at constant pressure and temperature and is usually meant by \"free energy\" in chemistry. The Helmholtz free energy, A = U − TS, gives the reversible work obtainable at constant temperature and is usually meant in physics; it is proportional to the logarithm of the partition function in [[Statistical mechanics|statistical mechanics]]. [[Hermann von Helmholtz]] introduced the concept in 1882."
+ },
+ {
+  "key": "Thermohaline_circulation_c6162c",
+  "headword": "Thermohaline circulation",
+  "sort_key": "thermohaline circulation",
+  "entry": "Part of the large-scale [[Ocean|ocean]] circulation driven by global density gradients from surface heat and freshwater [[Flux|fluxes]]. The name combines \"thermo-\" (temperature) and \"haline\" (salt content), which together determine seawater density. It is also called the ocean conveyor belt, a term coined by climate scientist Wallace Smith Broecker. Wind-driven surface currents such as the [[Gulf Stream]] travel poleward from the equatorial Atlantic, cooling and sinking en route to higher latitudes before flowing into the ocean basins. The bulk of the water upwells in the [[Southern Ocean]], while the oldest, with a transit time of approximately 1000 years, upwells in the North Pacific. The circulation transports heat and dissolved matter around the globe, strongly affecting [[Climate|climate]]. Its two major limbs are the Atlantic circulation, centered in the North Atlantic, and the Southern Ocean circulation near [[Antarctica]]. Evidence suggests both are slowing as [[Climate change|climate change]] adds meltwater from ice sheets; projections of their collapse are highly uncertain."
+ },
+ {
+  "key": "Thermometer_d9cb7b",
+  "headword": "Thermometer",
+  "sort_key": "thermometer",
+  "entry": "Device that measures temperature, consisting of a temperature sensor whose change is converted into a numerical value. The sensor may be the bulb of a mercury-in-glass thermometer or the pyrometric sensor of an infrared thermometer, and the value appears on a visible scale or digital readout. Thermometers are widely used in technology, industry, [[Meteorology|meteorology]], medicine, and scientific research. Pneumatic devices from antiquity, such as the fountain of [[Hero of Alexandria]], inspired the instrument, which sparse and conflicting records make impossible to credit to one inventor. In the late 16th and early 17th centuries, [[Galileo Galilei]] and Santorio Santorio developed air-filled thermoscopes, which lacked numerical scales. Ferdinand II de' Medici's sealed alcohol thermometer dates from 1654, Gabriel Fahrenheit's mercury thermometer from 1714, and Anders Celsius's centigrade scale from 1742. The most recent official temperature scale is the International Temperature Scale of 1990."
+ },
+ {
+  "key": "Thermonuclear_weapon_121bff",
+  "headword": "Thermonuclear weapon",
+  "sort_key": "thermonuclear weapon",
+  "entry": "Second-generation [[Nuclear weapon|nuclear weapon]] that uses [[Nuclear fusion|nuclear fusion]], also called a fusion weapon or hydrogen bomb (H-bomb). Yields typically exceed those of first-generation weapons by twenty times, with far lower mass and volume. In the Teller–Ulam configuration, believed to underlie all such weapons, X-rays from a fission primary compress a separate fusion secondary containing mainly lithium-6 deuteride. Named for [[Edward Teller]] and Stanisław Ulam, the design was outlined in 1951 with contributions from [[John von Neumann]]. The United States carried out the first full-scale test, Ivy Mike, in 1952; the Soviet Union (1955), United Kingdom (1957), China (1966), and France (1968) later developed multi-stage devices. Thermonuclear weapons are the only artificial source of explosions above one megaton of TNT; the [[Tsar Bomba]], the most powerful bomb ever detonated, yielded 50 megatons. Most designs, including all current U.S. and U.K. warheads, derive most of their energy from fast fission of a uranium tamper, causing high fallout."
+ },
+ {
+  "key": "Thermoregulation_089838",
+  "headword": "Thermoregulation",
+  "sort_key": "thermoregulation",
+  "entry": "Ability of an [[Organism|organism]] to keep its body temperature within certain boundaries even when the surrounding temperature is very different. It is one aspect of homeostasis. Endotherms, colloquially called warm-blooded, generate most of their heat through metabolism, which makes their internal temperature more or less independent of the environment. Ectotherms, colloquially called cold-blooded, rely mainly on external heat sources and on behavior. A thermoconforming organism simply adopts the surrounding temperature. Hyperthermia occurs when body temperature rises significantly above normal; humans may experience lethal hyperthermia when the wet bulb temperature is sustained above 35 °C (95 °F) for six hours. [[Hypothermia]] occurs when core body temperature falls below 35 °C (95 °F) because the body loses heat faster than it produces it; normal body temperature is around 37 °C (98.6 °F). Some animals, such as hibernating [[Bear|bears]] and [[Bat|bats]] in torpor, let body temperature drop temporarily to conserve energy."
+ },
+ {
+  "key": "Theropoda_197836",
+  "headword": "Theropoda",
+  "sort_key": "theropoda",
+  "entry": "One of the three major [[Clade|clades]] of [[Dinosaur|dinosaurs]], alongside [[Ornithischia]] and Sauropodomorpha, generally classed as saurischians. Theropods are characterized by hollow bones and three toes and claws on each limb. The name comes from Ancient Greek words for \"wild beast\" and \"foot.\" They were ancestrally carnivorous, though several groups evolved to be herbivores and omnivores. Many members of the subgroup Coelurosauria were feathered. Theropods first appeared in the Carnian age of the Late [[Triassic]], 231.4 million years ago, and from the Early [[Jurassic]] until the end of the [[Cretaceous]], about 66 million years ago, included the majority of large land carnivores, such as [[Tyrannosaurus]] and [[Giganotosaurus]]; some non-avian theropods were no bigger than small birds. Birds evolved in the Jurassic from small coelurosaurian theropods, and around 11,000 living bird species make theropods the only known living group of dinosaurs."
+ },
+ {
+  "key": "Things_Fall_Apart_23f107",
+  "headword": "Things Fall Apart",
+  "sort_key": "things fall apart",
+  "entry": "Debut novel (1958) by Nigerian author [[Chinua Achebe]]. Set in colonial Nigeria, it portrays Okonkwo, a traditional and influential leader of the fictional Ibo clan of Umuofia, who opposes [[Colonialism|colonialism]] and early [[Christianity]]. A wrestling champion and acclaimed warrior, Okonkwo carries out the killing of Ikemefuna, a boy in his guardianship, is exiled for seven years after accidentally killing a man's son at a funeral, and returns to find his village changed by white missionaries and a colonial government. Achebe wrote it while working at the Nigerian Broadcasting Corporation, and Heinemann first published it in London on June 17, 1958. It is the first of Achebe's \"African trilogy,\" followed by *No Longer at Ease* (1960) and *Arrow of God* (1964). Its title comes from a line of W. B. Yeats's 1919 poem \"The Second Coming.\" Regarded as a milestone in [[African literature]], it has been translated into more than fifty languages."
+ },
+ {
+  "key": "Thiol_351ecd",
+  "headword": "Thiol",
+  "sort_key": "thiol",
+  "entry": "Organosulfur compound of the form R–SH, where R is an alkyl or other organic substituent; the –SH group is called a thiol, sulfhydryl, or sulfanyl group. Thiols are the sulfur analogue of [[Alcohol (chemistry)|alcohols]], and the name blends \"thio-,\" from Ancient Greek *theion*, \"sulfur,\" with \"alcohol.\" Many have strong odors resembling [[Garlic|garlic]], cabbage, or rotten eggs; skunk spray consists mainly of low-molecular-weight thiols, detectable by the human nose at 10 parts per billion. Not all smell unpleasant: one thiol contributes to the aroma of roasted coffee and another to that of grapefruit. Thiols are added as odorants to [[Natural gas|natural gas]], which is naturally odorless. They have lower [[Boiling point|boiling points]] than alcohols because of weaker [[Hydrogen bond|hydrogen bonding]]. They oxidize to disulfides under mild conditions, a reversible process central to their biological roles. Thiols are also called mercaptans, from Latin *mercurio captāns*, \"capturing [[Mercury (element)|mercury]].\""
+ },
+ {
+  "key": "Thirty_Years_War_fa4a7f",
+  "headword": "Thirty Years' War",
+  "sort_key": "thirty years war",
+  "entry": "Destructive war fought primarily in [[Central Europe]], 1618–48. An estimated 4.5 to 8 million soldiers and civilians died from battle, [[Famine|famine]], or disease, and parts of Germany reported population declines of more than 50%. Its causes lay in religious conflict within the [[Holy Roman Empire]] after the [[Reformation]]: the 1555 Peace of Augsburg was destabilized as Protestantism expanded beyond its boundaries. The war's scope, however, was largely the consequence of external drivers such as the French–Habsburg rivalry and the Dutch Revolt. It began in 1618 when the Protestant Frederick V of the Palatinate replaced the Catholic Emperor Ferdinand II as king of Bohemia, and rulers such as [[Gustavus Adolphus]] of Sweden later intervened. Until 1635 it was primarily a civil war within the empire; France's entry in alliance with Sweden made it one theater of a wider struggle against the Habsburgs. The 1648 [[Peace of Westphalia]] granted greater autonomy to states such as Bavaria and Saxony and and confirmed Spain's acceptance of Dutch independence."
+ },
+ {
+  "key": "Thiruvananthapuram_3cdbf6",
+  "headword": "Thiruvananthapuram",
+  "sort_key": "thiruvananthapuram",
+  "entry": "City (pop., 2011: 957,730), [[Capital city|capital]] of the Indian state of [[Kerala]] and its most populous city. Also known as Trivandrum, it lies on the west coast near the southern tip of India's mainland, and its metropolitan area has over 1.7 million inhabitants. It is among the few cities in the world with both an international airport and an international seaport close to the center, and it has India's first deep-water trans-shipment port. A center of [[Information technology|information technology]], research, and space research, it is where India's space program began, and it is home to the Vikram Sarabhai Space Centre and the University of Kerala. Sree Padmanabhaswamy Temple is known as the richest temple in the world. In the 18th century King Marthanda Varma founded the princely state of Travancore and made the city its capital. It remained capital of Travancore–Cochin state after independence in 1947 until Kerala was formed in 1956."
+ },
+ {
+  "key": "Thomas_Aquinas_718c4c",
+  "headword": "Aquinas, Thomas",
+  "sort_key": "aquinas thomas",
+  "entry": "Italian Dominican friar, priest, theologian, and philosopher. He is the father of [[Thomism]], a school of thought encompassing both theology and philosophy. A proponent of natural theology, he argued that God is the source of the light of natural reason and the light of faith, and he sought to synthesize [[Aristotle|Aristotelian]] philosophy with the principles of Christianity. His best-known ideas include the Five Ways, arguments for the existence of God, his virtue ethics, and his sacramental theology. His best-known work is the unfinished *[[Summa Theologica|Summa Theologiae]]* (1265–74), a comprehensive guide to the theology of the Catholic Church. He also wrote the *Disputed Questions on Truth*, the *Summa contra Gentiles*, and commentaries on Scripture and Aristotle, and composed [[Eucharist|Eucharistic]] hymns that form part of the liturgy. Pope John XXII canonized him as a [[Saint|saint]] in 1323, and as one of the 38 Doctors of the Church he is known as the Angelic Doctor. His philosophy influenced [[Western philosophy]], modern virtue ethics, aesthetics, and cognitive theory."
+ },
+ {
+  "key": "Thomas_Cranmer_83a944",
+  "headword": "Cranmer, Thomas",
+  "sort_key": "cranmer thomas",
+  "entry": "English theologian and leader of the [[Reformation|English Reformation]], Archbishop of Canterbury from 1533 to 1555 under [[Henry VIII]], Edward VI, and briefly [[Mary I]]. He helped build the case for annulling Henry's marriage to [[Catherine of Aragon]], which contributed to England's separation from the [[Holy See]], and supported royal supremacy alongside [[Thomas Cromwell]]. As archbishop he established the first doctrinal and liturgical structures of the reformed [[Church of England]]. Under Edward he promoted faster change, writing and compiling the first two editions of the *Book of Common Prayer* and altering doctrine on the Eucharist, clerical celibacy, images in worship, and the veneration of saints. After Mary's accession in 1553 he was tried for treason and [[Heresy|heresy]]. He made several recantations under pressure but publicly withdrew them on the day of his execution by burning, and is honored as a martyr in the Church of England. The Thirty-nine Articles, an Anglican statement of faith, derive from his work."
+ },
+ {
+  "key": "Thomas_Hardy_805e57",
+  "headword": "Hardy, Thomas",
+  "sort_key": "hardy thomas",
+  "entry": "English novelist, poet, and architect. A Victorian realist in the tradition of [[George Eliot]], he was influenced by [[Romanticism]] and was highly critical of much in Victorian society, especially the declining status of rural people in his native South West England. He gained fame with novels such as *Far from the Madding Crowd* (1874), *The Return of the Native* (1878), *The Mayor of Casterbridge* (1886), *Tess of the d'Urbervilles* (1891), and *Jude the Obscure* (1895). Many concern tragic characters struggling against their passions and social circumstances and are set in the semi-fictional region of [[Wessex]], which eventually came to include Dorset, Wiltshire, Somerset, Devon, Hampshire, and much of Berkshire. Hardy regarded himself primarily as a poet, though his first collection was not published until 1898. Younger poets, particularly the Georgians, viewed him as a mentor, and after his death his poems were praised by [[Ezra Pound]], W. H. Auden, and Philip Larkin."
+ },
+ {
+  "key": "Thomas_Henry_Huxley_8765b9",
+  "headword": "Huxley, Thomas Henry",
+  "sort_key": "huxley thomas henry",
+  "entry": "English biologist and anthropologist who specialized in comparative anatomy. Largely self-taught, he worked first on invertebrates, clarifying relationships between little-understood groups, and later on vertebrates, especially the relationship between apes and humans. After comparing [[Archaeopteryx]] with *Compsognathus*, he concluded that birds evolved from small carnivorous dinosaurs. Known as \"Darwin's Bulldog\" for his advocacy of [[Charles Darwin]]'s theory of [[Evolution|evolution]], he was slow to accept some of Darwin's ideas, such as gradualism, and was undecided about [[Natural selection|natural selection]], yet supported Darwin wholeheartedly in public. Accounts of his 1860 Oxford debate with Samuel Wilberforce became a key moment in the wider acceptance of evolution, though some historians think aspects of the surviving story a later fabrication. Instrumental in developing scientific education in Britain, he coined the term [[Agnosticism|agnosticism]] in 1869 and elaborated on it in 1889. His 1893 Romanes Lecture, \"Evolution and Ethics,\" is influential in China."
+ },
+ {
+  "key": "Thomas_Hobbes_c7f18d",
+  "headword": "Hobbes, Thomas",
+  "sort_key": "hobbes thomas",
+  "entry": "English philosopher and political theorist, best known for *[[Leviathan (Hobbes book)|Leviathan]]* (1651), in which he expounded an influential formulation of social contract theory and which made him one of the founders of modern [[Political philosophy|political philosophy]]. After study at Oxford and Cambridge, he became a tutor to the Cavendish family, which led to extensive travels across Europe. After returning to England from France in 1637, he witnessed the destruction and brutality of the [[English Civil War]] (1642–51), which heavily influenced his advocacy in *Leviathan* of governance by an absolute sovereign as the solution to human conflict. The book also popularized the state of nature, the \"war of all against all,\" and laws of nature. His other major works include the trilogy *De Cive* (1642), *De Corpore* (1655), and *De Homine* (1658) and the posthumous *Behemoth* (1681). He contributed to history, jurisprudence, geometry, optics, theology, ethics, and and classical translation. Accusations of atheism and contentious debates with contemporaries marked his career."
+ },
+ {
+  "key": "Thomas_Jefferson_b9ec42",
+  "headword": "Jefferson, Thomas",
+  "sort_key": "jefferson thomas",
+  "entry": "Founding Father and third president of the United States, 1801–09. Born into a slave-owning family in Virginia, he emerged as an ideological leader of the [[American Revolution]] and was the primary author of the Declaration of Independence (1776). A prolific writer and philosopher, he developed a political philosophy that formed the basis of Jeffersonian democracy. He was U.S. Minister to France from 1785 and the first U.S. Secretary of State under [[George Washington]]. With [[James Madison]], he founded the [[Democratic-Republican Party]] in 1792, and served as vice president under [[John Adams]]. As president he promoted western expansion through the [[Louisiana Purchase]], which doubled the nation's geographic size, and supported the [[Lewis and Clark Expedition]]; in 1807 he implemented the Embargo Act to defend American shipping and industry from British threats. Jefferson owned large numbers of slaves throughout his life, and historians offer varying interpretations of his views on slavery. Scholars and public opinion rank him among the upper tier of U.S. presidents."
+ },
+ {
+  "key": "Thomas_M_ntzer_9de53c",
+  "headword": "Müntzer, Thomas",
+  "sort_key": "muntzer thomas",
+  "entry": "German preacher and theologian of the early [[Reformation]], whose opposition to both [[Martin Luther]] and the [[Catholic Church]] led to his open defiance of late-feudal authority in central Germany. He became a Catholic priest in Brunswick in 1514, where he began to question church teachings and practices, then became a follower of Luther, who recommended him for a post in Zwickau. His beliefs grew increasingly spiritual and apocalyptic, and by his arrival at Allstedt in 1523 he had completely broken with Luther. Müntzer believed that the end of the world was imminent and that true believers must aid God in ushering in a new era of history; modern studies stress that his revolutionary actions followed from this theology. In 1525 he organized an armed militia at Mühlhausen and became a leader of the German peasant and plebeian uprising known as the German Peasants' War. He was captured after the Battle of Frankenhausen, tortured, and executed. Few figures of the German Reformation have raised as much controversy."
+ }
+]
