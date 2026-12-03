@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Conium_maculatum_667718",
+  "headword": "Conium maculatum",
+  "sort_key": "conium maculatum",
+  "entry": "Highly poisonous biennial flowering plant of the [[Apiaceae|carrot family]], native to [[Europe]] and North Africa. *Conium maculatum*, called hemlock or poison hemlock, grows to 2.4 m (8 feet), with hollow stems spotted dark maroon. All parts are toxic, especially the seeds and roots, which contain [[Alkaloid|alkaloids]] such as coniine. Widely naturalized in Australia, West Asia, and North and South America, it can become an invasive weed. It is best known as the poison that killed [[Socrates]] after his trial in [[Ancient Greece|ancient Greece]]."
+ },
+ {
+  "key": "Conjoined_twins_2738d9",
+  "headword": "Conjoined twins",
+  "sort_key": "conjoined twins",
+  "entry": "[[Twin|Twins]] whose bodies are joined in the womb. Conjoined twins occur in an estimated one in 50,000 to one in 200,000 births, and most live births are female, by a ratio of 3:1. Approximately half are stillborn, and an additional one-third die within 24 hours. The generally accepted cause is [[Fission (biology)|fission]], in which a fertilized egg splits partially. Chang and Eng Bunker, born in Siam, were joined at the torso by a band of flesh and cartilage and by their fused livers. They became known as the Siamese Twins, and the term came to be associated with conjoined twins generally."
+ },
+ {
+  "key": "Conjunctivitis_a1c138",
+  "headword": "Conjunctivitis",
+  "sort_key": "conjunctivitis",
+  "entry": "[[Inflammation]] of the conjunctiva, the thin, clear layer covering the white of the eye and the inner eyelid, also called pink eye. Symptoms include redness, pain, itchiness, increased tears, and eyelids stuck shut in the morning. Most infections in adults are viral, often accompanying a [[Common cold|common cold]], while bacterial causes predominate in children. Allergies to pollen or animal hair are also common. Viral cases usually have no specific treatment, and [[Antibiotic|antibiotics]] can shorten bacterial illness. Between three and six million people in the United States get acute conjunctivitis each year."
+ },
+ {
+  "key": "Connecticut_f75298",
+  "headword": "Connecticut",
+  "sort_key": "connecticut",
+  "entry": "[[U.S. state]] in the [[New England]] region of the [[Northeastern United States]]. It is the third-smallest state by area, with more than 3.6 million residents as of 2024. Its capital is Hartford, and [[Yale University]] is in New Haven. The state is named after the Connecticut River. Its nickname, the Constitution State, refers to the Fundamental Orders of 1639, considered by some to be the first written constitution in Western history. Connecticut was one of the [[Thirteen Colonies]] that rejected British rule during the [[American Revolution]], and in January 1788 it became the fifth state to ratify the U.S. Constitution."
+ },
+ {
+  "key": "Conor_McGregor_343715",
+  "headword": "McGregor, Conor",
+  "sort_key": "mcgregor conor",
+  "entry": "Irish professional [[Mixed martial arts|mixed martial artist]], a former two-division champion in the [[Ultimate Fighting Championship]] (UFC). He became undisputed featherweight champion at UFC 194 by knocking out José Aldo in 13 seconds, then won the lightweight title, becoming the first fighter to hold UFC titles in two weight classes simultaneously. He lost a 2017 boxing bout to [[Floyd Mayweather Jr.]] by tenth-round technical knockout. In November 2024, an Irish High Court ruled in a civil case that he had assaulted and raped a woman in 2018; he lost an appeal in July 2025."
+ },
+ {
+  "key": "Conservative_Party_UK_85eed2",
+  "headword": "Conservative Party",
+  "sort_key": "conservative party",
+  "entry": "British political party of the center-right to right-wing. Founded in 1834 from the Tory Party, it was one of two dominant parties of the 19th century. Under [[Benjamin Disraeli]] it played a preeminent role at the height of the [[British Empire]]. Its rivalry with the [[Labour Party (UK)|Labour Party]] has shaped modern British politics. It governed from 2010 to 2024 under five prime ministers, latterly Rishi Sunak. The party has generally favored free markets since the 1980s and is British unionist. It lost the 2024 general election with its lowest vote share ever and became the official opposition."
+ },
+ {
+  "key": "Constitution_of_India_101cac",
+  "headword": "Constitution of India",
+  "sort_key": "constitution of india",
+  "entry": "Supreme legal document of [[India]] and the longest written national constitution in the world. Adopted by the Constituent Assembly on 26 November 1949 and effective from 26 January 1950, it made the Dominion of India a sovereign, socialist, secular, and democratic [[Republic|republic]]. It sets out fundamental rights, directive principles, and citizens' duties, and was based on the Government of India Act 1935. It asserts constitutional rather than parliamentary supremacy; in *Kesavananda Bharati v. State of Kerala*, the Supreme Court held that certain basic features cannot be removed by amendment. India celebrates 26 January as Republic Day."
+ },
+ {
+  "key": "Continuous_uniform_distribution_9ce74f",
+  "headword": "Continuous uniform distribution",
+  "sort_key": "continuous uniform distribution",
+  "entry": "Family of symmetric [[Probability distribution|probability distributions]] on a bounded interval. Also called the rectangular distribution and often written U(a, b), it describes an outcome lying between a minimum a and a maximum b. Every interval of equal length within the bounds is equally probable. The [[Probability density function|density]] is 1/(b − a) across the interval, so its graph is a rectangle. The mean is (a + b)/2 and the [[Variance|variance]] is (b − a)²/12. It is the maximum entropy distribution for a [[Random variable|random variable]] with no constraint other than its support."
+ },
+ {
+  "key": "Convolution_fa0f0a",
+  "headword": "Convolution",
+  "sort_key": "convolution",
+  "entry": "Mathematical operation on two functions that produces a third function expressing how much one overlaps the other as it is shifted. The convolution f∗g is the integral of the product of the two functions after one is reflected about the y-axis and shifted; the result does not depend on which is reflected. It is applied in probability, statistics, physics, [[Signal processing|signal processing]], and image processing, and in convolutional neural networks. The [[Fourier transform]] converts convolution into pointwise multiplication, which underpins efficient algorithms such as the [[Fast Fourier transform|fast Fourier transform]]. Computing the inverse is called deconvolution."
+ },
+ {
+  "key": "Conway_s_Game_of_Life_a17383",
+  "headword": "Conway's Game of Life",
+  "sort_key": "conways game of life",
+  "entry": "Zero-player cellular automaton devised by British mathematician John Horton Conway in 1970. Each cell of an infinite square grid is live or dead, and all cells update together according to their eight neighbors: a live cell with two or three live neighbors survives, and a dead cell with exactly three becomes live. Patterns include still lifes, oscillators, and spaceships. The game became widely popular after Martin Gardner described it in [[Scientific American|*Scientific American*]] in October 1970. It is Turing complete, meaning it can simulate any [[Turing machine]]."
+ },
+ {
+  "key": "Copa_Libertadores_0791e5",
+  "headword": "Copa Libertadores",
+  "sort_key": "copa libertadores",
+  "entry": "Annual South American club [[Association football|football]] competition organized by CONMEBOL since 1960, the highest level of club competition on the continent. It is named after the Libertadores, the leaders of the [[Spanish American wars of independence]] and Brazilian independence. Independiente of [[Argentina]] has won it seven times, the most of any club. Argentine and [[Brazil|Brazilian]] clubs have 25 wins each, and Brazilian clubs hold a record winning streak of seven titles in a row, starting in 2019. The winner becomes eligible to play in the [[FIFA]] Club World Cup."
+ },
+ {
+  "key": "Copper_II_sulfate_048ddb",
+  "headword": "Copper(II) sulfate",
+  "sort_key": "copperii sulfate",
+  "entry": "[[Inorganic compound]] with the chemical formula CuSO₄, most commonly encountered as the bright blue pentahydrate, CuSO₄·5H₂O; the anhydrous form is white. Older names for the pentahydrate include blue vitriol and bluestone. It dissolves exothermically in water. Industrially it is made by treating [[Copper|copper]] metal with hot concentrated [[Sulfuric acid]]. It is used as a fungicide, algaecide, and herbicide, and as an electrolyte for galvanic cells in chemistry teaching. It is toxic if ingested."
+ },
+ {
+  "key": "Coprinus_comatus_f9787f",
+  "headword": "Coprinus comatus",
+  "sort_key": "coprinus comatus",
+  "entry": "Species of [[Fungus|fungus]], commonly called the shaggy ink cap, lawyer's wig, or shaggy mane. Its young fruit bodies appear as white cylinders covered with scales. The gills turn from white to pink to black, and the mushroom dissolves into an inky liquid within hours of being picked or depositing spores. It often grows on lawns, gravel roads, and waste areas, mainly in the Northern Hemisphere. When young it is an excellent edible mushroom, but it spoils quickly and resembles some poisonous species."
+ },
+ {
+  "key": "Copts_3c6cf2",
+  "headword": "Copts",
+  "sort_key": "copts",
+  "entry": "[[Christianity|Christian]] ethnoreligious group native to [[Egypt]], descended from the [[Ancient Egypt|ancient Egyptians]]. The term originally referred to all Egyptians and came to mean native Christians after the Muslim conquest of 639–646 AD. Most Copts belong to the [[Coptic Orthodox Church]], with a minority in the Coptic Catholic Church. They are the largest Christian population in Egypt and the [[Middle East]], making up roughly 5 to 15 percent of Egypt's population. Their traditional language, Coptic, descends from Demotic Egyptian. Treatment under Islamic rule has ranged from relative tolerance to open persecution."
+ },
+ {
+  "key": "Cordyceps_ff2a55",
+  "headword": "Cordyceps",
+  "sort_key": "cordyceps",
+  "entry": "Genus of ascomycete [[Fungus|fungi]] with over 260 species worldwide, most known from Asia. Most are endoparasitoids of [[Insect|insects]] and other [[Arthropod|arthropods]]; a few parasitize other fungi. The [[Mycelium|mycelium]] invades the host and eventually replaces its tissue. In *Ophiocordyceps unilateralis*, infected ants climb vegetation and bite leaves before they die. Variants of cordyceps have been used in Chinese medicine for more than 1,500 years, and *Cordyceps militaris* is cultivated commercially for compounds such as cordycepin."
+ },
+ {
+  "key": "Corfu_41e042",
+  "headword": "Corfu",
+  "sort_key": "corfu",
+  "entry": "Greek island in the [[Ionian Sea]], one of the Ionian Islands in western Greece. Ancient Korkyra took part in the Battle of Sybota, a catalyst for the [[Peloponnesian War]]. As part of the [[Republic of Venice]], the island repulsed several [[Ottoman Empire|Ottoman]] sieges from medieval times into the 17th century and became one of the most fortified places in Europe. The British ruled from 1815, after the [[Napoleonic Wars]], until the island was ceded to Greece in 1864. The old town of its capital, also called Corfu, was added to the [[UNESCO]] World Heritage List in 2007."
+ },
+ {
+  "key": "Coriander_80766a",
+  "headword": "Coriander",
+  "sort_key": "coriander",
+  "entry": "Annual herb (*Coriandrum sativum*) of the [[Apiaceae]] family, native to the Mediterranean Basin. All parts are edible, but the fresh leaves, known as cilantro in the U.S., and the dried seeds are most traditionally used in cooking, including in Peruvian, Mexican, Indian, and Southeast Asian cuisines. Most people perceive the leaves as having a fresh, slightly [[Citrus|citrus]] taste, but due to variations in the gene OR6A2, some find the flavor soapy or rotten. Coriander has been cultivated for more than 3,000 years, with evidence from [[Ancient Egypt|ancient Egyptian]] tombs."
+ },
+ {
+  "key": "Cork_city_95031d",
+  "headword": "Cork",
+  "sort_key": "cork",
+  "entry": "City (pop., 2022: 224,004) in the province of Munster, the second-largest in the [[Republic of Ireland]] and county town of County Cork. The city center is an island between two channels of the River Lee, which lead to Cork Harbour, one of the world's largest natural harbors. Founded as a monastic settlement in the 6th century, it was expanded by Viking invaders around 915, and Prince John granted its charter in 1185. Its nickname, the rebel city, comes from its support for the Yorkist cause in the [[Wars of the Roses]]."
+ },
+ {
+  "key": "Cormac_McCarthy_0948ae",
+  "headword": "McCarthy, Cormac",
+  "sort_key": "mccarthy cormac",
+  "entry": "American author of [[Western (genre)|Western]], post-apocalyptic, and Southern Gothic fiction. He wrote twelve novels, two plays, and five screenplays, in a sparse style with little punctuation and attribution; his works often include graphic violence. [[Blood Meridian|*Blood Meridian*]] (1985) is now regarded as his magnum opus. *All the Pretty Horses* (1992) won the National Book Award, and [[The Road|*The Road*]] won the 2007 Pulitzer Prize for Fiction. The 2007 film adaptation of *No Country for Old Men* won four [[Academy Awards]], including Best Picture."
+ },
+ {
+  "key": "Cornell_University_6e7347",
+  "headword": "Cornell University",
+  "sort_key": "cornell university",
+  "entry": "Private [[Ivy League]] research university in Ithaca, [[New York (state)|New York]]. It was co-founded in 1865 by Ezra Cornell and Andrew Dickson White as a nonsectarian, co-educational institution. It is one of three private land-grant universities in the United States, with eight undergraduate colleges and seven graduate divisions on its main campus. As of fall 2024 it had 16,128 undergraduate and 10,665 postgraduate students. Satellite campuses include two in [[New York City]] and a medical school branch in Al Rayyan, [[Qatar]]."
+ }
+]
