@@ -45,7 +45,7 @@
   "key": "Anno_Domini_baf0d2",
   "headword": "Anno Domini",
   "sort_key": "anno domini",
-  "entry": "Calendar era dating years from the traditionally reckoned year of the conception or birth of [[Jesus]]. Anno Domini (AD), [[Latin|Latin]] for \"in the year of the Lord,\" and before Christ (BC) qualify years in the [[Gregorian calendar|Gregorian]] and [[Julian calendar|Julian]] calendars; AD counts years forward from the epoch and BC counts backward, with no year zero. The system was devised in 525 by the Eastern Roman monk Dionysius Exiguus for his Easter table, replacing the [[Diocletian]] era, but was not widely used until the 9th century. Modern scholars believe Jesus was born about 5 BC. Many writers prefer [[Common Era|CE]] and BCE to avoid religious associations."
+  "entry": "Calendar era dating years from the traditionally reckoned year of the conception or birth of [[Jesus]]. Anno Domini (AD), [[Latin|Latin]] for \"in the year of the Lord,\" and before Christ (BC) qualify years in the [[Gregorian calendar|Gregorian]] and [[Julian calendar|Julian]] calendars; AD counts forward from the epoch and BC backward, with no year zero. The system was devised in 525 by the Eastern Roman monk Dionysius Exiguus for his Easter table, replacing the [[Diocletian]] era, and was not widely used until the 9th century. Modern scholars believe Jesus was born about 5 BC. Many prefer [[Common Era|CE]] and BCE to avoid religious associations."
  },
  {
   "key": "Anomalocaris_5e74ae",
@@ -111,7 +111,7 @@
   "key": "Anthropic_principle_8f63ac",
   "headword": "Anthropic principle",
   "sort_key": "anthropic principle",
-  "entry": "Proposition in [[Cosmology|cosmology]] and philosophy of science that the range of possible observations of a universe is limited because observations can be made only in a universe capable of developing observers. Proponents argue that it explains why the universe has the age and fundamental physical constants needed to accommodate intelligent life. Astrophysicist Brandon Carter coined the term in 1973, and philosopher Nick Bostrom counts thirty formulations, divided into weak and strong forms. Critics of the weak form argue that its lack of falsifiability makes it non-scientific, and all versions have been accused of discouraging the search for a deeper physical understanding."
+  "entry": "Proposition in [[Cosmology|cosmology]] and philosophy of science that the range of possible observations of a universe is limited because observations can be made only in a universe capable of developing observers. Proponents argue that it explains why the universe has the age and fundamental physical constants needed to accommodate intelligent life. Astrophysicist Brandon Carter coined the term in 1973, and philosopher Nick Bostrom counts thirty formulations, divided into weak and strong forms. Critics call the weak form non-scientific for lack of falsifiability, and all versions have been accused of discouraging the search for a deeper physical understanding."
  },
  {
   "key": "Anthropocene_b3979e",
