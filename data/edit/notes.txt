@@ -16,3 +16,4 @@ p_610: agent inverted headwords (Pistorius, Dirlewanger) - merge keeps original;
 p_633 Robert Shaw: Grokipedia page is the conductor (wrong page)
 p_644: Sevastopol reframed (occupied since 2014). Agent found line-wrap artifacts like 'non- suicidal' - Phase B: grep '[a-z]- [a-z]' across merged entries
 p_661: agent inverted Tao/Bradshaw/Gilliam headwords - merge keeps original
+p_665: Silence of the Lambs entry was truncated mid-sentence in original (now fixed). Phase B: scan all entries for missing final period. Pink Panther 'reboot July 2025' Grokipedia-only
