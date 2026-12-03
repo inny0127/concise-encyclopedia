@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Weasel_8e574b",
+  "headword": "Weasel",
+  "sort_key": "weasel",
+  "entry": "Small, active predatory [[Mammal|mammal]] of the genus *Mustela* in the family [[Mustelidae]], with a long, slender body and short legs. The genus includes the least weasel, polecats, [[Stoat|stoats]], [[Ferret|ferrets]], and European mink; the family also includes [[Badger|badgers]], [[Otter|otters]], and [[Wolverine|wolverines]]. The least weasel (*M. nivalis*), the smallest carnivoran species, varies in length from 173 to 217 mm, females being smaller than males, and usually has a red or brown upper coat and a white belly; some populations of some species molt to a wholly white coat in winter. Its slender body lets it follow prey into burrows. Weasels feed on small mammals and eat large numbers of [[Rodent|rodents]], but some species have been considered vermin for taking poultry from farms or rabbits from commercial warrens. Their range spans Europe, North America, much of Asia, and small areas of North Africa."
+ },
+ {
+  "key": "Weather_forecasting_e44b85",
+  "headword": "Weather forecasting",
+  "sort_key": "weather forecasting",
+  "entry": "Application of science and technology to predict atmospheric conditions for a given location and time. People have attempted informal weather prediction for thousands of years and formal prediction since the 19th century. In 650 BC the Babylonians predicted weather from cloud patterns and [[Astrology|astrology]], and in about 350 BC [[Aristotle]] described weather patterns in *Meteorologica*. Forecasts are made by collecting data on the current state of the atmosphere, land, and ocean and using [[Meteorology|meteorology]] to project changes. Once calculated manually, mainly from barometric pressure and sky conditions, forecasts now rely on computer-based models, though human input is still needed to choose the best model. Accuracy falls as the forecast range grows, because the atmosphere is chaotic, initial measurements contain error, and understanding is incomplete; ensembles and model consensus help narrow the error. Warnings protect lives and property, and forecasts matter to agriculture and commodity traders. In 2009 the U.S. spent approximately $5.8 billion on forecasting, with benefits estimated at six times as much."
+ },
+ {
+  "key": "Weather_front_62c7e9",
+  "headword": "Weather front",
+  "sort_key": "weather front",
+  "entry": "Boundary separating [[Air mass|air masses]] that differ in density, wind, temperature, and [[Humidity|humidity]]. Disturbed, unstable weather often arises along it. Cold fronts can bring bands of [[Thunderstorm|thunderstorms]] and cumulonimbus [[Precipitation|precipitation]] or be preceded by squall lines, while warm fronts are usually preceded by stratiform precipitation and [[Fog|fog]]. In summer, subtler humidity gradients called dry lines can trigger severe weather. Some fronts produce no precipitation and little cloudiness, though there is invariably a wind shift. Cold fronts generally move from west to east and warm fronts poleward, although any direction is possible. Cold fronts and cold occlusions move faster than warm ones because the dense air behind them can lift as well as push the warmer air. Occluded fronts are a hybrid of the two, and stationary fronts stall. Mountains and bodies of water can affect a front's movement and properties. Where the density contrast has diminished, as after air flows over a uniformly warm ocean, a front can degenerate into a shear line, separating regions of differing wind velocity."
+ },
+ {
+  "key": "Weathering_ff1b1b",
+  "headword": "Weathering",
+  "sort_key": "weathering",
+  "entry": "Deterioration of rocks, soils, and [[Mineral|minerals]] (as well as wood and artificial materials) through contact with water, atmospheric gases, sunlight, and living organisms. Weathering occurs in situ, with little or no movement, and so is distinct from [[Erosion|erosion]], which transports material by water, ice, snow, wind, waves, and gravity. Physical weathering breaks rocks into smaller fragments through such mechanical effects as heat, water, ice, and wind; frost weathering is its most important form. Frost wedging was long believed to be the main mechanism, but a growing body of work suggests that ice segregation, in which supercooled water migrates to lenses of ice forming within the rock, is more important. Chemical weathering involves reactions of rocks with water, atmospheric gases, and biologically produced chemicals. Water is the principal agent in both kinds, though atmospheric oxygen, [[Carbon dioxide|carbon dioxide]], and organisms are also important. Weathered material combines with organic material to form [[Soil|soil]], and weathering, erosion, and redeposition shape many landforms. [[Sedimentary rock]], the product of weathered rock, covers 66% of Earth's continents and much of the ocean floor."
+ },
+ {
+  "key": "Weaving_42db97",
+  "headword": "Weaving",
+  "sort_key": "weaving",
+  "entry": "Method of [[Textile|textile]] production in which two sets of [[Yarn|yarns]] or threads are interlaced at right angles to form cloth. The longitudinal threads are the warp and the lateral threads the weft, also called woof or filling. The way they interlace, called the weave, determines the cloth's characteristics; most woven products use plain, satin, or twill weave. Cloth is usually woven on a [[Loom|loom]], which holds the warp threads in place while the weft is woven through them, though tablet weaving, the backstrap loom, and other techniques need no loom. Weaving repeats three primary motions: shedding, which separates the warp threads to form a clear space called the shed; picking, which propels the weft through it by hand, air-jet, rapier, or shuttle; and beating-up, which pushes the weft against the fell of the cloth with a reed. Secondary motions let off the warp and take up the cloth at a regulated rate, and stop motions halt the loom if a thread breaks. Complex designs use a Jacquard machine."
+ },
+ {
+  "key": "Web_browser_975ad3",
+  "headword": "Web browser",
+  "sort_key": "web browser",
+  "entry": "Application for accessing [[Website|websites]]. When a user requests a page, the browser retrieves its files from a web server, typically over [[HTTP]] or its encrypted form, HTTPS, and a rendering engine converts them into an interactive display. Browsers run on devices from desktops to smartphones and smart televisions; an estimated 5.4 billion people had used one as of 2023. As of 2026 the most used were [[Google Chrome]] (~69% market share), [[Safari (web browser)|Safari]] (~16%), Edge (~5%), and [[Firefox]] (~2%). The first browser, WorldWideWeb, was created in 1990 by [[Tim Berners-Lee]]. Mosaic, released in April 1993, was the first to find mainstream popularity, thanks to its graphical interface. Its lead developers founded Netscape, whose Navigator (1994) quickly became the most popular browser until Microsoft's [[Internet Explorer]] (1995), bundled with Windows, led to a browser war and peaked at over 95% market share in the early 2000s. A browser is not a search engine, though the two are often confused."
+ },
+ {
+  "key": "Web_design_666582",
+  "headword": "Web design",
+  "sort_key": "web design",
+  "entry": "Production and maintenance of websites, spanning web graphic design, user interface and user experience design, authoring, and search engine optimization. The term usually describes front-end design, including writing [[HTML|markup]], and designers are expected to understand usability and accessibility. Work is often done in teams, though some designers cover every area. In 1989 [[Tim Berners-Lee]] proposed at [[CERN]] a global hypertext project that became the [[World Wide Web]]. Early sites were structured with table tags. The [[Web browser|browser]] Mosaic, created in 1993 by [[Marc Andreessen]] and Eric Bina, broke the mold by integrating images and other graphic elements. The World Wide Web Consortium (W3C) was created in October 1994 to develop common protocols and discourage any one company from monopolizing a proprietary browser and programming language. From 1996 to 1999 the browser wars between Microsoft and Netscape drove rapid development of style sheets, [[JavaScript]], and Dynamic HTML."
+ },
+ {
+  "key": "Website_15bbb9",
+  "headword": "Website",
+  "sort_key": "website",
+  "entry": "Set of one or more web pages published under a common domain name and served from a web server. Websites are typically dedicated to a purpose such as news, education, commerce, entertainment, or social media, and are usually known by a common name, often that of the owning organization or brand. They are viewed in a [[Web browser|web browser]], with hyperlinks guiding navigation from a home page. Publicly accessible websites collectively make up the [[World Wide Web]], which is reached over the [[Internet]]; private websites exist only within private networks. The World Wide Web was created in 1989 by [[Tim Berners-Lee]] at [[CERN]], which announced on April 30, 1993, that it would be free to use. Netcraft confirmed 1 billion websites in September 2014. A static website stores pages on the server in the form sent to the browser, typically coded in [[HTML]] with [[CSS]] for appearance, and shows the same information to all visitors. As of July 2026 the most-visited sites were Google, YouTube, and Facebook."
+ },
+ {
+  "key": "Weddell_Sea_4edd12",
+  "headword": "Weddell Sea",
+  "sort_key": "weddell sea",
+  "entry": "Part of the [[Southern Ocean]] between Coats Land and the [[Antarctic Peninsula]], containing the Weddell Gyre. Much of its southern part is covered by the Filchner–Ronne [[Ice shelf|ice shelf]]. The sea is around 2,000 km across at its widest and covers around 2.8 million sq km. Some ice shelves on the east side of the Antarctic Peninsula, which formerly covered roughly 10,000 sq km of the sea, had completely disappeared by 2002. Scientists have deemed its water the clearest of any sea: researchers found a Secchi disc visible at a depth of 80 m on October 13, 1986, a clarity matching that of distilled water. It is an important area of deep water mass formation through cabbeling, described as the main driving force of [[Thermohaline circulation|thermohaline circulation]]. The Scottish sailor James Weddell entered the sea in 1823 and named it for King George IV; it was renamed in his honor in 1900. In 1915 [[Ernest Shackleton]]'s ship *Endurance* was trapped and crushed by ice here; its wreck was found in 2022 at a depth of 3,008 m."
+ },
+ {
+  "key": "Wedding_fa89e5",
+  "headword": "Wedding",
+  "sort_key": "wedding",
+  "entry": "Ceremony in which two people are united in [[Marriage|marriage]]. Traditions vary greatly between [[Culture|cultures]], religions, countries, social classes, and sexual orientations. Most ceremonies include an exchange of vows by the couple, a presentation of a gift such as rings, flowers, money, or a dress, and a public proclamation of marriage by an authority figure or celebrant. Special garments are often worn, and music, readings, prayers, and superstitious customs are commonly included. The white wedding, in which the bride wears a white dress and [[Veil|veil]], was popularized through the marriage of [[Queen Victoria]]. The origin of the wedding ring is unclear; one possibility is the Roman belief in the *vena amoris*, a blood vessel said to run from the ring finger to the heart. A ceremony is sometimes followed by a reception, which may include speeches, the couple's first dance, and the cutting of a wedding cake. In most of the Western world, as well as in [[India]] and [[Malaysia]], the send-off often includes throwing rice or other seeds at the newlyweds; in several cultures, people toss shoes instead."
+ },
+ {
+  "key": "Wedge_0e9bb3",
+  "headword": "Wedge",
+  "sort_key": "wedge",
+  "entry": "Triangular [[Tool|tool]], a portable [[Inclined plane|inclined plane]], and one of the six [[Simple machine|simple machines]]. It separates two objects or portions of an object, lifts an object, or holds it in place by converting force applied to its blunt end into forces perpendicular to its inclined surfaces. Its mechanical advantage is the ratio of the length of its slope to its width, equal to 1/tan α for tip angle α, so a smaller angle gives a greater lifting force. Its origin is unknown; wedges have existed for thousands of years, and the hand axe, made by chipping flint, may be the first example. [[Ancient Egypt|Ancient Egyptian]] quarries used [[Bronze|bronze]] wedges and water-swelled wooden wedges to break away blocks of stone, and some indigenous peoples of the Americas used antler wedges to work wood for canoes and dwellings. Splitting mauls and wedges split wood along the grain, a narrow wedge called a gib adjusts machine tools, and the tips of forks and [[Nail (fastener)|nails]] also act as wedges."
+ },
+ {
+  "key": "Weed_2b7502",
+  "headword": "Weed",
+  "sort_key": "weed",
+  "entry": "A [[Plant|plant]] considered undesirable in a particular situation, growing where it conflicts with human preferences, needs, or goals. Weeds may be hazardous, unattractive, or hard to control in farm land, orchards, [[Garden|gardens]], lawns, and parks, and in agriculture they may cause major yield losses. [[Invasive species]] that harm ecosystems may also be considered weeds. The term has no botanical significance, since a plant that is a weed in one context is not one where it is wanted, and some plants widely regarded as weeds are intentionally grown as \"beneficial weeds.\" Weeds share traits that let them thrive in disturbed environments and resist eradication. Agricultural weeds have co-evolved with human [[Crop|crops]] since agriculture began, and some were domesticated into crops themselves. \"Proto-weeds\" existed at Ohalo II, a 23,000-year-old site in Israel, long before the agricultural revolution about 12,000 years ago. Before 1200 AD there is little evidence of concern with weed control. Control methods include hand cultivation with [[Hoe (tool)|hoes]], powered cultivation, mulching, burning, herbicides, and crop rotation."
+ },
+ {
+  "key": "Week_d2ce00",
+  "headword": "Week",
+  "sort_key": "week",
+  "entry": "Unit of time equal to seven days, the standard calendrical period between a day and a [[Month|month]] in most parts of the world. There are just over 52 weeks in a year, or on average 4⅓ weeks in a month. Days of the week are often used to set work days, rest days, and holy days. Some ancient and traditional cultures had other lengths, including ten days in Egypt, eight days for the Etruscans and ancient Romans, and four- or five-day weeks between market days in modern West Africa. The Romans later switched to a seven-day planetary week, naming each day after a classical planet and its god; it merged with the Christian week centered on Sunday, which had originated with the Jewish week centered on Saturday. In AD 321 [[Constantine the Great|Emperor Constantine]] decreed a seven-day week in the [[Roman Empire]], making Sunday a public holiday, and it spread across Europe and then the rest of the world. [[Christians]] observe the Sabbath on Sunday, [[Muslims]] on Friday, and [[Jews]] on Saturday. Apart from daylight saving time transitions and leap seconds, one week equals 168 hours or 604,800 seconds."
+ },
+ {
+  "key": "Weekly_Sh_nen_Jump_f98e49",
+  "headword": "Weekly Shōnen Jump",
+  "sort_key": "weekly shonen jump",
+  "entry": "Weekly *shōnen* [[Manga|manga]] anthology magazine published in Japan by Shueisha. First released in 1968, it is one of the longest-running manga magazines; it began as a biweekly and became weekly in 1969. Its series consist of many action scenes and a fair amount of comedy, and chapters are collected in tankōbon volumes under the Jump Comics imprint. Circulation peaked at 6.53 million copies a week between the mid-1980s and mid-1990s, when total readership was 18 million in Japan; in 2021 it averaged over 1.3 million copies a week. The magazine has sold over 7.5 billion copies since 1968, making it the best-selling comic or manga magazine. Many of the best-selling manga of all time, including *[[One Piece]]*, *[[Dragon Ball]]*, *[[Naruto]]*, and *[[Demon Slayer: Kimetsu no Yaiba|Demon Slayer]]*, began in its pages. Sister magazines include *Jump SQ*, *V Jump*, and the digital *Shōnen Jump+*, and a crossover franchise includes [[Anime|anime]] and video games."
+ },
+ {
+  "key": "Weevil_bfc048",
+  "headword": "Weevil",
+  "sort_key": "weevil",
+  "entry": "Beetle of the superfamily Curculionoidea, known for its very long snout, or rostrum. Weevils are usually less than 6 mm long and [[Herbivore|herbivorous]]. Most belong to the family Curculionidae, the true weevils, which includes bark beetles that lack the snout. The rostrum carries chewing mouthparts, often used to excavate tunnels in grain, and serves mainly for oviposition, boring holes in plant tissue where eggs are laid. Larvae are soft-bodied, legless or nearly so, and live largely inside plant tissues. Most weevils target flowering plants, though the most primitive living weevils target conifers. Many are pests: the grain or wheat weevil damages stored grain, and the boll weevil lays its eggs inside [[Cotton|cotton]] bolls, where its larvae eat their way out. Other weevils are used for biological control of invasive plants. Most weevils can fly, though a significant number are flightless and others can jump. *Austroplatypus incompertus* is one of the few insects outside the [[Hymenoptera]] and the Isoptera to exhibit eusociality."
+ },
+ {
+  "key": "Weighing_scale_dee29f",
+  "headword": "Weighing scale",
+  "sort_key": "weighing scale",
+  "entry": "Device for measuring the [[Weight|weight]] or [[Mass|mass]] of an object, also called a balance. The traditional scale has two plates or bowls hung at equal distances from a fulcrum, with objects of known mass added to one until the plates level. A [[Spring (device)|spring]] scale instead measures how far a spring of known stiffness extends, as described by [[Hooke's law]]. Some scales are calibrated to read in [[Newton (unit)|newtons]], units of force, rather than in [[Kilogram|kilograms]]. Scales are widely used in commerce, since many products are sold and packaged by mass. The oldest attested evidence of weighing scales is deben balance weights from the reign of Sneferu (c. 2600 BC) in Egypt's Fourth Dynasty; weights c. 2400–1800 BC have also been found in the Indus River valley. The earliest balance excavated in [[China]] was a wooden one with bronze masses from a Chu tomb of the [[Warring States period]] near [[Changsha]]. All scales until the 17th century AD were variations on the balance, and governments were preoccupied with standardizing weights and ensuring traders used the correct ones."
+ },
+ {
+  "key": "Weight_8c489d",
+  "headword": "Weight",
+  "sort_key": "weight",
+  "entry": "Quantity associated with the gravitational [[Force|force]] exerted on an object by other objects in its environment, although the exact definition is debated. Some textbooks define weight as a vector, the gravitational force on the object; others as a scalar, the magnitude of that force; others as the magnitude of the reaction force that counteracts gravity, as measured by a spring scale, in which sense weight is zero in free fall. Its unit is that of force, in the SI the [[Newton (unit)|newton]]. An object with a [[Mass|mass]] of one kilogram has a weight of about 9.8 newtons on the surface of the [[Earth]] and about one-sixth as much on the [[Moon]]. Although weight and mass are scientifically distinct, the terms are often confused in everyday use. Under the [[Theory of relativity|theory of relativity]], gravity is modeled as a consequence of the curvature of spacetime. Ancient Greek philosophers discussed heaviness and lightness: [[Plato]] described weight as the natural tendency of objects to seek their kin, and [[Aristotle]] made it the direct cause of falling motion. [[Euclid]] gave the first operational definition, and Galileo concluded that weight was proportionate to the amount of matter in an object."
+ },
+ {
+  "key": "Weight_loss_8cd84a",
+  "headword": "Weight loss",
+  "sort_key": "weight loss",
+  "entry": "Reduction of total body mass through loss of fluid, body fat, or lean mass. It may be unintentional, resulting from malnourishment or an underlying disease, or a conscious effort to improve an overweight or [[Obesity|obese]] state. \"Unexplained\" loss not caused by reduced calorie intake or increased exercise is called cachexia and may be a symptom of a serious medical condition. Weight loss typically occurs when fewer [[Calorie|calories]] are consumed than are expended. It is the main treatment for obesity, and substantial evidence shows that a 7–10% loss can prevent progression from prediabetes to type 2 [[Diabetes|diabetes]]. In overweight or obese people it can reduce health risks and increase fitness, and it could reduce pain in those with [[Osteoarthritis|osteoarthritis]] of the knee. The majority of dieters regain weight over the long term; for loss to be permanent, changes in diet and lifestyle must be permanent too. Evidence indicates that dieting combined with [[Exercise|exercise]] gives the best results. The [[World Health Organization]] recommends reducing processed foods high in saturated fats, sugar, and salt."
+ },
+ {
+  "key": "Welding_8be92a",
+  "headword": "Welding",
+  "sort_key": "welding",
+  "entry": "Fabrication process that joins materials, usually [[Metal|metals]] or thermoplastics, primarily by using high temperatures to melt the parts together so that they fuse as they cool. Unlike [[Soldering|soldering]] and brazing, which do not melt the base metal, welding melts it and typically adds a filler material to form a weld pool that cools into a joint that can be stronger than the base material. Alternatives include solvent welding of thermoplastics and solid-state processes that bond without melting. Shielding protects the molten metal from contamination and oxidation. Energy sources include a gas flame, an electric arc, a [[Laser|laser]], an electron beam, friction, and [[Ultrasound|ultrasound]]. Welding may be done in open air, underwater, and in [[Outer space|outer space]], and it is hazardous, requiring precautions against burns, electric shock, vision damage, toxic fumes, and ultraviolet radiation. Until the end of the 19th century the only process was forge welding, used by blacksmiths for millennia. Arc and oxy–fuel welding emerged late in that century, and the world wars drove rapid advances. Robot welding is now commonplace in industry."
+ },
+ {
+  "key": "Welfare_state_409e4d",
+  "headword": "Welfare state",
+  "sort_key": "welfare state",
+  "entry": "Form of government in which the state, or a well-established network of social institutions, protects and promotes the [[Well-being|well-being]] of its citizens, based on equal opportunity, equitable distribution of wealth, and public responsibility for citizens unable to provide the minimal provisions for a good life. Form and trajectory vary substantially across countries, and all welfare states involve some private–public partnership in delivering programs. Early features, such as public [[Pension|pensions]] and social insurance, developed from the 1880s in industrializing Western countries; the German term *Sozialstaat* has been used since 1870 for programs implemented under [[Otto von Bismarck]]. World War I, the [[Great Depression]], and [[World War II]] helped usher in expansion, and the fullest forms developed after World War II. The English term was popularized during that war by the Anglican archbishop William Temple. Emperor [[Ashoka]] of India put forward an idea of a welfare state in the 3rd century BC. Comparisons of income before and after [[Tax|taxes]] and transfers show reductions in relative poverty of 20–28 percentage points in high-spending nations such as Finland and France, though such comparisons do not account for effects on work and saving. Critics argue that welfare systems can distort labor markets and impede economic growth, though causal mechanisms are debated."
+ }
+]
