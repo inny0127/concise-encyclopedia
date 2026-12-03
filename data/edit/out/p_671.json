@@ -111,12 +111,12 @@
   "key": "Trapezoid_7e7dd4",
   "headword": "Trapezoid",
   "sort_key": "trapezoid",
-  "entry": "Usually convex [[Quadrilateral|quadrilateral]] with at least one pair of parallel sides, called bases; the other two sides are legs. In British English it is called a trapezium. Under the inclusive definition preferred by professional mathematicians, every parallelogram, including [[Rhombus]] and [[Square]], is a trapezoid. An exclusive definition requiring exactly one pair of parallel sides is commonly found in primary and secondary education. The name derives from the Greek word for \"table.\" In [[Euclid's Elements]] (c. 300 BC), a trapezium was any quadrilateral not already classed as a square, oblong, rhombus, or rhomboid. Its area is half the sum of the bases times the height."
+  "entry": "Usually convex [[Quadrilateral|quadrilateral]] with at least one pair of parallel sides, called bases; the other two sides are legs. In British English it is called a trapezium. Under the inclusive definition preferred by professional mathematicians, every parallelogram, including [[Rhombus]] and [[Square]], is a trapezoid. Primary and secondary education commonly requires exactly one pair. The name derives from the Greek word for \"table.\" In [[Euclid's Elements]] (c. 300 BC), a trapezium was any quadrilateral not already classed as a square, oblong, rhombus, or rhomboid. Its area is half the sum of the bases times the height."
  },
  {
   "key": "Travelling_salesman_problem_c73765",
   "headword": "Traveling salesman problem",
   "sort_key": "traveling salesman problem",
-  "entry": "NP-hard problem in combinatorial optimization, important in theoretical computer science and operations research. Given cities and the distances between each pair, it asks for the shortest route that visits each city exactly once and returns to the origin city. A handbook for travelling salesmen of 1832 mentions the problem, and it was mathematically formulated in the 19th century by [[William Rowan Hamilton]] and Thomas Kirkman. It is one of the most intensively studied optimization problems and a benchmark for many methods. Some instances with tens of thousands of cities can be solved completely. Applications include [[Logistics|logistics]], microchip manufacturing, and DNA sequencing."
+  "entry": "NP-hard problem in combinatorial optimization. Given cities and the distances between each pair, it asks for the shortest route that visits each city exactly once and returns to the origin city. A handbook for travelling salesmen of 1832 mentions the problem, and it was mathematically formulated in the 19th century by [[William Rowan Hamilton]] and Thomas Kirkman. It is one of the most intensively studied optimization problems and a benchmark for many methods. Some instances with tens of thousands of cities can be solved completely. Applications include [[Logistics|logistics]], microchip manufacturing, and DNA sequencing."
  }
 ]
