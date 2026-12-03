@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Gurkha_b690e8",
+  "headword": "Gurkha",
+  "sort_key": "gurkha",
+  "entry": "Soldiers native to South Asia, chiefly [[Nepal]] and parts of northern India, recruited for the Nepali, Indian, and British armies, the Singapore Police Force, the Royal Brunei Armed Forces, and UN peacekeeping forces. They first served the British Crown in 1815, after the Anglo-Nepalese War, in which the [[East India Company]] fought the Kingdom of Nepal and was impressed by the Gorkhali soldiers. Their regiments have fought in nearly every British campaign since, including the [[Falklands War]], and their service has earned 26 Victoria Crosses. They are closely associated with the *khukuri*, a forward-curving knife."
+ },
+ {
+  "key": "Guy_Fawkes_8e30f3",
+  "headword": "Fawkes, Guy",
+  "sort_key": "fawkes guy",
+  "entry": "English Catholic conspirator in the [[Gunpowder Plot]] of 1605. Born in [[York]], he converted to Catholicism and fought for Catholic Spain in the [[Eighty Years' War]]. Back in England, he joined Robert Catesby's plan to assassinate King James I and was put in charge of the gunpowder stockpiled beneath the [[House of Lords]]. Found guarding the explosives in the early hours of November 5, he was tortured and confessed. Sentenced to be hanged, drawn and quartered, he died when his neck broke at the hanging; some sources say he jumped deliberately. The plot's failure is commemorated in the UK as Guy Fawkes Night, when his effigy is burned on a bonfire."
+ },
+ {
+  "key": "Guy_Fieri_0acb7d",
+  "headword": "Fieri, Guy",
+  "sort_key": "fieri guy",
+  "entry": "American restaurateur, author, and television presenter. Born Guy Ramsay Ferry in [[Columbus, Ohio]], he graduated from the University of Nevada, Las Vegas, with a degree in hotel management. After winning *The Next Food Network Star* in 2006, he began hosting *Diners, Drive-Ins and Dives* in 2007. In 2010, [[The New York Times]] reported that he had become the \"face of the network\". He co-owned three now-defunct restaurants in California and licenses his name to restaurants worldwide. His first [[New York City]] restaurant, Guy's American Kitchen and Bar, opened in 2012 and closed at the end of 2017."
+ },
+ {
+  "key": "Gwangju_Uprising_3a9e60",
+  "headword": "Gwangju Uprising",
+  "sort_key": "gwangju uprising",
+  "entry": "Series of student-led demonstrations in Gwangju, South Korea, in May 1980, against martial law and the May 17 coup d'état by Chun Doo-hwan. The uprising began when soldiers fired on and beat students at Chonnam National University. Citizens took up arms, formed militias, and controlled large sections of the city until soldiers retook it. The government claimed 165 deaths; scholarship estimates 600 to 2,300. The government called the uprising a riot instigated by communists, a claim made without evidence. The [[United States]] under the Carter administration, fearing North Korean intervention, approved Chun's retaking of the city. A national day of commemoration was established in 1997."
+ },
+ {
+  "key": "Gwyneth_Paltrow_3be543",
+  "headword": "Paltrow, Gwyneth",
+  "sort_key": "paltrow gwyneth",
+  "entry": "American actress and businesswoman. The daughter of filmmaker Bruce Paltrow and actress Blythe Danner, she became a leading lady in primarily mid-budget and period films of the 1990s and early 2000s, winning the Academy Award for Best Actress for *Shakespeare in Love* (1998). She later played Pepper Potts in the [[Marvel Cinematic Universe]] from *Iron Man* (2008) and won a Primetime Emmy Award for a guest role on *Glee*. She is founder and CEO of the lifestyle company Goop, which has been criticized for promoting [[Pseudoscience|pseudoscience]], and hosted *The Goop Lab* for [[Netflix]] in 2020."
+ },
+ {
+  "key": "HBO_509e5f",
+  "headword": "HBO",
+  "sort_key": "hbo",
+  "entry": "American premium television network and service, flagship of Home Box Office, Inc., a subsidiary of Skydance Corporation. Launched on November 8, 1972, it was the first television service transmitted directly to individual cable systems and the blueprint for the \"premium channel\", a subscription service without traditional advertising. Originally regional, in the northern Mid-Atlantic and southern [[New England]], it became the first television channel to transmit by satellite in September 1975, making it a national service. As of September 2018, its programming was available to about 35.656 million American households with a multichannel subscription, the largest subscriber total of any American premium channel."
+ },
+ {
+  "key": "HDMI_ee7afb",
+  "headword": "HDMI",
+  "sort_key": "hdmi",
+  "entry": "Proprietary digital interface for transmitting high-quality video and audio between devices such as televisions, computer monitors, projectors, and gaming consoles. A single cable carries uncompressed video and digital audio. It was developed by founders including [[Panasonic]], [[Philips]], and [[Sony]], with [[Intel]] contributing the HDCP copy protection system, and is electrically compatible with DVI video signals. It largely replaced older analog standards such as composite video, S-Video, and VGA in consumer electronics. As of January 2026, nearly 14 billion HDMI-enabled devices had been sold worldwide."
+ },
+ {
+  "key": "HSBC_f8f8f7",
+  "headword": "HSBC",
+  "sort_key": "hsbc",
+  "entry": "British universal bank and financial services group headquartered in [[London]]. It traces its origins to a trading house in [[British Hong Kong]]: the Hongkong and Shanghai Banking Corporation began operations in Hong Kong in 1865, opened a Shanghai branch the same year, and was incorporated in 1866 to finance trade between China, India, the British Empire, and Europe, especially in [[Opium|opium]]. The current parent company, HSBC Holdings plc, was established in London in 1991, and in 1992 the group took over Midland Bank. It has offices in 57 countries and territories and about 39 million customers."
+ },
+ {
+  "key": "HSL_and_HSV_b87bda",
+  "headword": "HSL and HSV",
+  "sort_key": "hsl and hsv",
+  "entry": "Two cylindrical-coordinate representations of points in the [[RGB color model]], developed in the 1970s for [[Computer graphics|computer graphics]] to be more intuitive than RGB's cube. HSL stands for hue, saturation, and lightness; HSV for hue, saturation, and value, also called HSB (brightness). In each cylinder, the angle around the central axis is hue, the distance from the axis is saturation, and the distance along it is lightness or value. Both depend on a device's RGB primaries, so values describe different colors on different devices, and both are criticized for lacking perceptual uniformity. They are used in color pickers and image editing software."
+ },
+ {
+  "key": "HTTPS_0e8433",
+  "headword": "HTTPS",
+  "sort_key": "https",
+  "entry": "Extension of the [[HTTP|Hypertext Transfer Protocol]] that encrypts communication over a computer network using [[Transport Layer Security]] (TLS) or, formerly, Secure Sockets Layer (SSL). It authenticates the accessed website through server certificates signed by a trusted third party, and protects the privacy and integrity of data in transit against man-in-the-middle attacks, eavesdropping, and tampering. Fully authenticated connections were once expensive and mostly confined to payment and corporate systems; a 2016 campaign by the Electronic Frontier Foundation helped spread the protocol, and since 2018 web users have used it more often than unencrypted HTTP. Eavesdroppers can still infer a server's IP address and port number."
+ },
+ {
+  "key": "H_H_Holmes_17a8f3",
+  "headword": "Holmes, H. H.",
+  "sort_key": "holmes h h",
+  "entry": "American con artist and [[Serial killer|serial killer]], born Herman Webster Mudgett, active between 1891 and 1894. His criminal career included insurance fraud, forgery, bigamy, and murder, and his most notorious crimes were committed in [[Chicago]] around the 1893 World's Columbian Exposition. He was convicted of murdering his accomplice Benjamin Pitezel and hanged. Holmes confessed to 27 murders, but his contradictory accounts make the truth difficult to establish. Many details of the so-called \"Murder Castle\", a building he commissioned in Chicago, are considered exaggerated or fabricated. Since the 1990s he has often been described as the first serial killer in U.S. history."
+ },
+ {
+  "key": "H_M_dfc9a4",
+  "headword": "H&M",
+  "sort_key": "h and m",
+  "entry": "Swedish multinational clothing company headquartered in [[Stockholm]], built on a fast-fashion business model and selling apparel, accessories, and homeware. Erling Persson founded it in 1947 as Hennes, a women's clothing shop in Västerås; it became Hennes & Mauritz in 1968 after he acquired the hunting apparel retailer Mauritz Widforss and added menswear. Its first store outside Scandinavia opened in [[London]] in 1976 and its first U.S. store in [[New York City]] in 2000. H&M is the second-largest international clothing retailer after Inditex, with stores in 75 markets and over 171,000 employees."
+ },
+ {
+  "key": "Haast_s_eagle_eeecf6",
+  "headword": "Haast's eagle",
+  "sort_key": "haast s eagle",
+  "entry": "Extinct eagle of the [[South Island]] of [[New Zealand]], the largest eagle known to have existed, with an estimated weight of 10–18 kg. It is commonly accepted to be the *pouākai* of Māori mythology. Its size is explained as an evolutionary response to its main prey, the flightless [[Moa|moa]], the largest of which could weigh 200 kg. Julius von Haast described it in 1871 as *Harpagornis moorei*; DNA analysis later showed it to be most closely related to the much smaller little eagle, and it was reclassified as *Hieraaetus moorei*. It became extinct around 1445, after the arrival of the Māori, who hunted moa to extinction, introduced the Polynesian rat, and burned large tracts of forest."
+ },
+ {
+  "key": "Habeas_corpus_d2a6e1",
+  "headword": "Habeas corpus",
+  "sort_key": "habeas corpus",
+  "entry": "Legal procedure invoking a court's jurisdiction to determine whether a detention or imprisonment is lawful, long celebrated as a fundamental safeguard of individual liberty. Enforced through a writ, it is one of the prerogative writs that English courts issued in the monarch's name to control inferior courts and public authorities. At common law the burden was usually on the official to prove that a detention was authorized. Though often thought to originate in [[Magna Carta]], it predates that charter, stemming from the Assize of Clarendon of 1166 under [[Henry II of England|Henry II]]. The Habeas Corpus Act 1679 codified the procedure. The writ has been suspended in some countries during war or emergency, as in Britain in 1794 and the United States in 1863."
+ },
+ {
+  "key": "Habsburg_monarchy_2cd440",
+  "headword": "Habsburg monarchy",
+  "sort_key": "habsburg monarchy",
+  "entry": "Collection of empires, kingdoms, duchies, and other polities ruled by the [[House of Habsburg]] and united only by a common monarch. Its history traces to the Habsburg acquisition of the Duchy of Austria in 1282; Charles V, who also inherited Spain, ruled it at its greatest extent. His abdication in 1556 split the dynasty into Spanish and Austrian branches. The Austrian branch's rulers almost continuously held the throne of the [[Holy Roman Empire]] from 1438 to 1806, though that empire's mostly self-governing realms are not considered part of the monarchy. It was known as the Austrian Empire from 1804 and as [[Austria-Hungary]] from 1867, and disbanded in late 1918 as [[World War I]] ended."
+ },
+ {
+  "key": "Hachik_ee6241",
+  "headword": "Hachikō",
+  "sort_key": "hachiko",
+  "entry": "[[Dog|Akita dog]] remembered for his devotion to his owner, Hidesaburō Ueno. Born in mid-November 1923 on a farm near Ōdate, Akita Prefecture, Japan, he was brought to Shibuya, Tokyo, in 1924 by Ueno, a professor at [[University of Tokyo|Tokyo Imperial University]], and met him at Shibuya Station each day after his commute. After Ueno died of a cerebral aneurysm in May 1925, Hachikō returned to the station almost every day until his death in March 1935; some contemporary accounts say he faced neglect and occasional mistreatment there. His story became nationally known in Japan and led [[Helen Keller]] to bring the first Akita to America."
+ },
+ {
+  "key": "Hacker_4baf58",
+  "headword": "Hacker",
+  "sort_key": "hacker",
+  "entry": "Person who seeks unauthorized access to a computer system or network, or, in another sense, a skilled programmer or computer enthusiast; communities disagree over who may claim the term. The computing use developed in student culture at the [[Massachusetts Institute of Technology]] in the late 1950s and early 1960s. In the 1970s and 1980s, publicized intrusions and arrests, the 1983 film *WarGames*, and computer-crime laws shifted public usage toward unauthorized access. Communities include free-software and hardware hackers, white hat and black hat hackers, and hacktivists, whose aims and legal status vary. In security work, authorization and agreed limits separate professional testing from access without permission."
+ },
+ {
+  "key": "Hadal_zone_de4ca0",
+  "headword": "Hadal zone",
+  "sort_key": "hadal zone",
+  "entry": "Deepest region of the ocean, lying within oceanic trenches, from about 6 to 11 km below sea level. The name refers to [[Hades]], the Greek god of the underworld; Anton Frederik Bruun proposed the term in 1956 for depths below 6,000 m. The zone's 46 individual habitats cover less than 0.25% of the seafloor, though trenches account for over 40% of the ocean's depth range, and most are in the [[Pacific Ocean]]. Conditions include no sunlight, low temperatures, scarce nutrients, and extremely high pressure. As of 2020, over 400 species were known, with gigantism in amphipods and dwarfism in [[Nematode|nematodes]]."
+ },
+ {
+  "key": "Hadean_a5799a",
+  "headword": "Hadean",
+  "sort_key": "hadean",
+  "entry": "First and oldest of the four geologic eons of Earth's history. It began with the planet's formation about 4.6 billion years ago and ended 4.031 billion years ago, the age of the oldest known intact rock formations. The collision that created the [[Moon]] occurred early in the eon. The name, coined by the geologist Preston Cloud, comes from [[Hades]] and refers to the hellish conditions of a molten early Earth. Hadean rocks are very rare, largely granular [[Zircon|zircons]] from Jack Hills in [[Western Australia]], the oldest dated at 4.404 billion years. The [[Archean]] succeeded the eon."
+ },
+ {
+  "key": "Hadrian_s_Wall_439c09",
+  "headword": "Hadrian's Wall",
+  "sort_key": "hadrian s wall",
+  "entry": "Former defensive fortification of the Roman province of Britannia, begun in AD 122 in the reign of [[Hadrian]]. It ran 117.5 km across northern England, from Wallsend on the River Tyne to Bowness-on-Solway, with soldiers garrisoned in forts, milecastles, and turrets. The turf-built Antonine Wall in what is now central [[Scotland]] briefly superseded it. Almost all its standing masonry was removed in early modern times for local roads and farmhouses. The largest Roman archaeological feature in Britain, it was designated a [[UNESCO]] World Heritage Site in 1987. It lies entirely in England and has never formed the Anglo-Scottish border, though it is sometimes described as such."
+ }
+]
