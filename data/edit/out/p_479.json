@@ -1,0 +1,122 @@
+[
+ {
+  "key": "Bovine_spongiform_encephalopathy_5b2d45",
+  "headword": "Bovine spongiform encephalopathy",
+  "sort_key": "bovine spongiform encephalopathy",
+  "entry": "Fatal neurodegenerative disease of cattle, commonly called mad cow disease. Incurable, it is thought to be caused by a [[Prion|prion]], a misfolded protein. Symptoms include abnormal behavior, trouble walking, and weight loss, and death follows weeks to months after onset. Cattle are believed to have been infected by feed containing meat-and-bone meal. The [[United Kingdom|UK]] had an outbreak in the 1980s and 1990s, with more than 184,000 cattle diagnosed from 1986 to 2015. Spread to humans is believed to cause [[Variant Creutzfeldt–Jakob disease|variant Creutzfeldt–Jakob disease]]; 233 cases had been reported globally as of 2024."
+ },
+ {
+  "key": "Bowhead_whale_5df3b1",
+  "headword": "Bowhead whale",
+  "sort_key": "bowhead whale",
+  "entry": "Baleen whale endemic to [[Arctic]] and subarctic waters, the only living member of the genus *Balaena*. Also called the Greenland right whale, it is named for its massive triangular skull, which it uses to break through Arctic ice. Its mouth is nearly one-third of its body length, and its baleen plates are the longest among whales, with a maximum length of 2.97 to 5.2 m. Bowheads may be the longest-lived mammals, reaching more than 200 years. Early [[Whaling|whaling]] severely reduced the population before a 1966 moratorium; the global population is assessed as of least concern."
+ },
+ {
+  "key": "Box_jellyfish_20c734",
+  "headword": "Box jellyfish",
+  "sort_key": "box jellyfish",
+  "entry": "Class (Cubozoa) of [[Cnidaria|cnidarian]] animals distinguished by cube-shaped medusae, with long tentacles hanging from the four lower corners of the bell. Unlike other jellyfish, they have true eyes with retinas, corneas, and lenses, and they can swim at up to 1.5 meters per second. Some species produce potent [[Venom|venom]] that is extremely painful and often fatal to humans, including *Chironex fleckeri*, *Carukia barnesi*, and *Malo kingi*. *Carybdea murrayana* stings painfully but not fatally. At least 51 species were known as of 2018."
+ },
+ {
+  "key": "Box_plot_ac28ef",
+  "headword": "Box plot",
+  "sort_key": "box plot",
+  "entry": "Graphical method for summarizing numerical data through their quartiles, using the five-number summary: minimum, first quartile (Q1), [[Median|median]], third quartile (Q3), and maximum. The box runs from Q1 to Q3 with a line marking the median; whiskers extend from it to show variability beyond the quartiles, and outliers may be plotted as individual points. Box plots are non-parametric, assuming nothing about the underlying distribution, though Tukey's version assumes symmetry for the whiskers. John Tukey introduced the box-and-whisker plot in 1970."
+ },
+ {
+  "key": "Boxing_Day_0eebca",
+  "headword": "Boxing Day",
+  "sort_key": "boxing day",
+  "entry": "Holiday on December 26, the day after [[Christmas]], that originated in the [[United Kingdom]] and is celebrated in several Commonwealth nations. It was once a day to donate gifts to those in need and has become part of Christmas festivities. The origin of the name is not definitive; it may refer to alms boxes placed in churches or to the \"Christmas boxes\" of money or presents that tradespeople collected after Christmas. A bank holiday may fall on December 27 or 28 to ensure a weekday. In parts of Europe, December 26 is St. Stephen's Day, the second day of Christmas."
+ },
+ {
+  "key": "Boyle_s_law_56ad4e",
+  "headword": "Boyle's law",
+  "sort_key": "boyles law",
+  "entry": "Empirical gas law describing the relationship between [[Pressure|pressure]] and [[Volume|volume]] of a confined gas: at constant temperature and for a fixed amount of gas, pressure is inversely proportional to volume, so their product is constant. [[Robert Boyle]] published it in 1662 after experiments with air in a closed J-shaped tube, using mercury; some authorities say his assistant [[Robert Hooke]] built the apparatus. The French physicist Edme Mariotte discovered the same law independently, so it is also called Mariotte's law or the Boyle–Mariotte law."
+ },
+ {
+  "key": "Bra_ket_notation_57308e",
+  "headword": "Bra–ket notation",
+  "sort_key": "bra ket notation",
+  "entry": "Mathematical notation for linear algebra and linear operators on complex [[Vector space|vector spaces]], designed to ease calculations in [[Quantum mechanics|quantum mechanics]], where it is used ubiquitously to denote quantum states. [[Paul Dirac]] created it in his monograph *The Principles of Quantum Mechanics* (Oxford University, 1930); the name comes from the English word *bracket*. A ket |v⟩ denotes a vector representing a quantum state. A bra ⟨f| denotes a linear form mapping each vector to a complex number, written ⟨f|v⟩. For ℂⁿ, kets are column vectors and bras are row vectors, combined by [[Matrix multiplication|matrix multiplication]]."
+ },
+ {
+  "key": "Brachiosaurus_f1b490",
+  "headword": "Brachiosaurus",
+  "sort_key": "brachiosaurus",
+  "entry": "Genus of sauropod dinosaur that lived in [[North America]] during the Late Jurassic, about 155.6 to 145.5 million years ago. Elmer S. Riggs described it in 1903 from fossils found in the [[Colorado River]] valley in western Colorado. Atypically for a sauropod, it had longer forelimbs than hindlimbs, giving it a steeply inclined trunk. Estimated at 18–22 meters long, it is regarded as a high browser that may have cropped vegetation as high as 9 meters (30 ft). It appeared in the 1993 film *Jurassic Park*, but most popular depictions are based on *Giraffatitan* from [[Tanzania]]."
+ },
+ {
+  "key": "Bracket_b5c644",
+  "headword": "Bracket",
+  "sort_key": "bracket",
+  "entry": "Either of two tall punctuation marks, used in symmetric pairs to isolate a segment of text or data from its surroundings. Without qualification, *brackets* means round brackets, ( ), in British English and square brackets, [ ], in American English. Angle brackets, or chevrons, were the earliest type to appear in written English, and [[Erasmus]] coined the term *lunula* for round brackets. Braces first became part of a character set with the 8-bit code of the IBM 7030 Stretch; [[ASCII]] in 1961 included parentheses, square brackets, and curly brackets. In mathematics, brackets denote specific functions and subformulas."
+ },
+ {
+  "key": "Brackish_water_fdd740",
+  "headword": "Brackish water",
+  "sort_key": "brackish water",
+  "entry": "Water with more salinity than freshwater but less than seawater, technically 0.5 to 30 grams of salt per liter; water above 30 parts per thousand is considered saline. It results from mixing seawater and fresh water, as in [[Estuary|estuaries]], the most extensive brackish habitats worldwide, or occurs in brackish fossil aquifers. Its salinity can vary considerably over space or time. Human activities such as dikes and the flooding of coastal [[Marsh|marshland]] can produce it. It is hostile to the growth of most terrestrial plants. The word comes from the Middle Dutch root *brak*."
+ },
+ {
+  "key": "Brad_Pitt_62598b",
+  "headword": "Pitt, Brad",
+  "sort_key": "pitt brad",
+  "entry": "American actor and film producer. Pitt first gained recognition as a cowboy hitchhiker in [[Ridley Scott]]'s road film *Thelma & Louise* (1991) and became a leading star in films such as *Fight Club* (1999) and the *Ocean's* trilogy (2001–2007). He won the [[Academy Awards|Academy Award]] for Best Supporting Actor for playing a stuntman in [[Quentin Tarantino]]'s *Once Upon a Time in Hollywood* (2019) and was nominated for *12 Monkeys*, *The Curious Case of Benjamin Button*, and *Moneyball*. He co-founded Plan B Entertainment in 2001, and as a producer won Best Picture for *12 Years a Slave* (2013). His marriages to [[Jennifer Aniston]] and [[Angelina Jolie]] drew widespread media attention."
+ },
+ {
+  "key": "Bradley_Cooper_7e0b0b",
+  "headword": "Cooper, Bradley",
+  "sort_key": "cooper bradley",
+  "entry": "American actor and filmmaker. Cooper's breakthrough came with the comedy *The Hangover* (2009). He has been nominated for twelve [[Academy Awards|Academy Awards]], for films including *Silver Linings Playbook*, *American Hustle*, *American Sniper*, *A Star Is Born*, and *Maestro*. For *A Star Is Born*, which he also produced, wrote, and directed, he won a BAFTA Award and two Grammy Awards. He has voiced Rocket in six films of the [[Marvel Cinematic Universe]], beginning with *Guardians of the Galaxy* (2014). On stage, he portrayed [[Joseph Merrick]] in a Broadway revival of *The Elephant Man*. People magazine named him Sexiest Man Alive in 2011."
+ },
+ {
+  "key": "Brahmin_42a26b",
+  "headword": "Brahmin",
+  "sort_key": "brahmin",
+  "entry": "Varna, or social class, in Hindu society, traditionally the highest of four. The others are the Kshatriya (rulers and warriors), Vaishya (traders, merchants, and farmers), and Shudra (laborers). Brahmins traditionally serve as priests at Hindu temples and at ceremonies such as weddings, and as spiritual teachers, though texts suggest some historically became agriculturalists, warriors, or traders. The *Bhagavad Gita* ties varna to a person's qualities, conduct, and occupation rather than birth. Within the jati (caste) system, Brahmins occupy the highest position, though other castes have challenged that status. Modern scholars state that in [[Buddhism|Buddhist]] and [[Jainism|Jain]] texts the term means a master or guide, not a caste."
+ },
+ {
+  "key": "Brain_death_829bc3",
+  "headword": "Brain death",
+  "sort_key": "brain death",
+  "entry": "Permanent, irreversible, and complete loss of brain function. It differs from [[Vegetative state|persistent vegetative state]], in which the person is alive and some autonomic functions remain. Brain death is used as an indicator of legal death in many jurisdictions, but it is defined inconsistently, and definitions differ on whether the [[Brainstem|brainstem]] is included. In whole-brain death, only life support equipment maintains ventilation. Since the 1960s, laws on determining death have been implemented in all countries with active [[Transplantation (medicine)|organ transplantation]] programs; Finland was the first European country to adopt brain death as a legal definition, in 1971."
+ },
+ {
+  "key": "Bram_Stoker_a96fb0",
+  "headword": "Stoker, Bram",
+  "sort_key": "stoker bram",
+  "entry": "Irish writer, [[Barrister|barrister]], literary critic, and theater manager, author of the Gothic horror novel *Dracula* (1897) and creator of [[Count Dracula]]. He spent ten years in the civil service at Dublin Castle, during which he was also a drama critic, and later served as personal assistant to the actor Henry Irving and business manager of Irving's Lyceum Theatre in London's West End. *Dracula* is regarded as a milestone of Gothic and [[Vampire|vampire]] literature, and Stoker's literary reputation rests solely on it. He has been called \"the father of vampire fiction.\""
+ },
+ {
+  "key": "Branches_of_science_808f03",
+  "headword": "Branches of science",
+  "sort_key": "branches of science",
+  "entry": "Major groups into which the sciences are commonly divided: formal, natural, and social. The formal sciences, such as [[Logic|logic]] and [[Mathematics|mathematics]], study abstract structures described by formal systems, using *a priori* rather than empirical methods; there is disagreement on whether they constitute sciences. The [[Natural science|natural sciences]] study natural phenomena and divide into physical science and life science. The [[Social science|social sciences]] study human behavior in its social and cultural aspects. Applied fields such as [[Engineering|engineering]] and [[Medicine|medicine]] build on these branches."
+ },
+ {
+  "key": "Brandy_4c532b",
+  "headword": "Brandy",
+  "sort_key": "brandy",
+  "entry": "Liquor produced by [[Distillation|distilling]] [[Wine|wine]], generally containing 35–60% alcohol by volume and typically drunk as an after-dinner digestif. Some brandies are aged in wooden casks; others are colored with caramel to imitate aging. Cognac and Armagnac from [[France|southwestern France]] are among the most renowned. In a broader sense, the term covers pomace brandy and fruit brandy, also called *eau de vie* (\"water of life\"). In the early 16th century, French brandy helped start the cross-Atlantic triangle trade, until cheaper [[Rum|rum]] replaced it in the late 17th century."
+ },
+ {
+  "key": "Brazil_national_football_team_bc56f8",
+  "headword": "Brazil national football team",
+  "sort_key": "brazil national football team",
+  "entry": "Men's [[Association football|association football]] team representing [[Brazil]], nicknamed Canarinho and also called the Seleção. Administered by the Brazilian Football Confederation, it has been a [[FIFA]] member since 1923 and was a founding member of CONMEBOL in 1916. Brazil has won the [[FIFA World Cup|World Cup]] five times (1958, 1962, 1970, 1994, and 2002), more than any other national team, and is the only team to have played in every edition. Many commentators regard its 1970 side as the greatest football team of all time. Its most notable rivalries are with [[Argentina]], [[Italy]], and [[Uruguay]]."
+ },
+ {
+  "key": "Breaking_Bad_5dcacd",
+  "headword": "Breaking Bad",
+  "sort_key": "breaking bad",
+  "entry": "American neo-Western crime drama television series created by [[Vince Gilligan]] for AMC. Set and filmed in [[Albuquerque, New Mexico|Albuquerque]], it follows Walter White, played by [[Bryan Cranston]], a high school chemistry teacher who, after a diagnosis of stage-three [[Lung cancer|lung cancer]], begins producing and selling [[Methamphetamine|methamphetamine]] with a former student to secure his family's financial future. It ran for five seasons and 62 episodes, from January 20, 2008, to September 29, 2013, and won 16 Primetime Emmy Awards. Critics widely regard it as one of the greatest television series. It spawned the spin-off *Better Call Saul* and the film *El Camino: A Breaking Bad Movie*."
+ },
+ {
+  "key": "Breakup_of_Yugoslavia_b3e21c",
+  "headword": "Breakup of Yugoslavia",
+  "sort_key": "breakup of yugoslavia",
+  "entry": "Disintegration of the [[Yugoslavia|Socialist Federal Republic of Yugoslavia]], a federation of six republics set up after World War II. After the death of [[Josip Broz Tito]] in 1980, the weakened federal government could not cope with rising economic and political challenges. Between June 1991 and April 1992, four republics declared independence while [[Serbia]] and [[Montenegro]] remained federated. [[Germany]] took the initiative in recognizing [[Croatia]] and [[Slovenia]]. Unresolved ethnic issues led to the [[Yugoslav Wars]] of 1991–2001, most severe in Croatia and [[Bosnia and Herzegovina]]. A constitution adopted on April 27, 1992, formally ended the breakup."
+ }
+]
